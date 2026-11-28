@@ -1,0 +1,613 @@
+{
+ "A_pirapo_maringa_apucarana": [
+  {
+   "slug": "m01-ribeirao-guarazinho",
+   "nome": "Ribeirão Guarazinho",
+   "tipo": "manancial",
+   "area_ha": 1530.19,
+   "grande_bacia": "Rio Paranapanema 3",
+   "sub_bacia": "Ribeirão Vermelho",
+   "comite": "Piraponema",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.0304,
+    -51.2075
+   ],
+   "municipios": [
+    "Bela Vista do Paraíso (1530 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m02-rio-pirapo-saa-apucarana",
+   "nome": "Rio Pirapó (SAA Apucarana)",
+   "tipo": "manancial",
+   "area_ha": 4703.3,
+   "grande_bacia": "Rio Pirapó",
+   "sub_bacia": "Rio Pirapó",
+   "comite": "Piraponema",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.5366,
+    -51.5007
+   ],
+   "municipios": [
+    "Apucarana (4703 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m03-rio-pirapo-saa-maringa",
+   "nome": "Rio Pirapó (SAA Maringá)",
+   "tipo": "manancial",
+   "area_ha": 90945.48,
+   "grande_bacia": "Rio Pirapó",
+   "sub_bacia": "Rio Pirapó",
+   "comite": "Piraponema",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.3966,
+    -51.6433
+   ],
+   "municipios": [
+    "Mandaguari (21745 ha)",
+    "Astorga (20450 ha)",
+    "Arapongas (14552 ha)",
+    "Sabáudia (14361 ha)",
+    "Apucarana (11166 ha)",
+    "Marialva (8306 ha)",
+    "Cambira (250 ha)",
+    "Rolândia (115 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m04-ribeirao-dourado",
+   "nome": "Ribeirão Dourado",
+   "tipo": "manancial",
+   "area_ha": 6844.69,
+   "grande_bacia": "Rio Pirapó",
+   "sub_bacia": "Ribeirão dos Dourados",
+   "comite": "Piraponema",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.5525,
+    -51.6246
+   ],
+   "municipios": [
+    "Mandaguari (2643 ha)",
+    "Cambira (2358 ha)",
+    "Jandaia do Sul (1830 ha)",
+    "Apucarana (13 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m05-ribeirao-benjoim",
+   "nome": "Ribeirão Benjoim",
+   "tipo": "manancial",
+   "area_ha": 1762.86,
+   "grande_bacia": "Rio Pirapó",
+   "sub_bacia": "Ribeirão dos Dourados",
+   "comite": "Piraponema",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.5448,
+    -51.5959
+   ],
+   "municipios": [
+    "Cambira (1754 ha)",
+    "Apucarana (9 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m06-ribeirao-caitu",
+   "nome": "Ribeirão Caitú",
+   "tipo": "manancial",
+   "area_ha": 631.88,
+   "grande_bacia": "Rio Pirapó",
+   "sub_bacia": "Ribeirão dos Dourados",
+   "comite": "Piraponema",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.547,
+    -51.6543
+   ],
+   "municipios": [
+    "Mandaguari (632 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m07-ribeirao-caviuna",
+   "nome": "Ribeirão Caviuna",
+   "tipo": "manancial",
+   "area_ha": 4434.95,
+   "grande_bacia": "Rio Pirapó",
+   "sub_bacia": "Ribeirão Caviúna",
+   "comite": "Piraponema",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.4906,
+    -51.4552
+   ],
+   "municipios": [
+    "Arapongas (2841 ha)",
+    "Apucarana (1594 ha)"
+   ],
+   "contem": []
+  }
+ ],
+ "B_bandeirantes_alto_ivai": [
+  {
+   "slug": "m08-ribeirao-ema",
+   "nome": "Ribeirão Ema",
+   "tipo": "manancial",
+   "area_ha": 2353.41,
+   "grande_bacia": "Rio Pirapó",
+   "sub_bacia": "Rio Bandeirantes do Norte",
+   "comite": "Piraponema",
+   "prns": "Sim",
+   "centroide_lat_lon": [
+    -23.3454,
+    -51.4486
+   ],
+   "municipios": [
+    "Rolândia (2305 ha)",
+    "Arapongas (48 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m09-ribeirao-jau",
+   "nome": "Ribeirão Jaú",
+   "tipo": "manancial",
+   "area_ha": 2423.44,
+   "grande_bacia": "Rio Pirapó",
+   "sub_bacia": "Rio Bandeirantes do Norte",
+   "comite": "Piraponema",
+   "prns": "Sim",
+   "centroide_lat_lon": [
+    -23.3166,
+    -51.4628
+   ],
+   "municipios": [
+    "Rolândia (2413 ha)",
+    "Arapongas (10 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m10-ribeirao-do-notimbo",
+   "nome": "Ribeirão do Notimbo",
+   "tipo": "manancial",
+   "area_ha": 908.52,
+   "grande_bacia": "Rio Pirapó",
+   "sub_bacia": "Rio Bandeirantes do Norte",
+   "comite": "Piraponema",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.2604,
+    -51.6257
+   ],
+   "municipios": [
+    "Astorga (908 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m11-ribeirao-paracatu",
+   "nome": "Ribeirão Paracatú",
+   "tipo": "manancial",
+   "area_ha": 2387.64,
+   "grande_bacia": "Rio Pirapó",
+   "sub_bacia": "Ribeirão do Caxanga",
+   "comite": "Piraponema",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.2052,
+    -52.166
+   ],
+   "municipios": [
+    "Nova Esperança (2341 ha)",
+    "Presidente Castelo Branco (47 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "a01-rio-bandeirantes-do-norte",
+   "nome": "Rio Bandeirantes do Norte",
+   "tipo": "alta_demanda",
+   "area_ha": 167110.14,
+   "grande_bacia": "Rio Pirapó",
+   "sub_bacia": null,
+   "comite": null,
+   "prns": null,
+   "centroide_lat_lon": [
+    -23.101,
+    -51.6958
+   ],
+   "municipios": [
+    "Jaguapitã (28041 ha)",
+    "Santa Fé (24632 ha)",
+    "Rolândia (23202 ha)",
+    "Astorga (16816 ha)",
+    "Colorado (15468 ha)",
+    "Munhoz de Melo (13157 ha)",
+    "Pitangueiras (12374 ha)",
+    "Lobato (10674 ha)",
+    "Guaraci (9622 ha)",
+    "Nossa Senhora das Graças (7325 ha)",
+    "Sabáudia (4101 ha)",
+    "Arapongas (1542 ha)",
+    "Iguaraçu (154 ha)",
+    "Paranacity (3 ha)"
+   ],
+   "contem": [
+    "m10-ribeirao-do-notimbo",
+    "m09-ribeirao-jau",
+    "m08-ribeirao-ema"
+   ]
+  },
+  {
+   "slug": "m12-ribeirao-cambira",
+   "nome": "Ribeirão Cambira",
+   "tipo": "manancial",
+   "area_ha": 1040.72,
+   "grande_bacia": "Rio Ivaí",
+   "sub_bacia": "Rio Bom",
+   "comite": "Alto Ivaí",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.5997,
+    -51.5546
+   ],
+   "municipios": [
+    "Apucarana (571 ha)",
+    "Cambira (469 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m13-rio-marumbi",
+   "nome": "Rio Marumbi",
+   "tipo": "manancial",
+   "area_ha": 2411.3,
+   "grande_bacia": "Rio Ivaí",
+   "sub_bacia": "Rio Bom",
+   "comite": "Alto Ivaí",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.6189,
+    -51.6143
+   ],
+   "municipios": [
+    "Jandaia do Sul (1617 ha)",
+    "Cambira (794 ha)"
+   ],
+   "contem": []
+  }
+ ],
+ "C_baixo_ivai": [
+  {
+   "slug": "m14-rio-ligeiro",
+   "nome": "Rio Ligeiro",
+   "tipo": "manancial",
+   "area_ha": 43397.65,
+   "grande_bacia": "Rio Ivaí",
+   "sub_bacia": "Rio Ligeiro",
+   "comite": "Baixo Ivaí/Paraná 1",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.8709,
+    -52.591
+   ],
+   "municipios": [
+    "Araruna (21506 ha)",
+    "Cianorte (21476 ha)",
+    "Peabiru (416 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m15-ribeirao-bolivar",
+   "nome": "Ribeirão Bolívar",
+   "tipo": "manancial",
+   "area_ha": 2435.61,
+   "grande_bacia": "Rio Ivaí",
+   "sub_bacia": "Rio dos Índios",
+   "comite": "Baixo Ivaí/Paraná 1",
+   "prns": "Sim",
+   "centroide_lat_lon": [
+    -23.6714,
+    -52.6613
+   ],
+   "municipios": [
+    "Cianorte (2436 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m16-rio-palmital",
+   "nome": "Rio Palmital",
+   "tipo": "manancial",
+   "area_ha": 1380.95,
+   "grande_bacia": "Rio Ivaí",
+   "sub_bacia": "Ribeirão Dezenove",
+   "comite": "Baixo Ivaí/Paraná 1",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.2535,
+    -52.5679
+   ],
+   "municipios": [
+    "Paraíso do Norte (1253 ha)",
+    "Tamboara (128 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m18-ribeirao-floresta",
+   "nome": "Ribeirão Floresta",
+   "tipo": "manancial",
+   "area_ha": 1978.27,
+   "grande_bacia": "Rio Ivaí",
+   "sub_bacia": "Ribeirão Paranavaí",
+   "comite": "Baixo Ivaí/Paraná 1",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.0349,
+    -52.5298
+   ],
+   "municipios": [
+    "Paranavaí (1978 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "a02-corrego-caveira",
+   "nome": "Córrego Caveira",
+   "tipo": "alta_demanda",
+   "area_ha": 13283.95,
+   "grande_bacia": "Rio Ivaí",
+   "sub_bacia": null,
+   "comite": null,
+   "prns": null,
+   "centroide_lat_lon": [
+    -23.0671,
+    -53.4599
+   ],
+   "municipios": [
+    "Querência do Norte (13250 ha)",
+    "Santa Cruz de Monte Castelo (34 ha)"
+   ],
+   "contem": []
+  }
+ ],
+ "D_rio_das_antas_piava": [
+  {
+   "slug": "m19-rio-piava-ponto-3",
+   "nome": "Rio Piava Ponto 3",
+   "tipo": "manancial",
+   "area_ha": 5857.33,
+   "grande_bacia": "Rio Ivaí",
+   "sub_bacia": "Rio das Antas",
+   "comite": "Baixo Ivaí/Paraná 1",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.6956,
+    -53.2527
+   ],
+   "municipios": [
+    "Umuarama (3714 ha)",
+    "Maria Helena (2143 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m20-rio-piava",
+   "nome": "Rio Piava",
+   "tipo": "manancial",
+   "area_ha": 585.37,
+   "grande_bacia": "Rio Ivaí",
+   "sub_bacia": "Rio das Antas",
+   "comite": "Baixo Ivaí/Paraná 1",
+   "prns": "Sim",
+   "centroide_lat_lon": [
+    -23.6893,
+    -53.2937
+   ],
+   "municipios": [
+    "Umuarama (585 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m21-rio-jaborandi",
+   "nome": "Rio Jaborandi",
+   "tipo": "manancial",
+   "area_ha": 1368.23,
+   "grande_bacia": "Rio Ivaí",
+   "sub_bacia": "Rio das Antas",
+   "comite": "Baixo Ivaí/Paraná 1",
+   "prns": "Sim",
+   "centroide_lat_lon": [
+    -23.7241,
+    -53.2992
+   ],
+   "municipios": [
+    "Umuarama (1368 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m22-rio-piava-ponto-2",
+   "nome": "Rio Piava Ponto 2",
+   "tipo": "manancial",
+   "area_ha": 1776.3,
+   "grande_bacia": "Rio Ivaí",
+   "sub_bacia": "Rio das Antas",
+   "comite": "Baixo Ivaí/Paraná 1",
+   "prns": "Sim",
+   "centroide_lat_lon": [
+    -23.6993,
+    -53.323
+   ],
+   "municipios": [
+    "Umuarama (1776 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m23-corrego-araras",
+   "nome": "Córrego Araras",
+   "tipo": "manancial",
+   "area_ha": 4485.8,
+   "grande_bacia": "Rio Ivaí",
+   "sub_bacia": "Rio das Antas",
+   "comite": "Baixo Ivaí/Paraná 1",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.6465,
+    -53.3063
+   ],
+   "municipios": [
+    "Maria Helena (3460 ha)",
+    "Umuarama (1026 ha)"
+   ],
+   "contem": []
+  }
+ ],
+ "E_piquiri": [
+  {
+   "slug": "m24-rio-xambre",
+   "nome": "Rio Xambrê",
+   "tipo": "manancial",
+   "area_ha": 107527.05,
+   "grande_bacia": "Piquiri",
+   "sub_bacia": "Rio Xambrê",
+   "comite": "Piquiri/Paraná 2",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -23.8234,
+    -53.5541
+   ],
+   "municipios": [
+    "Umuarama (31659 ha)",
+    "Xambrê (20979 ha)",
+    "Pérola (18641 ha)",
+    "Cafezal do Sul (15366 ha)",
+    "Iporã (8823 ha)",
+    "Perobal (7983 ha)",
+    "Altônia (4076 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m25-rio-alivio",
+   "nome": "Rio Alívio",
+   "tipo": "manancial",
+   "area_ha": 23150.18,
+   "grande_bacia": "Piquiri",
+   "sub_bacia": "Rio Verde",
+   "comite": "Piquiri/Paraná 2",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -24.555,
+    -53.5544
+   ],
+   "municipios": [
+    "Assis Chateaubriand (15540 ha)",
+    "Tupãssi (6935 ha)",
+    "Toledo (676 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m26-rio-agua-grande",
+   "nome": "Rio Água Grande",
+   "tipo": "manancial",
+   "area_ha": 4409.27,
+   "grande_bacia": "Piquiri",
+   "sub_bacia": "Rio Carajá",
+   "comite": "Piquiri/Paraná 2",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -24.4891,
+    -52.938
+   ],
+   "municipios": [
+    "Ubiratã (4381 ha)",
+    "Juranda (28 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "m27-ribeirao-agua-da-campina",
+   "nome": "Ribeirão Água da Campina",
+   "tipo": "manancial",
+   "area_ha": 1026.26,
+   "grande_bacia": "Piquiri",
+   "sub_bacia": "Rio Cantu",
+   "comite": "Piquiri/Paraná 2",
+   "prns": "Não",
+   "centroide_lat_lon": [
+    -24.5864,
+    -52.7852
+   ],
+   "municipios": [
+    "Campina da Lagoa (1026 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "a03-rio-encantado",
+   "nome": "Rio Encantado",
+   "tipo": "alta_demanda",
+   "area_ha": 54098.31,
+   "grande_bacia": "Rio Piquiri",
+   "sub_bacia": null,
+   "comite": null,
+   "prns": null,
+   "centroide_lat_lon": [
+    -24.4531,
+    -53.6333
+   ],
+   "municipios": [
+    "Assis Chateaubriand (49283 ha)",
+    "Toledo (2047 ha)",
+    "Palotina (1739 ha)",
+    "Maripá (1029 ha)"
+   ],
+   "contem": []
+  },
+  {
+   "slug": "a04-rio-verde",
+   "nome": "Rio Verde",
+   "tipo": "alta_demanda",
+   "area_ha": 101711.95,
+   "grande_bacia": "Rio Piquiri",
+   "sub_bacia": null,
+   "comite": null,
+   "prns": null,
+   "centroide_lat_lon": [
+    -24.5718,
+    -53.4908
+   ],
+   "municipios": [
+    "Assis Chateaubriand (30714 ha)",
+    "Tupãssi (29520 ha)",
+    "Cascavel (14562 ha)",
+    "Jesuítas (14471 ha)",
+    "Cafelândia (4930 ha)",
+    "Formosa do Oeste (3111 ha)",
+    "Nova Aurora (2706 ha)",
+    "Toledo (1697 ha)"
+   ],
+   "contem": [
+    "m25-rio-alivio"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+  "_nota": "Fatos levantados por OSINT (fontes abertas) para o pré-diagnóstico da bacia; cada fato cita a chave da referência em 'ref'. Números vêm das fontes citadas, não do pipeline.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Ribeirão Palmital"
+  ],
+  "narrativa": {
+    "governanca": "O abastecimento de Paraíso do Norte combina poços profundos e captação no ribeirão Palmital, operados pela Sanepar (AEN, 22/09/2017).",
+    "uso": "A cana-de-açúcar lidera o valor da produção em Paraíso do Norte (52%), seguida de soja (17%) e mandioca (7%) (IDR-Paraná, 2022).",
+    "riscos": [
+      "Quantidade: o sistema depende de poços e de uma captação superficial no Palmital; em 2017 produzia cerca de 2,595 milhões de L/dia e dependia de novos poços para ampliar a oferta (AEN, 22/09/2017).",
+      "Uso do solo: a cana-de-açúcar (52%) e a mandioca (7%) lideram o valor da produção municipal (IDR-Paraná, 2022)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "Em 2017, o sistema de Paraíso do Norte previa ficar com quatro poços profundos mais a captação no Ribeirão Palmital; um novo poço acrescentaria 28 mil litros por hora e outro, em licitação, 70 mil L/h; o sistema produzia cerca de 2,595 milhões de litros por dia.",
+        "ref": "aen2017paraiso",
+        "data": "22/09/2017"
+      },
+      {
+        "texto": "As obras incluíam mais de 2 km de adutora de água bruta e 3,3 km de adutora com travessia subterrânea; poço inicial de cerca de R$ 442 mil e o segundo poço com demais obras de R$ 1,543 milhão; água e esgoto receberam R$ 10,6 milhões em cinco anos.",
+        "ref": "aen2017paraiso",
+        "data": "22/09/2017"
+      },
+      {
+        "texto": "Segundo a Sanepar, 100% da população de Paraíso do Norte já recebia água potável em 2025; parceria com a prefeitura (R$ 453,5 mil) estende cerca de 2,9 km de rede de água ao conjunto Nova Esperança II, com 126 famílias.",
+        "ref": "aen2025paraiso",
+        "data": "06/05/2025"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O PSH (Governo do Paraná e Banco Mundial) soma US$ 263 milhões e prioriza o Arenito Caiuá Expandido (116 municípios), com ações de controle de erosão, saneamento rural, proteção de nascentes e recuperação de mata ciliar.",
+        "ref": "aen2025",
+        "data": "21/07/2025"
+      },
+      {
+        "texto": "O PRNS do IDR-Paraná, em cooperação com a Sanepar (termo de 30/01/2025), atua em microbacias de abastecimento com manejo integrado, conservação de solo e água e recuperação de APP.",
+        "ref": "idr2025",
+        "data": "30/01/2025"
+      }
+    ],
+    "meio_fisico": [
+      {
+        "texto": "Os arenitos do Grupo Caiuá (Bacia Bauru) assentam-se sobre os basaltos da Formação Serra Geral e foram subdivididos nas formações Goio Erê, Rio Paraná e Santo Anastácio.",
+        "ref": "usp_bauru",
+        "data": "2023"
+      },
+      {
+        "texto": "Segundo a Embrapa, os solos do Arenito Caiuá concentram a maior área de solos altamente suscetíveis à erosão do Paraná; a derrubada da floresta para café e algodão provocou rápida degradação.",
+        "ref": "carvalho_caiua",
+        "data": "s.d."
+      },
+      {
+        "texto": "O Sistema Aquífero Caiuá é granular, livre a semiconfinado, com poços de profundidade média da ordem de 110 m e vazão média da ordem de 18 m³/h.",
+        "ref": "abas_caiua",
+        "data": "s.d."
+      }
+    ],
+    "socioeconomia": [
+      {
+        "texto": "Em 2019, o VBP por hectare de Paraíso do Norte (R$ 5.364,23) foi puxado por cana-de-açúcar (52%), soja (17%), mandioca (7%), bovinocultura de corte (6%) e milho (6%).",
+        "ref": "idrparaiso2022",
+        "data": "2022"
+      },
+      {
+        "texto": "O município tinha 358 estabelecimentos rurais (IBGE, 2017), 183 deles de agricultura familiar, e 970 pessoas ocupadas no setor rural; mandioca para indústria ocupava 480 ha, com produção de 11.760 t.",
+        "ref": "idrparaiso2022",
+        "data": "2022"
+      },
+      {
+        "texto": "O IDR-Paraná apoia a cooperativa COAFNOR (agricultura familiar) em projetos de gestão no município.",
+        "ref": "idrparaiso2022",
+        "data": "2022"
+      }
+    ]
+  },
+  "referencias": {
+    "aen2017paraiso": {
+      "cit": "AEN, 2017 (Paraíso do Norte)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Matéria sobre o sistema de água e esgoto da Sanepar em Paraíso do Norte (arquivo migrado). 22 set. 2017. Disponível em: https://arquivo2011.aen.pr.gov.br/sites/default/arquivos_restritos/files/documento/migrados/2209_paraiso_do_norte_e.doc. Acesso em: 27 nov. 2026."
+    },
+    "aen2025paraiso": {
+      "cit": "AEN, 2025 (Paraíso do Norte)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar ampliará sistema de abastecimento e esgoto em Paraíso do Norte. 6 maio 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-ampliara-sistema-de-abastecimento-e-esgoto-em-Paraiso-do-Norte. Acesso em: 27 nov. 2026."
+    },
+    "idrparaiso2022": {
+      "cit": "IDR-Paraná, 2022 (Paraíso do Norte)",
+      "ref": "IDR-PARANÁ. Plano Integrado: integração institucional para o desenvolvimento rural sustentável, Rede de ATER e Inovação, município de Paraíso do Norte, 2022. Disponível em: https://www.idrparana.pr.gov.br/system/files/publico/Transparecia%20Institucional/TermosCooperacaoMunicipios/2022/P/ParaisoDoNortePlano.pdf. Acesso em: 27 nov. 2026."
+    },
+    "idr2025": {
+      "cit": "IDR-Paraná, 2025",
+      "ref": "IDR-PARANÁ. IDR-Paraná oficializa termo de cooperação com Sanepar para execução de programa de segurança hídrica e sustentabilidade no campo. Notícia, 30 jan. 2025. Disponível em: https://www.idrparana.pr.gov.br/Noticia/IDR-Parana-oficializa-termo-de-cooperacao-com-Sanepar-para-execucao-de-programa-de. Acesso em: 27 nov. 2026."
+    },
+    "aen2025": {
+      "cit": "AEN, 2025",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estado e Banco Mundial alinham próximas ações do Programa de Segurança Hídrica. 21 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Estado-e-Banco-Mundial-alinham-proximas-acoes-do-Programa-de-Seguranca-Hidrica. Acesso em: 27 nov. 2026."
+    },
+    "usp_bauru": {
+      "cit": "Geologia USP, 2023 (apud Fernandes e Coimbra, 1994)",
+      "ref": "A Supersequência Bauru no Paraná, revisão cartográfica e cronoestratigráfica. Geologia USP, Série Científica (revistas.usp.br/guspsc, artigo 215941), com base em FERNANDES, L. A.; COIMBRA, A. M. O Grupo Caiuá (Ks): revisão estratigráfica e contexto deposicional, 1994. Disponível em: https://revistas.usp.br/guspsc/article/view/215941. Acesso em: 27 nov. 2026."
+    },
+    "abas_caiua": {
+      "cit": "ABAS, Águas Subterrâneas",
+      "ref": "ASSOCIAÇÃO BRASILEIRA DE ÁGUAS SUBTERRÂNEAS (ABAS). Artigos sobre o Sistema Aquífero Caiuá no noroeste do Paraná (profundidade, vazão e conexão com o Aquífero Serra Geral), Revista Águas Subterrâneas. Disponível em: https://aguassubterraneas.abas.org/asubterraneas/article/download/22692/14893 e https://aguassubterraneas.abas.org/asubterraneas/article/download/22284/14627/80418. Acesso em: 27 nov. 2026."
+    },
+    "carvalho_caiua": {
+      "cit": "Carvalho, EMBRAPA",
+      "ref": "CARVALHO, A. P. de. Solos do Arenito Caiuá. In: Solos altamente suscetíveis à erosão (IX Reunião Brasileira de Manejo e Conservação do Solo e da Água). Centro Nacional de Pesquisa de Solos, EMBRAPA, Curitiba. Disponível em: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/303452/1/CARVALHO-A.-P.-Solos-do-Arenito-Caiua.pdf. Acesso em: 27 nov. 2026."
+    }
+  }
+}

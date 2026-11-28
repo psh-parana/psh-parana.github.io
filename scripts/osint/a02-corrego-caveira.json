@@ -1,0 +1,100 @@
+{
+  "_nota": "Fatos levantados por OSINT (fontes abertas) para o pré-diagnóstico da bacia; cada fato cita a chave da referência em 'ref'. Números vêm das fontes citadas, não do pipeline.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Córrego Água da Caveira"
+  ],
+  "narrativa": {
+    "uso": "Querência do Norte concentra cerca de 95% da produção paranaense de arroz irrigado, cultivado em várzeas e áreas alagáveis da confluência dos rios Ivaí e Paraná (Chicati et al., 2010).",
+    "governanca": "O córrego Caveira figura entre os principais cursos do município, com 13,07% da extensão dos rios no território (Infosanbas, s.d.).",
+    "riscos": [
+      "Uso intensivo de água: o arroz irrigado é cultivado em várzeas e áreas de represas, sob pressão de órgãos ambientais por plantios em mananciais e APPs (Chicati et al., 2010).",
+      "Qualidade: estudo na APA das Ilhas e Várzeas do Rio Paraná encontrou ferro, manganês e coliformes, com o rio Ivaí como principal fonte de contaminação (Chicati et al., 2010)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "O abastecimento de Querência do Norte é feito pela Sanepar, com manancial subterrâneo classificado como não vulnerável; o consumo médio é de 129,2 L/hab.dia e as perdas de 18,88% (SNIS 2020).",
+        "ref": "infosanbas",
+        "data": "2020"
+      },
+      {
+        "texto": "O Atlas do Abastecimento (ANA, 2010) descreve o sistema isolado de Querência do Norte com captação em poços, tratamento simplificado e reservatórios de 200 m³ e 100 m³.",
+        "ref": "atlas_querencia",
+        "data": "jun. 2010"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "Os principais rios do município são o Paraná (36,69% da extensão), o córrego Água Quanti (13,27%) e o córrego Caveira (13,07%).",
+        "ref": "infosanbas",
+        "data": "2020"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O PSH (Governo do Paraná e Banco Mundial) soma US$ 263 milhões e prioriza o Arenito Caiuá Expandido (116 municípios), com irrigação por gotejamento, controle de erosão e proteção de nascentes.",
+        "ref": "aen2025",
+        "data": "21/07/2025"
+      }
+    ],
+    "meio_fisico": [
+      {
+        "texto": "A região do arroz irrigado tem solos de sedimentos quaternários (Gleissolos, Argissolos e Neossolos), na confluência dos rios Ivaí e Paraná, sujeita a enchentes frequentes.",
+        "ref": "chicati2010",
+        "data": "2010"
+      },
+      {
+        "texto": "O Sistema Aquífero Caiuá é granular, livre a semiconfinado, com poços de profundidade média da ordem de 110 m.",
+        "ref": "abas_caiua",
+        "data": "s.d."
+      },
+      {
+        "texto": "Os arenitos do Grupo Caiuá assentam-se sobre os basaltos da Formação Serra Geral.",
+        "ref": "usp_bauru",
+        "data": "2023"
+      }
+    ],
+    "socioeconomia": [
+      {
+        "texto": "Querência do Norte responde por cerca de 95% da produção de arroz do Paraná (APAI/PR, 2006, apud Chicati et al.); o estado tinha 57,3 mil ha de arroz e 180 mil t (CONAB, 2008).",
+        "ref": "chicati2010",
+        "data": "2010"
+      }
+    ],
+    "qualidade_agua": [
+      {
+        "texto": "Em área orizícola da APA federal das Ilhas e Várzeas do Rio Paraná (59,5 km², Querência do Norte) as quatro coletas mostraram ferro e manganês excessivos e coliformes, com o rio Ivaí como principal fonte de contaminação.",
+        "ref": "chicati2010",
+        "data": "2010"
+      }
+    ]
+  },
+  "referencias": {
+    "atlas_querencia": {
+      "cit": "ANA, Atlas Abastecimento, 2010 (Querência do Norte)",
+      "ref": "AGÊNCIA NACIONAL DE ÁGUAS (ANA). Atlas do Abastecimento de Água: Querência do Norte (PR), sistema isolado, jun. 2010. Disponível em: https://portal1.snirh.gov.br/arquivos/Atlas_Abastecimento/6147-Quer%C3%AAncia%20do%20Norte.pdf. Acesso em: 27 nov. 2026."
+    },
+    "infosanbas": {
+      "cit": "Infosanbas, s.d.",
+      "ref": "INFOSANBAS. Querência do Norte (PR): indicadores de saneamento (SNIS 2020, IBGE 2010, SISAGUA 2020). Disponível em: https://infosanbas.org.br/municipio/querencia-do-norte-pr/. Acesso em: 27 nov. 2026."
+    },
+    "chicati2010": {
+      "cit": "Chicati et al., 2010",
+      "ref": "CHICATI, M. L.; NANNI, M. R.; CEZAR, E. Indicadores físico-químicos e bacteriológicos da qualidade da água para consumo humano e animal em área orizícola irrigada. Agropecuária Técnica, v. 31, n. 2, p. 126-133, 2010. Disponível em: https://periodicos.ufpb.br/index.php/at/article/download/4436/4634/10644. Acesso em: 27 nov. 2026."
+    },
+    "aen2025": {
+      "cit": "AEN, 2025",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estado e Banco Mundial alinham próximas ações do Programa de Segurança Hídrica. 21 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Estado-e-Banco-Mundial-alinham-proximas-acoes-do-Programa-de-Seguranca-Hidrica. Acesso em: 27 nov. 2026."
+    },
+    "usp_bauru": {
+      "cit": "Geologia USP, 2023 (apud Fernandes e Coimbra, 1994)",
+      "ref": "A Supersequência Bauru no Paraná, revisão cartográfica e cronoestratigráfica. Geologia USP, Série Científica (revistas.usp.br/guspsc, artigo 215941), com base em FERNANDES, L. A.; COIMBRA, A. M. O Grupo Caiuá (Ks): revisão estratigráfica e contexto deposicional, 1994. Disponível em: https://revistas.usp.br/guspsc/article/view/215941. Acesso em: 27 nov. 2026."
+    },
+    "abas_caiua": {
+      "cit": "ABAS, Águas Subterrâneas",
+      "ref": "ASSOCIAÇÃO BRASILEIRA DE ÁGUAS SUBTERRÂNEAS (ABAS). Artigos sobre o Sistema Aquífero Caiuá no noroeste do Paraná (profundidade, vazão e conexão com o Aquífero Serra Geral), Revista Águas Subterrâneas. Disponível em: https://aguassubterraneas.abas.org/asubterraneas/article/download/22692/14893 e https://aguassubterraneas.abas.org/asubterraneas/article/download/22284/14627/80418. Acesso em: 27 nov. 2026."
+    }
+  }
+}

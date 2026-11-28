@@ -1,0 +1,76 @@
+{
+  "_nota": "Fatos levantados por OSINT (lote B_bandeirantes_alto_ivai). Cada fato cita a chave da referência em 'ref'. 'narrativa' traz frases específicas desta bacia que o gerador insere em cada seção (chaves opcionais). Cambira (PR), Sanepar. Fontes locais com informações de 2019 e 2024; sem vazão da captação.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Ribeirão Cambira (Cambira/Apucarana)"
+  ],
+  "narrativa": {
+    "drenagem": "O Ribeirão Cambira é o manancial superficial de Cambira (Infosanbas).",
+    "riscos": [
+      "Quantidade: a estiagem iniciada em julho de 2019 reduziu a vazão do ribeirão e dos poços e elevou o consumo em cerca de 20% (Prefeitura de Cambira, 2019); poço de 65 mil L/h passou a suprir mais de 50% da demanda (AEN, 2024)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "A Sanepar abastece Cambira com água do Ribeirão Cambira e de manancial subterrâneo, classificado como de baixa vulnerabilidade e segurança hídrica alta; consumo de 147,3 L/hab.dia e perdas de 23,34% (SNIS 2020).",
+        "ref": "infosanbas_camb",
+        "data": "2020"
+      },
+      {
+        "texto": "A estiagem iniciada em julho de 2019 reduziu a vazão do Ribeirão Cambira e dos poços e o consumo subiu cerca de 20%; a Sanepar projetou bombeamento para a parte alta da cidade e investiu cerca de R$ 500 mil num reservatório semienterrado de 400 m³ (reservação total de 750 m³).",
+        "ref": "camb2019",
+        "data": "22/11/2019"
+      },
+      {
+        "texto": "O planejamento plurianual previa uma captação subterrânea de 36 m³/h (cerca de R$ 1 milhão).",
+        "ref": "camb2019",
+        "data": "22/11/2019"
+      },
+      {
+        "texto": "Em 2024 a Sanepar perfurou em Cambira um poço no Aquífero Guarani, com 65 mil L/h, suprindo mais de 50% da demanda de produção então vigente.",
+        "ref": "aen2024_pocos",
+        "data": "06/12/2024"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O Programa de Recursos Naturais e Sustentabilidade (PRNS) do IDR-Paraná, em cooperação com a Sanepar (termo oficializado em 30/01/2025), começa por 25 microbacias de abastecimento, com manejo integrado de microbacias, conservação de solo e água, recuperação de áreas degradadas e apoio técnico a produtores.",
+        "ref": "idr2025",
+        "data": "30/01/2025"
+      }
+    ],
+    "saude": [
+      {
+        "texto": "Em 2020, 38 análises de agrotóxicos na água de Cambira (SISAGUA) não detectaram ingrediente ativo.",
+        "ref": "infosanbas_camb",
+        "data": "2020"
+      }
+    ],
+    "eventos": [
+      {
+        "texto": "A seca de 2019 causou baixa pressão na região alta da cidade, área de expansão imobiliária, e a Sanepar orientou caixa-d'água de ao menos 500 L por imóvel.",
+        "ref": "camb2019",
+        "data": "22/11/2019"
+      }
+    ]
+  },
+  "referencias": {
+    "aen2024_pocos": {
+      "cit": "AEN, 2024",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Perfuração de poços pela Sanepar garante abastecimento em várias cidades do Paraná. 6 dez. 2024. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Perfuracao-de-pocos-pela-Sanepar-garante-abastecimento-em-varias-cidades-do-Parana. Acesso em: 27 nov. 2026."
+    },
+    "camb2019": {
+      "cit": "Prefeitura de Cambira, 2019",
+      "ref": "PREFEITURA MUNICIPAL DE CAMBIRA. Abastecimento de Cambira é tema de reunião entre Sanepar e Município. 22 nov. 2019. Disponível em: https://cambira.pr.gov.br/melhorias-com-o-desabastecimento-de-agua/. Acesso em: 27 nov. 2026."
+    },
+    "idr2025": {
+      "cit": "IDR-Paraná, 2025",
+      "ref": "IDR-PARANÁ. IDR-Paraná oficializa termo de cooperação com Sanepar para execução de programa de segurança hídrica e sustentabilidade no campo. 30 jan. 2025. Disponível em: https://www.idrparana.pr.gov.br/Noticia/IDR-Parana-oficializa-termo-de-cooperacao-com-Sanepar-para-execucao-de-programa-de. Acesso em: 27 nov. 2026."
+    },
+    "infosanbas_camb": {
+      "cit": "Infosanbas, Cambira",
+      "ref": "INFOSANBAS (Projeto SanBas/UFMG). Cambira (PR): indicadores de saneamento (SNIS 2020; Censo 2010; SISAGUA). Disponível em: https://infosanbas.org.br/municipio/cambira-pr/. Acesso em: 27 nov. 2026."
+    }
+  }
+}

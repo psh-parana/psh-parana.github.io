@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 2177.9,
+ "pct_rede_principal_ate_60m_hidro": 63.4,
+ "n_linhas": 15711,
+ "n_cruzamentos": 1551,
+ "n_depressoes": 2293,
+ "limiar_fino_ha": 3.0,
+ "slug": "m03-rio-pirapo-saa-maringa",
+ "area_ha": 90945.5,
+ "soma_declividade_ha": 90945.5,
+ "soma_altimetria_ha": 90945.5,
+ "n_curvas": 360,
+ "falhas": []
+}

@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 334.1,
+ "pct_rede_principal_ate_60m_hidro": 33.6,
+ "n_linhas": 6209,
+ "n_cruzamentos": 300,
+ "n_depressoes": 1018,
+ "limiar_fino_ha": 1.0,
+ "slug": "a02-corrego-caveira",
+ "area_ha": 13284.0,
+ "soma_declividade_ha": 13284.0,
+ "soma_altimetria_ha": 13284.0,
+ "n_curvas": 64,
+ "falhas": []
+}

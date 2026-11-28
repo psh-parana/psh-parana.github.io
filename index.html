@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PSH Paraná · Áreas prioritárias e pré-diagnósticos</title>
+  <meta name="description" content="Áreas prioritárias do Programa de Segurança Hídrica do Paraná: mapa interativo com camadas recortadas e pré-diagnóstico de cada bacia." />
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/icone.svg" alt="" /> <b>PSH Paraná</b> <span>áreas prioritárias</span></a>
+    <nav><a href="index.html" aria-current="page">Início</a><a href="map.html">Mapa interativo</a><a href="painel.html">Painel comparativo</a><a href="metodo.html">Método e fontes</a></nav>
+  </header>
+  <main>
+    <h1>Áreas prioritárias do Programa de Segurança Hídrica</h1>
+    <p class="lead">Perímetros das áreas prioritárias do PSH (Governo do Paraná e Banco Mundial) com as camadas do DataGeo Paraná · Comando e das bases estaduais recortadas, e um pré-diagnóstico por bacia: meio físico, uso da terra, escoamento, estrutura fundiária, infraestrutura, contexto municipal e levantamento em fontes abertas, cada afirmação com fonte e data.</p>
+    <div class="kpis" id="kpis"></div>
+    <div id="mapa" role="region" aria-label="Mapa das áreas prioritárias"></div>
+    <p><a class="btn" href="map.html">Abrir o mapa interativo completo</a> <a class="btn sec" href="painel.html">Comparar as bacias</a></p>
+    <p><input type="search" id="busca" placeholder="Buscar bacia ou município…" aria-label="Buscar bacia ou município" /></p>
+    <h2>Bacias de manancial</h2><div class="grid" id="g-manancial"></div>
+    <h2>Bacias de alta demanda hídrica</h2><div class="grid" id="g-alta_demanda"></div>
+    <h2>Recortes regionais</h2><div class="grid" id="g-regional"></div>
+  </main>
+  <footer>IDR-Paraná · DEPLAN · Planejamento e Inteligência de Dados · 2026. Perímetros: PSH, áreas prioritárias (IDR-Paraná/IAT). Dados agregados; nenhuma informação pessoal é publicada (LGPD).</footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+  (async () => {
+    const fmt = (v, d = 0) => v == null ? 'n.d.' : Number(v).toLocaleString('pt-BR', { maximumFractionDigits: d });
+    const esc = s => `${s ?? ''}`.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const [areas, resumo] = await Promise.all([
+      fetch('data/areas_index.json').then(r => r.json()),
+      fetch('data/resumo.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))
+    ]);
+    const bac = areas.filter(a => a.tipo !== 'regional');
+    const muns = new Set(bac.flatMap(a => a.municipios));
+    document.getElementById('kpis').innerHTML = [
+      [bac.filter(a => a.tipo === 'manancial').length, 'bacias de manancial'],
+      [bac.filter(a => a.tipo === 'alta_demanda').length, 'bacias de alta demanda hídrica'],
+      [fmt(bac.reduce((s, a) => s + a.area_ha, 0)), 'hectares nas 31 bacias (com sobreposição)'],
+      [muns.size, 'municípios tocados pelas bacias'],
+      [3, 'recortes regionais']
+    ].map(([v, t]) => `<div class="kpi"><b>${v}</b><span>${t}</span></div>`).join('');
+    const tag = t => t === 'manancial' ? '<span class="tag">manancial</span>' : t === 'alta_demanda' ? '<span class="tag alta">alta demanda</span>' : '<span class="tag reg">regional</span>';
+    const card = a => {
+      const r = resumo[a.slug] || {};
+      const extra = a.tipo === 'regional' ? '' : `<div class="muted" style="font-size:.85rem">${r.floresta_pct != null ? `Floresta nativa ${fmt(r.floresta_pct, 1)}% · ` : ''}${r.app_ha != null ? `uso em APP ${fmt(r.app_ha)} ha · ` : ''}${r.cruzamentos != null ? `${fmt(r.cruzamentos)} estradas cortando enxurrada` : ''}</div>`;
+      const links = a.tipo === 'regional'
+        ? `<a href="map.html?area=${a.slug}">Ver no mapa</a> · <a href="regional.html?area=${a.slug}">Painel regional</a>`
+        : `<a href="ficha.html?area=${a.slug}">Pré-diagnóstico</a> · <a href="map.html?area=${a.slug}">Mapa</a>${r.docx ? ` · <a href="${esc(r.docx)}">.docx</a>` : ''}`;
+      return `<div class="card" data-busca="${esc((a.nome + ' ' + a.municipios.join(' ')).toLowerCase())}"><h3>${esc(a.nome)}</h3>${tag(a.tipo)} <span class="muted">${fmt(a.area_ha)} ha</span>
+        <div class="muted" style="font-size:.85rem">${esc(a.municipios.slice(0, 4).join(', '))}${a.municipios.length > 4 ? ` e mais ${a.municipios.length - 4}` : ''}</div>${extra}<div style="margin-top:6px">${links}</div></div>`;
+    };
+    ['manancial', 'alta_demanda', 'regional'].forEach(t => {
+      document.getElementById('g-' + t).innerHTML = areas.filter(a => a.tipo === t).sort((x, y) => x.nome.localeCompare(y.nome, 'pt-BR')).map(card).join('');
+    });
+    document.getElementById('busca').addEventListener('input', e => {
+      const q = e.target.value.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+      document.querySelectorAll('.card').forEach(c => {
+        const t = c.dataset.busca.normalize('NFD').replace(/[̀-ͯ]/g, '');
+        c.style.display = !q || t.includes(q) ? '' : 'none';
+      });
+    });
+    const map = L.map('mapa', { scrollWheelZoom: false }).setView([-24.2, -52.3], 7);
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', { attribution: 'Tiles &copy; Esri', maxNativeZoom: 16, maxZoom: 19 }).addTo(map);
+    const reg = await fetch('data/perimetro_noroeste_116.geojson').then(r => r.json());
+    L.geoJSON(reg, { style: { color: '#7c3aed', weight: 1.5, fill: false, dashArray: '5 4' } }).bindTooltip('Noroeste Expandido (116 municípios)').addTo(map);
+    const gb = await fetch('data/perimetro_grandes_bacias.geojson').then(r => r.json());
+    L.geoJSON(gb, { style: { color: '#64748b', weight: 1, fillOpacity: .05 } }).bindTooltip('Grandes Bacias Prioritárias').addTo(map);
+    const bacias = await fetch('data/perimetros_bacias.geojson').then(r => r.json());
+    const lyr = L.geoJSON(bacias, {
+      style: f => ({ color: f.properties.tipo === 'manancial' ? '#0e7fa6' : '#d97706', weight: 1.5, fillOpacity: f.properties.tipo === 'manancial' ? .45 : .15 }),
+      onEachFeature: (f, l) => l.bindPopup(`<b>${esc(f.properties.nome)}</b><br>${fmt(f.properties.area_ha)} ha<br><a href="ficha.html?area=${f.properties.slug}">Pré-diagnóstico →</a>`)
+    }).addTo(map);
+    map.fitBounds(lyr.getBounds(), { padding: [10, 10] });
+  })();
+  </script>
+</body>
+</html>

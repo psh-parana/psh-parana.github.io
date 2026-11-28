@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PSH Paraná · Mapa das áreas prioritárias</title>
+    <link rel="icon" href="assets/icone.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="https://cesium.com/downloads/cesiumjs/releases/1.114/Build/Cesium/Widgets/widgets.css" />
+    <script src="https://cesium.com/downloads/cesiumjs/releases/1.114/Build/Cesium/Cesium.js"></script>
+
+    <!-- SEO e Open Graph -->
+    <meta name="description" content="Mapa interativo das áreas prioritárias do Programa de Segurança Hídrica do Paraná: bacias de manancial, bacias de alta demanda hídrica e recortes regionais, com camadas recortadas e pré-diagnóstico por área." />
+    <meta property="og:title" content="PSH Paraná · Mapa das áreas prioritárias" />
+    <meta property="og:description" content="31 bacias prioritárias e 3 recortes regionais do PSH, com uso do solo, relevo, hidrografia, escoamento, CAR e infraestrutura." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://psh-parana.github.io/map.html" />
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script>
+      (function ensureBaseHref() {
+        try {
+          const current = new URL(document.currentScript?.src || window.location.href, window.location.href);
+          const base = new URL('./', current);
+          let baseEl = document.querySelector('base[data-auto-base]');
+          if (!baseEl) {
+            baseEl = document.createElement('base');
+            baseEl.setAttribute('data-auto-base', 'true');
+            if (document.head.firstChild) {
+              document.head.insertBefore(baseEl, document.head.firstChild);
+            } else {
+              document.head.appendChild(baseEl);
+            }
+          }
+          baseEl.href = base.href;
+          window.__APP_BASE_URL__ = base.href;
+        } catch (error) {
+          console.error('Não foi possível definir a base dos assets.', error);
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html"><img src="assets/icone.svg" alt="" class="logo-small" /> <b>PSH Paraná</b> <span class="muted">áreas prioritárias</span></a>
+      <span id="regionPill" class="region-pill" aria-live="polite"></span>
+      
+      <a class="btn link-btn" href="painel.html">Painel comparativo</a>
+      <a class="btn link-btn" href="index.html" style="--arrow:'⌂'">Início</a>
+      <button id="fitAll" class="btn" type="button" aria-label="Ajustar visão às camadas visíveis">Ajustar visão</button>
+      <button id="toggle3D" class="btn btn-3d" type="button">
+        <span class="toggle-icon">🌍</span> Visão 3D
+      </button>
+      <div class="slider-row" role="group" aria-label="Controle de opacidade das camadas">
+        <label for="opacity" class="muted">Opacidade</label>
+        <input id="opacity" type="range" min="20" max="100" value="70" aria-label="Opacidade das camadas do mapa" aria-valuemin="20" aria-valuemax="100" aria-valuenow="70" />
+        <span id="opacityVal" class="muted" aria-live="polite">70%</span>
+      </div>
+      <div class="slider-row" id="terrainExaggerationControl" style="display: none;">
+        <span class="muted">Exagero do Relevo</span>
+        <input id="terrainExaggeration" type="range" min="1" max="3" step="0.1" value="1" />
+        <span id="terrainExaggerationVal" class="muted">1.0x</span>
+      </div>
+      <span class="version">IDR-Paraná · DEPLAN · 2026</span>
+    </header>
+
+    <div id="map"></div>
+    <div id="cesiumContainer" style="display: none;"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/pako@2.1.0/dist/pako.min.js"></script>
+    <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
+    <script src="escoamento-anim.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>

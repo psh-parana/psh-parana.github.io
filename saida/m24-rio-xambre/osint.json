@@ -1,0 +1,143 @@
+{
+  "_nota": "Fatos levantados por OSINT (levantamento de 27/11/2026). Cada fato cita a chave da referência em 'ref'. Só constam fatos lidos em página consultada; lacunas ficam como seções vazias.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Rio Xambrê",
+    "Xambrê"
+  ],
+  "narrativa": {
+    "drenagem": "O Rio Xambrê tem as nascentes em Umuarama e deságua no Rio Piquiri, afluente do Paraná (Sanepar, RQA 2021, Iporã).",
+    "solos": "A bacia reúne municípios abastecidos pelo Aquífero Caiuá, de arenitos arroxeados que ocupam cerca de 30 mil km² (Sanepar, RQA 2021, Altônia e Pérola).",
+    "outorgas": "Na bacia de manancial de Iporã são captados superficialmente 2.278 m³ de água por dia no Rio Xambrê (Sanepar, RQA 2021, Iporã).",
+    "governanca": "A bacia pertence ao Comitê das Bacias dos Rios Piquiri e Paraná 2, cujo Plano de Bacia estava em fase de aprovação de especificidades em julho de 2026 (AEN, 30/06/2026).",
+    "riscos": [
+      "Abastecimento da região depende majoritariamente de água subterrânea do Aquífero Caiuá (poços em Altônia, Pérola, Perobal, Cafezal do Sul e Xambrê), com captação superficial no Rio Xambrê apenas em Iporã (Sanepar, RQA 2021)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "O abastecimento público de Iporã é feito pela Sanepar com captação superficial no Rio Xambrê e 1 poço do Aquífero Caiuá (captado a mais de 145 m); o rio tem nascentes em Umuarama e deságua no Piquiri, e a captação superficial é de 2.278 m³ de água por dia.",
+        "ref": "rqa_ipora",
+        "data": "2021"
+      },
+      {
+        "texto": "Em Xambrê o abastecimento da Sanepar é feito por 2 poços do Aquífero Caiuá (um em área urbana e outro em área rural, captados a mais de 150 m), com tratamento por desinfecção e fluoretação.",
+        "ref": "rqa_xambre",
+        "data": "2021"
+      },
+      {
+        "texto": "Nos distritos de Elisa e Casa Branca (Xambrê) a Sanepar investe mais de R$ 1,8 milhão: em Elisa, novo poço de cerca de 14.000 L/h e reservatório de 100.000 L (418 imóveis); em Casa Branca, reservatório de 100.000 L, nova adutora de 1.463 m de tubulação e novo laboratório e estrutura de tratamento (431 imóveis).",
+        "ref": "aen_xambre2025",
+        "data": "21/03/2025"
+      },
+      {
+        "texto": "Altônia é abastecida por 7 poços do Aquífero Caiuá (profundidade superior a 111 m), todos em área urbana.",
+        "ref": "rqa_altonia",
+        "data": "2021"
+      },
+      {
+        "texto": "Pérola é abastecida por 5 poços do Aquífero Caiuá (profundidade superior a 131 m).",
+        "ref": "rqa_perola",
+        "data": "2021"
+      },
+      {
+        "texto": "Perobal é abastecida por 4 poços do Aquífero Caiuá (profundidade superior a 125 m), em área urbana.",
+        "ref": "rqa_perobal",
+        "data": "2021"
+      },
+      {
+        "texto": "Cafezal do Sul é abastecida por 3 poços do Aquífero Caiuá (profundidade superior a 100 m), em área urbana.",
+        "ref": "rqa_cafezal",
+        "data": "2021"
+      },
+      {
+        "texto": "Umuarama (maior área municipal na bacia) é abastecida pela captação superficial no Rio Piava (média de 20.190 m³ por dia) e por 2 poços do Aquífero Caiuá (acima de 292 m); a atividade predominante na bacia do Piava é a agropecuária.",
+        "ref": "rqa_umuarama",
+        "data": "2021"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "O Comitê das Bacias dos Rios Piquiri e Paraná 2 abrange cerca de 27.229 km² e 73 municípios, no todo ou em parte; em 03/07/2026 a 5ª Reunião Extraordinária tinha como ponto central a aprovação das especificidades do Plano de Bacia do Comitê.",
+        "ref": "aen_cbh2026",
+        "data": "30/06/2026"
+      },
+      {
+        "texto": "A 7ª Reunião Extraordinária do Comitê dos Rios Piquiri e Paraná 2 (28/11/2025) elegeria a Mesa Diretora 2025-2029; os comitês são normativos, deliberativos e consultivos, vinculados ao CERH/PR, com o IAT como Secretaria Executiva (Lei Estadual 12.726/1999 e Decreto Estadual 9.130/2010). A notícia não menciona enquadramento nem cobrança para este comitê.",
+        "ref": "aen_cbh2025",
+        "data": "2025"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O Programa de Segurança Hídrica (PSH) soma US$ 263 milhões (US$ 186 milhões do Banco Mundial e US$ 77 milhões de contrapartida estadual) e prioriza o Arenito Caiuá Expandido (116 municípios do Noroeste e parte do Centro do estado), com 116 microbacias de referência (uma por município do Noroeste), 50 a diagnosticar em 2025 e as 116 até o fim de 2026; as ações incluem terraceamento, plantio direto, plantas de cobertura, recuperação de mata ciliar, proteção de nascentes, saneamento rural, captação de água de chuva e irrigação por gotejamento.",
+        "ref": "aen_psh2025",
+        "data": "21/07/2025"
+      }
+    ],
+    "meio_fisico": [
+      {
+        "texto": "O Aquífero Caiuá abrange cerca de 30 mil km², formado principalmente por arenitos arroxeados, e responde por cerca de 80% do abastecimento público da região de abrangência do aquífero.",
+        "ref": "rqa_altonia",
+        "data": "2021"
+      }
+    ],
+    "socioeconomia": [],
+    "saude": [],
+    "qualidade_agua": [
+      {
+        "texto": "O monitoramento da qualidade dos mananciais superficiais e subterrâneos é responsabilidade do IAT; a água captada nos poços do Aquífero Caiuá em Xambrê enquadra-se no padrão CONAMA 396/2008, e a captação em Iporã nos padrões CONAMA 357/05 e 396/08.",
+        "ref": "rqa_xambre",
+        "data": "2021"
+      }
+    ],
+    "eventos": []
+  },
+  "referencias": {
+    "aen_cbh2025": {
+      "cit": "AEN, 2025 (comitês)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Comitês de Bacias Hidrográficas do Paraná definem planejamento para 2026. Notícia, nov. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Comites-de-Bacias-Hidrograficas-do-Parana-definem-planejamento-para-2026. Acesso em: 27 nov. 2026."
+    },
+    "aen_cbh2026": {
+      "cit": "AEN, 2026 (CBH)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Três CBHs do Paraná se reúnem em julho para definir planos de bacias hidrográficas. 30 jun. 2026. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Tres-CBHs-do-Parana-se-reunem-em-julho-para-definir-planos-de-bacias-hidrograficas. Acesso em: 27 nov. 2026."
+    },
+    "aen_psh2025": {
+      "cit": "AEN, 2025",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estado e Banco Mundial alinham próximas ações do Programa de Segurança Hídrica. 21 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Estado-e-Banco-Mundial-alinham-proximas-acoes-do-Programa-de-Seguranca-Hidrica. Acesso em: 27 nov. 2026."
+    },
+    "aen_xambre2025": {
+      "cit": "AEN, 2025 (Xambrê)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Com aporte de R$ 1,8 milhão, Sanepar amplia abastecimento em dois distritos de Xambrê. 21 mar. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Com-aporte-de-R-18-milhao-Sanepar-amplia-abastecimento-em-dois-distritos-de-Xambre. Acesso em: 27 nov. 2026."
+    },
+    "rqa_altonia": {
+      "cit": "Sanepar, RQA 2021 (Altônia)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de ALTÔNIA. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/035.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rqa_cafezal": {
+      "cit": "Sanepar, RQA 2021 (Cafezal do Sul)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de CAFEZAL DO SUL. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/333.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rqa_ipora": {
+      "cit": "Sanepar, RQA 2021 (Iporã)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de IPORÃ. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/124.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rqa_perobal": {
+      "cit": "Sanepar, RQA 2021 (Perobal)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de PEROBAL. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/391.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rqa_perola": {
+      "cit": "Sanepar, RQA 2021 (Pérola)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de PÉROLA. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/199.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rqa_umuarama": {
+      "cit": "Sanepar, RQA 2021 (Umuarama)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de UMUARAMA. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/282.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rqa_xambre": {
+      "cit": "Sanepar, RQA 2021 (Xambrê)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de XAMBRÊ. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/289.pdf. Acesso em: 27 nov. 2026."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 89.0,
+ "pct_rede_principal_ate_60m_hidro": 88.7,
+ "n_linhas": 2479,
+ "n_cruzamentos": 151,
+ "n_depressoes": 121,
+ "limiar_fino_ha": 1.0,
+ "slug": "m02-rio-pirapo-saa-apucarana",
+ "area_ha": 4703.3,
+ "soma_declividade_ha": 4703.3,
+ "soma_altimetria_ha": 4703.3,
+ "n_curvas": 39,
+ "falhas": []
+}

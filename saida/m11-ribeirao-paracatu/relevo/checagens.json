@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 60.2,
+ "pct_rede_principal_ate_60m_hidro": 31.6,
+ "n_linhas": 1225,
+ "n_cruzamentos": 219,
+ "n_depressoes": 48,
+ "limiar_fino_ha": 1.0,
+ "slug": "m11-ribeirao-paracatu",
+ "area_ha": 2387.6,
+ "soma_declividade_ha": 2387.6,
+ "soma_altimetria_ha": 2387.6,
+ "n_curvas": 15,
+ "falhas": []
+}

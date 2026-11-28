@@ -1,0 +1,105 @@
+{
+  "_nota": "Fatos levantados por OSINT (lote B_bandeirantes_alto_ivai). Cada fato cita a chave da referência em 'ref'. 'narrativa' traz frases específicas desta bacia que o gerador insere em cada seção (chaves opcionais). ATENÇÃO a homônimo: as fontes tratam do Rio Marumbizinho (captação de Jandaia do Sul); a identidade entre o Marumbizinho e a bacia 'Rio Marumbi' do pipeline (Jandaia do Sul 1.617 ha e Cambira 794 ha) não foi confirmada em fonte. Conferir no mapa antes de usar.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Rio Marumbizinho (Jandaia do Sul)",
+    "Rio Marumbi"
+  ],
+  "narrativa": {
+    "drenagem": "A captação de Jandaia do Sul é no Rio Marumbizinho, que também tem poço e mina como complementos (Gazeta do Povo, 2021); confirmar se é o mesmo curso da bacia Rio Marumbi.",
+    "governanca": "A Sanepar e a Prefeitura de Jandaia do Sul conduzem recuperação da nascente do Marumbizinho, com realocação de 75 famílias e Fundo Azul (AEN, 2022).",
+    "riscos": [
+      "Quantidade: a estiagem de 2021 derrubou a vazão do Marumbizinho e levou ao rodízio 24 h/24 h em Jandaia do Sul (Gazeta do Povo, 2021), e em 2024 a Sanepar perfurou poço emergencial equivalente a 50% do volume captado no rio (AEN, 2024).",
+      "Ocupação das nascentes: 75 famílias ocupavam a área da nascente havia cerca de 50 anos (AEN, 2022)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "A Sanepar abastece Jandaia do Sul com água do Rio Marumbizinho e de fonte subterrânea, com segurança hídrica alta; consumo de 147,1 L/hab.dia e perdas de 29,77% (SNIS 2020).",
+        "ref": "infosanbas_jand",
+        "data": "2020"
+      },
+      {
+        "texto": "O volume captado no Marumbizinho era de 180 mil L/h; em 2024 um poço emergencial de 90 mil L/h foi equiparado a 50% desse volume.",
+        "ref": "aen2024_pocos",
+        "data": "06/12/2024"
+      },
+      {
+        "texto": "Em agosto de 2021 Jandaia do Sul (cerca de 22 mil habitantes) entrou em rodízio de 24 h com e 24 h sem água; a estiagem derrubou a vazão do Marumbizinho, do poço e da mina, e um poço emergencial de 20 mil L/h perdeu cerca de 30% da vazão em menos de um mês.",
+        "ref": "gazeta2021",
+        "data": "24/08/2021"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "Em março de 2022 a Sanepar iniciou diagnóstico participativo na bacia do Marumbizinho, a montante das captações, sobre riscos de quantidade e qualidade; o programa municipal Água é Vida cobre 38 nascentes e minas, e a iniciativa da Sanepar também ocorre em 25 outros municípios e 13 bacias (quase 5 mil propriedades do CAR).",
+        "ref": "aen2022_diag",
+        "data": "21/03/2022"
+      },
+      {
+        "texto": "Em junho de 2022 a Sanepar e a Prefeitura anunciaram a recuperação da área da nascente: realocação de 75 famílias para novas moradias (programa Vida Nova/Cohapar, previsão julho de 2023) e projeto Fundo Azul com cercamento, terraceamento, plantio de mudas, drenagem e aceiros.",
+        "ref": "aen2022_nasc",
+        "data": "28/06/2022"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O Programa de Recursos Naturais e Sustentabilidade (PRNS) do IDR-Paraná, em cooperação com a Sanepar (termo oficializado em 30/01/2025), começa por 25 microbacias de abastecimento, com manejo integrado de microbacias, conservação de solo e água, recuperação de áreas degradadas e apoio técnico a produtores.",
+        "ref": "idr2025",
+        "data": "30/01/2025"
+      }
+    ],
+    "socioeconomia": [
+      {
+        "texto": "O uso da terra de Jandaia do Sul é dominado por mosaico de agricultura e pastagem, seguido por soja.",
+        "ref": "infosanbas_jand",
+        "data": "2020"
+      }
+    ],
+    "saude": [
+      {
+        "texto": "Entre 1996 e 2020, 29 óbitos por doenças relacionadas ao saneamento inadequado em Jandaia do Sul; internações com pico de 168 em 2012.",
+        "ref": "infosanbas_jand",
+        "data": "2020"
+      }
+    ],
+    "eventos": [
+      {
+        "texto": "Em 23/12/2021 Jandaia do Sul figurava entre as cidades com mananciais pressionados pela estiagem.",
+        "ref": "aen2021_alerta",
+        "data": "23/12/2021"
+      }
+    ]
+  },
+  "referencias": {
+    "aen2021_alerta": {
+      "cit": "AEN, 2021",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar alerta para que população não desperdice água. 23 dez. 2021. Disponível em: https://www.parana.pr.gov.br/Audio/Sanepar-alerta-para-que-populacao-nao-desperdice-agua. Acesso em: 27 nov. 2026."
+    },
+    "aen2022_diag": {
+      "cit": "AEN, 2022b",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Em Jandaia do Sul, Sanepar inicia diagnóstico no Rio Marumbizinho. 21 mar. 2022. Disponível em: https://www.parana.pr.gov.br/Audio/Em-Jandaia-do-Sul-Sanepar-inicia-diagnostico-no-Rio-Marumbizinho. Acesso em: 27 nov. 2026."
+    },
+    "aen2022_nasc": {
+      "cit": "AEN, 2022c",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar e Prefeitura de Jandaia do Sul vão recuperar área da nascente do Rio Marumbizinho. 28 jun. 2022. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-e-Prefeitura-de-Jandaia-do-Sul-vao-recuperar-area-da-nascente-do-Rio. Acesso em: 27 nov. 2026."
+    },
+    "aen2024_pocos": {
+      "cit": "AEN, 2024",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Perfuração de poços pela Sanepar garante abastecimento em várias cidades do Paraná. 6 dez. 2024. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Perfuracao-de-pocos-pela-Sanepar-garante-abastecimento-em-varias-cidades-do-Parana. Acesso em: 27 nov. 2026."
+    },
+    "gazeta2021": {
+      "cit": "Gazeta do Povo, 2021",
+      "ref": "GAZETA DO POVO. Mais duas cidades do Paraná terão racionamento de água, totalizando 19. 24 ago. 2021. Disponível em: https://www.gazetadopovo.com.br/parana/breves/mais-duas-cidades-do-parana-terao-racionamento-de-agua-totalizando-19/. Acesso em: 27 nov. 2026."
+    },
+    "idr2025": {
+      "cit": "IDR-Paraná, 2025",
+      "ref": "IDR-PARANÁ. IDR-Paraná oficializa termo de cooperação com Sanepar para execução de programa de segurança hídrica e sustentabilidade no campo. 30 jan. 2025. Disponível em: https://www.idrparana.pr.gov.br/Noticia/IDR-Parana-oficializa-termo-de-cooperacao-com-Sanepar-para-execucao-de-programa-de. Acesso em: 27 nov. 2026."
+    },
+    "infosanbas_jand": {
+      "cit": "Infosanbas, Jandaia do Sul",
+      "ref": "INFOSANBAS (Projeto SanBas/UFMG). Jandaia do Sul (PR): indicadores de saneamento (SNIS 2020; Censo 2010). Disponível em: https://infosanbas.org.br/municipio/jandaia-do-sul-pr/. Acesso em: 27 nov. 2026."
+    }
+  }
+}

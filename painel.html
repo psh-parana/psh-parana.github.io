@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Painel comparativo · PSH Paraná</title>
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/icone.svg" alt="" /> <b>PSH Paraná</b> <span>painel comparativo</span></a>
+    <nav><a href="index.html">Início</a><a href="map.html">Mapa interativo</a><a href="painel.html" aria-current="page">Painel comparativo</a><a href="metodo.html">Método e fontes</a></nav>
+  </header>
+  <main style="max-width:1600px">
+    <h1>Comparativo das 31 bacias prioritárias</h1>
+    <p class="lead">Indicadores calculados com o mesmo método para todas as bacias. Clique no cabeçalho para ordenar; a barra destaca o valor relativo ao maior da coluna.</p>
+    <p><label>Tipo: <select id="tipo"><option value="">Todas</option><option value="manancial">Bacias de manancial</option><option value="alta_demanda">Alta demanda hídrica</option></select></label></p>
+    <div style="overflow-x:auto"><table id="t"></table></div>
+    <p class="muted" style="font-size:.85rem">Fontes: uso IAT 2012-2016; declividade e escoamento do MDE ALOS 12,5 m; rede IAT 2020; CAR SICAR; CAF e ADAPAR agregados; SIGARH/IAT; clima ERA5-Land 1991-2020. Bacias aninhadas (Bandeirantes do Norte contém Ema, Jaú e Notimbo; Rio Verde contém Alívio) somam áreas sobrepostas.</p>
+  </main>
+  <script>
+  (async () => {
+    const R = await fetch('data/resumo.json').then(r => r.json());
+    const fmt = (v, d = 0) => v == null ? '–' : Number(v).toLocaleString('pt-BR', { maximumFractionDigits: d });
+    const esc = s => `${s ?? ''}`.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const COLS = [
+      ['nome', 'Bacia', null], ['municipio_principal', 'Município principal', null], ['area_ha', 'Área (ha)', 0],
+      ['floresta_pct', 'Floresta nativa (%)', 1], ['agric_anual_pct', 'Agric. anual (%)', 1], ['pastagem_pct', 'Pastagem (%)', 1],
+      ['app_pct', 'Uso em APP (% da área)', 2], ['decl_acima15_pct', 'Declividade >15% (%)', 1], ['nascentes', 'Nascentes', 0],
+      ['estradas_km_km2', 'Estradas (km/km²)', 2], ['cruzamentos', 'Estrada x enxurrada', 0], ['car_pct', 'CAR (% da área)', 1],
+      ['caf', 'Famílias CAF', 0], ['exploracoes_pecuarias', 'Explorações pecuárias', 0], ['outorgas', 'Outorgas SIGARH', 0],
+      ['prec_anual_mm', 'Chuva (mm/ano)', 0], ['fatos_osint', 'Fatos OSINT', 0]
+    ];
+    let ordem = ['area_ha', -1];
+    const desenha = () => {
+      const tipo = document.getElementById('tipo').value;
+      const linhas = Object.entries(R).filter(([, r]) => !tipo || r.tipo === tipo)
+        .sort(([, a], [, b]) => { const x = a[ordem[0]], y = b[ordem[0]]; return (typeof x === 'string' ? x.localeCompare(y, 'pt-BR') : (x ?? -1e9) - (y ?? -1e9)) * ordem[1]; });
+      const max = Object.fromEntries(COLS.filter(c => c[2] != null).map(([k]) => [k, Math.max(...linhas.map(([, r]) => r[k] || 0))]));
+      document.getElementById('t').innerHTML = `<thead><tr>${COLS.map(([k, t, d]) => `<th class="sort ${d != null ? 'n' : ''}" data-k="${k}">${t}${ordem[0] === k ? (ordem[1] > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('')}</tr></thead><tbody>${
+        linhas.map(([s, r]) => `<tr>${COLS.map(([k, , d]) => d == null
+          ? `<td>${k === 'nome' ? `<a href="ficha.html?area=${s}">${esc(r[k])}</a> <span class="tag ${r.tipo === 'alta_demanda' ? 'alta' : ''}">${r.tipo === 'alta_demanda' ? 'alta demanda' : 'manancial'}</span>` : esc(r[k])}</td>`
+          : `<td class="n" style="background:linear-gradient(90deg,#e0f2fe ${max[k] ? 100 * (r[k] || 0) / max[k] : 0}%,transparent 0)">${fmt(r[k], d)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+      document.querySelectorAll('th.sort').forEach(th => th.onclick = () => { ordem = [th.dataset.k, ordem[0] === th.dataset.k ? -ordem[1] : -1]; desenha(); });
+    };
+    document.getElementById('tipo').onchange = desenha;
+    desenha();
+  })();
+  </script>
+</body>
+</html>

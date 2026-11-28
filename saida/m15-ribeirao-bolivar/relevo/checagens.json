@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 50.2,
+ "pct_rede_principal_ate_60m_hidro": 39.0,
+ "n_linhas": 1281,
+ "n_cruzamentos": 120,
+ "n_depressoes": 102,
+ "limiar_fino_ha": 1.0,
+ "slug": "m15-ribeirao-bolivar",
+ "area_ha": 2435.6,
+ "soma_declividade_ha": 2435.6,
+ "soma_altimetria_ha": 2435.6,
+ "n_curvas": 22,
+ "falhas": []
+}

@@ -1,0 +1,152 @@
+{
+  "_nota": "Fatos levantados por OSINT (lote B_bandeirantes_alto_ivai). Cada fato cita a chave da referência em 'ref'. 'narrativa' traz frases específicas desta bacia que o gerador insere em cada seção (chaves opcionais). Bacia de alta demanda (afluente do Pirapó) que contém Ema, Jaú e Notimbo. Não foram achadas fontes abertas sobre irrigação, pivôs, piscicultura ou agroindústria nos municípios do baixo curso (Jaguapitã, Santa Fé, Colorado, Munhoz de Melo etc.).",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Rio Bandeirantes do Norte"
+  ],
+  "narrativa": {
+    "drenagem": "O Bandeirantes do Norte é afluente do Pirapó; o Ema e o Jaú são seus tributários diretos (Silva, 2024), e suas nascentes ficam em Arapongas (O JR, 2024).",
+    "governanca": "A bacia integra o CBH Piraponema; a Sanepar cita o rio como classe 4, inadequado ao consumo humano sem tratamento convencional (O JR, 2024).",
+    "agrotoxicos": "Em Rolândia, 13 ingredientes ativos foram detectados em 92 análises de agrotóxicos na água distribuída (SISAGUA, 2020), com 2,4-D e glifosato acima do limite em 2 testes cada (Infosanbas).",
+    "riscos": [
+      "Qualidade: classe 4, nitrato e piora anual relatados por pesquisador da UEL, associados a desmatamento, lavouras até a margem e expansão urbana (O JR, 2024).",
+      "Demanda: mananciais Ema, Jaú e Noitimbó abastecem Rolândia e Astorga, e a Sanepar planeja o Sistema Integrado do Norte para Apucarana, Arapongas e Rolândia (AEN, 2025; 2026)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "Os ribeirões Ema e Jaú, tributários diretos do Bandeirantes do Norte, são os principais mananciais de Rolândia, com captação da Sanepar no Ema próximo à foz.",
+        "ref": "silva2024",
+        "data": "2024"
+      },
+      {
+        "texto": "Astorga é abastecida pela Sanepar com o Ribeirão Noitimbó e poços; sete poços em operação desde abril de 2025.",
+        "ref": "aen2025_astorga",
+        "data": "07/04/2025"
+      },
+      {
+        "texto": "A Sanepar abriu consulta pública (até 28/11/2025) sobre o Sistema de Abastecimento Integrado do Norte do Paraná, para Apucarana, Arapongas, Rolândia, Londrina e Cambé, com capacidade plena de 5,5 m³/s; a notícia cita a redução gradual das vazões dos rios Caviúna e Pirapó como reforço da necessidade da solução integrada, e a primeira etapa (1,2 m³/s) atenderia Apucarana, Arapongas e Rolândia.",
+        "ref": "aen2025_sainp",
+        "data": "21/11/2025"
+      },
+      {
+        "texto": "O edital da primeira etapa foi publicado em 26/06/2026: duas novas captações (Ribeirão Apertados, 400 L/s, e Rio Taquaras, 800 L/s, total 1.200 L/s), nova ETA e estação de tratamento de lodo, contrato de locação de ativos de cerca de R$ 2 bilhões em 20 anos, com leilão previsto para 24 de setembro na B3 (resultado do leilão não verificado).",
+        "ref": "aen2026_edital",
+        "data": "29/06/2026"
+      },
+      {
+        "texto": "Em 2025 a Sanepar entregou os reservatórios Santiago (500 mil L) e Nobre (1 milhão L), que ampliam em 35% a reservação; o pacote de 2025 soma R$ 45,7 milhões, incluindo adutora de 13 km entre Cambé e Rolândia e um poço no Aquífero Guarani.",
+        "ref": "aen2025_res",
+        "data": "21/08/2025"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "A Sanepar descreveu o Bandeirantes do Norte como classe 4 (usos menos exigentes, não adequados ao consumo humano sem tratamento convencional).",
+        "ref": "ojr2024",
+        "data": "27/02/2024"
+      },
+      {
+        "texto": "Os cursos d'água das bacias do Pirapó, Paranapanema 3 e 4 seguem a Deliberação 01/2017 do CBH Piraponema como bacias de manancial de Classe 1 (caso do Ema).",
+        "ref": "silva2024",
+        "data": "2024"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "A Sanepar, pelo Fundo Azul, apoiou a recuperação do Ribeirão Caviúna (2006) e do Córrego das Amoreiras (2010) em Rolândia.",
+        "ref": "ojr2024",
+        "data": "27/02/2024"
+      },
+      {
+        "texto": "O Programa de Recursos Naturais e Sustentabilidade (PRNS) do IDR-Paraná, em cooperação com a Sanepar (termo oficializado em 30/01/2025), começa por 25 microbacias de abastecimento, com manejo integrado de microbacias, conservação de solo e água, recuperação de áreas degradadas e apoio técnico a produtores.",
+        "ref": "idr2025",
+        "data": "30/01/2025"
+      }
+    ],
+    "meio_fisico": [
+      {
+        "texto": "O Ribeirão do Ema, tributário, está 82% sobre o Grupo Serra Geral e 18% sobre o Grupo Bauru (Fm. Santo Anastácio), com Latossolos Vermelhos em 75% da área.",
+        "ref": "silva2024",
+        "data": "2024"
+      }
+    ],
+    "socioeconomia": [
+      {
+        "texto": "Rolândia tinha 71.670 habitantes no Censo 2022 (cerca de 95% urbanos) e área de 459,024 km²; o PIB per capita era de R$ 52.447,59 em 2021 (IPARDES).",
+        "ref": "silva2024",
+        "data": "2022; 2021"
+      },
+      {
+        "texto": "Em 2010 Rolândia tinha 52.255 habitantes urbanos e 5.577 rurais; consumo médio de 143,5 L/hab.dia e perdas na distribuição de 31,73% (SNIS 2020), com a Sanepar como prestadora.",
+        "ref": "infosanbas_rol",
+        "data": "2010; 2020"
+      }
+    ],
+    "saude": [
+      {
+        "texto": "Em Rolândia, de 92 análises de agrotóxicos na água distribuída (SISAGUA, 2020) foram detectados 13 ingredientes ativos, e 2,4-D e glifosato excederam o valor máximo permitido do Ministério da Saúde em 2 testes cada.",
+        "ref": "infosanbas_rol",
+        "data": "2020"
+      },
+      {
+        "texto": "Entre 1996 e 2020 foram registrados 108 óbitos por doenças relacionadas ao saneamento ambiental inadequado em Rolândia, 5 deles em 2020.",
+        "ref": "infosanbas_rol",
+        "data": "2020"
+      }
+    ],
+    "qualidade_agua": [
+      {
+        "texto": "O pesquisador Mário Orsi (UEL) relatou piora anual da qualidade da água, queda das populações de peixes e nitrato no Pirapó, atribuídos a desmatamento, lavouras até a margem e expansão urbana mal planejada.",
+        "ref": "ojr2024",
+        "data": "27/02/2024"
+      }
+    ],
+    "eventos": [
+      {
+        "texto": "Em 23/12/2021 a Sanepar listou Rolândia e Arapongas (além de Apucarana, Jandaia do Sul, Sabáudia e outras) entre as cidades com mananciais pressionados pela estiagem no Norte do estado.",
+        "ref": "aen2021_alerta",
+        "data": "23/12/2021"
+      }
+    ]
+  },
+  "referencias": {
+    "aen2021_alerta": {
+      "cit": "AEN, 2021",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar alerta para que população não desperdice água. 23 dez. 2021. Disponível em: https://www.parana.pr.gov.br/Audio/Sanepar-alerta-para-que-populacao-nao-desperdice-agua. Acesso em: 27 nov. 2026."
+    },
+    "aen2025_astorga": {
+      "cit": "AEN, 2025c",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Novo poço incrementa em 20 mil litros de água por hora o abastecimento de Astorga. 7 abr. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Novo-poco-incrementa-em-20-mil-litros-de-agua-por-hora-o-abastecimento-de-Astorga. Acesso em: 27 nov. 2026."
+    },
+    "aen2025_res": {
+      "cit": "AEN, 2025a",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar entrega reservatórios em Rolândia e amplia em 35% a capacidade de armazenamento. 21 ago. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-entrega-reservatorios-em-Rolandia-e-amplia-em-35-capacidade-de-armazenamento. Acesso em: 27 nov. 2026."
+    },
+    "aen2025_sainp": {
+      "cit": "AEN, 2025b",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar faz consulta pública sobre integração do sistema de abastecimento no Norte do Paraná. 21 nov. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-faz-consulta-publica-sobre-integracao-do-sistema-de-abastecimento-no-Norte-do. Acesso em: 27 nov. 2026."
+    },
+    "aen2026_edital": {
+      "cit": "AEN, 2026",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar publica edital para implantação de sistema de abastecimento integrado no Norte do Paraná. 29 jun. 2026. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-publica-edital-para-implantacao-de-sistema-de-abastecimento-integrado-no-Norte. Acesso em: 27 nov. 2026."
+    },
+    "idr2025": {
+      "cit": "IDR-Paraná, 2025",
+      "ref": "IDR-PARANÁ. IDR-Paraná oficializa termo de cooperação com Sanepar para execução de programa de segurança hídrica e sustentabilidade no campo. 30 jan. 2025. Disponível em: https://www.idrparana.pr.gov.br/Noticia/IDR-Parana-oficializa-termo-de-cooperacao-com-Sanepar-para-execucao-de-programa-de. Acesso em: 27 nov. 2026."
+    },
+    "infosanbas_rol": {
+      "cit": "Infosanbas, Rolândia",
+      "ref": "INFOSANBAS (Projeto SanBas/UFMG). Rolândia (PR): indicadores de saneamento (SNIS 2020; Censo 2010; SISAGUA). Disponível em: https://infosanbas.org.br/municipio/rolandia-pr/. Acesso em: 27 nov. 2026."
+    },
+    "ojr2024": {
+      "cit": "O JR, 2024",
+      "ref": "O JR - UM JORNAL REGIONAL. A água nos rios Cafezal e Bandeirantes do Norte. 27 fev. 2024. Disponível em: https://umjornalregional.com.br/meio-ambiente/a-agua-nos-rios-cafezal-e-bandeirantes-do-norte/2024/02/27/. Acesso em: 27 nov. 2026."
+    },
+    "silva2024": {
+      "cit": "Silva, 2024",
+      "ref": "SILVA, J. M. S. Conflitos de uso da terra em APPs e suscetibilidade à erosão na bacia hidrográfica do Ribeirão do Ema, Rolândia/PR. 2024. 122 f. Dissertação (Mestrado em Geografia) - Universidade Estadual de Londrina, Londrina, 2024. Disponível em: https://pos.uel.br/geografia/wp-content/uploads/2025/05/CE_GEO_Me_2024_Siqueira_Jessica.pdf. Acesso em: 27 nov. 2026."
+    }
+  }
+}

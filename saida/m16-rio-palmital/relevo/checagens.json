@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 24.9,
+ "pct_rede_principal_ate_60m_hidro": 58.3,
+ "n_linhas": 745,
+ "n_cruzamentos": 8,
+ "n_depressoes": 59,
+ "limiar_fino_ha": 1.0,
+ "slug": "m16-rio-palmital",
+ "area_ha": 1381.0,
+ "soma_declividade_ha": 1381.0,
+ "soma_altimetria_ha": 1381.0,
+ "n_curvas": 16,
+ "falhas": []
+}

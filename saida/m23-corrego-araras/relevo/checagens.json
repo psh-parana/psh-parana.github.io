@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 84.9,
+ "pct_rede_principal_ate_60m_hidro": 70.0,
+ "n_linhas": 2462,
+ "n_cruzamentos": 100,
+ "n_depressoes": 110,
+ "limiar_fino_ha": 1.0,
+ "slug": "m23-corrego-araras",
+ "area_ha": 4485.8,
+ "soma_declividade_ha": 4485.8,
+ "soma_altimetria_ha": 4485.8,
+ "n_curvas": 24,
+ "falhas": []
+}

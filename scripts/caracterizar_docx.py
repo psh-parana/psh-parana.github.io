@@ -1,0 +1,292 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+caracterizar_docx.py - monta o pré-diagnóstico (.docx) de uma área do PSH a partir de saida/<slug>/dados.json,
+das figuras e do OSINT scripts/osint/<slug>.json (adaptado de mapainterativo/scripts/caracterizar_bacia_docx.py).
+
+Uso: py -3.12 scripts/caracterizar_docx.py saida/<slug> [saida/<slug2> ...]   (ou --todas)
+Regra editorial: toda afirmação carrega (fonte, data); a lista "Referências" no fim detalha cada fonte citada.
+"""
+import json, re, sys
+from pathlib import Path
+from docx import Document
+from docx.shared import Pt, Cm
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.table import WD_TABLE_ALIGNMENT
+
+sys.stdout.reconfigure(encoding="utf-8")
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parent
+DECL = {"000a003": "0-3%", "003a008": "3-8%", "008a015": "8-15%", "015a025": "15-25%", "025a045": "25-45%", "045a100": "45-100%", ">100": ">100%"}
+MESES = {"JAN": "janeiro", "FEV": "fevereiro", "MAR": "março", "ABR": "abril", "MAI": "maio", "JUN": "junho", "JUL": "julho", "AGO": "agosto", "SET": "setembro", "OUT": "outubro", "NOV": "novembro", "DEZ": "dezembro"}
+
+
+def n(x, dec=0):
+    if x is None or x == "": return "n.d."
+    try: return f"{float(x):,.{dec}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+    except (TypeError, ValueError): return str(x)
+
+
+def pc(x): return f"{(x or 0):.1f}%".replace(".", ",")
+
+
+def g(d, *ks, default=None):
+    for k in ks:
+        d = d.get(k, {}) if isinstance(d, dict) else {}
+    return d if d not in ({}, None) else default
+
+
+def gerar(pasta):
+    D = json.load(open(pasta / "dados.json", encoding="utf-8"))
+    ID = D["identificacao"]; M = D.get("municipio", {})
+    osf = HERE / "osint" / f"{ID['slug']}.json"
+    O = json.load(open(osf, encoding="utf-8")) if osf.exists() else {"fatos": {}, "referencias": {}, "narrativa": {}}
+    REFS = json.load(open(HERE / "osint" / "_referencias_base.json", encoding="utf-8"))
+    REFS.update(O.get("referencias", {})); NARR = O.get("narrativa", {})
+    USADAS, AVISOS = [], []
+
+    def C(key):
+        if key not in REFS:
+            AVISOS.append(f"referência '{key}' ausente"); return ""
+        if key not in USADAS: USADAS.append(key)
+        return f"({REFS[key]['cit']})"
+
+    doc = Document()
+    st = doc.styles["Normal"]; st.font.name = "Arial"; st.font.size = Pt(10.5)
+    for s in doc.sections: s.left_margin = s.right_margin = Cm(2.2); s.top_margin = s.bottom_margin = Cm(2)
+    H = lambda t, lvl=1: doc.add_heading(t, lvl)
+
+    def P(t, italic=False, size=None):
+        if not t or not t.strip(): return
+        p = doc.add_paragraph(); r = p.add_run(re.sub(r"\s{2,}", " ", t).strip()); r.italic = italic
+        if size: r.font.size = Pt(size)
+        p.paragraph_format.space_after = Pt(6)
+
+    def BUL(t):
+        if t and t.strip(): doc.add_paragraph(re.sub(r"\s{2,}", " ", t).strip(), style="List Bullet")
+    NF, NT = [0], [0]
+
+    def FIG(key, largura=16):
+        f = D.get("figuras", {}).get(key)
+        p = pasta / "figuras" / f"{key}.png"
+        if not f or not p.exists(): return
+        NF[0] += 1
+        doc.add_picture(str(p), width=Cm(largura)); doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
+        P(f"Figura {NF[0]}. {f['legenda']}", italic=True, size=9)
+
+    def TAB(titulo, header, rows, fonte):
+        if not rows: return
+        NT[0] += 1; P(f"Tabela {NT[0]}. {titulo}", italic=True, size=9)
+        t = doc.add_table(rows=1, cols=len(header)); t.style = "Light Grid Accent 1"; t.alignment = WD_TABLE_ALIGNMENT.CENTER
+        for i, h in enumerate(header):
+            c = t.rows[0].cells[i]; c.text = h; c.paragraphs[0].runs[0].bold = True
+        for r in rows:
+            cells = t.add_row().cells
+            for i, v in enumerate(r): cells[i].text = str(v)
+        for row in t.rows:
+            for c in row.cells:
+                for p in c.paragraphs:
+                    for run in p.runs: run.font.size = Pt(9)
+        P(f"Fonte: {fonte}", italic=True, size=8.5)
+
+    fato_txt = lambda f: f"{f['texto']} {C(f['ref'])}{' [' + f['data'] + ']' if f.get('data') else ''}"
+    def fatos(sec):
+        for f in O.get("fatos", {}).get(sec, []): P(fato_txt(f))
+    narr = lambda k: NARR.get(k, "")
+
+    nome = ID["Manancial"]; A = ID["area_ha"]; mun = ID["NomeMunicipio"]
+    muns = ID["municipios"]; muns_txt = ", ".join(m["nome"] for m in muns)
+    tipo = "bacia de manancial de abastecimento público" if ID["tipo"] == "manancial" else "bacia de alta demanda hídrica"
+    uso = D.get("uso_solo", {}); dec = D.get("declividade", {}); alt = D.get("altimetria", {}); sol = D.get("solos", {})
+    hid = D.get("hidrografia", {}); nas = D.get("nascentes", {}); app = D.get("conflito_app", {}); car = D.get("car", {})
+    es = D.get("estradas", {}); en = D.get("energia", {}); ec = D.get("escoamento", {}); rel = D.get("relevo", {})
+    cn = g(D, "clima", "idr_normais", default={}); era = g(D, "clima", "era5_1991_2020", default={}); bd = M.get("clima_brdwgd", {}) or {}
+    sg = D.get("outorgas_sigarh", {}); kc = ID["kc_gravelius"]
+    kc_classe = "alta propensão a enchentes (forma próxima da circular)" if kc <= 1.25 else "propensão média a enchentes" if kc <= 1.5 else "baixa propensão a enchentes (forma alongada)"
+    uso_pct = lambda k: pc(uso.get(k, {}).get("pct", 0))
+    acima15 = sum(v["ha"] for k, v in dec.items() if k not in ("000a003", "003a008", "008a015"))
+
+    # capa
+    t = doc.add_paragraph(); t.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    r = t.add_run(f"Pré-diagnóstico da {('bacia do ' if not nome.lower().startswith(('rio', 'ribeirão', 'córrego')) else 'bacia do ')}{nome}"); r.bold = True; r.font.size = Pt(20)
+    t = doc.add_paragraph(); t.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    t.add_run(f"Área prioritária do Programa de Segurança Hídrica do Paraná (PSH): {tipo}\nMunicípios: {muns_txt}").font.size = Pt(12)
+    t = doc.add_paragraph(); t.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    t.add_run(f"Documento gerado em {D['meta']['gerado_em']} pelo pipeline caracterizar.py (psh-parana.github.io) a partir do perímetro das áreas prioritárias do PSH. "
+              "Todas as afirmações trazem a fonte e a data entre parênteses; as referências completas estão no fim. Bases cadastrais entram só agregadas (LGPD).").italic = True
+    FIG("01_localizacao", 17)
+
+    H("1. Síntese e indicadores-chave")
+    P(f"A {tipo} {nome} tem {n(A)} ha ({n(A/100,1)} km²) e perímetro de {n(ID['perimetro_km'],1)} km; o coeficiente de compacidade de Gravelius é Kc = {n(kc,2)}, "
+      f"classe de {kc_classe} {C('villela')} [1975]. Está na grande bacia do {ID.get('grande_bacia') or 'n.d.'}"
+      + (f", sub-bacia {ID['sub_bacia']}" if ID.get("sub_bacia") else "") + (f", área do comitê {ID['comite']}" if ID.get("comite") else "")
+      + f", e abrange {len(muns)} município(s): {', '.join(f'{m['nome']} ({n(m['ha'])} ha)' for m in muns)} {C('psh')}."
+      + (f" Contém as bacias {', '.join(ID['contem'])}." if ID.get("contem") else "") + (f" Está contida em {', '.join(ID['contida_em'])}." if ID.get("contida_em") else ""))
+    fatos("abastecimento")
+    rows = [
+        ["Área (perímetro PSH)", f"{n(A)} ha", C("psh")],
+        ["Altitude mín. / média / máx.", f"{n(rel.get('min_m'))} / {n(rel.get('media_m'))} / {n(rel.get('max_m'))} m" if rel else "n.d.", C("alos")],
+        ["Área com declividade acima de 15%", f"{n(acima15)} ha ({pc(100*acima15/A)})", C("alos")],
+        ["Solos (SiBCS 1º nível)", "; ".join(f"{k} {pc(v['pct'])}" for k, v in sol.get("classes", {}).items()) or "n.d.", C("solos")],
+        ["Hidrografia / nascentes", f"{n(hid.get('km'),1)} km (Dd {n(hid.get('densidade_drenagem_km_km2'),2)} km/km²); {nas.get('n')} nascentes", C("iat_hidro")],
+        ["Precipitação média anual (ERA5-Land 1991-2020)", f"{n(era.get('prec_anual_mm'))} mm", C("era5")],
+        ["Floresta nativa / agric. anual / pastagem", " / ".join(uso_pct(k) for k in ["Floresta Nativa", "Agricultura Anual", "Pastagem/Campo"]), C("geopr")],
+        ["Uso antrópico em APP mínima", f"{n(app.get('area_ha'),1)} ha", f"{C('geopr')}; {C('lei12651')}"],
+        ["Estradas cortando caminhos de enxurrada (>5 ha)", f"{n(ec.get('cruzamentos_estrada_n'))} pontos", C("whitebox")],
+        ["Área coberta pelo CAR", pc(car.get("pct_bacia_coberta")), C("sicar")],
+        ["Famílias no CAF / explorações pecuárias", f"{g(D,'caf','faixa') or n(g(D,'caf','n'))} / {g(D,'adapar_exploracoes','faixa') or n(g(D,'adapar_exploracoes','n_pontos'))}", f"{C('caf')}; {C('adapar')}"],
+        ["Outorgas e cadastros de uso de água (SIGARH)", n(sg.get("n")), C("sigarh")],
+    ]
+    TAB(f"Indicadores-chave: {nome}", ["Indicador", "Valor", "Fonte"], rows, "elaboração própria a partir das fontes indicadas; cálculos em SIRGAS 2000 / UTM 22S.")
+    if NARR.get("riscos"):
+        P("Riscos principais apontados pelo levantamento em fontes abertas:")
+        for b in NARR["riscos"]: BUL(b)
+
+    H("2. Identificação, localização e método")
+    P(f"O centroide está em {str(abs(ID['centroide']['lat'])).replace('.', ',')}° S, {str(abs(ID['centroide']['lon'])).replace('.', ',')}° O; a área mede cerca de "
+      f"{n(ID['extensao_ns_km'],1)} km no sentido norte-sul e {n(ID['extensao_eo_km'],1)} km leste-oeste. {narr('drenagem')}")
+    P("Método. O perímetro vem das áreas prioritárias do PSH. As camadas do DataGeo Paraná · Comando e as bases estaduais (uso da terra IAT 2012-2016, rede hidrográfica ottocodificada IAT 2020, "
+      "solos EMBRAPA/IAPAR) foram recortadas pelo perímetro em SIRGAS 2000 (EPSG:4674), e áreas e extensões calculadas em SIRGAS 2000 / UTM 22S (EPSG:31982). Declividade, altimetria, curvas de nível e "
+      "o modelo de escoamento (D8) derivam do MDE ALOS PALSAR 12,5 m. Bases cadastrais com dado pessoal (CAF, ADAPAR, IDR, Receita Federal) entram apenas como contagens agregadas. Indicadores municipais "
+      f"referem-se a {mun}, município com maior área dentro do perímetro, e estão rotulados como 'município'. Fatos de contexto vêm de pesquisa em fontes abertas (OSINT), com a referência de cada afirmação.")
+    if O.get("_nota"): P("Nota do levantamento em fontes abertas: " + O["_nota"], italic=True, size=9)
+    TAB("Municípios da área", ["Município", "ha na área", "% da área", "% do município", "População"],
+        [[m["nome"], n(m["ha"]), pc(m["pct_da_area"]), pc(m["pct_mun"]), n(m.get("pop"))] for m in D.get("municipios_area", [])], f"{C('psh')}; {C('dgp')}")
+    FIG("g08_municipios", 13)
+
+    H("3. Abastecimento, usos da água e governança")
+    if sg:
+        P(f"Usos de água cadastrados. O SIGARH registra {sg['n']} outorgas ou cadastros dentro do perímetro"
+          + (": " + "; ".join(f"{v} {k.lower()}" for k, v in sg.get("por_tipo", {}).items()) if sg.get("por_tipo") else "")
+          + (f". Por finalidade: {'; '.join(f'{k} {v}' for k, v in sg.get('por_uso', {}).items())}" if sg.get("por_uso") else "") + f" {C('sigarh')}. {narr('outorgas')}")
+    fatos("governanca"); P(narr("governanca")); fatos("programas")
+
+    H("4. Meio físico")
+    H("4.1 Relevo", 2)
+    if rel:
+        P(f"O MDE ALOS PALSAR (12,5 m, reamostrado a 30 m) indica altitudes entre {n(rel['min_m'])} e {n(rel['max_m'])} m (média {n(rel['media_m'])} m; percentis 10 e 90 de {n(rel['p10'])} e {n(rel['p90'])} m), "
+          f"amplitude altimétrica de {n(rel['amplitude_m'])} m {C('alos')}.")
+    if alt: P("Faixas altimétricas: " + "; ".join(f"{k}: {pc(v['pct'])}" for k, v in alt.items()) + f" {C('alos')}.")
+    FIG("05_altimetria", 14)
+    if dec:
+        P(f"Declividade. {pc(dec.get('000a003',{}).get('pct',0))} da área tem declividade de 0 a 3%, {pc(dec.get('003a008',{}).get('pct',0))} de 3 a 8% e {pc(dec.get('008a015',{}).get('pct',0))} de 8 a 15%; "
+          f"{n(acima15,1)} ha superam 15% {C('alos')}. {narr('declividade')}")
+    FIG("03_declividade", 14); FIG("g02_declividade", 13)
+    fatos("meio_fisico")
+    H("4.2 Solos", 2)
+    if sol.get("unidades_sbcs"):
+        P(f"O levantamento de solos do Paraná (1:250.000) mapeia as unidades {', '.join(f'{k} ({pc(v['pct'])})' for k, v in sol['unidades_sbcs'].items())}, ou seja, "
+          f"{', '.join(f'{k} {pc(v['pct'])}' for k, v in sol['classes'].items())} {C('solos')}. {narr('solos')}")
+    FIG("04_solos", 14); FIG("g03_solos", 13)
+    H("4.3 Hidrografia", 2)
+    P(f"A rede ottocodificada do IAT soma {n(hid.get('km'),1)} km de cursos d'água (densidade de drenagem de {n(hid.get('densidade_drenagem_km_km2'),2)} km/km²)"
+      + (f"; por ordem de Strahler: {', '.join(f'{k}ª {n(v,1)} km' for k, v in hid.get('por_strahler', {}).items())}" if hid.get("por_strahler") else "")
+      + f", e {nas.get('n')} nascentes ({n(nas.get('por_km2'),2)} por km², início dos trechos de 1ª ordem) {C('iat_hidro')}."
+      + (f" Cursos nomeados: {', '.join(hid['nomeados'][:15])}." if hid.get("nomeados") else ""))
+    fatos("qualidade_agua")
+
+    H("5. Clima")
+    if cn.get("meses"):
+        la = cn.get("linha_ano") or [None] * 8
+        mx = max(cn["meses"], key=lambda m: cn["meses"][m]["prec"]); mn = min(cn["meses"], key=lambda m: cn["meses"][m]["prec"])
+        P(f"Pela estação de {(cn.get('estacao') or '').title()} do IAPAR/IDR-Paraná (código {cn.get('codigo')}, {cn.get('altitude_m')} m, período {cn.get('periodo')}), a precipitação média anual é de "
+          f"{n(cn.get('prec_anual_mm'))} mm e a temperatura média anual de {n(cn.get('tmed_anual'),1)} °C; o mês mais chuvoso é {MESES.get(mx, mx)} ({n(cn['meses'][mx]['prec'])} mm) e o mais seco, "
+          f"{MESES.get(mn, mn)} ({n(cn['meses'][mn]['prec'])} mm) {C('idr_normais')}.")
+    if bd.get("normal") or bd.get("pr"):
+        P(f"Na grade BR-DWGD, o município de {mun} tem normal 1990-2019 de {n(bd.get('pr'))} mm de chuva, {n(bd.get('tmed'),1)} °C, evapotranspiração de referência de {n(bd.get('eto'))} mm "
+          f"e {bd.get('mesesDeficit')} meses com déficit hídrico {C('brdwgd')}.")
+    if era:
+        P(f"A reanálise ERA5-Land no centroide indica {n(era.get('prec_anual_mm'))} mm/ano e {n(era.get('tmed'),1)} °C (1991-2020), com {era.get('ano_mais_seco')} como o ano mais seco e "
+          f"{era.get('ano_mais_chuvoso')} como o mais chuvoso {C('era5')}.")
+    fatos("eventos")
+    FIG("g09_climograma", 15); FIG("g10_chuva_anual", 15)
+
+    H("6. Uso e cobertura da terra")
+    if uso:
+        P(f"O mapeamento do IAT (2012-2016) mostra: {', '.join(f'{k.lower()} {n(v['ha'])} ha ({pc(v['pct'])})' for k, v in uso.items())} {C('geopr')}. "
+          + (f"A floresta nativa, com {uso_pct('Floresta Nativa')} da área, fica abaixo de 20%, patamar de referência da Reserva Legal por imóvel {C('lei12651')}. " if uso.get("Floresta Nativa", {}).get("pct", 0) < 20 else "")
+          + narr("uso"))
+    P(f"Uso em APP. Na APP mínima (30 m de cada margem dos cursos d'água e raio de 50 m das nascentes) há {n(app.get('area_ha'),1)} ha de uso não natural: "
+      f"{', '.join(f'{k} {n(v['ha'],1)} ha' for k, v in app.get('por_classe', {}).items()) or 'nenhum'} {C('geopr')}; {C('lei12651')}. "
+      + (f"Pivôs centrais somam {n(D['pivos']['area_ha'])} ha em {D['pivos']['n']} pivôs. " if g(D, "pivos", "n") else ""))
+    FIG("02_uso_solo", 15); FIG("g01_uso_solo", 13); FIG("g05_app", 12); FIG("07_pressoes", 15)
+
+    H("7. Escoamento superficial e estradas")
+    P(f"O modelo D8 sobre o MDE ALOS identifica {n(ec.get('cruzamentos_estrada_n'))} pontos em que caminhos de enxurrada com mais de 5 ha a montante cruzam estradas, candidatos a ponto crítico de erosão "
+      f"e aporte de sedimento, e {n(ec.get('depressoes_n'))} depressões ({n(ec.get('depressoes_ha'),1)} ha) {C('whitebox')}; {C('alos')}. É um modelo pelo relevo, sem bueiros, terraços nem drenagem de estrada: "
+      f"serve para orientar a visita de campo. {narr('estradas')}")
+    if ec.get("cruzamentos_top"):
+        TAB("Cruzamentos estrada x enxurrada com maior área drenada", ["Área a montante (ha)", "Declividade (%)", "Lat, lon"],
+            [[n(c["area_montante_ha"], 1), n(c["declividade_pct"], 1), f"{c['lat']}, {c['lon']}"] for c in ec["cruzamentos_top"][:10]], f"{C('whitebox')}; estradas {C('osm')}")
+    FIG("09_escoamento", 15)
+
+    H("8. Estrutura fundiária, produção e sociedade")
+    if car:
+        P(f"CAR. Os imóveis do CAR cobrem {n(car['area_dentro_bacia_ha'])} ha ({pc(car['pct_bacia_coberta'])} do perímetro); por classe de módulos fiscais, "
+          f"{', '.join(f'{k} MF: {n(v['ha_na_bacia'])} ha' for k, v in car['por_modulos_fiscais'].items())} {C('sicar')}. O módulo fiscal de {mun} é de {g(M,'modulo_fiscal','mf') or 'n.d.'} ha {C('dgp')}.")
+    caf, ex = D.get("caf", {}), D.get("adapar_exploracoes", {})
+    P((f"Agricultura familiar e pecuária. O CAF registra menos de 3 unidades familiares dentro do perímetro (detalhes suprimidos, LGPD) {C('caf')}. " if caf.get("faixa") else f"Agricultura familiar e pecuária. O CAF registra {n(caf.get('n'))} unidades familiares ({n(caf.get('area_ha'))} ha declarados) dentro do perímetro {C('caf')}. ")
+      + (f"A ADAPAR cadastra {n(ex.get('n_pontos'))} propriedades com exploração pecuária ({', '.join(f'{k} {v}' for k, v in list(ex.get('por_atividade', {}).items())[:6])}) {C('adapar')}. " if ex else "")
+      + (f"Há {n(g(D,'fontes_protegidas','n'))} fontes protegidas pelo IDR-Paraná, {n(g(D,'urs_getec','n'))} unidades de referência e {n(g(D,'agroindustrias_idr','n'))} agroindústrias cadastradas {C('dgp')}." ))
+    FIG("06_car_territorios", 15); FIG("g06_car", 13); FIG("g07_exploracoes", 13)
+    terr = [(k, D.get(k)) for k in ["ucs", "ucs_federais", "assentamentos", "terras_indigenas", "quilombolas", "faxinais_territorios"] if D.get(k)]
+    if terr:
+        P("Territórios e áreas protegidas: " + "; ".join(f"{k.replace('_', ' ')}: " + ", ".join(f"{x['nome']} ({n(x['ha'])} ha)" for x in v) for k, v in terr) + f" {C('dgp')}.")
+    fatos("socioeconomia")
+    cs = M.get("censos", {})
+    if cs:
+        y0, y1 = min(cs), max(cs)
+        P(f"No município de {mun}, a população passou de {n(cs[y0].get('Total'))} habitantes em {y0} para {n(cs[y1].get('Total'))} em {y1}, com a rural indo de {n(cs[y0].get('Rural'))} para {n(cs[y1].get('Rural'))} {C('censo_parana')}.")
+    vb = M.get("vbp_serie", {})
+    if vb:
+        y1 = max(vb); top = list(vb[y1]["por_cadeia"].items())[:4]
+        P(f"O VBP agropecuário de {mun} foi de R$ {n(vb[y1]['total']/1e6,1)} milhões em {y1}, liderado por {', '.join(f'{k} (R$ {n(v/1e6,1)} mi)' for k, v in top)} {C('vbp')}.")
+    cg = M.get("caged_agro", {})
+    if cg:
+        yc = sorted(cg)[-2] if len(cg) > 1 else max(cg)
+        P(f"O emprego formal na agropecuária de {mun} teve saldo de {n(cg[yc]['saldo'])} vagas em {yc} {C('caged')}.")
+    ps = M.get("protecao_social", {})
+    if ps.get("cad_familias"):
+        P(f"Proteção social em {mun}: {n(ps.get('cad_familias'))} famílias no CadÚnico e {n(ps.get('pbf_familias'))} no Bolsa Família {C('dgp')}.")
+    fatos("saude"); P(narr("agrotoxicos"))
+    FIG("g11_populacao", 13); FIG("g12_vbp", 15); FIG("g14_caged", 13)
+
+    H("9. Infraestrutura")
+    P(f"A malha viária soma {n(es.get('km'),1)} km ({n(es.get('densidade_km_km2'),2)} km/km²; {', '.join(f'{k} {n(v,1)} km' for k, v in es.get('por_classe', {}).items())}) {C('osm')}, com "
+      f"{n(es.get('rodovias_km'),1)} km de rodovias" + (f" ({', '.join(es['nomeadas'][:6])})" if es.get("nomeadas") else "") + f" e {n(D.get('ferrovias_km'),1)} km de ferrovias. "
+      f"A rede de distribuição tem {', '.join(f'{k} kV {n(v,1)} km' for k, v in en.get('distribuicao_km_por_tensao_kv', {}).items()) or 'n.d.'}; transmissão {n(en.get('transmissao_km'),1)} km; "
+      f"{n(en.get('gd_solar_n'))} sistemas de geração solar distribuída ({n(en.get('gd_solar_kw'))} kW) {C('aneel')}. "
+      + (f"Há {len(D['armazens'])} armazém(ns) da CONAB. " if D.get("armazens") else "")
+      + (f"Conectividade: {D['conectividade']['torres_n']} estações rádio base e {n(D['conectividade']['sem_cobertura_ha'])} ha sem cobertura {C('dgp')}." if D.get("conectividade") else ""))
+    FIG("08_infraestrutura", 15)
+
+    H("10. Síntese diagnóstica para o PSH")
+    BUL(f"Erosão e sedimento: {pc(100*acima15/A)} da área acima de 15% de declividade e {n(ec.get('cruzamentos_estrada_n'))} estradas cortando caminhos de enxurrada {C('alos')}; {C('whitebox')}.")
+    BUL(f"Cobertura vegetal: floresta nativa em {uso_pct('Floresta Nativa')} da área e {n(app.get('area_ha'),1)} ha de uso antrópico em APP {C('geopr')}.")
+    BUL(f"Uso da água: {n(sg.get('n'))} outorgas ou cadastros no SIGARH {C('sigarh')}" + (f" e {n(D['pivos']['area_ha'])} ha irrigados por pivô" if g(D, "pivos", "n") else "") + ".")
+    BUL(f"Público de ATER: {caf.get('faixa') or n(caf.get('n'))} famílias no CAF e {n(g(car,'por_modulos_fiscais','0-4','ha_na_bacia'))} ha de imóveis com até 4 módulos fiscais {C('caf')}; {C('sicar')}.")
+    for b in NARR.get("riscos", []): BUL(b)
+
+    H("11. Como reproduzir")
+    P(f"py -3.12 scripts/recortar.py; py -3.12 scripts/relevo.py; py -3.12 scripts/caracterizar.py --slug {ID['slug']}; py -3.12 scripts/caracterizar_docx.py saida/{ID['slug']}. "
+      f"O OSINT fica em scripts/osint/{ID['slug']}.json. Dados brutos em dados.json e perimetro.geojson; figuras em figuras/.")
+
+    H("Referências")
+    for i, k in enumerate(USADAS, 1): P(f"[{i}] {REFS[k]['ref']}", size=9)
+    P("Fundos cartográficos dos mapas: " + REFS["esri"]["ref"], size=8.5, italic=True)
+    nome_arq = re.sub(r'[\\/:*?"<>|]', "", f"Pré-diagnóstico PSH - {nome}") + ".docx"
+    out = pasta / nome_arq
+    doc.save(out)
+    txt = "\n".join(p.text for p in doc.paragraphs)
+    assert not re.search(r"Ã[©£§µ¡³ª]|â€|�", txt), "codificação UTF-8 comprometida"
+    D.setdefault("arquivos", {})["docx"] = nome_arq
+    (pasta / "dados.json").write_text(json.dumps(D, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
+    for a in sorted(set(AVISOS)): print("  aviso:", a)
+    print("OK ->", out.name, f"| {len(USADAS)} refs, {NF[0]} figuras, {NT[0]} tabelas, {len(txt.split())} palavras")
+
+
+if __name__ == "__main__":
+    pastas = sorted(p.parent for p in (REPO / "saida").glob("*/dados.json")) if "--todas" in sys.argv else [Path(a).resolve() for a in sys.argv[1:]]
+    for p in pastas:
+        try: gerar(p)
+        except Exception as e: print("ERRO", p.name, type(e).__name__, e)

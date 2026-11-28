@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 111.0,
+ "pct_rede_principal_ate_60m_hidro": 80.1,
+ "n_linhas": 3184,
+ "n_cruzamentos": 78,
+ "n_depressoes": 142,
+ "limiar_fino_ha": 1.0,
+ "slug": "m19-rio-piava-ponto-3",
+ "area_ha": 5857.3,
+ "soma_declividade_ha": 5857.3,
+ "soma_altimetria_ha": 5857.3,
+ "n_curvas": 30,
+ "falhas": []
+}

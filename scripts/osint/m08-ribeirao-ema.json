@@ -1,0 +1,232 @@
+{
+  "_nota": "Fatos levantados por OSINT (lote B_bandeirantes_alto_ivai). Cada fato cita a chave da referência em 'ref'. 'narrativa' traz frases específicas desta bacia que o gerador insere em cada seção (chaves opcionais). Bacia de Rolândia (PR), manancial da Sanepar. Números da bacia citados vêm da dissertação de Silva (2024), não do pipeline.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Ribeirão do Ema",
+    "Ribeirão Ema (Rolândia)"
+  ],
+  "narrativa": {
+    "drenagem": "O Ribeirão do Ema nasce próximo à divisa Rolândia/Arapongas, corre para nordeste por cerca de 8,5 km e deságua no Rio Bandeirantes do Norte, tributário do Pirapó (Silva, 2024).",
+    "solos": "Latossolos Vermelhos ocupam 75% da bacia e a geologia é do Grupo Serra Geral (82%) com arenitos do Grupo Bauru (Fm. Santo Anastácio, 18%) no sudoeste; o relevo é suave ondulado e a suscetibilidade à erosão predominante é média (Silva, 2024).",
+    "agrotoxicos": "A bacia é de uso rural, com soja, milho, trigo, gado e suínos (Silva, 2024); na água distribuída em Rolândia o SISAGUA 2020 detectou 13 ingredientes ativos de agrotóxicos em 92 análises, com 2,4-D e glifosato acima do limite em 2 testes cada (Infosanbas, 2020).",
+    "uso": "A soja passou de cerca de 50% da bacia em 2012 (1.072,46 ha) para mais de 60% em 2022, com redução de pastagem (Silva, 2024, MapBiomas).",
+    "governanca": "O Ema é Classe 1 (abastecimento público) no enquadramento do CBH Piraponema; 77,8% das APPs estão regulares pela lei federal, mas só 45,9% pela Lei Municipal 2.855/2001 (Silva, 2024).",
+    "riscos": [
+      "Qualidade: exposição do solo, matas ciliares em conflito com a lei, nascentes contaminadas por dejetos de suinocultura e picos de turbidez e alcalinidade no fim de 2019 que interromperam o abastecimento da cidade (UEL/FAUEL, s.d.).",
+      "Quantidade e demanda: crises hídricas em Rolândia desde 2016 (Silva, 2024) e vazão média de 1.200 L/s, de que até 40% abastecem a cidade (UEL/FAUEL, s.d.), com expansão do sistema para o Sistema Integrado do Norte do Paraná (AEN, 2025; 2026)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "O Ribeirão do Ema é o principal manancial de abastecimento da área urbana de Rolândia; a Sanepar mantém a rede de captação próxima à foz do ribeirão no Rio Bandeirantes do Norte.",
+        "ref": "silva2024",
+        "data": "2024"
+      },
+      {
+        "texto": "Os ribeirões Ema e Jaú, tributários diretos do Bandeirantes do Norte, são os principais mananciais de abastecimento de Rolândia (Oliveira, 2020, citado na dissertação).",
+        "ref": "silva2024",
+        "data": "2024"
+      },
+      {
+        "texto": "O Ribeirão do Ema tem vazão média de 1.200 L/s, dos quais até 40% são usados no abastecimento de Rolândia (Paula, 2009, citado nas fontes).",
+        "ref": "uel_ema",
+        "data": "s.d."
+      },
+      {
+        "texto": "Quase todo o percurso do ribeirão (8,5 km) é cercado por propriedades rurais; a bacia tem 2.355,54 ha (23,55 km²) e é de segunda ordem (Strahler).",
+        "ref": "silva2024",
+        "data": "2024"
+      },
+      {
+        "texto": "Em 2017 a Sanepar anunciou obras em Rolândia: R$ 5,4 milhões liberados em março para novas linhas de captação nos ribeirões Ema e Jaú, com duas elevatórias e cerca de 6 km de adutoras de água bruta, um reservatório de 1.000 m³ nos Jardins Nobre e, a longo prazo, nova captação no Ribeirão 3 Bocas (projeto estimado em R$ 45 milhões, para garantir água por 50 anos).",
+        "ref": "aen2017",
+        "data": "19/04/2017"
+      },
+      {
+        "texto": "Obras de 2022 (cerca de R$ 5,3 milhões, previsão de término em janeiro de 2023) incluíram melhorias nas captações dos ribeirões Ema e Jaú, cerca de 10 km de adutora e rede e um novo reservatório de 200 m³; visitas de educação socioambiental a cerca de 1.300 imóveis do Jardim San Fernando acompanharam a obra.",
+        "ref": "aen2022",
+        "data": "18/10/2022"
+      },
+      {
+        "texto": "A obra de R$ 5,2 milhões entregue em 2023 incluiu melhorias nas captações dos ribeirões Jaú e Ema, reservatório de 200 mil litros, elevatória e 9.300 m de tubulação; a notícia registra o sistema de Rolândia atendendo também Londrina e Cambé e um estudo para integrar oito municípios por captação no Tibagi e Taquara, com segurança até 2045.",
+        "ref": "aen2023",
+        "data": "08/03/2023"
+      },
+      {
+        "texto": "Em 2025 a Sanepar entregou os reservatórios Santiago (500 mil L) e Nobre (1 milhão L), que ampliam em 35% a reservação; o pacote de 2025 soma R$ 45,7 milhões, incluindo adutora de 13 km entre Cambé e Rolândia e um poço no Aquífero Guarani.",
+        "ref": "aen2025_res",
+        "data": "21/08/2025"
+      },
+      {
+        "texto": "A Sanepar abriu consulta pública (até 28/11/2025) sobre o Sistema de Abastecimento Integrado do Norte do Paraná, para Apucarana, Arapongas, Rolândia, Londrina e Cambé, com capacidade plena de 5,5 m³/s; a notícia cita a redução gradual das vazões dos rios Caviúna e Pirapó como reforço da necessidade da solução integrada, e a primeira etapa (1,2 m³/s) atenderia Apucarana, Arapongas e Rolândia.",
+        "ref": "aen2025_sainp",
+        "data": "21/11/2025"
+      },
+      {
+        "texto": "O edital da primeira etapa foi publicado em 26/06/2026: duas novas captações (Ribeirão Apertados, 400 L/s, e Rio Taquaras, 800 L/s, total 1.200 L/s), nova ETA e estação de tratamento de lodo, contrato de locação de ativos de cerca de R$ 2 bilhões em 20 anos, com leilão previsto para 24 de setembro na B3 (resultado do leilão não verificado).",
+        "ref": "aen2026_edital",
+        "data": "29/06/2026"
+      },
+      {
+        "texto": "Em 2010 Rolândia tinha 52.255 habitantes urbanos e 5.577 rurais; consumo médio de 143,5 L/hab.dia e perdas na distribuição de 31,73% (SNIS 2020), com a Sanepar como prestadora.",
+        "ref": "infosanbas_rol",
+        "data": "2010; 2020"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "A bacia está no enquadramento Classe 1 (abastecimento público, das nascentes à captação) pelo CBH Piraponema; a dissertação cita as deliberações 01/2017 e 01/2019 e a Lei Estadual 8.935/1989.",
+        "ref": "silva2024",
+        "data": "2024"
+      },
+      {
+        "texto": "A Lei Municipal 2.855/2001 (alterada pela Lei 3.742/2015) fixa faixas de APP maiores que o Código Florestal; pela lei federal 77,8% das APPs da bacia estão regulares e pela municipal 45,9%.",
+        "ref": "silva2024",
+        "data": "2024"
+      },
+      {
+        "texto": "A dissertação aponta falta de planejamento, monitoramento e fiscalização e menciona projetos que idealizam a criação de uma Área de Proteção Ambiental (APA) para a bacia.",
+        "ref": "silva2024",
+        "data": "2024"
+      },
+      {
+        "texto": "O COMDEMA de Rolândia procurou a UEL para um diagnóstico ambiental da bacia do Ema (projeto de 180 dias, R$ 87.398,86, financiado pelo Fundo Municipal do Meio Ambiente).",
+        "ref": "uel_ema",
+        "data": "s.d."
+      }
+    ],
+    "programas": [
+      {
+        "texto": "A Sanepar, pelo Fundo Azul, apoiou a recuperação do Ribeirão Caviúna (2006) e do Córrego das Amoreiras (2010) em Rolândia.",
+        "ref": "ojr2024",
+        "data": "27/02/2024"
+      },
+      {
+        "texto": "O Programa de Recursos Naturais e Sustentabilidade (PRNS) do IDR-Paraná, em cooperação com a Sanepar (termo oficializado em 30/01/2025), começa por 25 microbacias de abastecimento, com manejo integrado de microbacias, conservação de solo e água, recuperação de áreas degradadas e apoio técnico a produtores.",
+        "ref": "idr2025",
+        "data": "30/01/2025"
+      }
+    ],
+    "meio_fisico": [
+      {
+        "texto": "A geologia é do Grupo Serra Geral (82% da bacia, Fms. Paranapanema e Pitanga, basaltos) e, no sudoeste, do Grupo Bauru, Fm. Santo Anastácio (18%), arenitos de origem eólica.",
+        "ref": "silva2024",
+        "data": "2024"
+      },
+      {
+        "texto": "Os Latossolos Vermelhos cobrem 75% da bacia, com texturas argilosas e muito argilosas no centro-sul; a bacia está no Terceiro Planalto, Planalto de Londrina, com relevo predominantemente suave ondulado.",
+        "ref": "silva2024",
+        "data": "2024"
+      },
+      {
+        "texto": "A suscetibilidade à erosão é predominantemente média, na bacia e nas áreas irregulares de APP, em função de solos e relevo.",
+        "ref": "silva2024",
+        "data": "2024"
+      }
+    ],
+    "socioeconomia": [
+      {
+        "texto": "Rolândia tinha 71.670 habitantes no Censo 2022 (cerca de 95% urbanos) e área de 459,024 km²; o PIB per capita era de R$ 52.447,59 em 2021 (IPARDES).",
+        "ref": "silva2024",
+        "data": "2022; 2021"
+      },
+      {
+        "texto": "Em 2012 a soja ocupava 1.072,46 ha (quase 50%) e outras lavouras temporárias (trigo e milho) 504,15 ha (21,4%); em 2022 a soja passou de 60% da bacia, a formação florestal subiu de 176,73 para 206,94 ha e a pastagem diminuiu.",
+        "ref": "silva2024",
+        "data": "2012; 2022"
+      }
+    ],
+    "saude": [
+      {
+        "texto": "Em Rolândia, de 92 análises de agrotóxicos na água distribuída (SISAGUA, 2020) foram detectados 13 ingredientes ativos, e 2,4-D e glifosato excederam o valor máximo permitido do Ministério da Saúde em 2 testes cada.",
+        "ref": "infosanbas_rol",
+        "data": "2020"
+      },
+      {
+        "texto": "Entre 1996 e 2020 foram registrados 108 óbitos por doenças relacionadas ao saneamento ambiental inadequado em Rolândia, 5 deles em 2020.",
+        "ref": "infosanbas_rol",
+        "data": "2020"
+      }
+    ],
+    "qualidade_agua": [
+      {
+        "texto": "No fim de 2019 houve aumentos drásticos de turbidez e alcalinidade da água do Ribeirão do Ema que culminaram na interrupção do abastecimento da cidade (comunicação pessoal citada no plano de trabalho); o texto associa o histórico a perda de qualidade e custos maiores de tratamento.",
+        "ref": "uel_ema",
+        "data": "s.d."
+      },
+      {
+        "texto": "O Rio Bandeirantes do Norte, em que o Ema deságua, é citado como classe 4 pela Sanepar, não adequado ao consumo humano sem tratamento convencional; a UEL registra piora da qualidade da água a cada ano.",
+        "ref": "ojr2024",
+        "data": "27/02/2024"
+      }
+    ],
+    "eventos": [
+      {
+        "texto": "A partir de 2016 Rolândia passou a sofrer crises hídricas, com efeitos sobre saúde e bem-estar da população.",
+        "ref": "silva2024",
+        "data": "2024"
+      },
+      {
+        "texto": "Em 2017 a Sanepar previa construir nova via e ponte junto à captação do Ribeirão Ema, em homenagem a um motorista morto nas enchentes de 2016.",
+        "ref": "aen2017",
+        "data": "19/04/2017"
+      },
+      {
+        "texto": "Em 23/12/2021 a Sanepar listou Rolândia e Arapongas (além de Apucarana, Jandaia do Sul, Sabáudia e outras) entre as cidades com mananciais pressionados pela estiagem no Norte do estado.",
+        "ref": "aen2021_alerta",
+        "data": "23/12/2021"
+      }
+    ]
+  },
+  "referencias": {
+    "aen2017": {
+      "cit": "AEN, 2017",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar investe em obras de saneamento em Rolândia. Boletim de 19 abr. 2017. Disponível em: https://arquivo2011.aen.pr.gov.br/sites/default/arquivos_restritos/files/documento/migrados/1904_rolandia_e.doc. Acesso em: 27 nov. 2026."
+    },
+    "aen2021_alerta": {
+      "cit": "AEN, 2021",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar alerta para que população não desperdice água. 23 dez. 2021. Disponível em: https://www.parana.pr.gov.br/Audio/Sanepar-alerta-para-que-populacao-nao-desperdice-agua. Acesso em: 27 nov. 2026."
+    },
+    "aen2022": {
+      "cit": "AEN, 2022",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar visitará 1.300 imóveis em Rolândia até dezembro para educação socioambiental. 18 out. 2022. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-visitara-1300-imoveis-em-Rolandia-ate-dezembro-para-educacao-socioambiental. Acesso em: 27 nov. 2026."
+    },
+    "aen2023": {
+      "cit": "AEN, 2023",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Com aporte de R$ 5,2 milhões, melhoria no abastecimento em Rolândia está em fase final. 8 mar. 2023. Disponível em: https://www.parana.pr.gov.br/Audio/Com-aporte-de-R-52-milhoes-melhoria-no-abastecimento-em-Rolandia-esta-em-fase-final. Acesso em: 27 nov. 2026."
+    },
+    "aen2025_res": {
+      "cit": "AEN, 2025a",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar entrega reservatórios em Rolândia e amplia em 35% a capacidade de armazenamento. 21 ago. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-entrega-reservatorios-em-Rolandia-e-amplia-em-35-capacidade-de-armazenamento. Acesso em: 27 nov. 2026."
+    },
+    "aen2025_sainp": {
+      "cit": "AEN, 2025b",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar faz consulta pública sobre integração do sistema de abastecimento no Norte do Paraná. 21 nov. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-faz-consulta-publica-sobre-integracao-do-sistema-de-abastecimento-no-Norte-do. Acesso em: 27 nov. 2026."
+    },
+    "aen2026_edital": {
+      "cit": "AEN, 2026",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar publica edital para implantação de sistema de abastecimento integrado no Norte do Paraná. 29 jun. 2026. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-publica-edital-para-implantacao-de-sistema-de-abastecimento-integrado-no-Norte. Acesso em: 27 nov. 2026."
+    },
+    "idr2025": {
+      "cit": "IDR-Paraná, 2025",
+      "ref": "IDR-PARANÁ. IDR-Paraná oficializa termo de cooperação com Sanepar para execução de programa de segurança hídrica e sustentabilidade no campo. 30 jan. 2025. Disponível em: https://www.idrparana.pr.gov.br/Noticia/IDR-Parana-oficializa-termo-de-cooperacao-com-Sanepar-para-execucao-de-programa-de. Acesso em: 27 nov. 2026."
+    },
+    "infosanbas_rol": {
+      "cit": "Infosanbas, Rolândia",
+      "ref": "INFOSANBAS (Projeto SanBas/UFMG). Rolândia (PR): indicadores de saneamento (SNIS 2020; Censo 2010; SISAGUA). Disponível em: https://infosanbas.org.br/municipio/rolandia-pr/. Acesso em: 27 nov. 2026."
+    },
+    "ojr2024": {
+      "cit": "O JR, 2024",
+      "ref": "O JR - UM JORNAL REGIONAL. A água nos rios Cafezal e Bandeirantes do Norte. 27 fev. 2024. Disponível em: https://umjornalregional.com.br/meio-ambiente/a-agua-nos-rios-cafezal-e-bandeirantes-do-norte/2024/02/27/. Acesso em: 27 nov. 2026."
+    },
+    "silva2024": {
+      "cit": "Silva, 2024",
+      "ref": "SILVA, J. M. S. Conflitos de uso da terra em APPs e suscetibilidade à erosão na bacia hidrográfica do Ribeirão do Ema, Rolândia/PR. 2024. 122 f. Dissertação (Mestrado em Geografia) - Universidade Estadual de Londrina, Londrina, 2024. Disponível em: https://pos.uel.br/geografia/wp-content/uploads/2025/05/CE_GEO_Me_2024_Siqueira_Jessica.pdf. Acesso em: 27 nov. 2026."
+    },
+    "uel_ema": {
+      "cit": "UEL/FAUEL, s.d.",
+      "ref": "UNIVERSIDADE ESTADUAL DE LONDRINA (UEL); FAUEL. Plano de Trabalho, Anexo I: Diagnóstico Ambiental da Bacia do Ribeirão do Ema, Rolândia. Projeto de extensão (CONEMA Ribeirão do Ema), sem data. Disponível em: https://fauel.org.br/Transparencia/04 - Outros Projetos/2402060004 - CONEMA RIBEIRÃO DO EMA/Plano de Trabalho.pdf. Acesso em: 27 nov. 2026."
+    }
+  }
+}

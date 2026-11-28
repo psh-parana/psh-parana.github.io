@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 34.8,
+ "pct_rede_principal_ate_60m_hidro": 67.9,
+ "n_linhas": 951,
+ "n_cruzamentos": 27,
+ "n_depressoes": 65,
+ "limiar_fino_ha": 1.0,
+ "slug": "m22-rio-piava-ponto-2",
+ "area_ha": 1776.3,
+ "soma_declividade_ha": 1776.3,
+ "soma_altimetria_ha": 1776.3,
+ "n_curvas": 18,
+ "falhas": []
+}

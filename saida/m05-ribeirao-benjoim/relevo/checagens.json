@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 33.4,
+ "pct_rede_principal_ate_60m_hidro": 96.0,
+ "n_linhas": 898,
+ "n_cruzamentos": 10,
+ "n_depressoes": 43,
+ "limiar_fino_ha": 1.0,
+ "slug": "m05-ribeirao-benjoim",
+ "area_ha": 1762.9,
+ "soma_declividade_ha": 1762.9,
+ "soma_altimetria_ha": 1762.9,
+ "n_curvas": 25,
+ "falhas": []
+}

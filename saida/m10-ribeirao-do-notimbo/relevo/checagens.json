@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 18.4,
+ "pct_rede_principal_ate_60m_hidro": 48.4,
+ "n_linhas": 505,
+ "n_cruzamentos": 16,
+ "n_depressoes": 13,
+ "limiar_fino_ha": 1.0,
+ "slug": "m10-ribeirao-do-notimbo",
+ "area_ha": 908.5,
+ "soma_declividade_ha": 908.5,
+ "soma_altimetria_ha": 908.5,
+ "n_curvas": 12,
+ "falhas": []
+}

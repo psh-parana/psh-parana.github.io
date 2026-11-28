@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 887.5,
+ "pct_rede_principal_ate_60m_hidro": 59.4,
+ "n_linhas": 8308,
+ "n_cruzamentos": 632,
+ "n_depressoes": 1207,
+ "limiar_fino_ha": 3.0,
+ "slug": "m14-rio-ligeiro",
+ "area_ha": 43397.7,
+ "soma_declividade_ha": 43397.7,
+ "soma_altimetria_ha": 43397.7,
+ "n_curvas": 143,
+ "falhas": []
+}

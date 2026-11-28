@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 39.4,
+ "pct_rede_principal_ate_60m_hidro": 54.9,
+ "n_linhas": 1068,
+ "n_cruzamentos": 16,
+ "n_depressoes": 62,
+ "limiar_fino_ha": 1.0,
+ "slug": "m17-ribeirao-araras",
+ "area_ha": 1942.3,
+ "soma_declividade_ha": 1942.3,
+ "soma_altimetria_ha": 1942.3,
+ "n_curvas": 17,
+ "falhas": []
+}

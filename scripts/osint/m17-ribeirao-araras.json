@@ -1,0 +1,342 @@
+{
+ "_nota": "OSINT herdado da caracterização do Ribeirão Araras no Programa Água Segura (perímetro de 4.213 ha, ottobacia Cod_man 29), revisado para o perímetro do PSH (1.942 ha). Fatos de contexto continuam válidos; números da bacia vêm do pipeline.",
+ "levantado_em": "2026-11-06",
+ "nomes_alternativos": [
+  "Ribeirão Arara",
+  "Ribeirão das Araras"
+ ],
+ "narrativa": {
+  "drenagem": "A rede drena para sudoeste, em direção ao ribeirão Paranavaí e ao rio Ivaí, conforme a rede hidrográfica ottocodificada (IAT/GeoPR, 2020).",
+  "solos": "Os Latossolos ocupam os topos e as rampas superiores e os Argissolos as rampas inferiores, próximas à rede de drenagem, onde o gradiente textural eleva a suscetibilidade à erosão, padrão descrito por Fidalski e Thomaz para uma encosta de Paranavaí (Minuto Rural/AEN, 11/03/2020).",
+  "estradas": "A BR-376 (Rodovia do Café) corta o terço norte da bacia (OpenStreetMap, 2026). Estradas rurais não pavimentadas são, nesta geologia, a principal fonte de sedimento para a drenagem, tema central do Plano de Manejo da APA (Heckmann, 2010).",
+  "agrotoxicos": "O perfil (cobre, enxofre, malationa, buprofezina, imidacloprido, piriproxifem) é típico da citricultura, coerente com a laranja como principal produto do município (SEAB/DERAL, VBP 2025), e orienta o monitoramento de qualidade da água na captação.",
+  "riscos": [
+   "Quantidade: 200 L/s captados pela Sanepar (Sanepar, 2013) e perda histórica de cerca de 30% do volume do ribeirão em menos de dez anos (Heckmann, 2010), frente a dezenas de poços tubulares agropecuários cadastrados (IAT/SIGARH, 2023) numa bacia de cerca de 1,9 mil hectares (perímetro PSH).",
+   "Governança: APA municipal desde 2003 (Lei 2.436/2003) com Plano de Manejo revisado em 2013, conselho gestor cuja reativação é a prioridade número um apontada pelos atores locais (Okawa et al., 2021; SEMAM Paranavaí, 2013) e expansão urbana (perímetro da Sede, Lei 83/2023) sobre a borda leste (Água Segura, 2026)."
+  ]
+ },
+ "fatos": {
+  "abastecimento": [
+   {
+    "texto": "O Ribeirão Araras é o manancial de abastecimento público de Paranavaí: fornece 98% do total de água consumido no município, sendo o restante proveniente de poços particulares.",
+    "ref": "okawa2021",
+    "data": "2021"
+   },
+   {
+    "texto": "A Sanepar capta, em média, 200 litros de água por segundo no lago (reservatório) da captação do Ribeirão Arara, na Estrada do Barbalho; após tratamento a água é distribuída para o abastecimento público.",
+    "ref": "sanepar2013",
+    "data": "06/06/2013"
+   },
+   {
+    "texto": "Um dos formadores do Ribeirão Araras é o Ribeirão Floresta, cujas nascentes foram objeto do projeto 'Adote uma Nascente' (Sanepar, Prefeitura de Paranavaí, Força Verde, SEAB e instituições de ensino), com visitas de campo a partir de maio de 2010.",
+    "ref": "fiep2011",
+    "data": "2011"
+   },
+   {
+    "texto": "Em 2019 a Sanepar estudava uma segunda captação para Paranavaí, no Ribeirão Caiuá (cerca de 15 km da BR-376, na antiga estrada para São João do Caiuá), o que exigiria uma nova APA estimada em cerca de 4.000 alqueires, aproximadamente dez vezes a APA do Ribeirão Arara; o secretário municipal de Meio Ambiente afirmou que não havia projeto definido.",
+    "ref": "aciap2019",
+    "data": "26/06/2019"
+   },
+   {
+    "texto": "No cadastro SIGARH/IAT a Companhia de Saneamento do Paraná consta com um pedido de poço tubular (Paranavaí_Sede_P15_SIA 4997) com Parecer Negativo (portaria 24848/2023/PN-GOUT), o único registro da Sanepar dentro do perímetro.",
+    "ref": "sigarh",
+    "data": "2023"
+   }
+  ],
+  "governanca": [
+   {
+    "texto": "A Área de Proteção Ambiental (APA) do Ribeirão Araras foi criada pela Lei Municipal nº 2.436, de 2003, após audiência pública do Plano Diretor de Paranavaí em 2002; sua extensão é de 1.922 ha, com 334,90 ha de floresta nativa em seu interior. A APA tem área próxima à do perímetro do PSH aqui caracterizado (1.942 ha), que difere do recorte de 4.213 ha usado pelo Programa Água Segura.",
+    "ref": "okawa2021",
+    "data": "2021"
+   },
+   {
+    "texto": "O Plano de Manejo da APA foi concebido em 2007 e teve uma primeira revisão entregue ao Município em 9 de abril de 2013 pela Sanepar e pelo Conselho Gestor; a revisão, elaborada pela empresa Caxangá com recursos do programa Fundo Azul, estruturou o zoneamento de uso e ocupação do solo e partiu de um diagnóstico socioambiental que apontou locais que demandam saneamento, correção de degradação do solo, proteção de matas ciliares e fomento à agricultura sustentável. A APA abrange 64 propriedades rurais, com laranja, mandioca, eucalipto e pastagem como principais usos.",
+    "ref": "semam2013",
+    "data": "24/04/2013"
+   },
+   {
+    "texto": "O Plano Diretor de Paranavaí (Lei Complementar nº 8/2008, com redação dada pela LC nº 45/2017) classifica a APA do Ribeirão Araras como Setor Especial de Proteção Ambiental, manancial de abastecimento do Município, a ser ordenado pelo Plano de Manejo; a Lei de Zoneamento Urbano (LC nº 91/2025, junho de 2025) mantém a regra, inclusive quanto aos parâmetros de uso e ocupação do solo da Zona de Infraestrutura.",
+    "ref": "leismunicipais",
+    "data": "2008; 2017; 2025"
+   },
+   {
+    "texto": "Estudo multicritério com as partes interessadas (Sanepar, Prefeitura, EMATER, IAP, CREA, IAPAR, Polícia Militar, Ministério Público e universidades) elegeu como rótulo 'desenvolvimento sustentável da área de manancial - APA Arara' e atribuiu os maiores pesos (método MACBETH) aos critérios Reativação do Conselho Gestor (13,01), Restrição das atividades de ocupação (12,32), Implantação do plano de manejo (11,64) e Incentivo ao produtor rural (10,96); os menores pesos couberam a ICMS ecológico (0,35) e Pagamento por serviços ambientais (1,03). O estudo registra ocupação acima do permitido (uma faculdade dentro da APA; hospital e outra faculdade na mesma bacia), erosão, descarte inadequado de resíduos, uso de agrotóxicos sem controle, mata ciliar em desacordo com a legislação e estradas rurais a adequar.",
+    "ref": "okawa2021",
+    "data": "2021"
+   },
+   {
+    "texto": "Trabalho acadêmico de 2010 registra que o ribeirão perdeu cerca de 30% de seu volume em menos de dez anos, atribuído ao desmatamento da mata ciliar, à degradação das nascentes, à captação de água por agricultores e ao carreamento de partículas para o leito; o Plano de Manejo previa a readequação de estradas rurais para combater erosão, assoreamento e poluição.",
+    "ref": "heckmann2010",
+    "data": "2010"
+   },
+   {
+    "texto": "O Ministério Público convocou reunião com a Secretaria de Meio Ambiente, Sanepar, IAT e Unespar para 'mais um passo na proteção das nascentes do Ribeirão Araras', com envolvimento de professores e estudantes (projeto de extensão 'De olho na mina').",
+    "ref": "unespar",
+    "data": "sem data na página"
+   }
+  ],
+  "programas": [
+   {
+    "texto": "O Programa de Recursos Naturais e Sustentabilidade (PRNS) do IDR-Paraná, em cooperação com a Sanepar (termo assinado em 30/01/2025), começa por 25 microbacias de abastecimento, com manejo integrado de microbacias, conservação de solo e água, recuperação de APP, apoio técnico a produtores e educação ambiental.",
+    "ref": "idr2025",
+    "data": "30/01/2025"
+   },
+   {
+    "texto": "O Programa de Segurança Hídrica (PSH) do Governo do Paraná com o Banco Mundial soma US$ 263 milhões (US$ 186 milhões do Banco Mundial e US$ 77 milhões de contrapartida estadual), prioriza o Arenito Caiuá Expandido (116 municípios do Noroeste e parte do Centro do estado) e prevê diagnosticar 50 microbacias em 2025 e as 116 unidades planejadas até o fim de 2026, com ações de controle de erosão, saneamento rural, irrigação por gotejamento, proteção de nascentes, recuperação de mata ciliar e plantio direto.",
+    "ref": "aen2025",
+    "data": "21/07/2025"
+   },
+   {
+    "texto": "A bacia integra as 98 ottobacias de 46 mananciais selecionadas pelo Programa Água Segura (IDR-Paraná, Sanepar, Adapar e IAT), classe Sanepar, regional IDR de Paranavaí.",
+    "ref": "aguasegura",
+    "data": "2026"
+   }
+  ],
+  "meio_fisico": [
+   {
+    "texto": "A bacia está sobre os arenitos do Grupo Caiuá (Cretáceo Superior, Bacia Bauru), depósitos de ambiente desértico, predominantemente eólicos, assentados em discordância sobre os basaltos da Formação Serra Geral; o grupo foi subdividido por Fernandes e Coimbra (1994) nas formações Goio Erê, Rio Paraná e Santo Anastácio, conforme a revisão cartográfica e cronoestratigráfica da Supersequência Bauru no Paraná.",
+    "ref": "usp_bauru",
+    "data": "2023"
+   },
+   {
+    "texto": "O Sistema Aquífero Caiuá é granular, livre a semiconfinado; poços têm profundidade média da ordem de 110 m e vazão média da ordem de 18 m³/h, e a água é em geral menos mineralizada que a do aquífero basáltico subjacente, com o qual há conexão hidráulica.",
+    "ref": "abas_caiua",
+    "data": "s.d."
+   },
+   {
+    "texto": "Segundo a Equipe de Solos da EMBRAPA, os solos da região do Arenito Caiuá, no noroeste do Paraná, concentram a maior área de solos altamente suscetíveis à erosão do estado; os fenômenos erosivos relacionam-se sobretudo às coberturas arenosas pouco consolidadas da Formação Paranavaí (Popp e Bigarella, 1975), e a derrubada da floresta nativa para café e algodão provocou rápida degradação, com perda de fertilidade e de matéria orgânica, erosão hídrica do horizonte A e erosão eólica das partículas finas.",
+    "ref": "carvalho_caiua",
+    "data": "s.d."
+   },
+   {
+    "texto": "Experimento de Jonez Fidalski (Iapar-Emater) e Edivaldo Lopes Thomaz (Unicentro), publicado na Revista Brasileira de Ciência do Solo, em uma bacia hidrográfica de Paranavaí (encosta de 2,6 km, declividade de 5%, sequência Latossolo, Argissolo e Neossolo Quartzarênico do topo ao curso d'água) mostrou que, para chuva de mesma intensidade, o potencial erosivo cresce do Latossolo para o Argissolo e para o Neossolo Quartzarênico; os autores recomendam culturas temporárias e permanentes preferencialmente nos Latossolos, práticas conservacionistas detalhadas nos Argissolos e uso exclusivo para reflorestamento e mata ciliar nos Neossolos Quartzarênicos.",
+    "ref": "minutorural2020",
+    "data": "11/03/2020"
+   },
+   {
+    "texto": "Paranavaí tem clima subtropical úmido Cfa (Köppen) conforme a classificação climática do IAPAR.",
+    "ref": "iapar_koppen",
+    "data": "2012"
+   }
+  ],
+  "socioeconomia": [
+   {
+    "texto": "Paranavaí tinha 92.001 habitantes no Censo 2022 (96,6% urbanos), estimativa de 96.209 pessoas em 2025, área de 1.202,266 km², densidade de 76,5 hab/km² e IDHM de 0,763 em 2010 (faixa alta).",
+    "ref": "ibge_cidades",
+    "data": "2022; 2025; 2010"
+   },
+   {
+    "texto": "Pelo Censo Agropecuário 2017, Paranavaí tinha 1.328 estabelecimentos agropecuários ocupando 106.114 ha.",
+    "ref": "ibge_censoagro",
+    "data": "2017"
+   },
+   {
+    "texto": "O rebanho bovino municipal era de 127.654 cabeças em 2023 (PPM/IBGE), com 2.260 equinos e 160 caprinos.",
+    "ref": "ibge_ppm",
+    "data": "2023"
+   },
+   {
+    "texto": "A cana-de-açúcar dominava a lavoura temporária municipal em 2023 (15.345 ha colhidos e 851.018 t), seguida de soja (242 ha) e milho (120 ha); entre as permanentes, café com 20 ha (PAM/IBGE).",
+    "ref": "ibge_pam",
+    "data": "2023"
+   }
+  ],
+  "saude": [
+   {
+    "texto": "No c2-parana (InfoDengue/Fiocruz, consulta em 06/11/2026) Paranavaí registrou 1.809 casos notificados de dengue em 2025 e 884 até a semana epidemiológica 43 de 2026; o índice de risco territorial composto (IRTC) do município era 31,67 (nível médio) em 06/11/2026.",
+    "ref": "c2parana",
+    "data": "06/11/2026"
+   }
+  ]
+ },
+ "referencias": {
+  "aguasegura": {
+   "cit": "Água Segura, 2026",
+   "ref": "PROGRAMA ÁGUA SEGURA (IDR-Paraná, Sanepar, Adapar, IAT). Mapa interativo e BI das microbacias de mananciais: camadas por ottobacia (baciasselecionadas.geojson, bi_summary.json gerado em 01/09/2026, indicadores_ambientais.json). Disponível em: https://aguasegura.github.io/mapainterativo/. Acesso em: 06 nov. 2026."
+  },
+  "okawa2021": {
+   "cit": "Okawa et al., 2021",
+   "ref": "OKAWA, C. M. P.; ZUFFO, A. C.; DESCOVI, C. S.; ARAÚJO, A. A. Gestão participativa das partes interessadas em área de manancial: uma abordagem usando análise multicritério. Engenharia Sanitária e Ambiental, v. 26, n. 2, mar./abr. 2021. Disponível em: https://www.scielo.br/j/esa/a/yZg8YV6rtw7trsSmhGkHz4m/?lang=pt. Acesso em: 06 nov. 2026."
+  },
+  "sanepar2013": {
+   "cit": "Sanepar, 2013",
+   "ref": "SANEPAR. Inaugurada trilha ecológica na captação do Ribeirão Arara. Notícia, 06 jun. 2013. Disponível em: https://www.sanepar.com.br/noticias/inaugurada-trilha-ecologica-na-captacao-do-ribeirao-arara. Acesso em: 06 nov. 2026."
+  },
+  "fiep2011": {
+   "cit": "FIEP, 2011",
+   "ref": "FIEP; SANEPAR; PREFEITURA DE PARANAVAÍ et al. Adote uma nascente (Ribeirão Floresta, Paranavaí). Mostra de Projetos 2011, Movimento Nós Podemos Paraná. Disponível em: https://fiepr.org.br/nospodemosparana/uploadAddress/adote_uma_nascente[29486].pdf. Acesso em: 06 nov. 2026."
+  },
+  "aciap2019": {
+   "cit": "ACIAP, 2019",
+   "ref": "ASSOCIAÇÃO COMERCIAL E EMPRESARIAL DE PARANAVAÍ (ACIAP). G-8 pedirá informações à Sanepar sobre nova APA a ser constituída em Paranavaí. Notícia, 26 jun. 2019. Disponível em: https://www.aciapparanavai.com.br/noticia/nova-apa---area-de-preservacao-ambiental. Acesso em: 06 nov. 2026."
+  },
+  "sigarh": {
+   "cit": "IAT/SIGARH, 2023",
+   "ref": "INSTITUTO ÁGUA E TERRA (IAT). Sistema de Informações para Gestão de Recursos Hídricos (SIGARH): cadastro de usos e outorgas, camada sigarh.geojson do Programa Água Segura. Acesso em: 06 nov. 2026."
+  },
+  "semam2013": {
+   "cit": "SEMAM Paranavaí, 2013",
+   "ref": "SECRETARIA MUNICIPAL DO MEIO AMBIENTE DE PARANAVAÍ. Sanepar e Conselho Gestor da APA do Ribeirão Araras entregam Plano de Manejo ao Município. Blog institucional, 24 abr. 2013. Disponível em: https://semamparanavai.blogspot.com/2013/04/sanepar-e-conselho-gestor-da-apa-do.html. Acesso em: 06 nov. 2026."
+  },
+  "leismunicipais": {
+   "cit": "Paranavaí, LC 8/2008; LC 91/2025",
+   "ref": "PARANAVAÍ. Lei Complementar nº 8, de 2008 (Plano Diretor; art. alterado pela LC nº 45/2017) e Lei Complementar nº 91, de junho de 2025 (Zoneamento, Uso e Ocupação do Solo Urbano). Disponível em: https://leismunicipais.com.br/a/pr/p/paranavai/lei-complementar/2008/1/8/ e https://leismunicipais.com.br/plano-de-zoneamento-uso-e-ocupacao-do-solo-paranavai-pr. Acesso em: 06 nov. 2026."
+  },
+  "heckmann2010": {
+   "cit": "Heckmann, 2010",
+   "ref": "HECKMANN, M. Estudos sobre obras de engenharia previstas no Plano de Manejo da APA Ribeirão Araras de Paranavaí. Monografia (Especialização em Construção de Obras Públicas), UFPR, 2010. Disponível em: https://acervodigital.ufpr.br/xmlui/handle/1884/34356. Acesso em: 06 nov. 2026."
+  },
+  "unespar": {
+   "cit": "Unespar, s.d.",
+   "ref": "UNESPAR, Campus de Paranavaí. Autoridades se reúnem para discutir a APA Ribeirão Araras na Unespar. Notícia (sem data). Disponível em: https://paranavai.unespar.edu.br/noticias-antigas/arquivos/autoridades-se-reunem-para-discutir-a-apa-area-de-protecao-ambiental-ribeirao-araras-na-unespar. Acesso em: 06 nov. 2026."
+  },
+  "idr2025": {
+   "cit": "IDR-Paraná, 2025",
+   "ref": "IDR-PARANÁ. IDR-Paraná oficializa termo de cooperação com Sanepar para execução de programa de segurança hídrica e sustentabilidade no campo. Notícia, 30 jan. 2025. Disponível em: https://www.idrparana.pr.gov.br/Noticia/IDR-Parana-oficializa-termo-de-cooperacao-com-Sanepar-para-execucao-de-programa-de. Acesso em: 06 nov. 2026."
+  },
+  "aen2025": {
+   "cit": "AEN, 2025",
+   "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estado e Banco Mundial alinham próximas ações do Programa de Segurança Hídrica. 21 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Estado-e-Banco-Mundial-alinham-proximas-acoes-do-Programa-de-Seguranca-Hidrica. Acesso em: 06 nov. 2026."
+  },
+  "usp_bauru": {
+   "cit": "Geologia USP, 2023 (apud Fernandes e Coimbra, 1994)",
+   "ref": "A Supersequência Bauru no Paraná, revisão cartográfica e cronoestratigráfica. Geologia USP, Série Científica (revistas.usp.br/guspsc, artigo 215941), com base em FERNANDES, L. A.; COIMBRA, A. M. O Grupo Caiuá (Ks): revisão estratigráfica e contexto deposicional, 1994. Disponível em: https://revistas.usp.br/guspsc/article/view/215941. Acesso em: 06 nov. 2026."
+  },
+  "abas_caiua": {
+   "cit": "ABAS, Águas Subterrâneas",
+   "ref": "ASSOCIAÇÃO BRASILEIRA DE ÁGUAS SUBTERRÂNEAS (ABAS). Artigos sobre o Sistema Aquífero Caiuá no noroeste do Paraná (profundidade, vazão e conexão com o Aquífero Serra Geral), Revista Águas Subterrâneas. Disponível em: https://aguassubterraneas.abas.org/asubterraneas/article/download/22692/14893 e https://aguassubterraneas.abas.org/asubterraneas/article/download/22284/14627/80418. Acesso em: 06 nov. 2026."
+  },
+  "carvalho_caiua": {
+   "cit": "Carvalho, EMBRAPA",
+   "ref": "CARVALHO, A. P. de. Solos do Arenito Caiuá. In: Solos altamente suscetíveis à erosão (IX Reunião Brasileira de Manejo e Conservação do Solo e da Água). Centro Nacional de Pesquisa de Solos, EMBRAPA, Curitiba. Disponível em: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/303452/1/CARVALHO-A.-P.-Solos-do-Arenito-Caiua.pdf. Acesso em: 06 nov. 2026."
+  },
+  "minutorural2020": {
+   "cit": "Minuto Rural/AEN, 2020",
+   "ref": "MINUTO RURAL (a partir da AEN-PR). Estudo analisa potencial erosivo no Arenito Caiuá: pesquisa de Jonez Fidalski (Iapar-Emater) e Edivaldo Lopes Thomaz (Unicentro) publicada na Revista Brasileira de Ciência do Solo. 11 mar. 2020. Disponível em: https://www.minutorural.com.br/noticia/552/estudo-analisa-potencial-erosivo-no-arenito-caiua. Acesso em: 06 nov. 2026."
+  },
+  "iapar_koppen": {
+   "cit": "IAPAR, 2012",
+   "ref": "IAPAR. Classificação climática do Paraná segundo Köppen (cartas climáticas), 2012, citada em estudo da Revista BIOENG (UNESP Tupã) sobre o balanço hídrico de Paranavaí. Disponível em: https://seer.tupa.unesp.br/index.php/BIOENG/article/download/1044/524. Acesso em: 06 nov. 2026."
+  },
+  "idr_normais": {
+   "cit": "IDR-Paraná/IAPAR, 1975-2020",
+   "ref": "IDR-PARANÁ (IAPAR). Resumo climatológico da estação Paranavaí (código 02352017, 23,05 S / 52,26 W, 480 m), período 1975/2020, emitido em 24/09/2021. Disponível em: https://www.idrparana.pr.gov.br/system/files/publico/agrometeorologia/medias-historicas/Paranavai.pdf. Acesso em: 06 nov. 2026."
+  },
+  "brdwgd": {
+   "cit": "Xavier et al., 2022",
+   "ref": "XAVIER, A. C.; SCANLON, B. R.; KING, C. W.; ALVES, A. I. New improved Brazilian daily weather gridded data (1961-2020). International Journal of Climatology, v. 42, n. 16, p. 8390-8404, 2022. DOI 10.1002/joc.7731. Normal 1990-2019 por município calculada no DataGeo Paraná (clima-historico-pr.json)."
+  },
+  "era5": {
+   "cit": "ERA5-Land/Open-Meteo, 1991-2020",
+   "ref": "MUÑOZ-SABATER, J. et al. ERA5-Land (ECMWF/Copernicus C3S), extraído pela API Open-Meteo Historical Weather para o centroide da bacia, 1991-2020. Disponível em: https://open-meteo.com/en/docs/historical-weather-api. Acesso em: 06 nov. 2026."
+  },
+  "srtm": {
+   "cit": "SRTM/OpenTopoData",
+   "ref": "NASA/USGS. SRTM 1 arc-second (30 m), consultado via OpenTopoData (https://api.opentopodata.org/v1/srtm30m) em grade de ~400 m dentro do perímetro. Acesso em: 06 nov. 2026."
+  },
+  "chirps": {
+   "cit": "CHIRPS v3.0, 2025",
+   "ref": "FUNK, C. et al. CHIRPS v3.0 (Climate Hazards Center, UCSB), precipitação anual 2025, média zonal por manancial calculada pelo Programa Água Segura (indicadores_ambientais.json, 01/09/2026)."
+  },
+  "hansen": {
+   "cit": "Hansen GFC v1.12, 2021-2024",
+   "ref": "HANSEN, M. C. et al. Global Forest Change v1.12 (lossyear), perda de dossel por qualquer causa 2021-2024, calculada por manancial pelo Programa Água Segura (indicadores_ambientais.json, 01/09/2026)."
+  },
+  "geopr": {
+   "cit": "IAT/GeoPR",
+   "ref": "INSTITUTO ÁGUA E TERRA (IAT). GeoPR: Mapeamento de Uso e Cobertura da Terra do Paraná 2012-2016; ZEE-PR declividade; rede hidrográfica ottocodificada 2020; nascentes (FBDS); levantamento de solos do Paraná (EMBRAPA/IAPAR 2008, 1:250.000); altimetria. Recortes por ottobacia do Programa Água Segura. Disponível em: https://geopr.iat.pr.gov.br/. Acesso em: 06 nov. 2026."
+  },
+  "sicar": {
+   "cit": "SICAR/SFB",
+   "ref": "SERVIÇO FLORESTAL BRASILEIRO. Sistema Nacional de Cadastro Ambiental Rural (SICAR), imóveis ativos do Paraná (WFS sicar_imoveis_pr), recorte do Programa Água Segura; agregação municipal do DataGeo Paraná em 14/10/2026."
+  },
+  "ibge_setores": {
+   "cit": "IBGE, Censo 2022 (setores)",
+   "ref": "IBGE. Censo Demográfico 2022: malha de setores censitários e população residente por setor (v0001). Recorte do Programa Água Segura (setores.geojson). Acesso em: 06 nov. 2026."
+  },
+  "ibge_cidades": {
+   "cit": "IBGE Cidades, 2022-2025",
+   "ref": "IBGE. Cidades e Estados: Paranavaí (PR). População Censo 2022, estimativa 2025, área territorial, densidade, IDHM 2010 (PNUD/Atlas Brasil). Disponível em: https://www.ibge.gov.br/cidades-e-estados/pr/paranavai.html. Acesso em: 06 nov. 2026."
+  },
+  "ibge_sidra": {
+   "cit": "IBGE/SIDRA",
+   "ref": "IBGE. SIDRA, API de agregados: tabela 4714 (Censo 2022, população e área), 5938 (PIB dos Municípios 2019-2022), 1612 e 1613 (PAM 2023), 3939 (PPM 2023), 6754 (Censo Agropecuário 2017). Disponível em: https://servicodados.ibge.gov.br/api/v3/agregados. Acesso em: 06 nov. 2026."
+  },
+  "ibge_censoagro": {
+   "cit": "IBGE, Censo Agropecuário 2017",
+   "ref": "IBGE. Censo Agropecuário 2017, tabela 6754 (SIDRA). Acesso em: 06 nov. 2026."
+  },
+  "ibge_ppm": {
+   "cit": "IBGE/PPM, 2023",
+   "ref": "IBGE. Pesquisa da Pecuária Municipal 2023, tabela 3939 (SIDRA). Acesso em: 06 nov. 2026."
+  },
+  "ibge_pam": {
+   "cit": "IBGE/PAM, 2023",
+   "ref": "IBGE. Produção Agrícola Municipal 2023, tabelas 1612 e 1613 (SIDRA). Acesso em: 06 nov. 2026."
+  },
+  "censo_parana": {
+   "cit": "IBGE, Censos 1991-2022 (censo-parana)",
+   "ref": "IBGE. Censos Demográficos 1991, 2000, 2010 e 2022, população total, urbana e rural, consolidados no painel Censo Paraná (ecossistema DataGeo Paraná). Disponível em: https://avnergomes.github.io/censo-parana/. Acesso em: 06 nov. 2026."
+  },
+  "vbp": {
+   "cit": "SEAB/DERAL, VBP 2012-2025",
+   "ref": "SEAB/DERAL. Valor Bruto da Produção Agropecuária do Paraná por município e produto, 2012-2025 (valores correntes), consolidado no painel VBP Paraná (DataGeo Paraná). Disponível em: https://avnergomes.github.io/vbp-parana/. Acesso em: 06 nov. 2026."
+  },
+  "sipt": {
+   "cit": "SEAB/DERAL, SIPT 1998-2025",
+   "ref": "SEAB/DERAL. Sistema de Informação de Preços de Terras (SIPT), boletins 1998-2025, extraídos no painel Preços de Terras (DataGeo Paraná). Disponível em: https://avnergomes.github.io/precos-de-terras/. Acesso em: 06 nov. 2026."
+  },
+  "caged": {
+   "cit": "MTE/Novo CAGED, 2020-2026",
+   "ref": "MINISTÉRIO DO TRABALHO E EMPREGO. Novo CAGED, microdados (CAGEDMOV, CAGEDFOR, CAGEDEXC), CNAE seção A, 2020-2026, consolidados no painel Emprego Agro Paraná (DataGeo Paraná). Disponível em: https://avnergomes.github.io/emprego-agro-parana/. Acesso em: 06 nov. 2026."
+  },
+  "datageo_mun": {
+   "cit": "DataGeo Paraná, 2026",
+   "ref": "DATAGEO PARANÁ (DataGeo Command). Bases municipais: municipios-info.json (TSE 2024; VBP 2024-2025), aspectos-fisicos-pr.json (MDE ALOS PALSAR 12,5 m; ZEE-PR; GeoPR), car-municipios.json (SICAR, 14/10/2026), protecao-social-pr.json (MDS/SAGI, CadÚnico set. 2026, Bolsa Família out. 2026), modulos-fiscais-pr.json (INCRA), getec-acomp-municipios.json (IDR GETEC 2026). Disponível em: https://datageoparana.github.io/. Acesso em: 06 nov. 2026."
+  },
+  "adapar": {
+   "cit": "ADAPAR",
+   "ref": "AGÊNCIA DE DEFESA AGROPECUÁRIA DO PARANÁ (ADAPAR). Receituários agronômicos de agrotóxicos (SIAGRO) e cadastro georreferenciado de rebanhos (bovinos, suínos, aves, bubalinos), recortes do Programa Água Segura. Acesso em: 06 nov. 2026."
+  },
+  "caf": {
+   "cit": "MDA/CAF",
+   "ref": "MINISTÉRIO DO DESENVOLVIMENTO AGRÁRIO. Cadastro Nacional da Agricultura Familiar (CAF), unidades familiares georreferenciadas, recorte do Programa Água Segura. Acesso em: 06 nov. 2026."
+  },
+  "aneel": {
+   "cit": "ANEEL/BDGD 2025; EPE",
+   "ref": "ANEEL. Base de Dados Geográfica da Distribuidora (BDGD) 2025, COPEL-DIS: rede BT, rede MT, postes, transformadores; EPE: linhas de transmissão em operação. Recortes do Programa Água Segura. Acesso em: 06 nov. 2026."
+  },
+  "osm": {
+   "cit": "OpenStreetMap",
+   "ref": "OPENSTREETMAP contributors. Malha viária (fclass), recorte via IAT/GeoPR e Programa Água Segura. Acesso em: 06 nov. 2026."
+  },
+  "openbuildings": {
+   "cit": "Open Buildings",
+   "ref": "GOOGLE RESEARCH / MICROSOFT. Open Buildings (edificações detectadas por satélite, área e confiança), recorte do Programa Água Segura. Acesso em: 06 nov. 2026."
+  },
+  "conab": {
+   "cit": "CONAB",
+   "ref": "CONAB. Cadastro de armazéns e talhões de soja (mapeamento), recortes do Programa Água Segura. Acesso em: 06 nov. 2026."
+  },
+  "apre": {
+   "cit": "APRE",
+   "ref": "ASSOCIAÇÃO PARANAENSE DE EMPRESAS DE BASE FLORESTAL (APRE). Mapeamento de plantios florestais do Paraná, recorte do Programa Água Segura. Acesso em: 06 nov. 2026."
+  },
+  "iat_degradacao": {
+   "cit": "IAT (degradação e aptidão)",
+   "ref": "INSTITUTO ÁGUA E TERRA (IAT). Mapas de degradação do solo (classes DFRACA/DMEDIA/DFORTE) e de aptidão agrícola das terras, recortes do Programa Água Segura (curadoria 2026-09). Acesso em: 06 nov. 2026."
+  },
+  "c2parana": {
+   "cit": "C2 Paraná, 2026",
+   "ref": "C2 PARANÁ (centro de comando de dados, Supabase). Tabelas dengue_data (InfoDengue/Fiocruz) e irtc_scores, consulta em 06/11/2026."
+  },
+  "villela": {
+   "cit": "Villela e Mattos, 1975",
+   "ref": "VILLELA, S. M.; MATTOS, A. Hidrologia aplicada. São Paulo: McGraw-Hill do Brasil, 1975 (coeficiente de compacidade Kc: 1,00-1,25 alta propensão a enchentes; 1,25-1,50 média; >1,50 baixa)."
+  },
+  "esri": {
+   "cit": "Esri",
+   "ref": "ESRI. World Imagery (Esri, Maxar, Earthstar Geographics e comunidade GIS) e World Gray Canvas, usados como fundo dos mapas. Acesso em: 06 nov. 2026."
+  }
+ }
+}

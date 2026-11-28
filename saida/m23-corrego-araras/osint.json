@@ -1,0 +1,129 @@
+{
+  "_nota": "Fatos levantados por OSINT. Estrutura igual a m17-ribeirao-araras.json. As fontes tratam o sistema de Umuarama de forma agregada (Rio Piava, Ribeirão das Araras, três pontos de captação); nenhuma identifica qual ponto corresponde a cada unidade do pipeline (Ponto 1, 2, 3), então a associação a esta unidade é contextual, não confirmada. Atenção a homônimos: nenhuma fonte cita 'Córrego Araras' em Maria Helena; a obra da Sanepar é no 'Ribeirão das Araras' (Umuarama), e a identificação com esta unidade (Maria Helena 3.460 ha, Umuarama 1.026 ha) é plausível, mas não confirmada. Não foi achada a fonte de abastecimento de Maria Helena.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Ribeirão das Araras (obra da Sanepar em Umuarama, não confirmado)"
+  ],
+  "narrativa": {
+    "drenagem": "A bacia do Piava e do Ribeirão das Araras forma, nas obras da Sanepar, o sistema de três pontos de captação de Umuarama (Sanepar/AEN, 09/04/2025).",
+    "governanca": "A nova captação com barragens no Ribeirão das Araras amplia a produção de Umuarama de 290 para 440 L/s (Sanepar/AEN, 09/04/2025); as fontes não indicam proteção legal específica para este curso.",
+    "riscos": [
+      "Governança: a proteção legal documentada (APA, Conservador dos Mananciais) refere-se ao Piava, não ao Araras (Secundini, 2018; Ito e Gomes, 2024); a unidade divide-se entre dois municípios (Maria Helena e Umuarama), o que exige articulação intermunicipal."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "A nova captação da Sanepar para Umuarama terá barragens no Rio Piava e no Ribeirão das Araras, ampliando a produção de 290 para 440 L/s, com 14 km de adutoras de água bruta e três pontos de captação.",
+        "ref": "aen_obras2025",
+        "data": "09/04/2025"
+      },
+      {
+        "texto": "Em set. 2025 as obras da nova captação superavam 90% de execução, com investimento de mais de R$ 55 milhões (em abr. 2025 a notícia falava em mais de R$ 41 milhões); parte da estrutura deveria entrar em uso no verão seguinte. Umuarama é uma das 33 cidades com saneamento universalizado (100% de água tratada).",
+        "ref": "aen_reta2025",
+        "data": "11/09/2025"
+      },
+      {
+        "texto": "A Sanepar já implantava em jan. 2025 novas captações nos ribeirões Araras e Piava, com barramentos e infraestrutura de interligação ao sistema existente.",
+        "ref": "aen_417_2025",
+        "data": "06/01/2025"
+      },
+      {
+        "texto": "A obra no Piava e no Ribeirão das Araras previa conclusão em outubro de 2025 e investimento superior a R$ 41 milhões.",
+        "ref": "ilustrado2025",
+        "data": "09/04/2025"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "A microbacia do Piava integra a bacia do rio das Antas, da bacia do Ivaí; Umuarama situa-se sobre o divisor das bacias Ivaí e Piquiri.",
+        "ref": "ito2024",
+        "data": "31/05/2024"
+      },
+      {
+        "texto": "O Decreto Municipal 050/1998 declarou como APA a parte da microbacia do Piava que abastece a sede de Umuarama (3.851 ha, 157 propriedades rurais); após a lei de 2012 a área passou a 8.344,66 ha, com 214 propriedades rurais e 3.172 imóveis urbanos (ADEMA, 2018, apud Secundini, 2018). Secundini cita a Lei 3.849/2012; Ito e Gomes (2024) citam a Lei 113/2012: o número da lei não foi conciliado.",
+        "ref": "secundini2018",
+        "data": "2018"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O PRNS do IDR-Paraná, em cooperação com a Sanepar (termo de 30/01/2025), começa por 25 microbacias de abastecimento, com conservação de solo e água, recuperação de áreas degradadas, assistência a produtores e educação ambiental.",
+        "ref": "idr2025",
+        "data": "30/01/2025"
+      },
+      {
+        "texto": "O PSH (Governo do Paraná e Banco Mundial) soma US$ 263 milhões (US$ 186 milhões do Banco Mundial e US$ 77 milhões de contrapartida estadual), prioriza o Arenito Caiuá Expandido (116 municípios do Noroeste e parte do Centro) e prevê diagnosticar 50 microbacias em 2025 e as 116 unidades até o fim de 2026, com terraceamento, plantio direto, plantas de cobertura, recuperação de mata ciliar, proteção de nascentes e saneamento rural.",
+        "ref": "aen_psh2025",
+        "data": "21/07/2025"
+      }
+    ],
+    "socioeconomia": [
+      {
+        "texto": "O núcleo urbano de Maria Helena tinha 4.147 habitantes no Censo 2022 (3.766 em 2010).",
+        "ref": "citypop_mh",
+        "data": "2022"
+      }
+    ],
+    "qualidade_agua": [
+      {
+        "texto": "A Sanepar monitora mananciais desde 2021 (análises de hora em hora) e interrompe a captação se detecta risco, até confirmar a segurança da água bruta.",
+        "ref": "aen_monitora2025",
+        "data": "22/07/2025"
+      }
+    ],
+    "eventos": [
+      {
+        "texto": "Em 2020 a queda de vazão dos mananciais por estiagem levou à conexão emergencial de poço em Umuarama.",
+        "ref": "aen_70mi2020",
+        "data": "07/11/2020"
+      }
+    ]
+  },
+  "referencias": {
+    "aen_obras2025": {
+      "cit": "Sanepar/AEN, 2025a",
+      "ref": "SANEPAR; AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Com novas obras, Sanepar vai ampliar em 50% a capacidade de produção de água em Umuarama. Notícia, 09 abr. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Com-novas-obras-Sanepar-vai-ampliar-em-50-capacidade-producao-de-agua-em-Umuarama. Acesso em: 27 nov. 2026."
+    },
+    "aen_reta2025": {
+      "cit": "Sanepar/AEN, 2025b",
+      "ref": "SANEPAR; AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). 90% executadas, obras da Sanepar vão aumentar em 50% a produção de água em Umuarama. Notícia, 11 set. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/90-executadas-obras-da-Sanepar-vao-aumentar-em-50-producao-de-agua-em-Umuarama. Acesso em: 27 nov. 2026."
+    },
+    "aen_417_2025": {
+      "cit": "AEN, 2025d",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Com investimentos de R$ 417 milhões, Sanepar executa grandes obras no Noroeste. Notícia, 06 jan. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Com-investimentos-de-R-417-milhoes-Sanepar-executa-grandes-obras-no-Noroeste. Acesso em: 27 nov. 2026."
+    },
+    "ilustrado2025": {
+      "cit": "Jornal Ilustrado, 2025",
+      "ref": "JORNAL ILUSTRADO (Umuarama). Sanepar anuncia ampliação de rede de esgoto e de captação de água para Umuarama. Notícia, 09 abr. 2025. Disponível em: https://ilustrado.com.br/sanepar-anuncia-ampliacao-de-rede-de-esgoto-e-de-captacao-de-agua-para-umuarama/. Acesso em: 27 nov. 2026."
+    },
+    "ito2024": {
+      "cit": "Ito e Gomes, 2024",
+      "ref": "ITO, F. M.; GOMES, V. C. O papel dos municípios na gestão de recursos hídricos: estudo de caso sobre o município de Umuarama/PR. Revista FT, v. 28, n. 134, maio 2024. Disponível em: https://revistaft.com.br/o-papel-dos-municipios-na-gestao-de-recursos-hidricos-estudo-de-caso-sobre-o-municipio-de-umuarama-pr/. Acesso em: 27 nov. 2026."
+    },
+    "secundini2018": {
+      "cit": "Secundini, 2018",
+      "ref": "SECUNDINI, W. H. Importância da mata ciliar (ripária) na qualidade da água de abastecimento do Rio Piava no ponto de captação de Umuarama - PR. Monografia (Especialização em Gestão Ambiental em Municípios), Universidade Tecnológica Federal do Paraná, Medianeira, 2018. Disponível em: https://repositorio.utfpr.edu.br/jspui/bitstream/1/22860/2/mataciliarqualidadeagua.pdf. Acesso em: 27 nov. 2026."
+    },
+    "idr2025": {
+      "cit": "IDR-Paraná, 2025",
+      "ref": "IDR-PARANÁ. IDR-Paraná oficializa termo de cooperação com Sanepar para execução de programa de segurança hídrica e sustentabilidade no campo. Notícia, 30 jan. 2025. Disponível em: https://www.idrparana.pr.gov.br/Noticia/IDR-Parana-oficializa-termo-de-cooperacao-com-Sanepar-para-execucao-de-programa-de. Acesso em: 27 nov. 2026."
+    },
+    "aen_psh2025": {
+      "cit": "AEN, 2025e",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estado e Banco Mundial alinham próximas ações do Programa de Segurança Hídrica. 21 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Estado-e-Banco-Mundial-alinham-proximas-acoes-do-Programa-de-Seguranca-Hidrica. Acesso em: 27 nov. 2026."
+    },
+    "citypop_mh": {
+      "cit": "IBGE via CityPopulation, 2022",
+      "ref": "IBGE. Censo Demográfico 2022, população do núcleo urbano de Maria Helena (PR), compilada por CITYPOPULATION.DE. Disponível em: https://www.citypopulation.de/en/brazil/parana/maria_helena/411470800__maria_helena. Acesso em: 27 nov. 2026."
+    },
+    "aen_monitora2025": {
+      "cit": "Sanepar/AEN, 2025f",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar monitora os mananciais em tempo real e garante qualidade da água distribuída. Notícia, 22 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-monitora-os-mananciais-em-tempo-real-e-garante-qualidade-da-agua-distribuida. Acesso em: 27 nov. 2026."
+    },
+    "aen_70mi2020": {
+      "cit": "Sanepar/AEN, 2020",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Umuarama, na Região Noroeste do Estado, recebe 70 milhões de reais para melhoria nos sistemas de água e esgoto. Notícia, 07 nov. 2020. Disponível em: https://www.parana.pr.gov.br/Audio/Umuarama-na-Regiao-Noroeste-do-Estado-recebe-70-milhoes-de-reais-para-melhoria-nos-sistemas. Acesso em: 27 nov. 2026."
+    }
+  }
+}

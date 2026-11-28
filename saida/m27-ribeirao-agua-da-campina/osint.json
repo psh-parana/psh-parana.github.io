@@ -1,0 +1,88 @@
+{
+  "_nota": "Fatos levantados por OSINT (levantamento de 27/11/2026). Cada fato cita a chave da referência em 'ref'. Só constam fatos lidos em página consultada; lacunas ficam como seções vazias.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Rio Água da Campina",
+    "Água da Campina"
+  ],
+  "narrativa": {
+    "drenagem": "O manancial superficial de Campina da Lagoa está na bacia hidrográfica do Rio Piquiri (Sanepar, RQA 2021).",
+    "uso": "Na bacia do Rio Água da Campina há predomínio de ocupação rural, com agricultura, pecuária e culturas menos intensivas (Sanepar, RQA 2021).",
+    "governanca": "A bacia pertence ao Comitê das Bacias dos Rios Piquiri e Paraná 2 (AEN, 30/06/2026).",
+    "riscos": [
+      "O abastecimento combina captação superficial e poços e minas do Aquífero Serra Geral (Sanepar, RQA 2021)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "O abastecimento de Campina da Lagoa pela Sanepar combina manancial superficial (bacia do Piquiri) e poços e minas no Aquífero Serra Geral, com tratamento completo (coagulação, floculação, decantação, filtração, desinfecção e fluoretação).",
+        "ref": "rqa_campina",
+        "data": "2021"
+      },
+      {
+        "texto": "Campina da Lagoa tem delegação da Sanepar até 2044, 15.723 habitantes (15.721 atendidos com água), 6.063 ligações ativas e produção de 994,91 mil m³/ano.",
+        "ref": "agepar_campina",
+        "data": "2023"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "O Comitê das Bacias dos Rios Piquiri e Paraná 2 abrange cerca de 27.229 km² e 73 municípios, no todo ou em parte; em 03/07/2026 a 5ª Reunião Extraordinária tinha como ponto central a aprovação das especificidades do Plano de Bacia do Comitê.",
+        "ref": "aen_cbh2026",
+        "data": "30/06/2026"
+      },
+      {
+        "texto": "A 7ª Reunião Extraordinária do Comitê dos Rios Piquiri e Paraná 2 (28/11/2025) elegeria a Mesa Diretora 2025-2029; os comitês são normativos, deliberativos e consultivos, vinculados ao CERH/PR, com o IAT como Secretaria Executiva (Lei Estadual 12.726/1999 e Decreto Estadual 9.130/2010). A notícia não menciona enquadramento nem cobrança para este comitê.",
+        "ref": "aen_cbh2025",
+        "data": "2025"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O Programa de Segurança Hídrica (PSH) soma US$ 263 milhões (US$ 186 milhões do Banco Mundial e US$ 77 milhões de contrapartida estadual) e prioriza o Arenito Caiuá Expandido (116 municípios do Noroeste e parte do Centro do estado), com 116 microbacias de referência (uma por município do Noroeste), 50 a diagnosticar em 2025 e as 116 até o fim de 2026; as ações incluem terraceamento, plantio direto, plantas de cobertura, recuperação de mata ciliar, proteção de nascentes, saneamento rural, captação de água de chuva e irrigação por gotejamento.",
+        "ref": "aen_psh2025",
+        "data": "21/07/2025"
+      }
+    ],
+    "meio_fisico": [
+      {
+        "texto": "Os poços e minas de Campina da Lagoa estão no Aquífero Serra Geral, que, segundo a Sanepar, responde por cerca de 60% do abastecimento subterrâneo que a companhia realiza no Paraná.",
+        "ref": "rqa_campina",
+        "data": "2021"
+      }
+    ],
+    "socioeconomia": [],
+    "saude": [],
+    "qualidade_agua": [
+      {
+        "texto": "A água captada nos mananciais enquadra-se nos padrões CONAMA 357/05 e 396/08; o monitoramento dos mananciais é do IAT. O índice de conformidade de cloro residual foi de 100%.",
+        "ref": "rqa_campina",
+        "data": "2021"
+      }
+    ],
+    "eventos": []
+  },
+  "referencias": {
+    "aen_cbh2025": {
+      "cit": "AEN, 2025 (comitês)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Comitês de Bacias Hidrográficas do Paraná definem planejamento para 2026. Notícia, nov. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Comites-de-Bacias-Hidrograficas-do-Parana-definem-planejamento-para-2026. Acesso em: 27 nov. 2026."
+    },
+    "aen_cbh2026": {
+      "cit": "AEN, 2026 (CBH)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Três CBHs do Paraná se reúnem em julho para definir planos de bacias hidrográficas. 30 jun. 2026. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Tres-CBHs-do-Parana-se-reunem-em-julho-para-definir-planos-de-bacias-hidrograficas. Acesso em: 27 nov. 2026."
+    },
+    "aen_psh2025": {
+      "cit": "AEN, 2025",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estado e Banco Mundial alinham próximas ações do Programa de Segurança Hídrica. 21 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Estado-e-Banco-Mundial-alinham-proximas-acoes-do-Programa-de-Seguranca-Hidrica. Acesso em: 27 nov. 2026."
+    },
+    "agepar_campina": {
+      "cit": "AGEPAR, 2023 (Campina da Lagoa)",
+      "ref": "AGENCIA REGULADORA DE SERVIÇOS PÚBLICOS DELEGADOS DO PARANÁ (AGEPAR). Ficha do município de Campina da Lagoa (prestador, concessão, volumes de água), 2023. Disponível em: https://www.agepar.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-03/campina-da-lagoa-2023.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rqa_campina": {
+      "cit": "Sanepar, RQA 2021 (Campina da Lagoa)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de CAMPINA DA LAGOA. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/064.pdf. Acesso em: 27 nov. 2026."
+    }
+  }
+}

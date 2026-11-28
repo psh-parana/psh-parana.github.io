@@ -1,0 +1,501 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+caracterizar.py - pré-diagnóstico reprodutível de uma área prioritária do PSH (generaliza
+mapainterativo/scripts/caracterizar_bacia.py, feito para a bacia do Ribeirão Araras).
+
+Uso:  py -3.12 scripts/caracterizar.py --slug m17-ribeirao-araras   (ou --todas)  [--sem-api] [--sem-figuras]
+Saída: saida/<slug>/dados.json, perimetro.geojson, figuras/*.png
+Depois: py -3.12 scripts/caracterizar_docx.py saida/<slug>
+
+Camadas: data/manifest.json (recortar.py e relevo.py). Contexto municipal: datageo-command/public/data,
+censo-parana, vbp-parana, precos-de-terras, emprego-agro-parana (repositórios vizinhos), IBGE SIDRA,
+IDR-Paraná (médias históricas), ERA5-Land (Open-Meteo), GeoPR (outorgas SIGARH, por geometria).
+LGPD: bases privadas do datageo-command entram SÓ como contagens/áreas; nenhum nome, CPF, CNPJ ou ponto.
+"""
+import argparse, csv, gzip, json, math, re, sys, time, unicodedata, datetime as dt
+from collections import Counter, defaultdict
+from pathlib import Path
+
+import geopandas as gpd
+import numpy as np
+import pandas as pd
+import requests
+from shapely.geometry import Point
+
+sys.stdout.reconfigure(encoding="utf-8")
+REPO = Path(__file__).resolve().parent.parent
+GH = REPO.parent
+DATA = REPO / "data"
+DGC = GH / "datageo-command" / "public" / "data"
+PRIV = GH / "datageo-command" / "data" / "privado"
+CRS_GEO, CRS_UTM = "EPSG:4674", "EPSG:31982"
+HOJE = dt.date.today().isoformat()
+MAN = json.loads((DATA / "manifest.json").read_text(encoding="utf-8"))
+AREAS = gpd.read_file(DATA / "areas.geojson").to_crs(CRS_GEO)
+MIN_AGREG = 3
+UA = {"User-Agent": "psh-parana-prediagnostico/1.0"}
+
+
+# ---------------------------------------------------------------- util
+def slug(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def r2(x):
+    return round(float(x), 2)
+
+
+def pct_table(d, total):
+    return {k: {"ha": r2(v), "pct": r2(100 * v / total) if total else 0} for k, v in sorted(d.items(), key=lambda kv: -kv[1])}
+
+
+_CACHE_CAMADA = {}
+
+
+def camada(nome, slug_area):
+    """Feições da camada (manifest) cujo campo 'areas' contém o slug."""
+    if nome not in MAN:
+        return gpd.GeoDataFrame(geometry=[], crs=CRS_GEO)
+    if nome not in _CACHE_CAMADA:
+        feats = []
+        for f in MAN[nome]["files"]:
+            with gzip.open(DATA / f, "rt", encoding="utf-8") as fh:
+                feats += json.load(fh)["features"]
+        _CACHE_CAMADA[nome] = gpd.GeoDataFrame.from_features(feats, crs=CRS_GEO) if feats else gpd.GeoDataFrame(geometry=[], crs=CRS_GEO)
+    g = _CACHE_CAMADA[nome]
+    if g.empty:
+        return g
+    if "origem" in g.columns:  # camadas do relevo: só a rodada desta bacia (evita contar em dobro nas aninhadas)
+        return g[g["origem"] == slug_area].copy()
+    return g[g["areas"].str.split(";").map(lambda s: slug_area in s)].copy()
+
+
+def clip_polys(g, per):
+    if g.empty:
+        return g
+    gg = gpd.clip(g, per)
+    gg = gg[~gg.geometry.is_empty].copy()
+    gg["ha_bacia"] = gg.to_crs(CRS_UTM).area / 1e4
+    return gg
+
+
+def km(g):
+    return float(g.to_crs(CRS_UTM).length.sum() / 1e3) if len(g) else 0.0
+
+
+def cached_get(cache, name, url, timeout=240, tries=3, params=None):
+    f = cache / name
+    if f.exists():
+        return json.loads(f.read_text(encoding="utf-8"))
+    for i in range(tries):
+        try:
+            r = requests.get(url, params=params, timeout=timeout, headers=UA)
+            if r.status_code == 200 and r.text.strip():
+                f.write_text(r.text, encoding="utf-8")
+                return r.json()
+            print(f"  [api] {name}: http {r.status_code} (tentativa {i+1})")
+        except Exception as e:
+            print(f"  [api] {name}: {e} (tentativa {i+1})")
+        time.sleep(3)
+    return None
+
+
+def sidra(cache, name, agregado, periodos, variaveis, cod, classificacao=None):
+    url = (f"https://servicodados.ibge.gov.br/api/v3/agregados/{agregado}/periodos/{periodos}"
+           f"/variaveis/{variaveis}?localidades=N6[{cod}]")
+    if classificacao:
+        url += f"&classificacao={classificacao}"
+    d = cached_get(cache, f"sidra_{name}_{cod}.json", url)
+    out = {}
+    for agg in d or []:
+        for r in agg["resultados"]:
+            cls = " / ".join(v for c in r["classificacoes"] for v in c["categoria"].values()) or "Total"
+            for s in r["series"]:
+                out.setdefault(agg["variavel"], {})[cls] = s["serie"]
+    return out
+
+
+def pontos_packed(arq, per_geom, campos_ok):
+    """Lê arquivo privado empacotado (campos + p[]) e devolve DataFrame só com campos_ok e só dentro do perímetro."""
+    f = PRIV / arq
+    if not f.exists():
+        return None, None
+    d = json.load(gzip.open(f, "rt", encoding="utf-8") if arq.endswith(".gz") else open(f, encoding="utf-8"))
+    if d.get("campos"):
+        df = pd.DataFrame(d["p"], columns=d["campos"])
+        x, y = "lon", "lat"
+    else:
+        df = pd.DataFrame(d["p"]); x, y = "x", "y"
+    minx, miny, maxx, maxy = per_geom.bounds
+    df = df[(df[x] >= minx) & (df[x] <= maxx) & (df[y] >= miny) & (df[y] <= maxy)]
+    if len(df):
+        gs = gpd.GeoSeries(gpd.points_from_xy(df[x], df[y]), crs=CRS_GEO)
+        df = df[gs.within(per_geom).values]
+    return df[[c for c in campos_ok if c in df.columns]].copy(), d
+
+
+def geojson_priv(arq, per_geom):
+    f = PRIV / arq
+    if not f.exists():
+        return gpd.GeoDataFrame(geometry=[], crs=CRS_GEO)
+    g = gpd.read_file(f).to_crs(CRS_GEO)
+    return g[g.within(per_geom)]
+
+
+def arcgis_query(cache, nome, servico, per_geom, layer=0):
+    """Consulta GeoPR (ArcGIS REST) pelo envelope e filtra localmente pelo perímetro."""
+    minx, miny, maxx, maxy = per_geom.bounds
+    url = f"https://geopr.iat.pr.gov.br/server/rest/services/00_PUBLICACOES/{servico}/MapServer/{layer}/query"
+    feats, off = [], 0
+    while True:
+        p = {"geometry": f"{minx},{miny},{maxx},{maxy}", "geometryType": "esriGeometryEnvelope", "inSR": 4674, "outSR": 4674,
+             "spatialRel": "esriSpatialRelIntersects", "outFields": "*", "f": "geojson", "resultOffset": off, "resultRecordCount": 2000}
+        d = cached_get(cache, f"geopr_{nome}_{off}.json", url, params=p, timeout=120)
+        if d is None or "error" in d:
+            raise RuntimeError(f"GeoPR {servico} não respondeu (offset {off})")
+        fs = d.get("features", [])
+        feats += fs
+        if not fs or not (d.get("exceededTransferLimit") or d.get("properties", {}).get("exceededTransferLimit")):
+            break
+        off += len(fs)
+    if not feats:
+        return gpd.GeoDataFrame(geometry=[], crs=CRS_GEO)
+    g = gpd.GeoDataFrame.from_features(feats, crs=CRS_GEO)
+    return g[g.geometry.notna() & g.within(per_geom)]
+
+
+# ---------------------------------------------------------------- coleta
+def sem_nan(v):
+    """NaN/inf viram None (JSON válido)."""
+    if isinstance(v, float) and not math.isfinite(v): return None
+    if isinstance(v, dict): return {k: sem_nan(x) for k, x in v.items()}
+    if isinstance(v, (list, tuple)): return [sem_nan(x) for x in v]
+    return v
+
+
+def identificacao(area, per):
+    pu = per.to_crs(CRS_UTM)
+    A = float(pu.area.iloc[0]); P = float(pu.length.iloc[0])
+    c = pu.centroid.to_crs(CRS_GEO).iloc[0]
+    minx, miny, maxx, maxy = per.total_bounds
+    muns = area["municipios"] if isinstance(area["municipios"], list) else json.loads(area["municipios"])
+    return {"slug": area["slug"], "Manancial": area["nome"], "tipo": area["tipo"], "codigo_psh": area.get("codigo"),
+            "grande_bacia": area.get("grande_bacia"), "sub_bacia": area.get("sub_bacia"), "comite": area.get("comite"),
+            "prns": area.get("prns"), "contem": area.get("contem"), "contida_em": area.get("contida_em"),
+            "municipios": muns, "NomeMunicipio": muns[0]["nome"], "CodIBGE": muns[0]["cod"],
+            "area_ha": r2(A / 1e4), "perimetro_km": r2(P / 1e3), "centroide": {"lat": r2(c.y), "lon": r2(c.x)},
+            "bbox": [r2(minx), r2(miny), r2(maxx), r2(maxy)], "kc_gravelius": r2(0.28 * P / math.sqrt(A)),
+            "extensao_ns_km": r2((maxy - miny) * 111.0), "extensao_eo_km": r2((maxx - minx) * 111.0 * math.cos(math.radians(c.y)))}
+
+
+def coletar_camadas(s, per, per_geom, D, L, total, cache, sem_api):
+    def lay(nome):
+        g = camada(nome, s); L[nome] = g; return g
+    def lin(nome):
+        g = lay(nome); return gpd.clip(g, per) if len(g) else g
+    def pts(nome):
+        g = lay(nome); return g[g.within(per_geom)] if len(g) else g
+    uso = clip_polys(lay("uso_solo"), per)
+    D["uso_solo"] = pct_table(uso.groupby("NIVEL_II")["ha_bacia"].sum().to_dict(), total) if len(uso) else {}
+    for k, campo in [("declividade", "ClDec"), ("altimetria", "ClAlt")]:
+        g = clip_polys(lay(k), per)
+        D[k] = pct_table(g.groupby(campo)["ha_bacia"].sum().to_dict(), total) if len(g) else {}
+    if D["altimetria"]:  # ordem natural das faixas
+        D["altimetria"] = dict(sorted(D["altimetria"].items(), key=lambda kv: int(kv[0].split()[0])))
+    sol = clip_polys(lay("solos"), per)
+    D["solos"] = {"classes": pct_table(sol.groupby("Cl_solos")["ha_bacia"].sum().to_dict(), total) if len(sol) else {},
+                  "unidades_sbcs": pct_table(sol.groupby("SBCS")["ha_bacia"].sum().to_dict(), total) if len(sol) else {}}
+    app = clip_polys(lay("conflito_app"), per)
+    D["conflito_app"] = {"area_ha": r2(app["ha_bacia"].sum()) if len(app) else 0,
+                         "por_classe": pct_table(app.groupby("NIVEL_II")["ha_bacia"].sum().to_dict(), total) if len(app) else {},
+                         "metodo": "uso não natural (IAT 2012-2016) dentro de 30 m dos cursos d'água e 50 m das nascentes"}
+    for k, campo, chave in [("ucs_estaduais", "nome", "ucs"), ("ucs_federais", "nome", "ucs_federais"), ("assentamentos", "nome", "assentamentos"),
+                            ("terras_indigenas", "nome", "terras_indigenas"), ("quilombolas", "nome", "quilombolas"),
+                            ("faxinais_territorios", "nome", "faxinais_territorios")]:
+        g = clip_polys(lay(k), per)
+        D[chave] = [{"nome": getattr(r, campo, None), "ha": r2(r.ha_bacia)} for r in g.itertuples()] if len(g) else []
+    piv = clip_polys(lay("pivos"), per)
+    piv = piv[piv.geom_type.isin(["Polygon", "MultiPolygon"])] if len(piv) else piv
+    D["pivos"] = {"n": int(len(piv)), "area_ha": r2(piv["ha_bacia"].sum()) if len(piv) else 0}
+    # CAR (grid fatiado: polígonos partidos na borda das células de 0,25°; contagem é aproximada)
+    car = clip_polys(lay("car"), per)
+    if len(car):
+        cu = car.to_crs(CRS_UTM)
+        uni = lambda g: float(g.geometry.union_all().area / 1e4) if len(g) else 0.0  # imóveis se sobrepõem: união, não soma
+        D["car"] = {"n_poligonos": int(len(car)), "area_dentro_bacia_ha": r2(uni(cu)),
+                    "pct_bacia_coberta": r2(min(100.0, 100 * uni(cu) / total)),
+                    "por_modulos_fiscais": {k: {"n": int((cu.clas_mod == k).sum()), "ha_na_bacia": r2(uni(cu[cu.clas_mod == k]))}
+                                            for k in ["0-4", "4-10", "10-20", "20-50", ">50"]},
+                    "nota": "Contagem de polígonos do grid do DGP-comando; imóveis que cruzam a borda das células de 0,25° aparecem partidos."}
+    hid = lin("hidrografia")
+    D["hidrografia"] = {"km": r2(km(hid)), "densidade_drenagem_km_km2": r2(km(hid) / (total / 100)),
+                        "por_strahler": {str(int(k)): r2(km(v)) for k, v in hid.groupby("nustrahler")} if len(hid) else {},
+                        "nomeados": sorted(set(str(x).strip() for x in hid.get("NomeRio", pd.Series(dtype=object)).dropna() if str(x).strip()))[:40] if len(hid) else [],
+                        "dominialidade": hid.groupby("dedominial").apply(km).round(2).to_dict() if len(hid) and "dedominial" in hid else {}}
+    nas = lay("nascentes"); nas = nas[nas.within(per_geom)] if len(nas) else nas
+    D["nascentes"] = {"n": int(len(nas)), "por_km2": r2(len(nas) / (total / 100)), "metodo": "início dos trechos de 1ª ordem da rede ottocodificada IAT 2020"}
+    est = lin("estradas")
+    rod = lin("rodovias")
+    D["estradas"] = {"km": r2(km(est)), "densidade_km_km2": r2(km(est) / (total / 100)),
+                     "por_classe": {k: r2(km(v)) for k, v in est.groupby("grupo")} if len(est) else {},
+                     "rodovias_km": r2(km(rod)),
+                     "nomeadas": sorted(set(str(x) for x in rod.get("ref", pd.Series(dtype=object)).dropna() if str(x).strip()))[:20] if len(rod) else []}
+    fer = lin("ferrovias")
+    D["ferrovias_km"] = r2(km(fer))
+    dis = lin("distribuicao")
+    lt = lin("linhas_transmissao")
+    D["energia"] = {"distribuicao_km_por_tensao_kv": {k: r2(km(v)) for k, v in dis.groupby("grupo")} if len(dis) else {},
+                    "transmissao_km": r2(km(lt)),
+                    "subestacoes_n": int(len(pts("subestacoes"))),
+                    "usinas": pts("usinas").drop(columns=["geometry", "areas"], errors="ignore").to_dict("records"),
+                    "gd_solar_n": int(len(pts("gd_solar"))),
+                    "gd_solar_kw": r2(pts("gd_solar")["pot_kw"].sum()) if len(L["gd_solar"]) else 0}
+    arm = pts("armazens"); D["armazens"] = [{"tipo": getattr(r, "tipo", None), "cap_t": getattr(r, "cap_t", None), "nome": getattr(r, "nome", None)} for r in arm.itertuples()] if len(arm) else []
+    suas = pts("equipamentos_suas")
+    D["equipamentos_suas"] = suas["grupo"].value_counts().to_dict() if len(suas) else {}
+    scob = clip_polys(lay("conectividade_sem_cobertura"), per)
+    D["conectividade"] = {"torres_n": int(len(pts("conectividade_torres"))), "sem_cobertura_ha": r2(scob["ha_bacia"].sum()) if len(scob) else 0}
+    D["faxinais_n"] = int(len(pts("faxinais")))
+    # escoamento (relevo.py)
+    lay("escoamento__cruzamentos_estrada"); lay("escoamento__depressoes"); lay("escoamento__fluxo")
+    D["escoamento"] = {"cruzamentos_estrada_n": int(len(L["escoamento__cruzamentos_estrada"])),
+                       "cruzamentos_top": [{"area_montante_ha": r.area_montante_ha, "declividade_pct": r.declividade_pct, "lat": r2(r.geometry.y), "lon": r2(r.geometry.x)}
+                                           for r in L["escoamento__cruzamentos_estrada"].sort_values("area_montante_ha", ascending=False).head(15).itertuples()] if len(L["escoamento__cruzamentos_estrada"]) else [],
+                       "depressoes_n": int(len(L["escoamento__depressoes"])),
+                       "depressoes_ha": r2(L["escoamento__depressoes"]["area_ha"].sum()) if len(L["escoamento__depressoes"]) else 0}
+    ck = REPO / "saida" / s / "relevo" / "checagens.json"
+    if not ck.exists():
+        raise RuntimeError(f"relevo.py não gerou {ck}; rode scripts/relevo.py antes (senão declividade e escoamento sairiam zerados)")
+    D["escoamento"]["checagens"] = json.loads(ck.read_text(encoding="utf-8"))
+    if D["escoamento"]["checagens"].get("falhas"):
+        raise RuntimeError(f"relevo com falhas em {s}: {D['escoamento']['checagens']['falhas']}")
+    if not D["declividade"]:
+        raise RuntimeError(f"declividade vazia em {s}")
+    # relevo: estatística do MDE 30 m dentro do perímetro
+    mde = REPO / "saida" / s / "relevo" / "mde_30m.tif"
+    if mde.exists():
+        import rasterio, rasterio.mask
+        with rasterio.open(mde) as r:
+            z, _ = rasterio.mask.mask(r, [per.to_crs(CRS_UTM).geometry.iloc[0]], crop=True, nodata=-9999)
+        z = z[0][z[0] != -9999]
+        D["relevo"] = {"fonte": "MDE ALOS PALSAR 12,5 m reamostrado a 30 m", "min_m": r2(z.min()), "max_m": r2(z.max()), "media_m": r2(z.mean()),
+                       "amplitude_m": r2(z.max() - z.min()), "p10": r2(np.percentile(z, 10)), "p90": r2(np.percentile(z, 90)), "n_celulas": int(z.size)}
+    # outorgas SIGARH e licenças (GeoPR, consulta por envelope)
+    if not sem_api:
+        sg = arcgis_query(cache, "sigarh", "outorgas_sigarh", per_geom)
+        if len(sg):
+            col = lambda *c: next((x for x in c if x in sg.columns), None)
+            ct, cd, cu = col("nm_tipo_in", "tipo", "nm_tipo_interferencia"), col("nm_tipo_do", "nm_tipo_documento"), col("nm_finalid", "finalidade", "nm_finalidade")
+            D["outorgas_sigarh"] = {"n": int(len(sg)), "por_tipo": sg[ct].value_counts().to_dict() if ct else {},
+                                    "por_documento": sg[cd].value_counts().to_dict() if cd else {}, "por_uso": sg[cu].value_counts().to_dict() if cu else {},
+                                    "campos_fonte": list(sg.columns)[:40]}
+            L["sigarh"] = sg
+
+
+def agrupa_pequenas(d):
+    """Categorias com menos de MIN_AGREG registros vão para 'Outras' (LGPD)."""
+    out, outras = {}, 0
+    for k, v in d.items():
+        if v < MIN_AGREG: outras += v
+        else: out[k] = v
+    if outras >= MIN_AGREG: out["Outras (categorias com menos de 3)"] = outras  # resto pequeno também some
+    return out
+
+
+def coletar_privados(per_geom, D, total):
+    """Só agregados (LGPD): contagens, somas de área e distribuições por categoria."""
+    df, meta = pontos_packed("caf-pontos.json", per_geom, ["grupo", "ha", "inativa"])
+    if df is not None:
+        grupos = meta.get("grupos", [])
+        D["caf"] = {"n": int(len(df)), "ativas": int((df["inativa"] == 0).sum()), "area_ha": r2(df["ha"].sum()),
+                    "por_grupo": agrupa_pequenas({str(grupos[int(k)] if int(k) < len(grupos) else k): int(v) for k, v in df["grupo"].value_counts().items()}),
+                    "fonte": meta.get("fonte"), "referencia": meta.get("referencia")}
+        if len(df) < MIN_AGREG:  # poucas famílias: área e grupo identificariam a pessoa
+            D["caf"] = {"n": None, "faixa": f"<{MIN_AGREG}", "nota": f"menos de {MIN_AGREG} registros: detalhes suprimidos (LGPD)", "fonte": meta.get("fonte")}
+    df, meta = pontos_packed("fontes-protegidas.json", per_geom, ["tipo", "ano"])
+    if df is not None:
+        D["fontes_protegidas"] = {"n": int(len(df)), "por_ano": agrupa_pequenas({str(int(k)): int(v) for k, v in df["ano"].dropna().value_counts().sort_index().items()}),
+                                  "fonte": meta.get("fonte"), "referencia": meta.get("referencia")}
+    df, meta = pontos_packed("adapar-exploracoes.json.gz", per_geom, ["grupo", "ha", "atividade", "n_propriedades", "n_produtores"])
+    if df is not None:
+        at = meta.get("atividades", [])
+        D["adapar_exploracoes"] = {"n_pontos": int(len(df)), "n_propriedades": int(df["n_propriedades"].sum()), "n_produtores": int(df["n_produtores"].sum()),
+                                   "area_ha": r2(df["ha"].sum()), "por_atividade": agrupa_pequenas({str(at[int(k)] if int(k) < len(at) else k): int(v) for k, v in df["atividade"].value_counts().items()}),
+                                   "fonte": meta.get("fonte"), "referencia": meta.get("referencia")}
+        if len(df) < MIN_AGREG:
+            D["adapar_exploracoes"] = {"n_pontos": None, "faixa": f"<{MIN_AGREG}", "nota": f"menos de {MIN_AGREG} registros: detalhes suprimidos (LGPD)"}
+    df, meta = pontos_packed("cnpj-agro-pr.json.gz", per_geom, ["cnae", "c"])
+    if df is not None:
+        cn = meta.get("cnaes", {})
+        D["empresas_agro"] = {"n": int(len(df)), "por_cnae": {str(cn.get(k, k)): int(v) for k, v in df["cnae"].value_counts().head(15).items()}, "fonte": meta.get("fonte")}
+    df, meta = pontos_packed("cnes-saude-pr.json.gz", per_geom, ["tipo"])
+    if df is not None:
+        D["saude_cnes"] = {"n": int(len(df)), "por_tipo": df["tipo"].value_counts().head(10).to_dict(), "fonte": meta.get("fonte")}
+    for arq, chave in [("unidades-idr-pr.geojson", "unidades_idr"), ("getec-urs-pr.geojson", "urs_getec"), ("urs-graos-pr.geojson", "urs_graos"),
+                       ("urs-cafe-pr.geojson", "urs_cafe"), ("urs-pecuaria-corte-pr.geojson", "urs_pecuaria_corte"),
+                       ("agroindustrias-idr-pr.geojson", "agroindustrias_idr"), ("estacoes-idr-pr.geojson", "estacoes_idr")]:
+        g = geojson_priv(arq, per_geom)
+        D[chave] = {"n": int(len(g))}
+        for cat in ("tipo", "Projeto", "Tipo de empreendimento"):
+            if len(g) and cat in g.columns:
+                D[chave]["por_" + slug(cat).replace("-", "_")] = g[cat].value_counts().head(10).to_dict()
+    tot = PRIV / "adapar-exploracoes-municipios.json"
+    D["_lgpd"] = "Bases privadas do datageo-command agregadas por perímetro; nenhum dado pessoal é publicado."
+
+
+def contexto_municipal(cod_ibge, nome_mun, cache, sem_api):
+    M = {"cod_ibge": cod_ibge, "nome": nome_mun}
+    def J(p):
+        try: return json.load(open(p, encoding="utf-8"))
+        except Exception as e: print("  [mun] falta", p.name, e); return {}
+    mi = J(DGC / "municipios-info.json"); M["municipios_info"] = {"gerado": mi.get("geradoEm"), "fontes": mi.get("fontes"), **mi.get("municipios", {}).get(cod_ibge, {})}
+    cl = J(DGC / "clima-historico-pr.json"); M["clima_brdwgd"] = {"fonte": cl.get("fonte"), "citacao": cl.get("citacao"), "doi": cl.get("doi"), "normal_periodo": cl.get("normal"), **cl.get("municipios", {}).get(cod_ibge, {})}
+    af = J(DGC / "aspectos-fisicos-pr.json"); M["aspectos_fisicos"] = {"fonte": af.get("fonte"), **af.get("municipios", {}).get(cod_ibge, {})}
+    cm = J(DGC / "car-municipios.json"); M["car_municipio"] = {"fonte": cm.get("fonte"), "gerado": cm.get("geradoEm"), "classes": cm.get("classes"), **cm.get("municipios", {}).get(cod_ibge, {})}
+    ps = J(DGC / "protecao-social-pr.json"); M["protecao_social"] = {"fonte": ps.get("fonte"), "periodos": ps.get("periodos"), **ps.get("municipios", {}).get(cod_ibge, {})}
+    mf = J(DGC / "modulos-fiscais-pr.json"); M["modulo_fiscal"] = {"fonte": mf.get("fonte"), **mf.get("municipios", {}).get(cod_ibge, {})}
+    gt = J(DGC / "getec-acomp-municipios.json"); M["idr_getec"] = {"fonte": gt.get("fonte"), "ano": gt.get("ano"), **gt.get("municipios", {}).get(cod_ibge, {})}
+    try:
+        rows = [r for r in csv.DictReader(open(GH / "censo-parana" / "data" / "populacao_censos.csv", encoding="utf-8")) if r["cod_municipio"] == cod_ibge]
+        M["censos"] = {}
+        for r in rows: M["censos"].setdefault(r["ano"], {})[r["situacao"]] = int(r["populacao"])
+    except Exception as e: print("  [mun] censo-parana", e)
+    vbp = {}
+    for y in range(2012, 2031):
+        p = GH / "vbp-parana" / "dashboard" / "public" / "data" / f"detailed_municipio_{y}.json"
+        if not p.exists(): continue
+        mun = [x for x in J(p) if str(x.get("cod")) == cod_ibge]
+        byc, byp = Counter(), Counter()
+        for x in mun: byc[x["c"]] += x["v"]; byp[x["n"]] += x["v"]
+        vbp[str(y)] = {"total": r2(sum(byc.values())), "por_cadeia": dict(byc.most_common()), "top_produtos": dict(byp.most_common(8))}
+    M["vbp_serie"] = vbp
+    try:
+        rows = [r for r in csv.DictReader(open(GH / "precos-de-terras" / "data" / "extracted" / "compiled.csv", encoding="utf-8")) if slug(r["territorio"]) == slug(nome_mun)]
+        pt = defaultdict(dict)
+        for r in rows: pt[r["ano"]][f"{r['categoria']} {r['subcategoria']} {r['classe']}".strip()] = float(r["preco"])
+        M["precos_terras"] = dict(sorted(pt.items()))
+    except Exception as e: print("  [mun] precos-de-terras", e)
+    try:
+        df = pd.read_parquet(GH / "emprego-agro-parana" / "data" / "fact" / "caged_agro_pr.parquet", columns=["competencia", "w", "mov", "municipio", "salario"])
+        df = df[df["municipio"].astype(str) == cod_ibge[:6]].copy()
+        df["ano"] = df["competencia"].astype(str).str[:4]; df["s"] = df["w"] * df["mov"]
+        adm = df[df["mov"] > 0]
+        M["caged_agro"] = {y: {"admissoes": int((g["w"] * (g["mov"] > 0)).sum()), "desligamentos": int((g["w"] * (g["mov"] < 0)).sum()), "saldo": int(g["s"].sum()),
+                               "salario_medio_adm": r2(adm[adm["ano"] == y]["salario"].mean()) if (adm["ano"] == y).any() else None} for y, g in df.groupby("ano")}
+    except Exception as e: print("  [mun] caged", e)
+    if not sem_api:
+        M["ibge"] = {"pop_area_2022": sidra(cache, "pop2022", 4714, "2022", "93,6318", cod_ibge),
+                     "pib": sidra(cache, "pib", 5938, "2019,2020,2021,2022", "37,6575,513,517,525,543", cod_ibge),
+                     "ppm_2023": sidra(cache, "ppm2023", 3939, "2023", "105", cod_ibge, "79[2670,2675,2672,2681]"),
+                     "pam_temp_2023": sidra(cache, "pam_temp", 1612, "2023", "216,214", cod_ibge, "81[2713,2711,2696,2702,2707]"),
+                     "pam_perm_2023": sidra(cache, "pam_perm", 1613, "2023", "216,214", cod_ibge, "82[2717,2723,2728,2731,2732]"),
+                     "censo_agro_2017": sidra(cache, "censoagro", 6754, "2017", "183,184", cod_ibge)}
+    return M
+
+
+def resumo_municipios(ID):
+    """Tabela curta de todos os municípios da área (população 2022, VBP último ano, peso na área)."""
+    mi = json.load(open(DGC / "municipios-info.json", encoding="utf-8")).get("municipios", {})
+    out = []
+    for m in ID["municipios"]:
+        x = mi.get(m["cod"], {})
+        out.append({**m, "pct_da_area": r2(100 * m["ha"] / ID["area_ha"]), "pop": (x.get("pop") or {}).get("valor"),
+                    "vbp": (x.get("vbp") or {}).get("valB"), "vbp_ano": (x.get("vbp") or {}).get("anoB"),
+                    "prefeito": (x.get("prefeito") or {}).get("nome") if isinstance(x.get("prefeito"), dict) else None})
+    return out
+
+
+def clima(ID, cache):
+    C = {}
+    c = ID["centroide"]
+    try:
+        import pdfplumber
+        nome_pdf = unicodedata.normalize("NFKD", ID["NomeMunicipio"]).encode("ascii", "ignore").decode().replace(" ", "")
+        url_pdf = f"https://www.idrparana.pr.gov.br/system/files/publico/agrometeorologia/medias-historicas/{nome_pdf}.pdf"
+        f = cache / f"idr_{slug(ID['NomeMunicipio'])}.pdf"
+        if not f.exists():
+            r = requests.get(url_pdf, timeout=60, headers={"User-Agent": "Mozilla/5.0"})
+            if r.status_code == 200 and r.content[:4] == b"%PDF": f.write_bytes(r.content)
+        if f.exists():
+            with pdfplumber.open(f) as p: txt = "\n".join(pg.extract_text() or "" for pg in p.pages)
+            head = re.search(r"ESTACAO:\s*(.+?)\s*/\s*CODIGO:\s*(\d+).*?ALT:\s*(\d+).*?PER\.?:\s*([\d/]+)", txt)
+            meses = {}
+            for ln in txt.splitlines():
+                m = re.match(r"^(JAN|FEV|MAR|ABR|MAI|JUN|JUL|AGO|SET|OUT|NOV|DEZ)\s+(.*)$", ln)
+                if m:
+                    v = [x.replace(",", ".") for x in m.group(2).split()]
+                    try: meses[m.group(1)] = {"tmax": float(v[0]), "tmin": float(v[1]), "tmed": float(v[6]), "ur": float(v[7]), "prec": float(v[10]), "dias_chuva": int(v[13]), "evap": float(v[14]), "insol": float(v[15])}
+                    except Exception: pass
+            ano = re.search(r"^ANO\s+(.*)$", txt, re.M)
+            ext = re.search(r"^EXT\s+([\-\d,]+)\s+(\d{4})\s+([\-\d,]+)\s+(\d{4})", txt, re.M)
+            if len(meses) == 12:
+                C["idr_normais"] = {"estacao": head.group(1) if head else None, "codigo": head.group(2) if head else None, "altitude_m": int(head.group(3)) if head else None,
+                                    "periodo": head.group(4) if head else None, "meses": meses, "linha_ano": ano.group(1).split() if ano else None,
+                                    "prec_anual_mm": r2(sum(m["prec"] for m in meses.values())), "tmed_anual": r2(sum(m["tmed"] for m in meses.values()) / 12),
+                                    "extremos": ({"tmax_abs": float(ext.group(1).replace(",", ".")), "ano_tmax": ext.group(2), "tmin_abs": float(ext.group(3).replace(",", ".")), "ano_tmin": ext.group(4)} if ext else None),
+                                    "fonte_url": url_pdf}
+    except Exception as e: print("  [clima] IDR pdf", e)
+    era = cached_get(cache, "era5_1991_2020.json", f"https://archive-api.open-meteo.com/v1/archive?latitude={c['lat']:.3f}&longitude={c['lon']:.3f}&start_date=1991-01-01&end_date=2020-12-31&daily=precipitation_sum,temperature_2m_mean&timezone=America%2FSao_Paulo", timeout=180)
+    if era and "daily" in era:
+        dd = era["daily"]; pm = defaultdict(float); tm = defaultdict(list); yrs = defaultdict(float)
+        for t, p, tt in zip(dd["time"], dd["precipitation_sum"], dd["temperature_2m_mean"]):
+            pm[t[5:7]] += p or 0; yrs[t[:4]] += p or 0
+            if tt is not None: tm[t[5:7]].append(tt)
+        n = len(yrs)
+        C["era5_1991_2020"] = {"ponto": [c["lat"], c["lon"]], "prec_anual_mm": r2(sum(pm.values()) / n), "tmed": r2(sum(sum(v) / len(v) for v in tm.values()) / 12),
+                               "prec_mensal": {k: r2(v / n) for k, v in sorted(pm.items())}, "tmed_mensal": {k: r2(sum(v) / len(v)) for k, v in sorted(tm.items())},
+                               "anos": {k: r2(v) for k, v in sorted(yrs.items())}, "ano_mais_seco": min(yrs, key=yrs.get), "ano_mais_chuvoso": max(yrs, key=yrs.get)}
+    return C
+
+
+def coletar(area, out, sem_api):
+    cache = out / "cache"; cache.mkdir(parents=True, exist_ok=True)
+    per = gpd.GeoDataFrame({"slug": [area["slug"]]}, geometry=[area.geometry], crs=CRS_GEO)
+    per_geom = area.geometry
+    ID = identificacao(area, per)
+    total = ID["area_ha"]
+    D = {"meta": {"gerado_em": HOJE, "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)", "crs_armazenamento": CRS_GEO,
+                  "crs_metrico": CRS_UTM, "script": "caracterizar.py"}, "identificacao": ID}
+    L = {}
+    coletar_camadas(area["slug"], per, per_geom, D, L, total, cache, sem_api)
+    coletar_privados(per_geom, D, total)
+    D["municipios_area"] = resumo_municipios(ID)
+    D["municipio"] = contexto_municipal(ID["CodIBGE"], ID["NomeMunicipio"], cache, sem_api)
+    D["clima"] = clima(ID, cache) if not sem_api else {}
+    return D, L, per
+
+
+# ---------------------------------------------------------------- main
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--slug", nargs="*"); ap.add_argument("--todas", action="store_true")
+    ap.add_argument("--sem-api", action="store_true"); ap.add_argument("--sem-figuras", action="store_true")
+    a = ap.parse_args()
+    slugs = list(AREAS.slug) if a.todas else (a.slug or [])
+    if not slugs: ap.error("informe --slug ou --todas")
+    sys.path.insert(0, str(Path(__file__).resolve().parent)); import figuras as FG
+    for s in slugs:
+        area = AREAS[AREAS.slug == s]
+        if area.empty: sys.exit(f"slug {s} não está em data/areas.geojson")
+        area = area.iloc[0]
+        out = REPO / "saida" / s; out.mkdir(parents=True, exist_ok=True)
+        t = time.time(); print(f"== {s}: {area['nome']} ({area['area_ha']:.0f} ha)")
+        if area["tipo"] == "regional":
+            print("  regional: pulado aqui (painel regional em regional.py)"); continue
+        D, L, per = coletar(area, out, a.sem_api)
+        per.to_file(out / "perimetro.geojson", driver="GeoJSON")
+        D["figuras"] = {} if a.sem_figuras else FG.figuras(D, L, per, out)
+        for f in D["figuras"].values():  # caminho relativo à pasta da área (publicável)
+            f["arquivo"] = "figuras/" + Path(f["arquivo"]).name
+        D = sem_nan(json.loads(json.dumps(D, default=str)))
+        txt = json.dumps(D, ensure_ascii=False, indent=1, allow_nan=False)
+        (out / "dados.json").write_text(txt, encoding="utf-8")
+        assert "ã" in txt or "ç" in txt or "í" in txt, "UTF-8 perdido"
+        soma_uso = sum(v["ha"] for v in D["uso_solo"].values())
+        print(f"  OK ({time.time()-t:.0f}s) uso soma {soma_uso:.0f}/{D['identificacao']['area_ha']:.0f} ha; decl {sum(v['ha'] for v in D['declividade'].values()):.0f} ha")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,73 @@
+{
+  "_nota": "Fatos levantados por OSINT em 27/11/2026; cada fato cita a chave da referência em 'ref'. Fontes sobre esta bacia específica são escassas; os fatos municipais e da grande bacia do Pirapó são contexto e não medidas desta bacia. Nenhuma fonte consultada identifica o manancial de abastecimento de Bela Vista do Paraíso nem cita o ribeirão Guarazinho; o ponto de captação permanece em aberto.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [],
+  "narrativa": {
+    "uso": "A lavoura do município é dominada por soja e milho (IBGE/PAM, 2023).",
+    "governanca": "O município integra o Comitê Piraponema, que aprovou em 10/07/2025 mecanismos de cobrança pelo uso da água (AEN, 10/07/2025)."
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "A Sanepar presta os serviços de água e esgoto em Bela Vista do Paraíso (delegação até 2050), para população de 14.833 habitantes, com 6.582 ligações ativas de água e produção de 1.166,49 mil m³/ano.",
+        "ref": "agepar_bvp",
+        "data": "2023"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "O CBH Piraponema aprovou em 10/07/2025 (47ª reunião ordinária) mecanismos de cobrança pelo uso da água, restritos a usuários sujeitos a outorga (consumo acima de 1,8 m³/h, como indústrias, estações de tratamento e prestadores públicos); a proposta segue ao CERH e os recursos devem ser reinvestidos na própria região.",
+        "ref": "aen_cobranca2025",
+        "data": "10/07/2025"
+      }
+    ],
+    "programas": [],
+    "meio_fisico": [],
+    "socioeconomia": [
+      {
+        "texto": "Bela Vista do Paraíso tinha 14.833 habitantes no Censo 2022 e área territorial de 242,69 km².",
+        "ref": "ibge_pop",
+        "data": "2022"
+      },
+      {
+        "texto": "Na lavoura de Bela Vista do Paraíso em 2023 predominaram soja (17.160 ha), milho (13.528 ha) e trigo (2.780 ha).",
+        "ref": "ibge_pam",
+        "data": "2023"
+      },
+      {
+        "texto": "O município tinha 342 estabelecimentos agropecuários em 20.106 ha (Censo Agropecuário 2017) e 4.480 bovinos em 2023 (PPM).",
+        "ref": "ibge_agro",
+        "data": "2017; 2023"
+      }
+    ],
+    "saude": [],
+    "qualidade_agua": [],
+    "eventos": []
+  },
+  "referencias": {
+    "agepar_bvp": {
+      "cit": "AGEPAR, 2023a",
+      "ref": "AGÊNCIA REGULADORA DE SERVIÇOS PÚBLICOS DELEGADOS DO PARANÁ (AGEPAR). Ficha do município: Bela Vista do Paraíso, 2023. Disponível em: https://www.agepar.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-03/bela-vista-do-paraiso-2023.pdf. Acesso em: 27 nov. 2026."
+    },
+    "aen_cobranca2025": {
+      "cit": "AEN, 2025e",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). CBH Piraponema aprova mecanismos para cobrança pelo uso da água na região. 10 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/CBH-Piraponema-aprova-mecanismos-para-cobranca-pelo-uso-da-agua-na-regiao. Acesso em: 27 nov. 2026."
+    },
+    "ibge_pop": {
+      "cit": "IBGE/SIDRA, Censo 2022",
+      "ref": "IBGE. SIDRA, tabela 4714 (Censo Demográfico 2022: população residente e área da unidade territorial). Disponível em: https://apisidra.ibge.gov.br/values/t/4714/n6/4101408,4101507,4112108,4103800,4122404,4102109,4102802,4114203,4122701/v/93,6318/p/2022. Acesso em: 27 nov. 2026."
+    },
+    "ibge_pam": {
+      "cit": "IBGE/PAM, 2023",
+      "ref": "IBGE. Produção Agrícola Municipal 2023, SIDRA tabela 5457 (área colhida, variável 216). Disponível em: https://apisidra.ibge.gov.br/values/t/5457/n6/4101408,4101507,4112108,4103800,4122404,4102109,4102802,4114203,4122701/v/216/p/2023/c782/all. Acesso em: 27 nov. 2026."
+    },
+    "ibge_ppm": {
+      "cit": "IBGE/PPM, 2023",
+      "ref": "IBGE. Pesquisa da Pecuária Municipal 2023, SIDRA tabela 3939 (efetivo de bovinos). Disponível em: https://apisidra.ibge.gov.br/values/t/3939/n6/4101408,4101507,4112108,4103800,4122404,4102109,4102802,4114203,4122701/v/105/p/2023/c79/2670. Acesso em: 27 nov. 2026."
+    },
+    "ibge_agro": {
+      "cit": "IBGE, Censo Agropecuário 2017",
+      "ref": "IBGE. Censo Agropecuário 2017, SIDRA tabela 6754 (número e área de estabelecimentos). Disponível em: https://apisidra.ibge.gov.br/values/t/6754/n6/4101408,4101507,4112108,4103800,4122404,4102109,4102802,4114203,4122701/v/183,184/p/2017/c829/46302. Acesso em: 27 nov. 2026."
+    }
+  }
+}

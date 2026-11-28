@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 82.9,
+ "pct_rede_principal_ate_60m_hidro": 63.2,
+ "n_linhas": 2529,
+ "n_cruzamentos": 119,
+ "n_depressoes": 118,
+ "limiar_fino_ha": 1.0,
+ "slug": "m07-ribeirao-caviuna",
+ "area_ha": 4435.0,
+ "soma_declividade_ha": 4435.0,
+ "soma_altimetria_ha": 4435.0,
+ "n_curvas": 24,
+ "falhas": []
+}

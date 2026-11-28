@@ -1,0 +1,206 @@
+{
+  "_nota": "Fatos levantados por OSINT em 27/11/2026; cada fato cita a chave da referência em 'ref'. Fontes sobre esta bacia específica são escassas; os fatos municipais e da grande bacia do Pirapó são contexto e não medidas desta bacia. A identificação entre este perímetro (Arapongas e Apucarana) e a captação da Sanepar no 'Rio Caviúna' decorre do nome e dos municípios; o ponto exato da captação não foi encontrado. O Ribeirão Apertados (Arapongas) é outro manancial, citado como contexto municipal.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Rio Caviúna",
+    "Ribeirão Caviuna"
+  ],
+  "narrativa": {
+    "drenagem": "A bacia integra a alta bacia do Pirapó, a montante da captação de Maringá, e abrange Arapongas e Apucarana (Sá et al., s.d.).",
+    "solos": "Na alta bacia do Pirapó dominam solos de basalto, Latossolo e Nitossolo Eutroférricos (Rigon e Passos, 2014).",
+    "outorgas": "A captação de Maringá no Pirapó, a jusante, tinha outorga de 1.440 L/s, descontados os usuários de montante (Sá et al., s.d.).",
+    "governanca": "A Sanepar propôs o SAINP, leiloado em 28/10/2026, em razão da redução gradual de vazão dos rios Caviúna e Pirapó (AEN, 21/11/2025; B3, 2026).",
+    "riscos": [
+      "Quantidade: o Caviúna registra queda paulatina de vazão e responde por cerca de 70% da produção da Sanepar em Apucarana (Tribuna do Norte, s.d.; Sanepar, 2021).",
+      "Qualidade: a captação foi suspensa em fevereiro de 2021 por acidente ambiental atribuído ao lançamento irregular de resíduos no rio, com déficit de 10 L/s (Sanepar, 2021)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "Em 18/02/2021 a Sanepar suspendeu a captação no Rio Caviúna, em Apucarana, ao notar mudança no aspecto da água, por acidente ambiental atribuído ao lançamento irregular de resíduos no rio; o Caviúna responde por cerca de 70% da produção de água da Sanepar na cidade, e a empresa passou a captar emergencialmente no Rio Pirapó, operando com déficit de 10 L/s.",
+        "ref": "sanepar_caviuna2021",
+        "data": "18/03/2021"
+      },
+      {
+        "texto": "Segundo a Sanepar, Apucarana tem sistema misto (captação no rio Caviúna e poços), o rio Caviúna registra queda paulatina de vazão e a empresa admite dificuldade em encontrar novas fontes de abastecimento.",
+        "ref": "tribuna_sainp",
+        "data": "s.d."
+      },
+      {
+        "texto": "Em Arapongas a Sanepar capta no Ribeirão Apertados e ampliou o sistema produtor de 900 para 1.125 m³/h (+25%), com investimento de R$ 4,47 milhões, trocando o barrilete de duas elevatórias de água bruta e operando um terceiro conjunto motobomba (interligações em 27/07 e 17-18/08/2025).",
+        "ref": "aen_arapongas2025",
+        "data": "18/08/2025"
+      },
+      {
+        "texto": "Em 2025 a Sanepar integrou os poços 19, 27 e P-03 ao sistema de Apucarana, que produz em média 32 milhões de litros por dia, com cinco novos reservatórios (cerca de 10,5 milhões de litros); a cidade tinha quase 135 mil habitantes segundo o IBGE e mais de R$ 190 milhões foram investidos em água e esgoto entre 2023 e 2025.",
+        "ref": "aen_apucarana2025",
+        "data": "03/10/2025"
+      },
+      {
+        "texto": "Em 2024 a Sanepar perfurou três poços em Apucarana (aumento de 21% na capacidade de produção) e colocou em operação um poço no distrito de Pirapó, dando autonomia de abastecimento à localidade.",
+        "ref": "aen_pocos2024",
+        "data": "06/12/2024"
+      },
+      {
+        "texto": "Em setembro de 2025 moradores de oito bairros de Apucarana relataram falta d'água recorrente; a Sanepar atribuiu o problema a reservatórios baixos pela estiagem e à topografia, e a reportagem registra seis poços (dois grandes e quatro menores) alimentados pelo Ribeirão Caviúna e pelo Rio Pirapó e afetados pela seca, com setembro 8 °C acima da média.",
+        "ref": "tribuna_falta",
+        "data": "16/09/2025"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "A bacia integra o Comitê Piraponema (rios Pirapó, Paranapanema 3 e 4), que reúne 56 municípios do Norte e Noroeste do Paraná; o principal contribuinte do Pirapó, o rio Bandeirantes do Norte, nasce em Arapongas, e o Pirapó recebe mais de 120 afluentes.",
+        "ref": "aen_piraponema2023",
+        "data": "26/09/2023"
+      },
+      {
+        "texto": "O CBH Piraponema aprovou em 10/07/2025 (47ª reunião ordinária) mecanismos de cobrança pelo uso da água, restritos a usuários sujeitos a outorga (consumo acima de 1,8 m³/h, como indústrias, estações de tratamento e prestadores públicos); a proposta segue ao CERH e os recursos devem ser reinvestidos na própria região.",
+        "ref": "aen_cobranca2025",
+        "data": "10/07/2025"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O Sistema de Abastecimento Integrado do Norte do Paraná (SAINP) atenderia Apucarana, Arapongas, Rolândia, Londrina e Cambé (capacidade total de 5,5 m³/s); a primeira etapa (1,2 m³/s, Apucarana, Arapongas e Rolândia) prevê nova captação no rio Taquaras, ampliação da captação do Ribeirão Apertados, ETA, adutoras e reservatórios, e a Sanepar cita a redução gradual das vazões dos rios Caviúna e Pirapó e eventos de estiagem em Apucarana como motivos.",
+        "ref": "aen_sainp_cp",
+        "data": "21/11/2025"
+      },
+      {
+        "texto": "O edital do SAINP foi publicado com captação de 400 L/s no Ribeirão Apertados e 800 L/s no rio Taquaras (1.200 L/s), nova ETA e estação de tratamento de lodo, contrato de locação de ativos por 20 anos e valor estimado de cerca de R$ 2 bilhões.",
+        "ref": "aen_sainp_edital",
+        "data": "29/06/2026"
+      },
+      {
+        "texto": "O leilão do SAINP na B3 em 28/10/2026 foi vencido pelo Consórcio Águas do Paraná (Blueocean, TGA e PB Construções), que apresentou proposta única, com investimento de R$ 2 bilhões em 20 anos no modelo de locação de ativos à Sanepar.",
+        "ref": "b3_leilao",
+        "data": "28/10/2026"
+      }
+    ],
+    "meio_fisico": [
+      {
+        "texto": "A bacia do rio Pirapó (5.096,86 km², 35 municípios e 1.011.462 habitantes em 2010) tem a Formação Serra Geral (basalto) ocupando toda a alta bacia, onde estão as maiores cotas e declividades; a Formação Caiuá aparece sobretudo na baixa bacia. Entre 0% e 12% de declividade estão 94% da bacia. Na alta bacia ocorrem Latossolo Vermelho Eutroférrico, Nitossolo Vermelho Eutroférrico e, nas declividades mais acentuadas do vale, Neossolo Litólico Eutrófico.",
+        "ref": "rigon2014",
+        "data": "2014"
+      },
+      {
+        "texto": "A região de Apucarana, na alta bacia do Pirapó, concentra as formas topográficas de declividade mais enérgica da bacia (cerca de 6,0% do total), associadas aos derrames basálticos, com colinas de topos amplos e convexos.",
+        "ref": "rigon2014",
+        "data": "2014"
+      },
+      {
+        "texto": "O aquífero Serra Geral Norte predomina na bacia do Pirapó; os poços mais produtivos do AGUASPARANÁ estão nessa unidade, de derrames mais básicos, com espessuras de solo de 10 a 50 m.",
+        "ref": "sa_abrhidro",
+        "data": "s.d."
+      }
+    ],
+    "socioeconomia": [
+      {
+        "texto": "Arapongas tinha 119.138 habitantes no Censo 2022 e área territorial de 382,22 km².",
+        "ref": "ibge_pop",
+        "data": "2022"
+      },
+      {
+        "texto": "Apucarana tinha 130.134 habitantes no Censo 2022 e área territorial de 556,99 km².",
+        "ref": "ibge_pop",
+        "data": "2022"
+      },
+      {
+        "texto": "Em 2023 predominaram soja, trigo e milho em Arapongas (22.200, 12.500 e 7.300 ha) e em Apucarana (22.500, 12.000 e 9.100 ha).",
+        "ref": "ibge_pam",
+        "data": "2023"
+      },
+      {
+        "texto": "Arapongas tinha 568 estabelecimentos agropecuários em 28.169 ha e Apucarana, 1.308 em 45.066 ha (Censo Agropecuário 2017).",
+        "ref": "ibge_agro",
+        "data": "2017"
+      }
+    ],
+    "saude": [],
+    "qualidade_agua": [
+      {
+        "texto": "Em 18/02/2021 a Sanepar suspendeu a captação no Rio Caviúna, em Apucarana, ao notar mudança no aspecto da água, por acidente ambiental atribuído ao lançamento irregular de resíduos no rio; o Caviúna responde por cerca de 70% da produção de água da Sanepar na cidade, e a empresa passou a captar emergencialmente no Rio Pirapó, operando com déficit de 10 L/s.",
+        "ref": "sanepar_caviuna2021",
+        "data": "18/03/2021"
+      }
+    ],
+    "eventos": [
+      {
+        "texto": "Em 18/02/2021 a Sanepar suspendeu a captação no Rio Caviúna, em Apucarana, ao notar mudança no aspecto da água, por acidente ambiental atribuído ao lançamento irregular de resíduos no rio; o Caviúna responde por cerca de 70% da produção de água da Sanepar na cidade, e a empresa passou a captar emergencialmente no Rio Pirapó, operando com déficit de 10 L/s.",
+        "ref": "sanepar_caviuna2021",
+        "data": "18/03/2021"
+      },
+      {
+        "texto": "Em setembro de 2025 moradores de oito bairros de Apucarana relataram falta d'água recorrente; a Sanepar atribuiu o problema a reservatórios baixos pela estiagem e à topografia, e a reportagem registra seis poços (dois grandes e quatro menores) alimentados pelo Ribeirão Caviúna e pelo Rio Pirapó e afetados pela seca, com setembro 8 °C acima da média.",
+        "ref": "tribuna_falta",
+        "data": "16/09/2025"
+      }
+    ]
+  },
+  "referencias": {
+    "sa_abrhidro": {
+      "cit": "Sá et al., s.d.",
+      "ref": "SÁ, J. F. de; RIBEIRO, N. C.; PENIDO, L. R.; GORZONI, V. A.; NAKANDAKARE, K. C. (Sanepar). Avaliação integrada da disponibilidade hídrica superficial e subterrânea na bacia do rio Pirapó. In: Simpósio Brasileiro de Recursos Hídricos (ABRHidro), s.d. (dados de 2001-2015; cita Cobrape, 2016). Disponível em: https://files.abrhidro.org.br/Eventos/Trabalhos/60/PAP023045.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rigon2014": {
+      "cit": "Rigon e Passos, 2014",
+      "ref": "RIGON, O.; PASSOS, M. M. dos. Estudo fisiográfico da bacia hidrográfica do rio Pirapó-PR. Geografia (Londrina), v. 23, n. 1, p. 35-56, jan./jun. 2014. Disponível em: https://ojs.uel.br/revistas/uel/index.php/geografia/article/view/13651. Acesso em: 27 nov. 2026."
+    },
+    "aen_piraponema2023": {
+      "cit": "AEN, 2023",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Comitê da Bacia do Piraponema, que agrega 56 municípios, se reúne na quinta-feira. 26 set. 2023. Disponível em: https://www.parana.pr.gov.br/Audio/Comite-da-Bacia-do-Piraponema-que-agrega-56-municipios-se-reune-na-quinta-feira. Acesso em: 27 nov. 2026."
+    },
+    "aen_cobranca2025": {
+      "cit": "AEN, 2025e",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). CBH Piraponema aprova mecanismos para cobrança pelo uso da água na região. 10 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/CBH-Piraponema-aprova-mecanismos-para-cobranca-pelo-uso-da-agua-na-regiao. Acesso em: 27 nov. 2026."
+    },
+    "aen_sainp_cp": {
+      "cit": "AEN, 2025a",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar faz consulta pública sobre integração do sistema de abastecimento no Norte do Paraná. 21 nov. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-faz-consulta-publica-sobre-integracao-do-sistema-de-abastecimento-no-Norte-do. Acesso em: 27 nov. 2026."
+    },
+    "aen_sainp_edital": {
+      "cit": "AEN, 2026",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar publica edital para implantação de sistema de abastecimento integrado no Norte do Paraná. 29 jun. 2026. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-publica-edital-para-implantacao-de-sistema-de-abastecimento-integrado-no-Norte. Acesso em: 27 nov. 2026."
+    },
+    "b3_leilao": {
+      "cit": "B3, 2026",
+      "ref": "B3. Consórcio Águas do Paraná vence leilão na B3 para ampliar abastecimento de água com investimentos de R$ 2 bilhões no Norte do estado. 28 out. 2026. Disponível em: https://b3.com.br/pt_br/noticias/consorcio-aguas-do-parana-vence-leilao-na-b3-para-ampliar-abastecimento-de-agua-com-investimentos-de-r-2-bilhoes-no-norte-do-estado.htm. Acesso em: 27 nov. 2026."
+    },
+    "tribuna_sainp": {
+      "cit": "Tribuna do Norte, s.d.",
+      "ref": "TRIBUNA DO NORTE. Novo sistema de abastecimento inclui Apucarana e 4 municípios. s.d. (consulta pública do SAINP, 2025). Disponível em: https://tribunadonorte.com/noticias/cidades/novo-sistema-de-abastecimento-inclui-apucarana-e-4-municipios-1043043. Acesso em: 27 nov. 2026."
+    },
+    "tribuna_falta": {
+      "cit": "Tribuna do Norte, 2025",
+      "ref": "TRIBUNA DO NORTE. Moradores de oito bairros reclamam de falta d'água recorrente em Apucarana. 16 set. 2025. Disponível em: https://tribunadonorte.com/noticias/cidades/moradores-de-oito-bairros-reclamam-de-falta-dagua-recorrente-em-apucarana-1023810. Acesso em: 27 nov. 2026."
+    },
+    "sanepar_caviuna2021": {
+      "cit": "Sanepar, 2021",
+      "ref": "SANEPAR. Sanepar continua com captação emergencial em Apucarana. Notícia, 18 mar. 2021. Disponível em: https://www.sanepar.com.br/noticias/sanepar-continua-com-captacao-emergencial-em-apucarana. Acesso em: 27 nov. 2026."
+    },
+    "aen_apucarana2025": {
+      "cit": "AEN, 2025b",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar investe mais de R$ 190 milhões nos sistemas de água e esgoto de Apucarana. 3 out. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-investe-mais-de-R-190-milhoes-nos-sistemas-de-agua-e-esgoto-de-Apucarana. Acesso em: 27 nov. 2026."
+    },
+    "aen_pocos2024": {
+      "cit": "AEN, 2024",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Perfuração de poços pela Sanepar garante abastecimento em várias cidades do Paraná. 6 dez. 2024. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Perfuracao-de-pocos-pela-Sanepar-garante-abastecimento-em-varias-cidades-do-Parana. Acesso em: 27 nov. 2026."
+    },
+    "aen_arapongas2025": {
+      "cit": "AEN, 2025c",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar conclui mais uma etapa da obra que moderniza a captação de água em Arapongas. 18 ago. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-conclui-mais-uma-etapa-da-obra-que-moderniza-captacao-de-agua-em-Arapongas. Acesso em: 27 nov. 2026."
+    },
+    "ibge_pop": {
+      "cit": "IBGE/SIDRA, Censo 2022",
+      "ref": "IBGE. SIDRA, tabela 4714 (Censo Demográfico 2022: população residente e área da unidade territorial). Disponível em: https://apisidra.ibge.gov.br/values/t/4714/n6/4101408,4101507,4112108,4103800,4122404,4102109,4102802,4114203,4122701/v/93,6318/p/2022. Acesso em: 27 nov. 2026."
+    },
+    "ibge_pam": {
+      "cit": "IBGE/PAM, 2023",
+      "ref": "IBGE. Produção Agrícola Municipal 2023, SIDRA tabela 5457 (área colhida, variável 216). Disponível em: https://apisidra.ibge.gov.br/values/t/5457/n6/4101408,4101507,4112108,4103800,4122404,4102109,4102802,4114203,4122701/v/216/p/2023/c782/all. Acesso em: 27 nov. 2026."
+    },
+    "ibge_agro": {
+      "cit": "IBGE, Censo Agropecuário 2017",
+      "ref": "IBGE. Censo Agropecuário 2017, SIDRA tabela 6754 (número e área de estabelecimentos). Disponível em: https://apisidra.ibge.gov.br/values/t/6754/n6/4101408,4101507,4112108,4103800,4122404,4102109,4102802,4114203,4122701/v/183,184/p/2017/c829/46302. Acesso em: 27 nov. 2026."
+    }
+  }
+}

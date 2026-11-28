@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 132.7,
+ "pct_rede_principal_ate_60m_hidro": 90.3,
+ "n_linhas": 3719,
+ "n_cruzamentos": 184,
+ "n_depressoes": 154,
+ "limiar_fino_ha": 1.0,
+ "slug": "m04-ribeirao-dourado",
+ "area_ha": 6844.7,
+ "soma_declividade_ha": 6844.7,
+ "soma_altimetria_ha": 6844.7,
+ "n_curvas": 56,
+ "falhas": []
+}

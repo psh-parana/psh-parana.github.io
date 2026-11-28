@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 32.2,
+ "pct_rede_principal_ate_60m_hidro": 74.1,
+ "n_linhas": 806,
+ "n_cruzamentos": 4,
+ "n_depressoes": 28,
+ "limiar_fino_ha": 1.0,
+ "slug": "m01-ribeirao-guarazinho",
+ "area_ha": 1530.2,
+ "soma_declividade_ha": 1530.2,
+ "soma_altimetria_ha": 1530.2,
+ "n_curvas": 13,
+ "falhas": []
+}

@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 48.9,
+ "pct_rede_principal_ate_60m_hidro": 37.4,
+ "n_linhas": 1223,
+ "n_cruzamentos": 26,
+ "n_depressoes": 116,
+ "limiar_fino_ha": 1.0,
+ "slug": "m08-ribeirao-ema",
+ "area_ha": 2353.4,
+ "soma_declividade_ha": 2353.4,
+ "soma_altimetria_ha": 2353.4,
+ "n_curvas": 18,
+ "falhas": []
+}

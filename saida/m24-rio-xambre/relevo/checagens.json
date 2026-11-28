@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 2240.1,
+ "pct_rede_principal_ate_60m_hidro": 70.3,
+ "n_linhas": 19298,
+ "n_cruzamentos": 1525,
+ "n_depressoes": 2499,
+ "limiar_fino_ha": 3.0,
+ "slug": "m24-rio-xambre",
+ "area_ha": 107527.1,
+ "soma_declividade_ha": 107527.1,
+ "soma_altimetria_ha": 107527.1,
+ "n_curvas": 375,
+ "falhas": []
+}

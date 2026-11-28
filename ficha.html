@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pré-diagnóstico · PSH Paraná</title>
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/icone.svg" alt="" /> <b>PSH Paraná</b> <span>pré-diagnóstico</span></a>
+    <nav><a href="index.html">Início</a><a href="map.html" id="lnkMapa">Mapa interativo</a><a href="painel.html">Painel comparativo</a><a href="metodo.html">Método e fontes</a></nav>
+  </header>
+  <main id="conteudo"><p class="muted">Carregando…</p></main>
+  <footer>Pré-diagnóstico gerado por pipeline reprodutível (scripts/caracterizar.py). Números da bacia calculados em SIRGAS 2000 / UTM 22S; afirmações de contexto com fonte e data. Bases pessoais entram só agregadas (LGPD).</footer>
+  <script>
+  (async () => {
+    const slug = new URLSearchParams(location.search).get('area') || '';
+    const el = document.getElementById('conteudo');
+    const fmt = (v, d = 0) => v == null || v === '' || Number.isNaN(Number(v)) ? 'n.d.' : Number(v).toLocaleString('pt-BR', { maximumFractionDigits: d });
+    const pc = v => `${fmt(v, 1)}%`;
+    const esc = s => `${s ?? ''}`.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    if (!/^[a-z0-9-]+$/.test(slug)) { el.innerHTML = '<p>Área não informada. <a href="index.html">Voltar à lista</a>.</p>'; return; }
+    document.getElementById('lnkMapa').href = `map.html?area=${slug}`;
+    const base = `saida/${slug}/`;
+    const D = await fetch(base + 'dados.json').then(r => r.ok ? r.json() : null).catch(() => null);
+    if (!D) { el.innerHTML = '<p>Pré-diagnóstico desta área ainda não foi gerado. <a href="index.html">Voltar</a>.</p>'; return; }
+    const O = await fetch(base + 'osint.json').then(r => r.ok ? r.json() : null).catch(() => null) || { fatos: {}, referencias: {}, narrativa: {} };
+    const ID = D.identificacao, M = D.municipio || {};
+    document.title = `${ID.Manancial} · pré-diagnóstico · PSH Paraná`;
+    const refs = O.referencias || {}, usadas = [];
+    const cite = k => { if (!refs[k]) return ''; if (!usadas.includes(k)) usadas.push(k); return ` <a href="#ref-${esc(k)}" class="ref">[${usadas.indexOf(k) + 1}]</a>`; };
+    const fatos = sec => (O.fatos?.[sec] || []).map(f => `<li>${esc(f.texto)}${cite(f.ref)}${f.data ? ` <span class="ref">(${esc(f.data)})</span>` : ''}</li>`).join('');
+    const listaFatos = (sec, titulo) => { const h = fatos(sec); return h ? `<h3>${titulo}</h3><ul class="fatos">${h}</ul>` : ''; };
+    const narr = k => O.narrativa?.[k] ? `<p>${esc(O.narrativa[k])}</p>` : '';
+    const fig = k => { const f = D.figuras?.[k]; return f ? `<figure><img loading="lazy" src="${base}figuras/${k}.png" alt="${esc(f.legenda)}"><figcaption>${esc(f.legenda)}</figcaption></figure>` : ''; };
+    const tabela = (obj, cab, rotulos) => {
+      const ks = Object.keys(obj || {}); if (!ks.length) return '';
+      return `<table><thead><tr><th>${cab}</th><th class="n">ha</th><th class="n">%</th></tr></thead><tbody>${ks.map(k => `<tr><td>${esc((rotulos || {})[k] || k)}</td><td class="n">${fmt(obj[k].ha)}</td><td class="n">${pc(obj[k].pct)}</td></tr>`).join('')}</tbody></table>`;
+    };
+    const DECL = { '000a003': '0-3%', '003a008': '3-8%', '008a015': '8-15%', '015a025': '15-25%', '025a045': '25-45%', '045a100': '45-100%', '>100': '>100%' };
+    const uso = D.uso_solo || {}, dec = D.declividade || {}, app = D.conflito_app || {}, car = D.car || {}, hid = D.hidrografia || {}, es = D.estradas || {}, en = D.energia || {}, esc_ = D.escoamento || {};
+    const flor = uso['Floresta Nativa']?.pct, rel = D.relevo || {};
+    const acima15 = Object.entries(dec).filter(([k]) => !['000a003', '003a008', '008a015'].includes(k)).reduce((s, [, v]) => s + v.pct, 0);
+    const tipoTxt = ID.tipo === 'manancial' ? 'Bacia de manancial de abastecimento' : 'Bacia de alta demanda hídrica';
+    const kpis = [
+      [fmt(ID.area_ha), 'hectares'], [ID.municipios.length, 'municípios'], [pc(flor), 'floresta nativa'],
+      [fmt(app.area_ha), 'ha de uso antrópico em APP'], [pc(acima15), 'da área acima de 15% de declividade'],
+      [fmt(hid.km), 'km de cursos d\'água'], [fmt(D.nascentes?.n), 'nascentes (rede IAT)'],
+      [fmt(esc_.cruzamentos_estrada_n), 'estradas cortando enxurrada'], [pc(car.pct_bacia_coberta), 'da área coberta pelo CAR'],
+      [D.caf?.faixa || fmt(D.caf?.n), 'famílias no CAF'], [fmt(D.outorgas_sigarh?.n), 'outorgas/usos (SIGARH)']
+    ];
+    const muns = (D.municipios_area || []).map(m => `<tr><td>${esc(m.nome)}</td><td class="n">${fmt(m.ha)}</td><td class="n">${pc(m.pct_da_area)}</td><td class="n">${pc(m.pct_mun)}</td><td class="n">${fmt(m.pop)}</td></tr>`).join('');
+    const docx = (D.arquivos || {}).docx;
+    el.innerHTML = `
+      <p class="muted"><a href="index.html">Áreas prioritárias</a> › ${esc(tipoTxt)}</p>
+      <h1>${esc(ID.Manancial)}</h1>
+      <p class="lead">${esc(tipoTxt)} do PSH com ${fmt(ID.area_ha)} ha (${fmt(ID.area_ha / 100, 1)} km²), na grande bacia do ${esc(ID.grande_bacia || 'n.d.')}${ID.sub_bacia ? `, sub-bacia ${esc(ID.sub_bacia)}` : ''}${ID.comite ? `, comitê ${esc(ID.comite)}` : ''}. Municípios: ${esc(ID.municipios.map(m => m.nome).join(', '))}.${ID.contem?.length ? ` Contém as bacias ${esc(ID.contem.join(', '))}.` : ''}${ID.contida_em?.length ? ` Está dentro de ${esc(ID.contida_em.join(', '))}.` : ''}</p>
+      <p><a class="btn" href="map.html?area=${slug}">Ver no mapa</a>${docx ? `<a class="btn sec" href="${base}${encodeURIComponent(docx)}">Baixar relatório (.docx)</a>` : ''}<a class="btn sec" href="${base}dados.json">Dados (JSON)</a></p>
+      <div class="kpis">${kpis.map(([v, t]) => `<div class="kpi"><b>${v}</b><span>${t}</span></div>`).join('')}</div>
+      ${fig('01_localizacao')}
+      ${O._nota ? `<p class="aviso"><b>Nota do levantamento em fontes abertas.</b> ${esc(O._nota)}</p>` : ''}
+      ${O.narrativa?.riscos?.length ? `<div class="aviso"><b>Síntese dos riscos</b><ul>${O.narrativa.riscos.map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>` : ''}
+      <h2>1. Abastecimento, usos da água e governança</h2>
+      ${listaFatos('abastecimento', 'Abastecimento e usos da água')}${narr('outorgas')}
+      ${D.outorgas_sigarh ? `<p>O SIGARH (IAT) registra ${fmt(D.outorgas_sigarh.n)} outorgas ou cadastros de uso de água dentro do perímetro${Object.keys(D.outorgas_sigarh.por_tipo || {}).length ? ': ' + esc(Object.entries(D.outorgas_sigarh.por_tipo).map(([k, v]) => `${v} ${k.toLowerCase()}`).join('; ')) : ''}.</p>` : ''}
+      ${listaFatos('governanca', 'Governança e proteção')}${narr('governanca')}${listaFatos('programas', 'Programas e ações em curso')}
+      <h2>2. Meio físico</h2>
+      ${rel.min_m != null ? `<p>Altitudes de ${fmt(rel.min_m)} a ${fmt(rel.max_m)} m (média ${fmt(rel.media_m)} m; amplitude ${fmt(rel.amplitude_m)} m), pelo MDE ALOS PALSAR 12,5 m. Coeficiente de compacidade Kc = ${fmt(ID.kc_gravelius, 2)}.</p>` : ''}
+      ${narr('drenagem')}${listaFatos('meio_fisico', 'Geologia, solos e erosão')}
+      <div class="figs">${fig('03_declividade')}${fig('g02_declividade')}${fig('05_altimetria')}${fig('g04_altimetria')}${fig('04_solos')}${fig('g03_solos')}</div>
+      <h3>Declividade</h3>${tabela(dec, 'Classe', DECL)}
+      <h3>Solos (classes SiBCS)</h3>${tabela(D.solos?.classes, 'Classe')}${narr('solos')}
+      <h3>Hidrografia</h3><p>${fmt(hid.km, 1)} km de cursos d'água (densidade de drenagem ${fmt(hid.densidade_drenagem_km_km2, 2)} km/km²) e ${fmt(D.nascentes?.n)} nascentes (${fmt(D.nascentes?.por_km2, 2)}/km²). ${hid.nomeados?.length ? 'Cursos nomeados: ' + esc(hid.nomeados.slice(0, 15).join(', ')) + '.' : ''}</p>
+      <h2>3. Clima</h2>
+      ${D.clima?.idr_normais ? `<p>Estação ${esc(D.clima.idr_normais.estacao)} (IAPAR/IDR-Paraná, ${esc(D.clima.idr_normais.periodo)}): ${fmt(D.clima.idr_normais.prec_anual_mm)} mm/ano e ${fmt(D.clima.idr_normais.tmed_anual, 1)} °C de média.</p>` : ''}
+      ${D.clima?.era5_1991_2020 ? `<p>ERA5-Land no centroide (1991-2020): ${fmt(D.clima.era5_1991_2020.prec_anual_mm)} mm/ano; ano mais seco ${esc(D.clima.era5_1991_2020.ano_mais_seco)}, mais chuvoso ${esc(D.clima.era5_1991_2020.ano_mais_chuvoso)}.</p>` : ''}
+      ${listaFatos('eventos', 'Eventos extremos')}
+      <div class="figs">${fig('g09_climograma')}${fig('g10_chuva_anual')}</div>
+      <h2>4. Uso e cobertura da terra</h2>
+      <div class="figs">${fig('02_uso_solo')}${fig('g01_uso_solo')}</div>${tabela(uso, 'Classe (IAT 2012-2016)')}${narr('uso')}
+      <h3>Uso antrópico em APP</h3><p>${fmt(app.area_ha, 1)} ha de uso não natural dentro da APP mínima (30 m dos cursos d'água e 50 m das nascentes).</p>
+      <div class="figs">${fig('07_pressoes')}${fig('g05_app')}</div>
+      <h2>5. Escoamento superficial (modelo pelo relevo)</h2>
+      <p>${fmt(esc_.cruzamentos_estrada_n)} pontos em que caminhos de enxurrada com mais de 5 ha a montante cruzam estradas, e ${fmt(esc_.depressoes_n)} depressões (${fmt(esc_.depressoes_ha, 1)} ha). ${narr('estradas').replace(/<\/?p>/g, '')}</p>
+      ${fig('09_escoamento')}
+      ${(esc_.cruzamentos_top || []).length ? `<h3>Cruzamentos com maior área drenada</h3><table><thead><tr><th class="n">Área a montante (ha)</th><th class="n">Declividade (%)</th><th>Coordenada</th></tr></thead><tbody>${esc_.cruzamentos_top.map(c => `<tr><td class="n">${fmt(c.area_montante_ha, 1)}</td><td class="n">${fmt(c.declividade_pct, 1)}</td><td><a href="map.html?area=${slug}#${c.lat},${c.lon}">${fmt(c.lat, 4)}, ${fmt(c.lon, 4)}</a></td></tr>`).join('')}</tbody></table>` : ''}
+      <p class="aviso">Calculado só pelo relevo (MDE ALOS 12,5 m reamostrado a 30 m, D8). Não considera bueiros, terraços nem drenagem de estrada. É um modelo para orientar a visita de campo, não um laudo.</p>
+      <h2>6. Estrutura fundiária, produção e sociedade</h2>
+      ${car.n_poligonos ? `<p>CAR: ${fmt(car.area_dentro_bacia_ha)} ha dentro do perímetro (${pc(car.pct_bacia_coberta)}). Por classe de módulos fiscais: ${esc(Object.entries(car.por_modulos_fiscais || {}).map(([k, v]) => `${k} MF ${fmt(v.ha_na_bacia)} ha`).join('; '))}.</p>` : ''}
+      <p>${D.caf ? (D.caf.faixa ? `Menos de 3 unidades familiares no CAF (detalhes suprimidos, LGPD). ` : `${fmt(D.caf.n)} unidades familiares no CAF (${fmt(D.caf.area_ha)} ha declarados). `) : ''}${D.adapar_exploracoes ? (D.adapar_exploracoes.faixa ? 'Menos de 3 propriedades com exploração pecuária cadastrada. ' : `${fmt(D.adapar_exploracoes.n_pontos)} propriedades com exploração pecuária cadastrada na ADAPAR. `) : ''}${D.fontes_protegidas ? `${fmt(D.fontes_protegidas.n)} fontes protegidas pelo IDR-Paraná. ` : ''}${D.empresas_agro ? `${fmt(D.empresas_agro.n)} empresas do agro (CNPJ). ` : ''}${D.urs_getec?.n ? `${fmt(D.urs_getec.n)} unidades de referência do IDR. ` : ''}</p>
+      <p class="muted" style="font-size:.85rem">Bases cadastrais (CAF, ADAPAR, IDR, Receita) agregadas por perímetro; nenhum dado pessoal é publicado.</p>
+      <div class="figs">${fig('06_car_territorios')}${fig('g06_car')}${fig('g07_exploracoes')}${fig('g08_municipios')}</div>
+      ${narr('agrotoxicos')}${listaFatos('socioeconomia', 'Economia e produção')}${listaFatos('saude', 'Saúde')}${listaFatos('qualidade_agua', 'Qualidade da água')}
+      <h3>Municípios da área</h3>
+      <table><thead><tr><th>Município</th><th class="n">ha na área</th><th class="n">% da área</th><th class="n">% do município</th><th class="n">População</th></tr></thead><tbody>${muns}</tbody></table>
+      <div class="figs">${fig('g11_populacao')}${fig('g12_vbp')}${fig('g14_caged')}</div>
+      <h2>7. Infraestrutura</h2>
+      <p>${fmt(es.km)} km de estradas (${fmt(es.densidade_km_km2, 2)} km/km²; ${esc(Object.entries(es.por_classe || {}).map(([k, v]) => `${k} ${fmt(v)} km`).join(', '))}), ${fmt(es.rodovias_km)} km de rodovias${es.nomeadas?.length ? ' (' + esc(es.nomeadas.join(', ')) + ')' : ''} e ${fmt(D.ferrovias_km)} km de ferrovias. Rede de distribuição: ${esc(Object.entries(en.distribuicao_km_por_tensao_kv || {}).map(([k, v]) => `${k} kV ${fmt(v)} km`).join(', ') || 'n.d.')}; transmissão ${fmt(en.transmissao_km)} km; ${fmt(en.gd_solar_n)} sistemas de geração solar distribuída (${fmt(en.gd_solar_kw)} kW).</p>
+      ${fig('08_infraestrutura')}
+      ${usadas.length ? `<h2>Referências</h2><ol>${usadas.map(k => `<li id="ref-${esc(k)}" class="ref">${esc(refs[k].ref)}</li>`).join('')}</ol>` : '<p class="muted">Levantamento em fontes abertas ainda não disponível para esta área.</p>'}
+    `;
+  })();
+  </script>
+</body>
+</html>

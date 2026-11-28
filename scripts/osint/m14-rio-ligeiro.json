@@ -1,0 +1,157 @@
+{
+  "_nota": "Fatos levantados por OSINT (fontes abertas) para o pré-diagnóstico da bacia; cada fato cita a chave da referência em 'ref'. Números vêm das fontes citadas, não do pipeline.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Rio Ligeiro (afluente do Ivaí)"
+  ],
+  "narrativa": {
+    "drenagem": "A bacia do rio Ligeiro tem cerca de 775 km², 51.850 m de extensão e 24 afluentes; nasce em Araruna (cerca de 600 m de altitude) e deságua na margem esquerda do Ivaí (Silveira, 2023).",
+    "solos": "No município de Cianorte predominam o Grupo Caiuá (Formação Goio Erê, arenitos), com basaltos da Formação Paranapanema margeando o Ligeiro, e solos das classes Argissolos, Latossolos e Nitossolo; solos arenosos do Caiuá são mais suscetíveis à erosão (Silveira, 2023).",
+    "estradas": "Sulcos erosivos foram observados nas margens de estradas rurais e em áreas agrícolas nos pontos estudados na bacia, em Araruna (Silveira, 2023).",
+    "uso": "Na bacia do manancial, a agricultura ocupa 61% da área, seguida de pastagens (14,5%), florestas nativas (12,9%) e plantios florestais (7%) (Silveira, 2023).",
+    "outorgas": "A montante da captação constam 11 outorgas de captação superficial no SIGARH: 8 para processo industrial, 2 para irrigação e 1 para consumo humano (Silveira, 2023).",
+    "governanca": "O Ligeiro é o novo manancial de Cianorte, com captação prevista de 169 L/s (Silveira, 2023), e a Sanepar já contratou o fornecimento de água bruta do rio a uma indústria avícola (AEN, 24/06/2026).",
+    "riscos": [
+      "Quantidade: a captação de 169 L/s para cerca de 90 mil pessoas (Silveira, 2023) soma-se ao contrato de 54 milhões de litros por mês de água bruta para uma agroindústria (AEN, 2026) e a 11 outorgas a montante, majoritariamente industriais.",
+      "Qualidade e solo: a dissertação classifica os pontos do futuro manancial como alterados (erosão, APPs insuficientes, zona industrial prevista junto a nascente em São Lourenço) e prevê, sem medidas, os mesmos problemas que levaram ao abandono do ribeirão Bolívar (Silveira, 2023)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "O trecho superior do rio Ligeiro é o novo manancial de abastecimento de Cianorte, com vazão nominal de captação prevista de 169 L/s, investimento estimado (2020) de R$ 53,56 milhões, para cerca de 90 mil pessoas, conforme a ANA (2021) citada na dissertação; a conclusão estava prevista para o segundo semestre de 2024.",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "A Sanepar instala a captação no Rio Ligeiro com 18,7 mil metros de adutora até a estação de tratamento na área central de Cianorte, investimento de quase R$ 30 milhões e ampliação de quase 60% na capacidade de produção; a entrada em operação era prevista até o fim do primeiro semestre de 2024, para mais de 82 mil moradores, com abastecimento garantido por 20 anos.",
+        "ref": "aen2023ligeiro",
+        "data": "15/05/2023"
+      },
+      {
+        "texto": "A captação do ribeirão Bolívar, em operação desde a década de 1970, será suspensa quando o novo sistema entrar em operação e passará a auxiliar apenas em emergências.",
+        "ref": "aen2023ligeiro",
+        "data": "15/05/2023"
+      },
+      {
+        "texto": "A área urbana de Cianorte tem três sistemas isolados de abastecimento, alimentados por um manancial superficial (ribeirão Bolívar) e onze poços profundos; o novo projeto prevê captação no Ligeiro, adutora, ampliação da ETA e novo reservatório.",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "Em contrato de 24/06/2026, a Sanepar fornecerá água bruta do rio Ligeiro à Avenorte (indústria avícola na zona rural de Cianorte), 54 milhões de litros por mês, por 60 meses; a empresa processa cerca de 220 mil aves por dia e opera a cerca de 95% da capacidade.",
+        "ref": "aen2026avenorte",
+        "data": "24/06/2026"
+      },
+      {
+        "texto": "Araruna, onde nasce o Ligeiro, tinha em 2010 um sistema isolado abastecido por quatro poços (vazões indicadas de 7,8; 12,3; 4,0 e 4,2 L/s), reservatórios e tratamento simplificado.",
+        "ref": "atlas_araruna",
+        "data": "abr. 2010"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "A lei citada como nº 8.935/89, que trata da proteção de bacias de mananciais de abastecimento público, proíbe no art. 3º, II, empreendimentos potencialmente poluidores como fecularias de mandioca; as indústrias de farinha de mandioca do distrito de São Lourenço são anteriores à captação e captam água do Ligeiro, com fertirrigação dos efluentes no solo.",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "A atualização (2022) do plano diretor de Cianorte prevê Zona Industrial 1 em São Lourenço, margeada por córrego que é nascente do Ligeiro, o que, segundo a autora, fomentará atividades poluidoras na área de manancial.",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "O Comitê das Bacias do Baixo Ivaí e Paraná 1 realizou em 2023 sua primeira reunião do ano, com pauta de revisão do regimento interno e criação de Câmara Técnica de Instrumentos de Gestão.",
+        "ref": "aen2023comites",
+        "data": "28/03/2023"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O Programa de Segurança Hídrica (PSH) do Governo do Paraná com o Banco Mundial soma US$ 263 milhões e prioriza o Arenito Caiuá Expandido (116 municípios), com ações de controle de erosão, saneamento rural, proteção de nascentes e recuperação de mata ciliar.",
+        "ref": "aen2025",
+        "data": "21/07/2025"
+      },
+      {
+        "texto": "Projeto de pesquisa (UniCesumar, RedeAgroParaná, com apoio de SENAR-PR e Fundação Araucária) testa terraços e manejo conservacionista em microrregiões do Arenito Caiuá, entre elas Cianorte (mandioca), na bacia do Ivaí, por quatro anos.",
+        "ref": "noticiasagricolas2021",
+        "data": "27/10/2021"
+      }
+    ],
+    "meio_fisico": [
+      {
+        "texto": "A área do município de Cianorte está sob o Grupo Caiuá (Formação Goio Erê, arenitos) e, ao longo do rio Ligeiro, sob derrames basálticos da Formação Paranapanema (Grupo São Bento); o relevo é o Planalto de Umuarama, com declividades de 6 a 12%, e o clima é Cfa, com 1.600 mm anuais.",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "Na região, voçorocas são comuns desde a década de 1960 por causa dos solos arenosos do Caiuá e se agravam com a urbanização; a autora aponta o assoreamento como uma das causas da troca do Bolívar pelo Ligeiro.",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "Os sete pontos do Protocolo de Conservação de Mananciais (atual e futuro manancial) foram classificados como alterados: erosões, APPs insuficientes, ocupação irregular e zona industrial próxima a nascentes.",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "Segundo a Embrapa, os solos do Arenito Caiuá concentram a maior área de solos altamente suscetíveis à erosão do Paraná.",
+        "ref": "carvalho_caiua",
+        "data": "s.d."
+      }
+    ],
+    "socioeconomia": [
+      {
+        "texto": "Cianorte tinha população estimada de 84.980 habitantes em 2021 (89% urbana em 2010) e área de 811,66 km².",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "No distrito de São Lourenço (Cianorte) há indústrias alimentícias de farinha de mandioca e derivados que captam água superficial do Ligeiro.",
+        "ref": "silveira2023",
+        "data": "2023"
+      }
+    ],
+    "qualidade_agua": [
+      {
+        "texto": "A dissertação aplicou o Protocolo para Conservação de Mananciais em sete pontos (Bolívar e Ligeiro, em Cianorte e Araruna); não foram constatadas indústrias poluidoras nos pontos, mas o prognóstico é de degradação sem medidas de conservação.",
+        "ref": "silveira2023",
+        "data": "2023"
+      }
+    ]
+  },
+  "referencias": {
+    "silveira2023": {
+      "cit": "Silveira, 2023",
+      "ref": "SILVEIRA, M. S. M. Avaliação ambiental dos mananciais de abastecimento público de Cianorte – PR. 2023. Dissertação (Mestrado Profissional em Rede Nacional em Gestão e Regulação de Recursos Hídricos, ProfÁgua) – Universidade Tecnológica Federal do Paraná, Campo Mourão, 2023. Disponível em: https://repositorio.utfpr.edu.br/jspui/bitstream/1/33110/1/avaliacaomananciaiscianorte.pdf. Acesso em: 27 nov. 2026."
+    },
+    "aen2023ligeiro": {
+      "cit": "AEN, 2023",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar instala captação no Rio Ligeiro e amplia em 60% produção de água em Cianorte. 15 maio 2023. Disponível em: https://www.parana.pr.gov.br/Audio/Sanepar-instala-captacao-no-Rio-Ligeiro-e-amplia-em-60-producao-de-agua-em-Cianorte. Acesso em: 27 nov. 2026."
+    },
+    "aen2026avenorte": {
+      "cit": "AEN, 2026",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar vai fornecer água bruta em contrato especial com indústria no Noroeste. 24 jun. 2026. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-vai-fornecer-agua-bruta-em-contrato-especial-com-industria-no-Noroeste. Acesso em: 27 nov. 2026."
+    },
+    "atlas_araruna": {
+      "cit": "ANA, Atlas Abastecimento, 2010 (Araruna)",
+      "ref": "AGÊNCIA NACIONAL DE ÁGUAS (ANA). Atlas do Abastecimento de Água: Araruna (PR), sistema isolado, abr. 2010. Disponível em: https://portal1.snirh.gov.br/arquivos/Atlas_Abastecimento/5918-Araruna.pdf. Acesso em: 27 nov. 2026."
+    },
+    "aen2023comites": {
+      "cit": "AEN, 2023 (comitês)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Três Comitês de Bacias Hidrográficas abrem debate sobre o uso adequado da água. 28 mar. 2023. Disponível em: https://www.parana.pr.gov.br/Audio/Tres-Comites-de-Bacias-Hidrograficas-abrem-debate-sobre-o-uso-adequado-da-agua. Acesso em: 27 nov. 2026."
+    },
+    "noticiasagricolas2021": {
+      "cit": "Notícias Agrícolas/CNA, 2021",
+      "ref": "NOTÍCIAS AGRÍCOLAS (a partir de CNA). Pesquisa busca soluções para conter erosão no Noroeste. 27 out. 2021. Disponível em: https://www.noticiasagricolas.com.br/noticia/301021. Acesso em: 27 nov. 2026."
+    },
+    "aen2025": {
+      "cit": "AEN, 2025",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estado e Banco Mundial alinham próximas ações do Programa de Segurança Hídrica. 21 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Estado-e-Banco-Mundial-alinham-proximas-acoes-do-Programa-de-Seguranca-Hidrica. Acesso em: 27 nov. 2026."
+    },
+    "carvalho_caiua": {
+      "cit": "Carvalho, EMBRAPA",
+      "ref": "CARVALHO, A. P. de. Solos do Arenito Caiuá. In: Solos altamente suscetíveis à erosão (IX Reunião Brasileira de Manejo e Conservação do Solo e da Água). Centro Nacional de Pesquisa de Solos, EMBRAPA, Curitiba. Disponível em: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/303452/1/CARVALHO-A.-P.-Solos-do-Arenito-Caiua.pdf. Acesso em: 27 nov. 2026."
+    }
+  }
+}

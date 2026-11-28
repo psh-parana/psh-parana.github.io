@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Método e fontes · PSH Paraná</title>
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/icone.svg" alt="" /> <b>PSH Paraná</b> <span>método e fontes</span></a>
+    <nav><a href="index.html">Início</a><a href="map.html">Mapa interativo</a><a href="painel.html">Painel comparativo</a><a href="metodo.html" aria-current="page">Método e fontes</a></nav>
+  </header>
+  <main>
+    <h1>Método e fontes</h1>
+    <h2>Perímetros</h2>
+    <p>Áreas prioritárias do PSH (shapefiles IDR-Paraná/IAT, out.-nov. 2026): 27 bacias de manancial, 4 bacias de alta demanda hídrica, Noroeste Expandido (116 municípios e proposição de 136 municípios) e Grandes Bacias Prioritárias. As bacias têm pré-diagnóstico completo; os recortes regionais têm painel agregado por município.</p>
+    <h2>Recorte das camadas</h2>
+    <ul>
+      <li>Camadas públicas do DataGeo Paraná · Comando (municípios, UCs, terras indígenas, quilombolas, faxinais, assentamentos, pivôs, rodovias, ferrovias, estradas OSM, rede de distribuição e transmissão, usinas, subestações, armazéns, CEASAs, equipamentos SUAS, ADAPAR, conectividade, GD solar, ottobacias, CAR por classe de módulos fiscais) recortadas pela união das áreas; o CAR só nas 31 bacias.</li>
+      <li>Bases estaduais por bacia: uso e cobertura da terra IAT 2012-2016 (nível II), rede hidrográfica ottocodificada IAT 2020, solos EMBRAPA/IAPAR 1:250.000. Nascentes derivadas do início dos trechos de 1ª ordem; APP mínima de 30 m dos cursos d'água e 50 m das nascentes (Lei 12.651/2012).</li>
+      <li>Relevo: MDE ALOS PALSAR 12,5 m. Declividade e faixas de altitude a 25 m (sieve de 0,5 ha), curvas de 20 m, e modelo de escoamento D8 a 30 m (WhiteboxTools): caminhos da enxurrada, estradas cortando a enxurrada (mais de 5 ha a montante) e depressões. É um modelo pelo relevo, não um laudo.</li>
+      <li>Camadas do GeoPR ao vivo no mapa (outorgas, licenciamento, nascentes FBDS, solos, litologia, geomorfologia, curvas 1:50.000), sem recorte.</li>
+      <li>Toda feição publicada traz o campo <code>areas</code> com as áreas que intercepta; o filtro do mapa usa esse campo. Armazenamento em SIRGAS 2000 (EPSG:4674); áreas e extensões em SIRGAS 2000 / UTM 22S (EPSG:31982).</li>
+    </ul>
+    <h2>Pré-diagnóstico</h2>
+    <p>Gerado pelo mesmo pipeline usado na caracterização da bacia do Ribeirão Araras (Paranavaí), generalizado para vários municípios: identificação e morfometria, meio físico, clima (estação IDR-Paraná, ERA5-Land, BR-DWGD), uso da terra e APP, escoamento, estrutura fundiária, produção e sociedade, infraestrutura e contexto municipal (IBGE SIDRA, SEAB/DERAL, Novo CAGED, SIPT). O levantamento em fontes abertas (OSINT) registra cada fato com referência e data; lacunas ficam como lacunas, sem preenchimento.</p>
+    <h2>LGPD</h2>
+    <p>O IDR-Paraná é controlador dos dados que trata. Bases com dado pessoal (CAF, cadastro pecuário da ADAPAR, fontes protegidas, URs e agroindústrias do IDR, CNPJ do agro, CNES) entram só como contagens e áreas agregadas por perímetro. A GD solar mantém apenas posição arredondada pela ANEEL e potência. Nenhum nome, CPF, CNPJ ou ponto de pessoa é publicado.</p>
+    <h2>Reprodução</h2>
+    <pre style="background:#fff;border:1px solid var(--linha);padding:12px;border-radius:8px;overflow:auto">py -3.12 scripts/areas.py
+py -3.12 scripts/recortar.py
+py -3.12 scripts/relevo.py
+py -3.12 scripts/caracterizar.py --todas
+py -3.12 scripts/caracterizar_docx.py --todas
+py -3.12 scripts/publicar.py</pre>
+  </main>
+</body>
+</html>

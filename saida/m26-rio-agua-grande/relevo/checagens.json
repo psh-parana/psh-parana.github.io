@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 82.9,
+ "pct_rede_principal_ate_60m_hidro": 50.1,
+ "n_linhas": 2349,
+ "n_cruzamentos": 97,
+ "n_depressoes": 121,
+ "limiar_fino_ha": 1.0,
+ "slug": "m26-rio-agua-grande",
+ "area_ha": 4409.3,
+ "soma_declividade_ha": 4409.3,
+ "soma_altimetria_ha": 4409.3,
+ "n_curvas": 20,
+ "falhas": []
+}

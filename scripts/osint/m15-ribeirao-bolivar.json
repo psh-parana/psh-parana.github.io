@@ -1,0 +1,133 @@
+{
+  "_nota": "Fatos levantados por OSINT (fontes abertas) para o pré-diagnóstico da bacia; cada fato cita a chave da referência em 'ref'. Números vêm das fontes citadas, não do pipeline.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Rio Bolívar"
+  ],
+  "narrativa": {
+    "drenagem": "O ribeirão Bolívar pertence à microbacia do rio do Índio, na bacia do Ivaí, com área de contribuição de 24,4 km² até a captação (Silveira, 2023).",
+    "solos": "Predominam solos arenosos do Grupo Caiuá (Argissolos, Latossolos e Nitossolo no município), de alta suscetibilidade à erosão (Silveira, 2023).",
+    "uso": "Pastagens ocupam 64,7% da bacia, seguidas de agricultura (18,1%), florestas nativas (9,2%) e áreas urbanizadas (4%) (Silveira, 2023).",
+    "outorgas": "A montante da captação há 10 outorgas de captação superficial, todas para dessedentação animal (SIGARH, apud Silveira, 2023).",
+    "governanca": "O manancial foi enquadrado como classe 1 pela Portaria SUREHMA nº 019/92 (Silveira, 2023) e a captação será suspensa com a entrada do Ligeiro (AEN, 15/05/2023).",
+    "riscos": [
+      "Qualidade: bacia degradada por expansão urbana e uso do solo; em períodos chuvosos a turbidez pode interromper a captação, deixando a população desabastecida (Silveira, 2023).",
+      "Transição: a substituição pelo Ligeiro deixa o Bolívar como reserva emergencial, mas com o mesmo quadro de erosão, assoreamento e voçorocas na borda urbana de Cianorte (Silveira, 2023)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "O ribeirão Bolívar é, desde a década de 1970, o manancial de abastecimento de Cianorte, com área de contribuição de 24,4 km² até a captação e vazão nominal de 131,9 L/s.",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "A captação do Bolívar será suspensa quando o sistema do Rio Ligeiro entrar em operação (previsão: até o fim do primeiro semestre de 2024) e passará a servir apenas em emergências; a Sanepar atende mais de 82 mil moradores de Cianorte.",
+        "ref": "aen2023ligeiro",
+        "data": "15/05/2023"
+      },
+      {
+        "texto": "Em períodos chuvosos a alteração acentuada da turbidez pode interromper a captação por impossibilidade de tratamento, deixando a população desabastecida; a Sanepar buscou outro rio para substituir o Bolívar.",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "O ribeirão encontra-se assoreado em diversos pontos, dificultando a captação, uma das principais causas da mudança para o Ligeiro.",
+        "ref": "silveira2023",
+        "data": "2023"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "O manancial foi enquadrado como classe 1 pela Portaria SUREHMA nº 019/92.",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "A bacia do Bolívar tem 10 outorgas de captação superficial a montante, todas para dessedentação de animais.",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "O Comitê das Bacias do Baixo Ivaí e Paraná 1 realizou em 2023 sua primeira reunião do ano, com pauta de revisão do regimento interno e criação de Câmara Técnica de Instrumentos de Gestão.",
+        "ref": "aen2023comites",
+        "data": "28/03/2023"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O Programa de Recursos Naturais e Sustentabilidade (PRNS) do IDR-Paraná, em cooperação com a Sanepar (termo de 30/01/2025), começa por 25 microbacias de abastecimento, com manejo integrado de microbacias, conservação de solo e água e recuperação de APP.",
+        "ref": "idr2025",
+        "data": "30/01/2025"
+      },
+      {
+        "texto": "O PSH (Governo do Paraná e Banco Mundial) soma US$ 263 milhões e prioriza o Arenito Caiuá Expandido, com ações de controle de erosão, proteção de nascentes e recuperação de mata ciliar.",
+        "ref": "aen2025",
+        "data": "21/07/2025"
+      },
+      {
+        "texto": "Pesquisa com terraços e manejo conservacionista no Arenito Caiuá inclui a microrregião de Cianorte (mandioca), na bacia do Ivaí.",
+        "ref": "noticiasagricolas2021",
+        "data": "27/10/2021"
+      }
+    ],
+    "meio_fisico": [
+      {
+        "texto": "As voçorocas são comuns em Cianorte desde a década de 1960 pelos solos arenosos do Caiuá e se agravam com a urbanização; uma delas, no loteamento Parque das Nações, fica a cerca de 2 km do Bolívar, causada por falhas em rede pluvial, com projeto de contenção estimado em R$ 8 milhões aguardando recursos (2023).",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "Pastagens (64,7%) e agricultura (18,1%) dominam o uso do solo da bacia; áreas urbanizadas somam 4% e solo exposto ou mineração 0,1%.",
+        "ref": "silveira2023",
+        "data": "2023"
+      },
+      {
+        "texto": "A bacia do Bolívar apresenta problemas ambientais por expansão urbana desordenada e falta de práticas de conservação do solo.",
+        "ref": "silveira2023",
+        "data": "2023"
+      }
+    ],
+    "socioeconomia": [
+      {
+        "texto": "Cianorte tinha população estimada de 84.980 habitantes em 2021 (89% urbana em 2010) e área de 811,66 km².",
+        "ref": "silveira2023",
+        "data": "2023"
+      }
+    ],
+    "qualidade_agua": [
+      {
+        "texto": "Os pontos do atual manancial (Bolívar) e do futuro (Ligeiro) foram classificados como alterados pelo Protocolo para Conservação de Mananciais, com erosões, desrespeito a APPs e ocupação urbana irregular.",
+        "ref": "silveira2023",
+        "data": "2023"
+      }
+    ]
+  },
+  "referencias": {
+    "silveira2023": {
+      "cit": "Silveira, 2023",
+      "ref": "SILVEIRA, M. S. M. Avaliação ambiental dos mananciais de abastecimento público de Cianorte – PR. 2023. Dissertação (Mestrado Profissional em Rede Nacional em Gestão e Regulação de Recursos Hídricos, ProfÁgua) – Universidade Tecnológica Federal do Paraná, Campo Mourão, 2023. Disponível em: https://repositorio.utfpr.edu.br/jspui/bitstream/1/33110/1/avaliacaomananciaiscianorte.pdf. Acesso em: 27 nov. 2026."
+    },
+    "aen2023ligeiro": {
+      "cit": "AEN, 2023",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar instala captação no Rio Ligeiro e amplia em 60% produção de água em Cianorte. 15 maio 2023. Disponível em: https://www.parana.pr.gov.br/Audio/Sanepar-instala-captacao-no-Rio-Ligeiro-e-amplia-em-60-producao-de-agua-em-Cianorte. Acesso em: 27 nov. 2026."
+    },
+    "aen2023comites": {
+      "cit": "AEN, 2023 (comitês)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Três Comitês de Bacias Hidrográficas abrem debate sobre o uso adequado da água. 28 mar. 2023. Disponível em: https://www.parana.pr.gov.br/Audio/Tres-Comites-de-Bacias-Hidrograficas-abrem-debate-sobre-o-uso-adequado-da-agua. Acesso em: 27 nov. 2026."
+    },
+    "noticiasagricolas2021": {
+      "cit": "Notícias Agrícolas/CNA, 2021",
+      "ref": "NOTÍCIAS AGRÍCOLAS (a partir de CNA). Pesquisa busca soluções para conter erosão no Noroeste. 27 out. 2021. Disponível em: https://www.noticiasagricolas.com.br/noticia/301021. Acesso em: 27 nov. 2026."
+    },
+    "idr2025": {
+      "cit": "IDR-Paraná, 2025",
+      "ref": "IDR-PARANÁ. IDR-Paraná oficializa termo de cooperação com Sanepar para execução de programa de segurança hídrica e sustentabilidade no campo. Notícia, 30 jan. 2025. Disponível em: https://www.idrparana.pr.gov.br/Noticia/IDR-Parana-oficializa-termo-de-cooperacao-com-Sanepar-para-execucao-de-programa-de. Acesso em: 27 nov. 2026."
+    },
+    "aen2025": {
+      "cit": "AEN, 2025",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estado e Banco Mundial alinham próximas ações do Programa de Segurança Hídrica. 21 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Estado-e-Banco-Mundial-alinham-proximas-acoes-do-Programa-de-Seguranca-Hidrica. Acesso em: 27 nov. 2026."
+    }
+  }
+}

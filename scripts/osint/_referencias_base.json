@@ -1,0 +1,94 @@
+{
+ "psh": {
+  "cit": "IDR-Paraná/IAT, 2026",
+  "ref": "PARANÁ. Programa de Segurança Hídrica do Paraná (PSH). Áreas prioritárias: bacias de manancial, bacias de alta demanda hídrica, Noroeste Expandido e Grandes Bacias (shapefiles PSH_Areas Prioritarias, out.-nov. 2026). Curitiba: IDR-Paraná/IAT, 2026."
+ },
+ "geopr": {
+  "cit": "IAT/GeoPR, 2016",
+  "ref": "INSTITUTO ÁGUA E TERRA (IAT). Mapeamento de Uso e Cobertura da Terra do Estado do Paraná 2012-2016. GeoPR, Curitiba. Disponível em: https://geopr.iat.pr.gov.br/. Acesso em: 27 nov. 2026."
+ },
+ "iat_hidro": {
+  "cit": "IAT, 2020",
+  "ref": "INSTITUTO ÁGUA E TERRA (IAT). Rede hidrográfica ottocodificada do Paraná 2020 (rede_otto_trech_drena_2020_iat). GeoPR. Disponível em: https://geopr.iat.pr.gov.br/. Acesso em: 27 nov. 2026."
+ },
+ "solos": {
+  "cit": "EMBRAPA/IAPAR, 2008",
+  "ref": "BHERING, S. B.; SANTOS, H. G. (ed.). Mapa de solos do Estado do Paraná, escala 1:250.000. Rio de Janeiro: Embrapa Solos; Embrapa Florestas; IAPAR, 2008. Base vetorial via IAT/GeoPR."
+ },
+ "alos": {
+  "cit": "ASF/JAXA, 2015",
+  "ref": "ALASKA SATELLITE FACILITY (ASF); JAXA. ALOS PALSAR Radiometric Terrain Corrected high resolution (12,5 m) DEM. 2015. Mosaico estadual IDR-Paraná (MDE_PR_12_5m.tif). Disponível em: https://asf.alaska.edu/. Acesso em: 27 nov. 2026."
+ },
+ "whitebox": {
+  "cit": "Lindsay, 2016",
+  "ref": "LINDSAY, J. B. Whitebox GAT: a case study in geomorphometric analysis. Computers & Geosciences, v. 95, p. 75-84, 2016. Ferramentas D8, breach depressions e extract streams (WhiteboxTools)."
+ },
+ "villela": {
+  "cit": "Villela e Mattos, 1975",
+  "ref": "VILLELA, S. M.; MATTOS, A. Hidrologia aplicada. São Paulo: McGraw-Hill do Brasil, 1975."
+ },
+ "lei12651": {
+  "cit": "Brasil, 2012",
+  "ref": "BRASIL. Lei nº 12.651, de 25 de maio de 2012. Dispõe sobre a proteção da vegetação nativa. Diário Oficial da União, Brasília, 28 maio 2012."
+ },
+ "dgp": {
+  "cit": "DGP-comando, 2026",
+  "ref": "DATAGEO PARANÁ · COMANDO (DGP-comando). Camadas estaduais e indicadores municipais (municipios-info, aspectos-fisicos, car-municipios, protecao-social, modulos-fiscais, getec). Disponível em: https://dgp-comando.github.io/. Acesso em: 27 nov. 2026."
+ },
+ "sicar": {
+  "cit": "SICAR/SFB, 2026",
+  "ref": "SERVIÇO FLORESTAL BRASILEIRO. Sistema Nacional de Cadastro Ambiental Rural (SICAR): imóveis ativos do Paraná (WFS). Disponível em: https://www.car.gov.br/. Acesso em: 27 nov. 2026."
+ },
+ "sigarh": {
+  "cit": "IAT/SIGARH, 2026",
+  "ref": "INSTITUTO ÁGUA E TERRA (IAT). Outorgas SIGARH (serviço outorgas_sigarh, GeoPR). Consulta por perímetro em 27 nov. 2026. Disponível em: https://geopr.iat.pr.gov.br/."
+ },
+ "caf": {
+  "cit": "MDA/CAF, 2026",
+  "ref": "BRASIL. Ministério do Desenvolvimento Agrário. Cadastro Nacional da Agricultura Familiar (CAF), base georreferenciada do Paraná agregada por perímetro (sem dado pessoal), via DGP-comando. 2026."
+ },
+ "adapar": {
+  "cit": "ADAPAR, 2026",
+  "ref": "AGÊNCIA DE DEFESA AGROPECUÁRIA DO PARANÁ (ADAPAR). Cadastro de explorações pecuárias, agregado por perímetro (sem dado pessoal), via DGP-comando. 2026."
+ },
+ "idr_normais": {
+  "cit": "IDR-Paraná, médias históricas",
+  "ref": "INSTITUTO DE DESENVOLVIMENTO RURAL DO PARANÁ (IDR-Paraná). Médias históricas das estações agrometeorológicas. Disponível em: https://www.idrparana.pr.gov.br/. Acesso em: 27 nov. 2026."
+ },
+ "era5": {
+  "cit": "ECMWF/Open-Meteo, 2026",
+  "ref": "MUÑOZ-SABATER, J. et al. ERA5-Land: a state-of-the-art global reanalysis dataset for land applications. Earth System Science Data, v. 13, p. 4349-4383, 2021. Série 1991-2020 via API Open-Meteo (https://open-meteo.com/). Acesso em: 27 nov. 2026."
+ },
+ "brdwgd": {
+  "cit": "Xavier et al., 2022",
+  "ref": "XAVIER, A. C. et al. New improved Brazilian daily weather gridded data (1961-2020). International Journal of Climatology, v. 42, n. 16, p. 8390-8404, 2022. Normal 1990-2019 por município via DGP-comando."
+ },
+ "ibge_sidra": {
+  "cit": "IBGE/SIDRA, 2026",
+  "ref": "INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). SIDRA: Censo 2022, PIB dos Municípios, PPM 2023, PAM 2023, Censo Agropecuário 2017. Disponível em: https://sidra.ibge.gov.br/. Acesso em: 27 nov. 2026."
+ },
+ "censo_parana": {
+  "cit": "IBGE, Censos 1991-2022",
+  "ref": "INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). Censos Demográficos 1991, 2000, 2010 e 2022: população residente por situação do domicílio (compilação censo-parana)."
+ },
+ "vbp": {
+  "cit": "SEAB/DERAL, VBP",
+  "ref": "PARANÁ. Secretaria da Agricultura e do Abastecimento (SEAB/DERAL). Valor Bruto da Produção Agropecuária por município (compilação vbp-parana). Disponível em: https://www.agricultura.pr.gov.br/. Acesso em: 27 nov. 2026."
+ },
+ "caged": {
+  "cit": "MTE/Novo CAGED",
+  "ref": "BRASIL. Ministério do Trabalho e Emprego. Novo CAGED: movimentação do emprego formal, CNAE seção A (compilação emprego-agro-parana)."
+ },
+ "aneel": {
+  "cit": "ANEEL/EPE, 2025",
+  "ref": "AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA (ANEEL). BDGD COPEL-DIS e relação de empreendimentos de geração distribuída; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Linhas de transmissão. Via DGP-comando."
+ },
+ "osm": {
+  "cit": "OpenStreetMap, 2026",
+  "ref": "OPENSTREETMAP CONTRIBUTORS. Extrato Geofabrik Sul (ODbL). Disponível em: https://www.openstreetmap.org/. Acesso em: 27 nov. 2026."
+ },
+ "esri": {
+  "cit": "Esri",
+  "ref": "ESRI. World Imagery e World Gray Canvas (fundos cartográficos dos mapas)."
+ }
+}

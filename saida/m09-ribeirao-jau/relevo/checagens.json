@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 50.3,
+ "pct_rede_principal_ate_60m_hidro": 38.0,
+ "n_linhas": 1253,
+ "n_cruzamentos": 24,
+ "n_depressoes": 70,
+ "limiar_fino_ha": 1.0,
+ "slug": "m09-ribeirao-jau",
+ "area_ha": 2423.4,
+ "soma_declividade_ha": 2423.4,
+ "soma_altimetria_ha": 2423.4,
+ "n_curvas": 16,
+ "falhas": []
+}

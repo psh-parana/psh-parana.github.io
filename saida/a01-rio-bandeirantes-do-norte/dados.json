@@ -1,0 +1,2430 @@
+{
+ "meta": {
+  "gerado_em": "2026-11-27",
+  "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
+  "crs_armazenamento": "EPSG:4674",
+  "crs_metrico": "EPSG:31982",
+  "script": "caracterizar.py"
+ },
+ "identificacao": {
+  "slug": "a01-rio-bandeirantes-do-norte",
+  "Manancial": "Rio Bandeirantes do Norte",
+  "tipo": "alta_demanda",
+  "codigo_psh": 1.0,
+  "grande_bacia": "Rio Pirapó",
+  "sub_bacia": null,
+  "comite": null,
+  "prns": null,
+  "contem": [
+   "m10-ribeirao-do-notimbo",
+   "m09-ribeirao-jau",
+   "m08-ribeirao-ema"
+  ],
+  "contida_em": [],
+  "municipios": [
+   {
+    "cod": "4111902",
+    "nome": "Jaguapitã",
+    "ha": 28041.2,
+    "pct_mun": 59.35
+   },
+   {
+    "cod": "4123402",
+    "nome": "Santa Fé",
+    "ha": 24631.9,
+    "pct_mun": 88.22
+   },
+   {
+    "cod": "4122404",
+    "nome": "Rolândia",
+    "ha": 23201.7,
+    "pct_mun": 49.96
+   },
+   {
+    "cod": "4102109",
+    "nome": "Astorga",
+    "ha": 16816.1,
+    "pct_mun": 38.73
+   },
+   {
+    "cod": "4105904",
+    "nome": "Colorado",
+    "ha": 15468.3,
+    "pct_mun": 38.38
+   },
+   {
+    "cod": "4116307",
+    "nome": "Munhoz de Melo",
+    "ha": 13157.1,
+    "pct_mun": 99.32
+   },
+   {
+    "cod": "4119657",
+    "nome": "Pitangueiras",
+    "ha": 12373.6,
+    "pct_mun": 100.0
+   },
+   {
+    "cod": "4113601",
+    "nome": "Lobato",
+    "ha": 10674.3,
+    "pct_mun": 45.31
+   },
+   {
+    "cod": "4109203",
+    "nome": "Guaraci",
+    "ha": 9621.7,
+    "pct_mun": 45.69
+   },
+   {
+    "cod": "4116406",
+    "nome": "Nossa Senhora das Graças",
+    "ha": 7324.6,
+    "pct_mun": 38.97
+   },
+   {
+    "cod": "4122701",
+    "nome": "Sabáudia",
+    "ha": 4100.9,
+    "pct_mun": 22.21
+   },
+   {
+    "cod": "4101507",
+    "nome": "Arapongas",
+    "ha": 1542.0,
+    "pct_mun": 4.11
+   },
+   {
+    "cod": "4110003",
+    "nome": "Iguaraçu",
+    "ha": 153.5,
+    "pct_mun": 0.96
+   },
+   {
+    "cod": "4118105",
+    "nome": "Paranacity",
+    "ha": 3.3,
+    "pct_mun": 0.01
+   }
+  ],
+  "NomeMunicipio": "Jaguapitã",
+  "CodIBGE": "4111902",
+  "area_ha": 167110.14,
+  "perimetro_km": 244.03,
+  "centroide": {
+   "lat": -23.1,
+   "lon": -51.7
+  },
+  "bbox": [
+   -52.07,
+   -23.41,
+   -51.38,
+   -22.83
+  ],
+  "kc_gravelius": 1.67,
+  "extensao_ns_km": 64.89,
+  "extensao_eo_km": 69.95
+ },
+ "uso_solo": {
+  "Agricultura Anual": {
+   "ha": 96924.92,
+   "pct": 58.0
+  },
+  "Pastagem/Campo": {
+   "ha": 42795.33,
+   "pct": 25.61
+  },
+  "Floresta Nativa": {
+   "ha": 14058.73,
+   "pct": 8.41
+  },
+  "Várzea": {
+   "ha": 3516.82,
+   "pct": 2.1
+  },
+  "Agricultura Perene": {
+   "ha": 3450.44,
+   "pct": 2.06
+  },
+  "Área Urbanizada": {
+   "ha": 2808.89,
+   "pct": 1.68
+  },
+  "Plantios Florestais": {
+   "ha": 2073.29,
+   "pct": 1.24
+  },
+  "Área Construída": {
+   "ha": 1083.18,
+   "pct": 0.65
+  },
+  "Corpos d’Água": {
+   "ha": 331.1,
+   "pct": 0.2
+  },
+  "Solo Exposto/Mineração": {
+   "ha": 55.56,
+   "pct": 0.03
+  }
+ },
+ "declividade": {
+  "003a008": {
+   "ha": 90626.32,
+   "pct": 54.23
+  },
+  "008a015": {
+   "ha": 56028.61,
+   "pct": 33.53
+  },
+  "000a003": {
+   "ha": 12290.45,
+   "pct": 7.35
+  },
+  "015a025": {
+   "ha": 7672.33,
+   "pct": 4.59
+  },
+  "025a045": {
+   "ha": 492.17,
+   "pct": 0.29
+  }
+ },
+ "altimetria": {
+  "300 a 400 m": {
+   "ha": 17132.79,
+   "pct": 10.25
+  },
+  "400 a 500 m": {
+   "ha": 59374.58,
+   "pct": 35.53
+  },
+  "500 a 600 m": {
+   "ha": 56794.69,
+   "pct": 33.99
+  },
+  "600 a 700 m": {
+   "ha": 24884.3,
+   "pct": 14.89
+  },
+  "700 a 800 m": {
+   "ha": 8791.91,
+   "pct": 5.26
+  },
+  "800 a 900 m": {
+   "ha": 131.61,
+   "pct": 0.08
+  }
+ },
+ "solos": {
+  "classes": {
+   "LATOSSOLOS": {
+    "ha": 100744.54,
+    "pct": 60.29
+   },
+   "NITOSSOLOS": {
+    "ha": 39471.28,
+    "pct": 23.62
+   },
+   "ARGISSOLOS": {
+    "ha": 26368.92,
+    "pct": 15.78
+   },
+   "ÁREAS URBANAS": {
+    "ha": 518.03,
+    "pct": 0.31
+   }
+  },
+  "unidades_sbcs": {
+   "LVef1": {
+    "ha": 100744.54,
+    "pct": 60.29
+   },
+   "NVef3": {
+    "ha": 39471.28,
+    "pct": 23.62
+   },
+   "PVd2": {
+    "ha": 26368.92,
+    "pct": 15.78
+   }
+  }
+ },
+ "conflito_app": {
+  "area_ha": 2920.59,
+  "por_classe": {
+   "Pastagem/Campo": {
+    "ha": 1632.73,
+    "pct": 0.98
+   },
+   "Agricultura Anual": {
+    "ha": 1137.62,
+    "pct": 0.68
+   },
+   "Plantios Florestais": {
+    "ha": 95.53,
+    "pct": 0.06
+   },
+   "Agricultura Perene": {
+    "ha": 34.87,
+    "pct": 0.02
+   },
+   "Área Urbanizada": {
+    "ha": 13.1,
+    "pct": 0.01
+   },
+   "Área Construída": {
+    "ha": 5.89,
+    "pct": 0.0
+   },
+   "Solo Exposto/Mineração": {
+    "ha": 0.84,
+    "pct": 0.0
+   }
+  },
+  "metodo": "uso não natural (IAT 2012-2016) dentro de 30 m dos cursos d'água e 50 m das nascentes"
+ },
+ "ucs": [],
+ "ucs_federais": [],
+ "assentamentos": [],
+ "terras_indigenas": [],
+ "quilombolas": [],
+ "faxinais_territorios": [],
+ "pivos": {
+  "n": 9,
+  "area_ha": 672.22
+ },
+ "car": {
+  "n_poligonos": 4851,
+  "area_dentro_bacia_ha": 149779.65,
+  "pct_bacia_coberta": 89.63,
+  "por_modulos_fiscais": {
+   "0-4": {
+    "n": 4227,
+    "ha_na_bacia": 60801.58
+   },
+   "4-10": {
+    "n": 394,
+    "ha_na_bacia": 30875.43
+   },
+   "10-20": {
+    "n": 152,
+    "ha_na_bacia": 25754.15
+   },
+   "20-50": {
+    "n": 68,
+    "ha_na_bacia": 23259.11
+   },
+   ">50": {
+    "n": 10,
+    "ha_na_bacia": 12671.02
+   }
+  },
+  "nota": "Contagem de polígonos do grid do DGP-comando; imóveis que cruzam a borda das células de 0,25° aparecem partidos."
+ },
+ "hidrografia": {
+  "km": 1441.99,
+  "densidade_drenagem_km_km2": 0.86,
+  "por_strahler": {
+   "1": 736.94,
+   "2": 328.13,
+   "3": 162.65,
+   "4": 95.22,
+   "5": 119.05
+  },
+  "nomeados": [
+   "Córrego Bálsamo",
+   "Córrego Comprido",
+   "Córrego Coruja",
+   "Córrego Cristalino",
+   "Córrego Ibitipoca",
+   "Córrego Iguata",
+   "Córrego Lagosta",
+   "Córrego Marata",
+   "Córrego do Urutagua",
+   "Ribeirão Driades",
+   "Ribeirão Fernão Dias ou do Barro",
+   "Ribeirão Piramangueira",
+   "Ribeirão Santa Rita",
+   "Ribeirão da Araruna",
+   "Ribeirão das Pitangueiras",
+   "Ribeirão do Araca",
+   "Ribeirão do Interventor",
+   "Rio Bandeirantes do Norte",
+   "Água B1",
+   "Água Barro Preto",
+   "Água Bela Vista",
+   "Água Bonita",
+   "Água Branca",
+   "Água Butia",
+   "Água Canabi",
+   "Água Caraima",
+   "Água Carioca",
+   "Água Cebolão",
+   "Água Cristalino",
+   "Água Diamante",
+   "Água Doce",
+   "Água Fe",
+   "Água Figueira",
+   "Água Floresta",
+   "Água Florida",
+   "Água Fortuna",
+   "Água Funda",
+   "Água Grajaú",
+   "Água Granada",
+   "Água Grauna"
+  ],
+  "dominialidade": {
+   "Estadual": 1441.99
+  }
+ },
+ "nascentes": {
+  "n": 646,
+  "por_km2": 0.39,
+  "metodo": "início dos trechos de 1ª ordem da rede ottocodificada IAT 2020"
+ },
+ "estradas": {
+  "km": 2157.19,
+  "densidade_km_km2": 1.29,
+  "por_classe": {
+   "rurais": 1467.53,
+   "urbanas": 689.66
+  },
+  "rodovias_km": 216.91,
+  "nomeadas": [
+   "BR-369",
+   "PR-170",
+   "PR-218",
+   "PR-317",
+   "PR-340",
+   "PR-340;PR-937",
+   "PR-444",
+   "PR-454",
+   "PR-454;PR-937",
+   "PR-458",
+   "PR-461",
+   "PR-463",
+   "PR-542",
+   "PR-547",
+   "PR-550",
+   "PR-937",
+   "PR-986"
+  ]
+ },
+ "ferrovias_km": 7.71,
+ "energia": {
+  "distribuicao_km_por_tensao_kv": {
+   "13.8": 688.05,
+   "34.5": 1270.58
+  },
+  "transmissao_km": 7.03,
+  "subestacoes_n": 0,
+  "usinas": [
+   {
+    "tipo": "pch",
+    "nome": "Salto Bandeirantes",
+    "pot_kw": 4200.0,
+    "alt": null
+   },
+   {
+    "tipo": "cgh",
+    "nome": "Fazenda Junqueira",
+    "pot_kw": 2750.0,
+    "alt": null
+   },
+   {
+    "tipo": "cgh",
+    "nome": "Foz do Fernão Dias",
+    "pot_kw": 1150.0,
+    "alt": null
+   },
+   {
+    "tipo": "cgh",
+    "nome": "Foz do Interventor",
+    "pot_kw": 3050.0,
+    "alt": null
+   },
+   {
+    "tipo": "cgh",
+    "nome": "Água do Trigo",
+    "pot_kw": 2600.0,
+    "alt": null
+   },
+   {
+    "tipo": "ute",
+    "nome": "UJU",
+    "pot_kw": 30000.0,
+    "alt": null
+   },
+   {
+    "tipo": "ute",
+    "nome": "UJU Bio",
+    "pot_kw": 55000.0,
+    "alt": null
+   }
+  ],
+  "gd_solar_n": 4658,
+  "gd_solar_kw": 86362.12
+ },
+ "armazens": [
+  {
+   "tipo": "Graneleiro",
+   "cap_t": 777.0,
+   "nome": "Armazém de pessoa física"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 11860.0,
+   "nome": "Armazém de pessoa física"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 2450.0,
+   "nome": "Armazém de pessoa física"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 440.0,
+   "nome": "Armazém de pessoa física"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 10660.0,
+   "nome": "Armazém de pessoa física"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 18480.0,
+   "nome": "Cocamar Cooperativa Agroindustrial"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 26967.0,
+   "nome": "Belagricola Comercio e Representacoes de Produtos Agricolas S A"
+  },
+  {
+   "tipo": "Convencional",
+   "cap_t": 1946.0,
+   "nome": "Belagricola Comercio e Representacoes de Produtos Agricolas S A"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 18230.0,
+   "nome": "Integrada Cooperativa Agroindustrial"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 9440.0,
+   "nome": "Jaguafrangos Industria e Comercio de Alimentos LTDA"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 10080.0,
+   "nome": "Armazém de pessoa física"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 480.0,
+   "nome": "Armazém de pessoa física"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 22400.0,
+   "nome": "Belagricola Comercio e Representacoes de Produtos Agricolas S A"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 7930.0,
+   "nome": "Agro Cardoso LTDA ME"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 43310.0,
+   "nome": "Lar Cooperativa Agroindustrial"
+  },
+  {
+   "tipo": "Bateria de silos",
+   "cap_t": 7270.0,
+   "nome": "Coanorp - Cooperativa Agropecuaria Norte Paranaense"
+  }
+ ],
+ "equipamentos_suas": {
+  "cras": 9,
+  "creas": 5,
+  "cadunico": 4,
+  "pop": 1
+ },
+ "conectividade": {
+  "torres_n": 43,
+  "sem_cobertura_ha": 68979.53
+ },
+ "faxinais_n": 0,
+ "escoamento": {
+  "cruzamentos_estrada_n": 2865,
+  "cruzamentos_top": [
+   {
+    "area_montante_ha": 141972.3,
+    "declividade_pct": 5.7,
+    "lat": -22.95,
+    "lon": -51.9
+   },
+   {
+    "area_montante_ha": 68348.34,
+    "declividade_pct": 1.7,
+    "lat": -23.09,
+    "lon": -51.64
+   },
+   {
+    "area_montante_ha": 33149.43,
+    "declividade_pct": 2.1,
+    "lat": -23.19,
+    "lon": -51.53
+   },
+   {
+    "area_montante_ha": 22036.5,
+    "declividade_pct": 2.2,
+    "lat": -23.19,
+    "lon": -51.51
+   },
+   {
+    "area_montante_ha": 15567.48,
+    "declividade_pct": 6.8,
+    "lat": -23.23,
+    "lon": -51.48
+   },
+   {
+    "area_montante_ha": 10996.56,
+    "declividade_pct": 7.1,
+    "lat": -23.07,
+    "lon": -51.76
+   },
+   {
+    "area_montante_ha": 10976.49,
+    "declividade_pct": 2.7,
+    "lat": -22.97,
+    "lon": -51.86
+   },
+   {
+    "area_montante_ha": 10855.89,
+    "declividade_pct": 6.6,
+    "lat": -23.27,
+    "lon": -51.44
+   },
+   {
+    "area_montante_ha": 9925.02,
+    "declividade_pct": 1.7,
+    "lat": -23.0,
+    "lon": -51.87
+   },
+   {
+    "area_montante_ha": 9819.27,
+    "declividade_pct": 2.2,
+    "lat": -23.0,
+    "lon": -51.86
+   },
+   {
+    "area_montante_ha": 8511.48,
+    "declividade_pct": 0.8,
+    "lat": -23.23,
+    "lon": -51.53
+   },
+   {
+    "area_montante_ha": 8097.21,
+    "declividade_pct": 6.3,
+    "lat": -23.28,
+    "lon": -51.43
+   },
+   {
+    "area_montante_ha": 7675.47,
+    "declividade_pct": 1.4,
+    "lat": -23.28,
+    "lon": -51.43
+   },
+   {
+    "area_montante_ha": 6793.2,
+    "declividade_pct": 1.3,
+    "lat": -23.05,
+    "lon": -51.85
+   },
+   {
+    "area_montante_ha": 5853.51,
+    "declividade_pct": 1.4,
+    "lat": -23.11,
+    "lon": -51.68
+   }
+  ],
+  "depressoes_n": 3612,
+  "depressoes_ha": 3918.36,
+  "checagens": {
+   "pct_linhas_orientadas": 100.0,
+   "rede_principal_km": 4247.6,
+   "pct_rede_principal_ate_60m_hidro": 39.4,
+   "n_linhas": 31459,
+   "n_cruzamentos": 2865,
+   "n_depressoes": 3578,
+   "limiar_fino_ha": 3.0,
+   "slug": "a01-rio-bandeirantes-do-norte",
+   "area_ha": 167110.1,
+   "soma_declividade_ha": 167110.1,
+   "soma_altimetria_ha": 167110.1,
+   "n_curvas": 397,
+   "falhas": []
+  }
+ },
+ "relevo": {
+  "fonte": "MDE ALOS PALSAR 12,5 m reamostrado a 30 m",
+  "min_m": 299.76,
+  "max_m": 815.59,
+  "media_m": 519.21,
+  "amplitude_m": 515.83,
+  "p10": 398.83,
+  "p90": 653.08,
+  "n_celulas": 1856801
+ },
+ "outorgas_sigarh": {
+  "n": 795,
+  "por_tipo": {
+   "Captação subterrânea (Poço tubular)": 504,
+   "Captação superficial": 189,
+   "Lançamento de efluentes": 42,
+   "Captação subterrânea (Poço cacimba)": 33,
+   "Barragem/soleira": 18,
+   "Travessia": 7,
+   "Bueiro": 2
+  },
+  "por_documento": {
+   "Declaração de uso independente de outorga": 309,
+   "Portaria de outorga de direito": 197,
+   "Declaração de anuência prévia para perfuração de poço": 169,
+   "Portaria de outorga prévia": 65,
+   "Declaração de cancelamento": 16,
+   "Parecer Negativo": 16,
+   "Declaração de desativação temporária de poço": 7,
+   "Declaração de interferência independente de outorga": 7,
+   "Portaria de revogação": 6,
+   "Declaração de desativação permanente de poço": 3
+  },
+  "por_uso": {},
+  "campos_fonte": [
+   "geometry",
+   "objectid",
+   "coord_latitude",
+   "coord_longitude",
+   "nm_requerente",
+   "nm_empreendimento",
+   "cod_municipio_emp",
+   "nm_municipio_emp",
+   "cod_tipo_interferencia",
+   "nm_tipo_interferencia",
+   "nr_portaria",
+   "st_portaria",
+   "nm_tipo_documento",
+   "cod_municipio",
+   "nm_municipio",
+   "nm_comite",
+   "nm_bacia_hidrografica",
+   "cod_otto",
+   "hr_inicio_bombeamento",
+   "hr_termino_bombeamento",
+   "qtd_hora_dia_jan",
+   "qtd_dia_mes_jan",
+   "vlr_vazao_capt_lanc_jan",
+   "vlr_vazao_diluicao_jan",
+   "qtd_dia_mes_fev",
+   "vlr_vazao_capt_lanc_fev",
+   "vlr_vazao_diluicao_fev",
+   "qtd_hora_dia_mar",
+   "qtd_dia_mes_mar",
+   "vlr_vazao_capt_lanc_mar",
+   "vlr_vazao_diluicao_mar",
+   "qtd_hora_dia_abr",
+   "qtd_dia_mes_abr",
+   "vlr_vazao_capt_lanc_abr",
+   "vlr_vazao_diluicao_abr",
+   "qtd_hora_dia_mai",
+   "qtd_dia_mes_mai",
+   "vlr_vazao_capt_lanc_mai",
+   "vlr_vazao_diluicao_mai",
+   "qtd_hora_dia_jun"
+  ]
+ },
+ "caf": {
+  "n": 445,
+  "ativas": 438,
+  "area_ha": 6513.42,
+  "por_grupo": {
+   "Hortaliças e frutas": 106,
+   "Soja": 99,
+   "Bovinos de corte": 79,
+   "Leite": 72,
+   "Outras atividades": 42,
+   "Aves e suínos": 31,
+   "Milho": 14
+  },
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná",
+  "referencia": "2025-10-08"
+ },
+ "fontes_protegidas": {
+  "n": 45,
+  "por_ano": {
+   "2016": 3,
+   "2018": 9,
+   "2019": 7,
+   "2020": 4,
+   "2021": 4,
+   "2022": 4,
+   "2023": 6,
+   "Outras (categorias com menos de 3)": 8
+  },
+  "fonte": "IDR-Paraná · Proteção de Fontes (solo-cimento)",
+  "referencia": "2024-11-10"
+ },
+ "adapar_exploracoes": {
+  "n_pontos": 2482,
+  "n_propriedades": 2493,
+  "n_produtores": 2408,
+  "area_ha": 163367.86,
+  "por_atividade": {
+   "Sem espécie nos cadastros": 866,
+   "Bovinos de corte e leite": 450,
+   "Bovinocultura de corte": 423,
+   "Bovinos, finalidade não informada": 266,
+   "Avicultura comercial": 211,
+   "Bovinocultura de leite": 152,
+   "Aves ou suínos de subsistência": 66,
+   "Aves ou suínos, porte não informado": 34,
+   "Suinocultura comercial": 14
+  },
+  "fonte": "ADAPAR · propriedades com exploração pecuária ativa",
+  "referencia": "2026-10-02"
+ },
+ "empresas_agro": {
+  "n": 323,
+  "por_cnae": {
+   "Serviço de preparação de terreno, cultivo e colheita": 58,
+   "Cultivo de soja": 24,
+   "Serviço de manejo de animais": 19,
+   "Criação de bovinos para corte": 16,
+   "Obras de alvenaria": 15,
+   "Atividades de apoio à agricultura não especificadas anteriormente": 14,
+   "Cooperativas de crédito mútuo": 9,
+   "Holdings de instituições não-financeiras": 9,
+   "Serviço de poda de árvores para lavouras": 9,
+   "Atividades de apoio à pecuária não especificadas anteriormente": 8,
+   "Promoção de vendas": 7,
+   "Atividades paisagísticas": 7,
+   "Transporte rodoviário de carga, exceto produtos perigosos e mudanças, intermunicipal, interestadual e internacional": 6,
+   "Serviços de agronomia e de consultoria às atividades agrícolas e pecuárias": 5,
+   "Outras sociedades de participação, exceto holdings": 5
+  },
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
+ },
+ "saude_cnes": {
+  "n": 325,
+  "por_tipo": {
+   "Consultório isolado": 169,
+   "Clínica / centro de especialidade": 41,
+   "Farmácia": 29,
+   "Centro de saúde / unidade básica": 26,
+   "Unidade de apoio diagnose e terapia (SADT isolado)": 20,
+   "Central de gestão em saúde": 7,
+   "Policlínica": 7,
+   "Hospital geral": 4,
+   "Centro de atenção psicossocial (CAPS)": 4,
+   "Polo academia da saúde": 3
+  },
+  "fonte": "CNES/DATASUS (Portal de Dados Abertos do SUS, cadastro de 2026-10-10) · leitos CGHID/MS (202608)"
+ },
+ "unidades_idr": {
+  "n": 6,
+  "por_tipo": {
+   "ume": 6
+  }
+ },
+ "urs_getec": {
+  "n": 5,
+  "por_projeto": {
+   "Sericicultura": 1,
+   "Pecuária de Leite": 1,
+   "Olericultura": 1,
+   "Pecuária de Corte": 1,
+   "Café": 1
+  }
+ },
+ "urs_graos": {
+  "n": 2
+ },
+ "urs_cafe": {
+  "n": 31
+ },
+ "urs_pecuaria_corte": {
+  "n": 3
+ },
+ "agroindustrias_idr": {
+  "n": 11,
+  "por_tipo_de_empreendimento": {
+   "Individual": 4
+  }
+ },
+ "estacoes_idr": {
+  "n": 0
+ },
+ "_lgpd": "Bases privadas do datageo-command agregadas por perímetro; nenhum dado pessoal é publicado.",
+ "municipios_area": [
+  {
+   "cod": "4111902",
+   "nome": "Jaguapitã",
+   "ha": 28041.2,
+   "pct_mun": 59.35,
+   "pct_da_area": 16.78,
+   "pop": 15908,
+   "vbp": 853777698.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  },
+  {
+   "cod": "4123402",
+   "nome": "Santa Fé",
+   "ha": 24631.9,
+   "pct_mun": 88.22,
+   "pct_da_area": 14.74,
+   "pop": 11730,
+   "vbp": 401602697.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  },
+  {
+   "cod": "4122404",
+   "nome": "Rolândia",
+   "ha": 23201.7,
+   "pct_mun": 49.96,
+   "pct_da_area": 13.88,
+   "pop": 75818,
+   "vbp": 1042879406.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  },
+  {
+   "cod": "4102109",
+   "nome": "Astorga",
+   "ha": 16816.1,
+   "pct_mun": 38.73,
+   "pct_da_area": 10.06,
+   "pop": 26203,
+   "vbp": 1162366849.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  },
+  {
+   "cod": "4105904",
+   "nome": "Colorado",
+   "ha": 15468.3,
+   "pct_mun": 38.38,
+   "pct_da_area": 9.26,
+   "pop": 23313,
+   "vbp": 349431944.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  },
+  {
+   "cod": "4116307",
+   "nome": "Munhoz de Melo",
+   "ha": 13157.1,
+   "pct_mun": 99.32,
+   "pct_da_area": 7.87,
+   "pop": 4057,
+   "vbp": 491644616.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  },
+  {
+   "cod": "4119657",
+   "nome": "Pitangueiras",
+   "ha": 12373.6,
+   "pct_mun": 100.0,
+   "pct_da_area": 7.4,
+   "pop": 3141,
+   "vbp": 233846382.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  },
+  {
+   "cod": "4113601",
+   "nome": "Lobato",
+   "ha": 10674.3,
+   "pct_mun": 45.31,
+   "pct_da_area": 6.39,
+   "pop": 4707,
+   "vbp": 296759671.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  },
+  {
+   "cod": "4109203",
+   "nome": "Guaraci",
+   "ha": 9621.7,
+   "pct_mun": 45.69,
+   "pct_da_area": 5.76,
+   "pop": 4743,
+   "vbp": 451922100.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  },
+  {
+   "cod": "4116406",
+   "nome": "Nossa Senhora das Graças",
+   "ha": 7324.6,
+   "pct_mun": 38.97,
+   "pct_da_area": 4.38,
+   "pop": 3669,
+   "vbp": 159194291.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  },
+  {
+   "cod": "4122701",
+   "nome": "Sabáudia",
+   "ha": 4100.9,
+   "pct_mun": 22.21,
+   "pct_da_area": 2.45,
+   "pop": 9511,
+   "vbp": 356846555.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  },
+  {
+   "cod": "4101507",
+   "nome": "Arapongas",
+   "ha": 1542.0,
+   "pct_mun": 4.11,
+   "pct_da_area": 0.92,
+   "pop": 124838,
+   "vbp": 658753369.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  },
+  {
+   "cod": "4110003",
+   "nome": "Iguaraçu",
+   "ha": 153.5,
+   "pct_mun": 0.96,
+   "pct_da_area": 0.09,
+   "pop": 5693,
+   "vbp": 340888077.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  },
+  {
+   "cod": "4118105",
+   "nome": "Paranacity",
+   "ha": 3.3,
+   "pct_mun": 0.01,
+   "pct_da_area": 0.0,
+   "pop": 9549,
+   "vbp": 218347433.0,
+   "vbp_ano": "2025",
+   "prefeito": null
+  }
+ ],
+ "municipio": {
+  "cod_ibge": "4111902",
+  "nome": "Jaguapitã",
+  "municipios_info": {
+   "gerado": "2026-09-11",
+   "fontes": {
+    "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
+    "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
+    "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
+    "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
+    "produtos": "SEAB/DERAL — top-3 produtos por valor em 2025",
+    "pop": "IBGE — populacao residente estimada (ultimo ano disponivel)",
+    "vitais": "IBGE registro civil — nascidos vivos e obitos (ultimo ano)",
+    "seguranca": "SINESP — vitimas totais por municipio (serie 2018-2022)"
+   },
+   "prefeito": "Edison Rodrigues",
+   "partido": "PRD",
+   "vbp": {
+    "anoA": "2024",
+    "anoB": "2025",
+    "valA": 627996621.0,
+    "valB": 853777698.0,
+    "deltaPct": 36.0
+   },
+   "areaKm2": 475.004,
+   "vbpHa": {
+    "anoA": "2024",
+    "anoB": "2025",
+    "valA": 13220.87,
+    "valB": 17974.12,
+    "deltaPct": 36.0
+   },
+   "cadeia": "Avicultura",
+   "cadeiaValor": 545472836.0,
+   "produtos": [
+    {
+     "nome": "Frango De Corte (Aves De Corte)",
+     "valor": 290099718.0
+    },
+    {
+     "nome": "Pintinho < 1 Semana (Pinto Para Corte)",
+     "valor": 181732362.0
+    },
+    {
+     "nome": "Cana-De-Açúcar",
+     "valor": 87238541.0
+    }
+   ],
+   "pop": {
+    "ano": "2025",
+    "valor": 15908
+   },
+   "nascidos": {
+    "ano": "2024",
+    "valor": 205
+   },
+   "obitos": {
+    "ano": "2024",
+    "valor": 135
+   },
+   "seguranca": {
+    "ano": 2022,
+    "vitimas": 3,
+    "vitimasPrev": 3,
+    "taxa100k": 18.9
+   }
+  },
+  "clima_brdwgd": {
+   "fonte": "BR-DWGD, Brazilian Daily Weather Gridded Data (grade 0,1°)",
+   "citacao": "Xavier, A. C., Scanlon, B. R., King, C. W., & Alves, A. I. (2022). New improved Brazilian daily weather gridded data (1961–2020). International Journal of Climatology, 42(16), 8390–8404.",
+   "doi": "10.1002/joc.7731",
+   "normal_periodo": [
+    1990,
+    2019
+   ],
+   "normal": {
+    "pr": [
+     224.2,
+     177.4,
+     132.8,
+     88.5,
+     106.0,
+     85.4,
+     70.2,
+     49.5,
+     112.5,
+     148.0,
+     136.3,
+     174.1
+    ],
+    "eto": [
+     137.7,
+     122.8,
+     124.6,
+     101.4,
+     74.6,
+     62.4,
+     73.9,
+     100.4,
+     113.5,
+     133.7,
+     143.0,
+     145.1
+    ],
+    "tmax": [
+     30.4,
+     30.6,
+     30.4,
+     28.9,
+     25.1,
+     24.2,
+     24.6,
+     27.1,
+     28.2,
+     29.7,
+     30.3,
+     30.6
+    ],
+    "tmin": [
+     20.6,
+     20.5,
+     19.8,
+     18.0,
+     14.7,
+     13.6,
+     12.9,
+     14.3,
+     16.0,
+     18.1,
+     18.9,
+     20.2
+    ]
+   },
+   "pr": 1505.0,
+   "tmed": 22.8,
+   "eto": 1333.0,
+   "balanco": 172.0,
+   "mesesDeficit": 5,
+   "geada3": 1.0,
+   "geada0": 0.1,
+   "calor35": 8.3,
+   "chuva50": 2.8,
+   "tendTmed": 0.3,
+   "tendTmedSig": true,
+   "tendPrPct": 1.1,
+   "tendPrSig": false
+  },
+  "aspectos_fisicos": {
+   "fonte": {
+    "altitude": "MDE ALOS PALSAR 12,5 m (IDR-Paraná, GEOPROCESSAMENTO), lido a 25 m",
+    "declividade": "IAT/GeoPR · ZEE-PR (zee_declividade)",
+    "drenagem": "IAT/GeoPR · rede hidrográfica ottocodificada 2020",
+    "nascentes": "FBDS via IAT/GeoPR (fbds_nascentes)",
+    "uso": "IAT/GeoPR · Mapeamento de Uso e Cobertura da Terra 2012-2016"
+   },
+   "areaHa": 47248,
+   "alt": {
+    "min": 382,
+    "med": 535,
+    "max": 691,
+    "faixas": [
+     0,
+     314,
+     41287,
+     5647,
+     0,
+     0,
+     0
+    ]
+   },
+   "decl": {
+    "0 a 10": 34610,
+    "10 a 20": 10584,
+    "20 a 45": 1880,
+    "Urbana": 174
+   },
+   "drenKm": 444.8,
+   "nascentes": 181,
+   "uso": {
+    "Agricultura Anual": 24028,
+    "Agricultura Perene": 514,
+    "Corpos d’Água": 56,
+    "Floresta Nativa": 4286,
+    "Pastagem/Campo": 16035,
+    "Plantios Florestais": 890,
+    "Solo Exposto/Mineração": 3,
+    "Várzea": 895,
+    "Área Construída": 173,
+    "Área Urbanizada": 370
+   },
+   "usoBbox": [
+    -51.7504,
+    -23.196266,
+    -51.396023,
+    -22.9009
+   ],
+   "declBbox": [
+    -51.7504,
+    -23.196266,
+    -51.396023,
+    -22.9009
+   ]
+  },
+  "car_municipio": {
+   "fonte": "SICAR/SFB · CAR, imóveis ativos (WFS sicar_imoveis_pr)",
+   "gerado": "2026-10-14",
+   "classes": [
+    "0-4",
+    "4-10",
+    "10-20",
+    "20-50",
+    ">50"
+   ],
+   "n": [
+    639,
+    89,
+    35,
+    22,
+    3
+   ],
+   "ha": [
+    11994.7,
+    9265.0,
+    8081.9,
+    10090.1,
+    6777.4
+   ]
+  },
+  "protecao_social": {
+   "fonte": "MDS · MI Social (SAGI)",
+   "periodos": {
+    "cadunico": "202609",
+    "bolsa_familia": "202610",
+    "bolsa_familia_povos": "202608",
+    "fomento": "202609",
+    "paa": "202512"
+   },
+   "cad_familias": 2815,
+   "cad_pessoas": 6784,
+   "cad_familias_pobreza": 769,
+   "populacao": 16085,
+   "pbf_familias": 824,
+   "pbf_indigenas": 0,
+   "pbf_quilombolas": 0,
+   "fomento_familias": 0,
+   "paa_agricultores": 6,
+   "paa_valor": 53029.97
+  },
+  "modulo_fiscal": {
+   "fonte": "INCRA · Índices Básicos do SNCR 2013 + Instrução Especial nº 5/2022",
+   "mf": 16,
+   "mei": 10,
+   "fmp": 2,
+   "ie2022": true
+  },
+  "idr_getec": {
+   "fonte": "IDR GETEC, painel Gráficos > Organizações (acompanhamento por região)",
+   "ano": 2026,
+   "regional": "Londrina",
+   "organizacoes": [
+    {
+     "tipo": "Sindicatos",
+     "existente": 0,
+     "programado": 1,
+     "pct_programado": 0.0,
+     "atendido": 0,
+     "pct_executado": 0,
+     "extensionistas": 3,
+     "equivalente": 1.25,
+     "publico_por_extensionista": 0,
+     "publico_por_equivalente": 0
+    }
+   ],
+   "publico": {
+    "existente": 1461,
+    "programado": 215,
+    "pct_programado": 14.7,
+    "atendido": 258,
+    "pct_executado": 120
+   },
+   "extensionistas": {
+    "n": 3,
+    "equivalente": 1.25
+   },
+   "publico_por_extensionista": 86,
+   "publico_por_equivalente": 206,
+   "entidades_atendidas": 1
+  },
+  "censos": {
+   "1991": {
+    "Total": 10613,
+    "Urbana": 7474,
+    "Rural": 3139
+   },
+   "2000": {
+    "Total": 10932,
+    "Urbana": 8733,
+    "Rural": 2199
+   },
+   "2010": {
+    "Total": 12225,
+    "Urbana": 10380,
+    "Rural": 1845
+   },
+   "2022": {
+    "Total": 15122,
+    "Urbana": 13949,
+    "Rural": 1173
+   }
+  },
+  "vbp_serie": {
+   "2012": {
+    "total": 224953578.0,
+    "por_cadeia": {
+     "Avicultura": 109612151,
+     "Lavoura": 51548407,
+     "Bovinocultura": 46389657,
+     "Adubos orgânicos": 7311015,
+     "Não classificado": 5150394,
+     "Cerealicultura": 1625253,
+     "Fruticultura": 1290399,
+     "Florestal": 771825,
+     "Equinocultura": 513765,
+     "Suinocultura": 506659,
+     "Sericicultura": 92729,
+     "Propagação Vegetal": 66444,
+     "Olericultura": 65742,
+     "Ovinocultura": 8975,
+     "Apicultura": 163,
+     "Caprinocultura": 0
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 78046995,
+     "Cana-De-Açúcar": 23738188,
+     "Ovos De Galinha (Fecundado)": 19120007,
+     "Bovinos (Boi Gordo)": 15769538,
+     "Soja (1ª Safra)": 13548546,
+     "Milho Safrinha": 12122231,
+     "Galinha Reprodutora Descarte (Peso Vivo)": 9323761,
+     "Novilhas": 8645213
+    }
+   },
+   "2013": {
+    "total": 241434326.0,
+    "por_cadeia": {
+     "Avicultura": 119863994,
+     "Lavoura": 66079944,
+     "Bovinocultura": 29721962,
+     "Florestal": 10064531,
+     "Adubos orgânicos": 6187655,
+     "Não classificado": 6135536,
+     "Fruticultura": 1409026,
+     "Equinocultura": 702917,
+     "Suinocultura": 552566,
+     "Cerealicultura": 344791,
+     "Olericultura": 129020,
+     "Propagação Vegetal": 124650,
+     "Sericicultura": 113068,
+     "Ovinocultura": 4213,
+     "Apicultura": 453
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 86721315,
+     "Cana-De-Açúcar": 30913186,
+     "Ovos De Galinha (Fecundado)": 21541009,
+     "Soja (1ª Safra)": 20427471,
+     "Galinha Reprodutora Descarte (Peso Vivo)": 11232387,
+     "Milho Safrinha": 9230760,
+     "Madeiras - Em Tora P/Serraria - Eucalipto": 8366533,
+     "Vaca (Para Corte)": 7315542
+    }
+   },
+   "2014": {
+    "total": 246595270.0,
+    "por_cadeia": {
+     "Avicultura": 136999796,
+     "Lavoura": 63000622,
+     "Bovinocultura": 31806919,
+     "Adubos orgânicos": 9635734,
+     "Não classificado": 1381941,
+     "Fruticultura": 1012178,
+     "Suinocultura": 767573,
+     "Cerealicultura": 758700,
+     "Equinocultura": 671657,
+     "Florestal": 361709,
+     "Sericicultura": 163285,
+     "Propagação Vegetal": 18542,
+     "Olericultura": 12549,
+     "Caprinocultura": 3456,
+     "Apicultura": 609
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 90803313,
+     "Cana-De-Açúcar": 41715369,
+     "Ovos De Galinha (Fecundado)": 30458619,
+     "Galinha Reprodutora Descarte (Peso Vivo)": 15379908,
+     "Milho Safrinha": 11495488,
+     "Vaca (Para Corte)": 9564655,
+     "Soja (1ª Safra)": 9130970,
+     "Esterco De Poedeira": 7594253
+    }
+   },
+   "2015": {
+    "total": 264601503.0,
+    "por_cadeia": {
+     "Avicultura": 115615744,
+     "Lavoura": 91447113,
+     "Bovinocultura": 42099235,
+     "Florestal": 5815189,
+     "Adubos orgânicos": 4668570,
+     "Fruticultura": 2372747,
+     "Cerealicultura": 1353585,
+     "Equinocultura": 384869,
+     "Olericultura": 288119,
+     "Não classificado": 245016,
+     "Sericicultura": 176504,
+     "Propagação Vegetal": 98580,
+     "Caprinocultura": 25412,
+     "Ovinocultura": 8624,
+     "Suinocultura": 1471,
+     "Apicultura": 725
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 80760974,
+     "Cana-De-Açúcar": 49866368,
+     "Ovos De Galinha (Fecundado)": 31318687,
+     "Soja (1ª Safra)": 26935210,
+     "Milho Safrinha": 13078454,
+     "Novilhas": 9499274,
+     "Bovinos (Boi Gordo)": 8316110,
+     "Vaca (Para Corte)": 7640303
+    }
+   },
+   "2016": {
+    "total": 298531752.0,
+    "por_cadeia": {
+     "Avicultura": 161331598,
+     "Lavoura": 86750316,
+     "Bovinocultura": 35928499,
+     "Não classificado": 5443200,
+     "Adubos orgânicos": 4024678,
+     "Suinocultura": 2731670,
+     "Fruticultura": 1007293,
+     "Cerealicultura": 431782,
+     "Ovinocultura": 261032,
+     "Equinocultura": 221804,
+     "Sericicultura": 173840,
+     "Florestal": 96611,
+     "Olericultura": 85255,
+     "Caprinocultura": 22185,
+     "Propagação Vegetal": 21989
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 123631087,
+     "Cana-De-Açúcar": 45995771,
+     "Ovos De Galinha (Fecundado)": 37535188,
+     "Soja (1ª Safra)": 27884805,
+     "Milho Safrinha": 10930388,
+     "Novilhas": 8956601,
+     "Vaca (Para Corte)": 7010561,
+     "Bovinos (Boi Gordo)": 5573186
+    }
+   },
+   "2017": {
+    "total": 288418517.0,
+    "por_cadeia": {
+     "Avicultura": 153118756,
+     "Lavoura": 100852947,
+     "Bovinocultura": 21735708,
+     "Adubos orgânicos": 4288714,
+     "Fruticultura": 2955982,
+     "Não classificado": 2199680,
+     "Cerealicultura": 2179997,
+     "Florestal": 418214,
+     "Olericultura": 347567,
+     "Sericicultura": 129150,
+     "Equinocultura": 106426,
+     "Propagação Vegetal": 63510,
+     "Ovinocultura": 14726,
+     "Aquicultura & Pesca": 7140
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 76928619,
+     "Cana-De-Açúcar": 46275780,
+     "Pintinho < 1 Semana (Pinto Para Corte)": 46237928,
+     "Soja (1ª Safra)": 40368876,
+     "Ovos De Galinha (Fecundado)": 29767772,
+     "Milho Safrinha": 12919617,
+     "Vaca (Para Corte)": 7538302,
+     "Bovinos (Boi Gordo)": 4793165
+    }
+   },
+   "2018": {
+    "total": 268705935.0,
+    "por_cadeia": {
+     "Avicultura": 137750403,
+     "Lavoura": 93824833,
+     "Bovinocultura": 28880650,
+     "Adubos orgânicos": 3097691,
+     "Fruticultura": 2870249,
+     "Cerealicultura": 727733,
+     "Olericultura": 474255,
+     "Não classificado": 369900,
+     "Florestal": 253480,
+     "Sericicultura": 173622,
+     "Equinocultura": 96368,
+     "Aquicultura & Pesca": 88380,
+     "Piscicultura": 69450,
+     "Floricultura": 10248,
+     "Apicultura": 8876,
+     "Propagação Vegetal": 5380,
+     "Ovinocultura": 4417
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 53545252,
+     "Pintinho < 1 Semana (Pinto Para Corte)": 52773930,
+     "Soja (1ª Safra)": 47974401,
+     "Cana-De-Açúcar": 34172495,
+     "Ovos De Galinha (Fecundado)": 31051321,
+     "Milho Safrinha": 10424060,
+     "Vaca (Para Corte)": 7702941,
+     "Bovinos (Boi Gordo)": 5899195
+    }
+   },
+   "2019": {
+    "total": 346047834.0,
+    "por_cadeia": {
+     "Avicultura": 229509224,
+     "Lavoura": 90931576,
+     "Bovinocultura": 18305897,
+     "Cerealicultura": 2338106,
+     "Adubos orgânicos": 2058718,
+     "Suinocultura": 1992000,
+     "Olericultura": 241552,
+     "Florestal": 220614,
+     "Fruticultura": 205329,
+     "Sericicultura": 183596,
+     "Piscicultura": 41130,
+     "Propagação Vegetal": 9642,
+     "Apicultura": 7657,
+     "Floricultura": 2793,
+     "Não classificado": 0
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 114278314,
+     "Pintinho < 1 Semana (Pinto Para Corte)": 73913456,
+     "Ovos De Galinha (Fecundado)": 41252719,
+     "Cana-De-Açúcar": 38988212,
+     "Soja (1ª Safra)": 37841149,
+     "Milho (2ª Safra)": 13387883,
+     "Vaca (Para Corte)": 5258967,
+     "Novilhas": 3118105
+    }
+   },
+   "2020": {
+    "total": 448503324.0,
+    "por_cadeia": {
+     "Avicultura": 261783728,
+     "Lavoura": 134304365,
+     "Bovinocultura": 44858695,
+     "Adubos orgânicos": 2772180,
+     "Fruticultura": 1618834,
+     "Cerealicultura": 1245385,
+     "Não classificado": 597600,
+     "Olericultura": 582253,
+     "Ovinocultura": 209875,
+     "Sericicultura": 133634,
+     "Florestal": 131972,
+     "Aquicultura & Pesca": 122540,
+     "Equinocultura": 90523,
+     "Piscicultura": 22850,
+     "Caprinocultura": 19152,
+     "Apicultura": 6438,
+     "Floricultura": 3300
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 142503748,
+     "Pintinho < 1 Semana (Pinto Para Corte)": 81652453,
+     "Soja (1ª Safra)": 54528220,
+     "Cana-De-Açúcar": 53367539,
+     "Ovos De Galinha (Fecundado)": 36618310,
+     "Milho Safrinha": 24976574,
+     "Vaca (Para Corte)": 12160667,
+     "Bovinos (Boi Gordo)": 10278655
+    }
+   },
+   "2021": {
+    "total": 707374034.0,
+    "por_cadeia": {
+     "Avicultura": 458093127,
+     "Lavoura": 186972506,
+     "Bovinocultura": 54594939,
+     "Adubos orgânicos": 3370096,
+     "Fruticultura": 1577507,
+     "Cerealicultura": 1530334,
+     "Olericultura": 485435,
+     "Suinocultura": 421978,
+     "Florestal": 148645,
+     "Equinocultura": 84908,
+     "Ovinocultura": 67350,
+     "Aquicultura & Pesca": 17875,
+     "Apicultura": 9334
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 275484128,
+     "Pintinho < 1 Semana (Pinto Para Corte)": 103950200,
+     "Soja (1ª Safra)": 94366302,
+     "Cana-De-Açúcar": 80623802,
+     "Ovos De Galinha (Fecundado)": 76989123,
+     "Bovinos (Boi Gordo)": 12701575,
+     "Vaca (Para Corte)": 11854609,
+     "Milho Safrinha": 10896480
+    }
+   },
+   "2022": {
+    "total": 687961998.0,
+    "por_cadeia": {
+     "Avicultura": 418415116,
+     "Lavoura": 204740315,
+     "Bovinocultura": 51504236,
+     "Fruticultura": 5347446,
+     "Cerealicultura": 4669498,
+     "Adubos orgânicos": 1705196,
+     "Olericultura": 652545,
+     "Suinocultura": 396410,
+     "Ovinocultura": 372960,
+     "Equinocultura": 46693,
+     "Sericicultura": 43542,
+     "Aquicultura & Pesca": 22740,
+     "Florestal": 20427,
+     "Propagação Vegetal": 12960,
+     "Apicultura": 11914
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 250339489,
+     "Pintinho < 1 Semana (Pinto Para Corte)": 106000185,
+     "Soja (1ª Safra)": 82889967,
+     "Cana-De-Açúcar": 74542211,
+     "Ovos De Galinha (Fecundado)": 62075442,
+     "Milho (2ª Safra)": 45536898,
+     "Vaca (Para Corte)": 14285169,
+     "Bovinos (Boi Gordo)": 13590400
+    }
+   },
+   "2023": {
+    "total": 721656124.0,
+    "por_cadeia": {
+     "Avicultura": 426956557,
+     "Lavoura": 237135159,
+     "Bovinocultura": 40515194,
+     "Adubos orgânicos": 6319143,
+     "Cerealicultura": 5420409,
+     "Equinocultura": 2812177,
+     "Fruticultura": 865887,
+     "Olericultura": 795376,
+     "Suinocultura": 431112,
+     "Florestal": 312394,
+     "Sericicultura": 42841,
+     "Aquicultura & Pesca": 27510,
+     "Propagação Vegetal": 12115,
+     "Apicultura": 10250
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 257200912,
+     "Pintinho < 1 Semana (Pinto Para Corte)": 120902329,
+     "Soja (1ª Safra)": 117672863,
+     "Cana-De-Açúcar": 76106671,
+     "Ovos De Galinha (Fecundado)": 48853316,
+     "Milho (2ª Safra)": 37354907,
+     "Vaca (Para Corte)": 10632028,
+     "Bovinos (Boi Gordo)": 8033578
+    }
+   },
+   "2024": {
+    "total": 627996621.0,
+    "por_cadeia": {
+     "Avicultura": 339492521,
+     "Lavoura": 225094472,
+     "Bovinocultura": 47697991,
+     "Adubos orgânicos": 7195301,
+     "Cerealicultura": 5801828,
+     "Olericultura": 952247,
+     "Fruticultura": 595583,
+     "Equinocultura": 371444,
+     "Florestal": 273821,
+     "Suinocultura": 227856,
+     "Ovinocultura": 211820,
+     "Sericicultura": 36157,
+     "Aquicultura & Pesca": 28680,
+     "Apicultura": 9745,
+     "Caprinocultura": 7155
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 252623271,
+     "Cana-De-Açúcar": 95555890,
+     "Ovos De Galinha (Fecundado)": 86869250,
+     "Soja (1ª Safra)": 74137050,
+     "Milho (2ª Safra)": 53936962,
+     "Vaca (Para Corte)": 12065395,
+     "Bovinos (Boi Gordo)": 7425295,
+     "Cama De Aviário": 6924506
+    }
+   },
+   "2025": {
+    "total": 853777698.0,
+    "por_cadeia": {
+     "Avicultura": 545472836,
+     "Lavoura": 228040641,
+     "Bovinocultura": 70693233,
+     "Adubos orgânicos": 6005431,
+     "Olericultura": 1295061,
+     "Cerealicultura": 1016485,
+     "Suinocultura": 600709,
+     "Fruticultura": 424196,
+     "Equinocultura": 119696,
+     "Aquicultura & Pesca": 75600,
+     "Apicultura": 17752,
+     "Ovinocultura": 16058
+    },
+    "top_produtos": {
+     "Frango De Corte (Aves De Corte)": 290099718,
+     "Pintinho < 1 Semana (Pinto Para Corte)": 181732362,
+     "Cana-De-Açúcar": 87238541,
+     "Soja (1ª Safra)": 82450215,
+     "Ovos De Galinha (Fecundado)": 73640756,
+     "Milho (2ª Safra)": 55291345,
+     "Vaca (Para Corte)": 17722970,
+     "Bezerros": 11229703
+    }
+   }
+  },
+  "precos_terras": {
+   "1998": {
+    "Roxa Mecanizada": 2200.0,
+    "Roxa Mecanizável": 1950.0,
+    "Mista Mecanizada": 1780.0,
+    "Mista Mecanizável": 1500.0,
+    "Mista Não Mecanizável": 1260.0,
+    "Arenosa Mecanizada": 1800.0,
+    "Arenosa Mecanizável": 1360.0,
+    "Arenosa Não Mecanizável": 1000.0
+   },
+   "1999": {
+    "Roxa Mecanizada": 3306.0,
+    "Roxa Mecanizável": 2893.0,
+    "Mista Mecanizada": 2479.0,
+    "Mista Mecanizável": 2479.0,
+    "Mista Não Mecanizável": 1653.0,
+    "Arenosa Mecanizada": 2479.0,
+    "Arenosa Mecanizável": 2066.0,
+    "Arenosa Não Mecanizável": 1446.0
+   },
+   "2000": {
+    "Roxa Mecanizada": 2272.0,
+    "Roxa Mecanizável": 1859.0,
+    "Mista Mecanizada": 2272.0,
+    "Mista Mecanizável": 1859.0,
+    "Mista Não Mecanizável": 1859.0,
+    "Arenosa Mecanizada": 1652.0,
+    "Arenosa Mecanizável": 1446.0,
+    "Arenosa Não Mecanizável": 1033.0
+   },
+   "2001": {
+    "Roxa Mecanizada": 3100.0,
+    "Roxa Mecanizável": 2686.0,
+    "Mista Mecanizada": 2893.0,
+    "Mista Mecanizável": 2480.0,
+    "Mista Não Mecanizável": 1653.0,
+    "Arenosa Mecanizada": 2273.0,
+    "Arenosa Mecanizável": 1653.0,
+    "Arenosa Não Mecanizável": 1240.0
+   },
+   "2002": {
+    "Roxa Mecanizada": 3925.0,
+    "Roxa Mecanizável": 3720.0,
+    "Mista Mecanizada": 3530.0,
+    "Mista Mecanizável": 3000.0,
+    "Mista Não Mecanizável": 2685.0,
+    "Arenosa Mecanizada": 3305.0,
+    "Arenosa Mecanizável": 3305.0,
+    "Arenosa Não Mecanizável": 2680.0
+   },
+   "2003": {
+    "Roxa Mecanizada": 5370.0,
+    "Roxa Mecanizável": 4960.0,
+    "Mista Mecanizada": 5800.0,
+    "Mista Mecanizável": 4200.0,
+    "Mista Não Mecanizável": 3300.0,
+    "Arenosa Mecanizada": 4960.0,
+    "Arenosa Mecanizável": 4200.0,
+    "Arenosa Não Mecanizável": 3500.0
+   },
+   "2004": {
+    "Roxa Mecanizada": 12400.0,
+    "Roxa Mecanizável": 12400.0,
+    "Mista Mecanizada": 10400.0,
+    "Mista Mecanizável": 10400.0,
+    "Mista Não Mecanizável": 7500.0,
+    "Arenosa Mecanizada": 8300.0,
+    "Arenosa Mecanizável": 8300.0,
+    "Arenosa Não Mecanizável": 6000.0
+   },
+   "2005": {
+    "Roxa Mecanizada": 10300.0,
+    "Roxa Mecanizável": 10300.0,
+    "Mista Mecanizada": 7500.0,
+    "Mista Mecanizável": 7500.0,
+    "Mista Não Mecanizável": 5400.0,
+    "Arenosa Mecanizada": 5400.0,
+    "Arenosa Mecanizável": 5400.0,
+    "Arenosa Não Mecanizável": 3900.0
+   },
+   "2006": {
+    "Roxa Mecanizada": 8300.0,
+    "Roxa Mecanizável": 8300.0,
+    "Roxa Inaproveitáveis": 4950.0,
+    "Mista Mecanizada": 6000.0,
+    "Mista Mecanizável": 6000.0,
+    "Mista Não Mecanizável": 4400.0,
+    "Mista Inaproveitáveis": 4400.0,
+    "Arenosa Mecanizada": 4400.0,
+    "Arenosa Mecanizável": 4400.0,
+    "Arenosa Não Mecanizável": 3100.0,
+    "Arenosa Inaproveitáveis": 3100.0
+   },
+   "2007": {
+    "Roxa Mecanizada": 8300.0,
+    "Roxa Mecanizável": 8300.0,
+    "Roxa Inaproveitáveis": 4950.0,
+    "Mista Mecanizada": 6000.0,
+    "Mista Mecanizável": 6000.0,
+    "Mista Não Mecanizável": 4400.0,
+    "Mista Inaproveitáveis": 4400.0,
+    "Arenosa Mecanizada": 4800.0,
+    "Arenosa Mecanizável": 4800.0,
+    "Arenosa Não Mecanizável": 3100.0,
+    "Arenosa Inaproveitáveis": 3100.0
+   },
+   "2008": {
+    "Roxa Mecanizada": 8300.0,
+    "Roxa Mecanizável": 8300.0,
+    "Roxa Inaproveitáveis": 4950.0,
+    "Mista Mecanizada": 6200.0,
+    "Mista Mecanizável": 6200.0,
+    "Mista Não Mecanizável": 4550.0,
+    "Mista Inaproveitáveis": 4550.0,
+    "Arenosa Mecanizada": 4960.0,
+    "Arenosa Mecanizável": 4960.0,
+    "Arenosa Não Mecanizável": 3300.0,
+    "Arenosa Inaproveitáveis": 3300.0
+   },
+   "2009": {
+    "Roxa Mecanizada": 8300.0,
+    "Roxa Mecanizável": 8300.0,
+    "Roxa Inaproveitáveis": 4950.0,
+    "Mista Mecanizada": 6200.0,
+    "Mista Mecanizável": 6200.0,
+    "Mista Não Mecanizável": 4550.0,
+    "Mista Inaproveitáveis": 4550.0,
+    "Arenosa Mecanizada": 4960.0,
+    "Arenosa Mecanizável": 4960.0,
+    "Arenosa Não Mecanizável": 3300.0,
+    "Arenosa Inaproveitáveis": 3300.0
+   },
+   "2010": {
+    "Roxa Mecanizada": 10330.0,
+    "Roxa Mecanizável": 10330.0,
+    "Roxa Inaproveitáveis": 5940.0,
+    "Mista Mecanizada": 7420.0,
+    "Mista Mecanizável": 7420.0,
+    "Mista Não Mecanizável": 5450.0,
+    "Mista Inaproveitáveis": 5450.0,
+    "Arenosa Mecanizada": 5930.0,
+    "Arenosa Mecanizável": 5930.0,
+    "Arenosa Não Mecanizável": 3950.0,
+    "Arenosa Inaproveitáveis": 3950.0
+   },
+   "2011": {
+    "Roxa Mecanizada": 11600.0,
+    "Roxa Mecanizável": 11600.0,
+    "Roxa Inaproveitáveis": 6670.0,
+    "Mista Mecanizada": 8330.0,
+    "Mista Mecanizável": 8330.0,
+    "Mista Não Mecanizável": 6100.0,
+    "Mista Inaproveitáveis": 6100.0,
+    "Arenosa Mecanizada": 6660.0,
+    "Arenosa Mecanizável": 6660.0,
+    "Arenosa Não Mecanizável": 4430.0,
+    "Arenosa Inaproveitáveis": 4430.0
+   },
+   "2012": {
+    "Roxa Mecanizada": 12300.0,
+    "Roxa Mecanizável": 12300.0,
+    "Roxa Inaproveitáveis": 7100.0,
+    "Mista Mecanizada": 8840.0,
+    "Mista Mecanizável": 8840.0,
+    "Mista Não Mecanizável": 6500.0,
+    "Mista Inaproveitáveis": 6100.0,
+    "Arenosa Mecanizada": 7100.0,
+    "Arenosa Mecanizável": 7100.0,
+    "Arenosa Não Mecanizável": 4700.0,
+    "Arenosa Inaproveitáveis": 4700.0
+   },
+   "2013": {
+    "Roxa Mecanizada": 12300.0,
+    "Roxa Mecanizável": 12300.0,
+    "Roxa Inaproveitáveis": 7100.0,
+    "Mista Mecanizada": 8840.0,
+    "Mista Mecanizável": 8840.0,
+    "Mista Não Mecanizável": 6500.0,
+    "Mista Inaproveitáveis": 6100.0,
+    "Arenosa Mecanizada": 7100.0,
+    "Arenosa Mecanizável": 7100.0,
+    "Arenosa Não Mecanizável": 4700.0,
+    "Arenosa Inaproveitáveis": 4700.0
+   },
+   "2014": {
+    "Roxa Mecanizada": 25500.0,
+    "Roxa Mecanizável": 19125.0,
+    "Roxa Inaproveitáveis": 6375.0,
+    "Mista Mecanizada": 20400.0,
+    "Mista Mecanizável": 15300.0,
+    "Mista Não Mecanizável": 9180.0,
+    "Mista Inaproveitáveis": 6120.0,
+    "Arenosa Mecanizada": 16320.0,
+    "Arenosa Mecanizável": 12240.0,
+    "Arenosa Não Mecanizável": 8160.0,
+    "Arenosa Inaproveitáveis": 4890.0
+   },
+   "2015": {
+    "Roxa Mecanizada": 28800.0,
+    "Roxa Mecanizável": 21600.0,
+    "Roxa Inaproveitáveis": 6375.0,
+    "Mista Mecanizada": 23040.0,
+    "Mista Mecanizável": 17280.0,
+    "Mista Não Mecanizável": 11520.0,
+    "Mista Inaproveitáveis": 5760.0,
+    "Arenosa Mecanizada": 18432.0,
+    "Arenosa Mecanizável": 13824.0,
+    "Arenosa Não Mecanizável": 9216.0
+   },
+   "2016": {
+    "Roxa Mecanizada": 34000.0,
+    "Roxa Mecanizável": 25000.0,
+    "Roxa Inaproveitáveis": 7300.0,
+    "Mista Mecanizada": 27000.0,
+    "Mista Mecanizável": 20000.0,
+    "Mista Não Mecanizável": 13500.0,
+    "Mista Inaproveitáveis": 6500.0,
+    "Arenosa Mecanizada": 21000.0,
+    "Arenosa Mecanizável": 16000.0,
+    "Arenosa Não Mecanizável": 10500.0
+   },
+   "2017": {
+    "Classe de Capacidade de Uso A-II": 42700.0,
+    "Classe de Capacidade de Uso A-III": 36600.0,
+    "Classe de Capacidade de Uso A-IV": 28800.0,
+    "Classe de Capacidade de Uso B-VI": 15300.0,
+    "Classe de Capacidade de Uso B-VII": 13200.0,
+    "Classe de Capacidade de Uso C-VIII": 5600.0
+   },
+   "2018": {
+    "Classe de Capacidade de Uso A-II": 43100.0,
+    "Classe de Capacidade de Uso A-III": 36700.0,
+    "Classe de Capacidade de Uso A-IV": 28500.0,
+    "Classe de Capacidade de Uso B-VI": 15600.0,
+    "Classe de Capacidade de Uso B-VII": 13300.0,
+    "Classe de Capacidade de Uso C-VIII": 5700.0
+   },
+   "2019": {
+    "Classe de Capacidade de Uso A-II": 43200.0,
+    "Classe de Capacidade de Uso A-III": 36800.0,
+    "Classe de Capacidade de Uso A-IV": 28700.0,
+    "Classe de Capacidade de Uso B-VI": 15600.0,
+    "Classe de Capacidade de Uso B-VII": 13400.0,
+    "Classe de Capacidade de Uso C-VIII": 5700.0
+   },
+   "2020": {
+    "Classe de Capacidade de Uso A-II": 43700.0,
+    "Classe de Capacidade de Uso A-III": 36900.0,
+    "Classe de Capacidade de Uso A-IV": 28800.0,
+    "Classe de Capacidade de Uso B-VI": 16100.0,
+    "Classe de Capacidade de Uso B-VII": 13600.0,
+    "Classe de Capacidade de Uso C-VIII": 5800.0
+   },
+   "2021": {
+    "Classe de Capacidade de Uso A-I": 95000.0,
+    "Classe de Capacidade de Uso A-II": 80800.0,
+    "Classe de Capacidade de Uso A-III": 67600.0,
+    "Classe de Capacidade de Uso A-IV": 52700.0,
+    "Classe de Capacidade de Uso B-VI": 32700.0,
+    "Classe de Capacidade de Uso B-VII": 27400.0,
+    "Classe de Capacidade de Uso C-VIII": 11700.0
+   },
+   "2022": {
+    "Classe de Capacidade de Uso A-I": 118100.0,
+    "Classe de Capacidade de Uso A-II": 97800.0,
+    "Classe de Capacidade de Uso A-III": 76200.0,
+    "Classe de Capacidade de Uso A-IV": 58000.0,
+    "Classe de Capacidade de Uso B-VI": 38600.0,
+    "Classe de Capacidade de Uso B-VII": 29900.0,
+    "Classe de Capacidade de Uso C-VIII": 14700.0
+   },
+   "2023": {
+    "Classe de Capacidade de Uso A-I": 136300.0,
+    "Classe de Capacidade de Uso A-II": 109400.0,
+    "Classe de Capacidade de Uso A-III": 87900.0,
+    "Classe de Capacidade de Uso A-IV": 73200.0,
+    "Classe de Capacidade de Uso B-VI": 57000.0,
+    "Classe de Capacidade de Uso B-VII": 41700.0,
+    "Classe de Capacidade de Uso C-VIII": 16800.0
+   },
+   "2024": {
+    "Classe de Capacidade de Uso A-I": 135400.0,
+    "Classe de Capacidade de Uso A-II": 109100.0,
+    "Classe de Capacidade de Uso A-III": 87900.0,
+    "Classe de Capacidade de Uso A-IV": 73100.0,
+    "Classe de Capacidade de Uso B-VI": 59600.0,
+    "Classe de Capacidade de Uso B-VII": 43600.0,
+    "Classe de Capacidade de Uso C-VIII": 17500.0
+   },
+   "2025": {
+    "Classe de Capacidade de Uso A-I": 144600.0,
+    "Classe de Capacidade de Uso A-II": 118700.0,
+    "Classe de Capacidade de Uso A-III": 95900.0,
+    "Classe de Capacidade de Uso A-IV": 78400.0,
+    "Classe de Capacidade de Uso B-VI": 68000.0,
+    "Classe de Capacidade de Uso B-VII": 58000.0,
+    "Classe de Capacidade de Uso C-VIII": 20500.0
+   }
+  },
+  "caged_agro": {
+   "2020": {
+    "admissoes": 461,
+    "desligamentos": 385,
+    "saldo": 76,
+    "salario_medio_adm": 1396.94
+   },
+   "2021": {
+    "admissoes": 714,
+    "desligamentos": 587,
+    "saldo": 127,
+    "salario_medio_adm": 1434.38
+   },
+   "2022": {
+    "admissoes": 495,
+    "desligamentos": 520,
+    "saldo": -25,
+    "salario_medio_adm": 1535.16
+   },
+   "2023": {
+    "admissoes": 593,
+    "desligamentos": 536,
+    "saldo": 57,
+    "salario_medio_adm": 1573.31
+   },
+   "2024": {
+    "admissoes": 330,
+    "desligamentos": 379,
+    "saldo": -49,
+    "salario_medio_adm": 1862.83
+   },
+   "2025": {
+    "admissoes": 469,
+    "desligamentos": 472,
+    "saldo": -3,
+    "salario_medio_adm": 1887.5
+   },
+   "2026": {
+    "admissoes": 297,
+    "desligamentos": 258,
+    "saldo": 39,
+    "salario_medio_adm": 2164.16
+   }
+  },
+  "ibge": {
+   "pop_area_2022": {
+    "População residente": {
+     "Total": {
+      "2022": "15122"
+     }
+    },
+    "Área da unidade territorial": {
+     "Total": {
+      "2022": "475.004"
+     }
+    }
+   },
+   "pib": {
+    "Produto Interno Bruto a preços correntes": {
+     "Total": {
+      "2019": "808537",
+      "2020": "927488",
+      "2021": "1049382",
+      "2022": "1281632"
+     }
+    },
+    "Valor adicionado bruto a preços correntes dos serviços, exclusive administração, defesa, educação e saúde públicas e seguridade social": {
+     "Total": {
+      "2019": "274122",
+      "2020": "312831",
+      "2021": "324993",
+      "2022": "..."
+     }
+    },
+    "Valor adicionado bruto a preços correntes da agropecuária": {
+     "Total": {
+      "2019": "79012",
+      "2020": "151672",
+      "2021": "154969",
+      "2022": "..."
+     }
+    },
+    "Valor adicionado bruto a preços correntes da indústria": {
+     "Total": {
+      "2019": "306272",
+      "2020": "294575",
+      "2021": "382480",
+      "2022": "..."
+     }
+    },
+    "Valor adicionado bruto a preços correntes da administração, defesa, educação e saúde públicas e seguridade social": {
+     "Total": {
+      "2019": "69715",
+      "2020": "73231",
+      "2021": "76076",
+      "2022": "..."
+     }
+    },
+    "Impostos, líquidos de subsídios, sobre produtos a preços correntes": {
+     "Total": {
+      "2019": "79416",
+      "2020": "95181",
+      "2021": "110864",
+      "2022": "..."
+     }
+    }
+   },
+   "ppm_2023": {
+    "Efetivo dos rebanhos": {
+     "Bovino": {
+      "2023": "26627"
+     },
+     "Bubalino": {
+      "2023": "-"
+     },
+     "Equino": {
+      "2023": "870"
+     },
+     "Caprino": {
+      "2023": "68"
+     }
+    }
+   },
+   "pam_temp_2023": {
+    "Área colhida": {
+     "Soja (em grão)": {
+      "2023": "14000"
+     },
+     "Milho (em grão)": {
+      "2023": "11524"
+     },
+     "Cana-de-açúcar": {
+      "2023": "8728"
+     },
+     "Feijão (em grão)": {
+      "2023": "-"
+     },
+     "Mamona (baga)": {
+      "2023": "-"
+     }
+    },
+    "Quantidade produzida": {
+     "Soja (em grão)": {
+      "2023": "53900"
+     },
+     "Milho (em grão)": {
+      "2023": "59968"
+     },
+     "Cana-de-açúcar": {
+      "2023": "613692"
+     },
+     "Feijão (em grão)": {
+      "2023": "-"
+     },
+     "Mamona (baga)": {
+      "2023": "-"
+     }
+    }
+   },
+   "pam_perm_2023": {
+    "Área colhida": {
+     "Abacate": {
+      "2023": "3"
+     },
+     "Café (em grão) Total": {
+      "2023": "3"
+     },
+     "Dendê (cacho de coco)": {
+      "2023": "-"
+     },
+     "Goiaba": {
+      "2023": "-"
+     },
+     "Guaraná (semente)": {
+      "2023": "-"
+     }
+    },
+    "Quantidade produzida": {
+     "Abacate": {
+      "2023": "78"
+     },
+     "Café (em grão) Total": {
+      "2023": "4"
+     },
+     "Dendê (cacho de coco)": {
+      "2023": "-"
+     },
+     "Goiaba": {
+      "2023": "-"
+     },
+     "Guaraná (semente)": {
+      "2023": "-"
+     }
+    }
+   },
+   "censo_agro_2017": {
+    "Número de estabelecimentos agropecuários": {
+     "Total / Total / Total / Total": {
+      "2017": "409"
+     }
+    },
+    "Área dos estabelecimentos agropecuários": {
+     "Total / Total / Total / Total": {
+      "2017": "40436"
+     }
+    }
+   }
+  }
+ },
+ "clima": {
+  "era5_1991_2020": {
+   "ponto": [
+    -23.1,
+    -51.7
+   ],
+   "prec_anual_mm": 1363.99,
+   "tmed": 22.34,
+   "prec_mensal": {
+    "01": 205.79,
+    "02": 167.87,
+    "03": 113.39,
+    "04": 73.92,
+    "05": 86.69,
+    "06": 75.06,
+    "07": 50.52,
+    "08": 53.14,
+    "09": 99.67,
+    "10": 138.25,
+    "11": 134.13,
+    "12": 165.55
+   },
+   "tmed_mensal": {
+    "01": 24.88,
+    "02": 24.78,
+    "03": 24.23,
+    "04": 22.83,
+    "05": 19.64,
+    "06": 18.58,
+    "07": 18.33,
+    "08": 20.17,
+    "09": 22.16,
+    "10": 23.55,
+    "11": 24.04,
+    "12": 24.86
+   },
+   "anos": {
+    "1991": 1447.1,
+    "1992": 1570.1,
+    "1993": 1623.0,
+    "1994": 1337.3,
+    "1995": 1569.6,
+    "1996": 1595.0,
+    "1997": 1728.9,
+    "1998": 1893.8,
+    "1999": 1090.4,
+    "2000": 1444.0,
+    "2001": 1303.0,
+    "2002": 1101.9,
+    "2003": 1297.4,
+    "2004": 1151.7,
+    "2005": 1193.9,
+    "2006": 1030.5,
+    "2007": 1298.0,
+    "2008": 1216.9,
+    "2009": 1718.0,
+    "2010": 1382.9,
+    "2011": 1218.6,
+    "2012": 1269.6,
+    "2013": 1481.4,
+    "2014": 1155.5,
+    "2015": 1746.1,
+    "2016": 1300.1,
+    "2017": 1592.0,
+    "2018": 1146.1,
+    "2019": 912.3,
+    "2020": 1104.6
+   },
+   "ano_mais_seco": "2019",
+   "ano_mais_chuvoso": "1998"
+  }
+ },
+ "figuras": {
+  "01_localizacao": {
+   "arquivo": "figuras/01_localizacao.png",
+   "legenda": "Localização de Rio Bandeirantes do Norte no Paraná e perímetro sobre imagem de satélite, com a rede hidrográfica (azul). Perímetro: PSH, áreas prioritárias (IDR-Paraná/IAT, 2026); hidrografia: IAT, rede ottocodificada 2020; fundo: Esri World Imagery."
+  },
+  "02_uso_solo": {
+   "arquivo": "figuras/02_uso_solo.png",
+   "legenda": "Uso e cobertura da terra (IAT/GeoPR, Mapeamento 2012-2016, nível II) recortado pelo perímetro; hidrografia IAT 2020 em azul."
+  },
+  "03_declividade": {
+   "arquivo": "figuras/03_declividade.png",
+   "legenda": "Classes de declividade calculadas do MDE ALOS PALSAR 12,5 m (reamostrado a 25 m) e recortadas pelo perímetro."
+  },
+  "04_solos": {
+   "arquivo": "figuras/04_solos.png",
+   "legenda": "Classes de solos (IAT/GeoPR, Levantamento de solos do Paraná, EMBRAPA/IAPAR 2008, 1:250.000) recortadas pelo perímetro."
+  },
+  "05_altimetria": {
+   "arquivo": "figuras/05_altimetria.png",
+   "legenda": "Faixas de 100 m calculadas do MDE ALOS PALSAR 12,5 m (reamostrado a 25 m); hidrografia em azul."
+  },
+  "06_car_territorios": {
+   "arquivo": "figuras/06_car_territorios.png",
+   "legenda": "Assentamentos (INCRA), unidades de conservação (IAT/MMA), terras indígenas (FUNAI) e territórios faxinalenses (IAT)."
+  },
+  "07_pressoes": {
+   "arquivo": "figuras/07_pressoes.png",
+   "legenda": "Uso antrópico dentro da APP mínima (30 m dos cursos d'água e 50 m das nascentes; uso IAT 2012-2016 x rede IAT 2020), pontos de outorga/cadastro de uso de água (SIGARH/IAT, GeoPR) e pontos onde caminhos de enxurrada com mais de 5 ha a montante cruzam estradas (modelo D8 sobre MDE ALOS; conferir em campo)."
+  },
+  "08_infraestrutura": {
+   "arquivo": "figuras/08_infraestrutura.png",
+   "legenda": "Malha viária (OpenStreetMap; rodovias DNIT/DER-PR), rede de distribuição de média tensão (ANEEL BDGD COPEL-DIS) e linhas de transmissão (EPE), via DGP-comando."
+  },
+  "09_escoamento": {
+   "arquivo": "figuras/09_escoamento.png",
+   "legenda": "Caminhos de escoamento superficial calculados pelo relevo (D8, WhiteboxTools) sobre o MDE ALOS PALSAR 12,5 m reamostrado a 30 m; espessura proporcional à área drenada a montante. Modelo, não laudo: não considera bueiros, terraços nem drenagem de estrada."
+  },
+  "g01_uso_solo": {
+   "arquivo": "figuras/g01_uso_solo.png",
+   "legenda": "Área por classe de uso e cobertura (IAT/GeoPR, 2012-2016) dentro do perímetro; cálculo em SIRGAS 2000 / UTM 22S."
+  },
+  "g02_declividade": {
+   "arquivo": "figuras/g02_declividade.png",
+   "legenda": "Área por classe de declividade (MDE ALOS PALSAR 12,5 m)."
+  },
+  "g03_solos": {
+   "arquivo": "figuras/g03_solos.png",
+   "legenda": "Área por unidade de mapeamento (IAT/GeoPR, 1:250.000)."
+  },
+  "g04_altimetria": {
+   "arquivo": "figuras/g04_altimetria.png",
+   "legenda": "Área por faixa de 100 m (MDE ALOS PALSAR 12,5 m)."
+  },
+  "g05_app": {
+   "arquivo": "figuras/g05_app.png",
+   "legenda": "Área de uso não natural dentro da APP mínima, por classe de uso (IAT 2012-2016 x rede IAT 2020)."
+  },
+  "g06_car": {
+   "arquivo": "figuras/g06_car.png",
+   "legenda": "Área dos imóveis do CAR dentro do perímetro por classe de tamanho em módulos fiscais (SICAR/SFB via DGP-comando)."
+  },
+  "g07_exploracoes": {
+   "arquivo": "figuras/g07_exploracoes.png",
+   "legenda": "Número de propriedades com exploração pecuária por atividade principal (ADAPAR, cadastro agropecuário; agregado por perímetro, sem dado pessoal)."
+  },
+  "g08_municipios": {
+   "arquivo": "figuras/g08_municipios.png",
+   "legenda": "Área de cada município dentro do perímetro (IBGE, malha 2022; cálculo em UTM 22S)."
+  },
+  "g10_chuva_anual": {
+   "arquivo": "figuras/g10_chuva_anual.png",
+   "legenda": "Precipitação anual 1991-2020 no centroide do perímetro, reanálise ERA5-Land (ECMWF/Copernicus) via Open-Meteo; tracejado = média; em vermelho, anos abaixo de 80% da média."
+  },
+  "g11_populacao": {
+   "arquivo": "figuras/g11_populacao.png",
+   "legenda": "População residente total, urbana e rural de Jaguapitã, município com maior área no perímetro (IBGE, Censos, via censo-parana)."
+  },
+  "g12_vbp": {
+   "arquivo": "figuras/g12_vbp.png",
+   "legenda": "Valor Bruto da Produção agropecuária de Jaguapitã por cadeia produtiva, R$ correntes (SEAB/DERAL, via vbp-parana)."
+  },
+  "g14_caged": {
+   "arquivo": "figuras/g14_caged.png",
+   "legenda": "Saldo (admissões menos desligamentos) do emprego formal na agropecuária (CNAE seção A), Novo CAGED/MTE, via emprego-agro-parana."
+  }
+ },
+ "arquivos": {
+  "docx": "Pré-diagnóstico PSH - Rio Bandeirantes do Norte.docx"
+ }
+}

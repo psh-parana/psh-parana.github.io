@@ -1,0 +1,124 @@
+{
+  "_nota": "Fatos levantados por OSINT (lote B_bandeirantes_alto_ivai). Cada fato cita a chave da referência em 'ref'. 'narrativa' traz frases específicas desta bacia que o gerador insere em cada seção (chaves opcionais). Nova Esperança (PR), manancial da Sanepar. A sub-bacia completa descrita por Andrade (2010) tem 5.149,36 ha, maior que o recorte do pipeline; números de Andrade são da sub-bacia completa. Em 2019 a Sanepar anunciou desativar esta captação (ver abastecimento).",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Ribeirão Paracatu (Nova Esperança)"
+  ],
+  "narrativa": {
+    "drenagem": "O Paracatu nasce no sudoeste do município, corre para nordeste e tem foz no Ribeirão Caxangá; a sub-bacia tem um ribeirão principal e treze tributários (Andrade, 2010).",
+    "solos": "A Formação Caiuá cobre 99,53% da sub-bacia e a Serra Geral 0,47%; Latossolos (67,66%) e Argissolos Vermelhos (31,40%) dominam, solos arenosos a médios com grande suscetibilidade à erosão (Andrade, 2010).",
+    "agrotoxicos": "Não foram achados dados de agrotóxicos específicos; em Nova Esperança 38 análises de agrotóxicos na água (SISAGUA 2020) não detectaram ingrediente ativo (Infosanbas).",
+    "uso": "Os Latossolos e Argissolos são ocupados principalmente por cana-de-açúcar, com manejo (curvas de nível e reforma do canavial) que desencadeia erosão (Andrade, 2010).",
+    "governanca": "Um Comitê Gestor do Ribeirão Paracatu foi criado por iniciativa do Ministério Público (inquérito civil nº 03/2004), com 1ª reunião em 27/09/2005 (Andrade, 2010).",
+    "riscos": [
+      "Erosão e assoreamento: sulcos, ravinas e voçorocas nas nascentes e assoreamento do reservatório de captação da Sanepar, em solos do Arenito Caiuá (Andrade, 2010).",
+      "Pressão urbana e industrial: o trevo da PR-463 e o distrito industrial a jusante aumentaram os desafios do comitê (Andrade, 2010); em 2019 a Sanepar previa substituir esta captação por uma no Rio Esperança (AEN, 2019)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "O Ribeirão Paracatu abriga o único reservatório do sistema de abastecimento de Nova Esperança, concessão da Sanepar, que atendia a população urbana (25.719 habitantes em 2007, IBGE).",
+        "ref": "andrade2010",
+        "data": "2010"
+      },
+      {
+        "texto": "A água usada no abastecimento urbano e de populações da área era suficiente, em média de 3.200 m³/dia (Emater, citado por Andrade).",
+        "ref": "andrade2010",
+        "data": "2010"
+      },
+      {
+        "texto": "Em 04/12/2019 a Sanepar anunciou cerca de R$ 20 milhões para água e esgoto em Nova Esperança: dois novos poços artesianos, nova captação no Rio Esperança e desativação da captação do Ribeirão Paracatu (sem data de execução na notícia).",
+        "ref": "aen2019_ne",
+        "data": "04/12/2019"
+      },
+      {
+        "texto": "Nova Esperança tem a Sanepar como prestadora, consumo médio de 131,8 L/hab.dia e perdas de 17,42% (SNIS 2020).",
+        "ref": "infosanbas_ne",
+        "data": "2020"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "O Comitê Gestor da sub-bacia do Paracatu nasceu do inquérito civil público nº 03/2004 do Ministério Público; a 1ª reunião ocorreu em 27/09/2005 e criou o Grupo Técnico Gestor do Manancial Paracatu.",
+        "ref": "andrade2010",
+        "data": "2010"
+      },
+      {
+        "texto": "O comitê tem como funções racionalizar o uso da água, financiar projetos de saneamento e educação ambiental e mediar conflitos entre usuários da bacia.",
+        "ref": "andrade2010",
+        "data": "2010"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O Programa de Segurança Hídrica (PSH) do Governo do Paraná com o Banco Mundial soma US$ 263 milhões (US$ 186 milhões do Banco Mundial e US$ 77 milhões do Estado), prioriza o Arenito Caiuá Expandido (116 municípios do Noroeste e parte do Centro) e prevê diagnosticar 50 microbacias em 2025 e as 116 unidades planejadas até o fim de 2026, com terraceamento, plantio direto, recuperação de mata ciliar, proteção de nascentes e saneamento rural.",
+        "ref": "aen2025_psh",
+        "data": "21/07/2025"
+      },
+      {
+        "texto": "O Programa de Recursos Naturais e Sustentabilidade (PRNS) do IDR-Paraná, em cooperação com a Sanepar (termo oficializado em 30/01/2025), começa por 25 microbacias de abastecimento, com manejo integrado de microbacias, conservação de solo e água, recuperação de áreas degradadas e apoio técnico a produtores.",
+        "ref": "idr2025",
+        "data": "30/01/2025"
+      }
+    ],
+    "meio_fisico": [
+      {
+        "texto": "A sub-bacia tem comprimento médio de 12,38 km e largura média de 4,21 km, com 99,53% sobre a Formação Caiuá (alto e médio curso, 11,5 km) e 0,47% sobre a Serra Geral (cerca de 2,3 km finais).",
+        "ref": "andrade2010",
+        "data": "2010"
+      },
+      {
+        "texto": "Solos: Latossolo Vermelho 3.484,21 ha (67,66%), Argissolo Vermelho 1.616,75 ha (31,40%), Gleissolo 43,39 ha e Nitossolo Vermelho 5,01 ha, de um total de 5.149,36 ha.",
+        "ref": "andrade2010",
+        "data": "2010"
+      },
+      {
+        "texto": "A precipitação média anual é de 1.505 mm (Emater, 2010); o relevo é suave ondulado a ondulado, com declive predominante de 0 a 8%, mas escoamento superficial rápido.",
+        "ref": "andrade2010",
+        "data": "2010"
+      },
+      {
+        "texto": "A ocupação desordenada das nascentes gerou enormes processos erosivos (sulcos, ravinas, voçorocas) e assoreamento dos cursos d'água e do reservatório de captação.",
+        "ref": "andrade2010",
+        "data": "2010"
+      }
+    ],
+    "socioeconomia": [
+      {
+        "texto": "Os Latossolos e Argissolos são ocupados principalmente por cana-de-açúcar, com pequenas áreas de pastagem; o Nitossolo, estreita faixa de 20 a 30 m, com soja e milho safrinha.",
+        "ref": "andrade2010",
+        "data": "2010"
+      }
+    ],
+    "saude": [
+      {
+        "texto": "Em 2020, 38 análises de agrotóxicos na água em Nova Esperança (SISAGUA) não detectaram ingrediente ativo; 48 óbitos por saneamento inadequado foram registrados entre 1996 e 2020.",
+        "ref": "infosanbas_ne",
+        "data": "2020"
+      }
+    ]
+  },
+  "referencias": {
+    "aen2019_ne": {
+      "cit": "AEN, 2019",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar vai realizar novos investimentos em Nova Esperança, no Noroeste. 4 dez. 2019. Disponível em: https://www.parana.pr.gov.br/Audio/Sanepar-vai-realizar-novos-investimentos-em-Nova-Esperanca-no-Noroeste. Acesso em: 27 nov. 2026."
+    },
+    "aen2025_psh": {
+      "cit": "AEN, 2025d",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estado e Banco Mundial alinham próximas ações do Programa de Segurança Hídrica. 21 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Estado-e-Banco-Mundial-alinham-proximas-acoes-do-Programa-de-Seguranca-Hidrica. Acesso em: 27 nov. 2026."
+    },
+    "andrade2010": {
+      "cit": "Andrade, 2010",
+      "ref": "ANDRADE, J. A. Os processos e transformações socioambientais associados à ocupação das nascentes do Ribeirão Paracatu no município de Nova Esperança, PR. 2010. Monografia (Bacharelado em Geografia) - Universidade Estadual de Maringá, Maringá, 2010. Disponível em: https://dge.uem.br/trabalhos-de-conclusao-de-curso-tcc/2010/tcc-jose-antonio-de-andrade.pdf. Acesso em: 27 nov. 2026."
+    },
+    "idr2025": {
+      "cit": "IDR-Paraná, 2025",
+      "ref": "IDR-PARANÁ. IDR-Paraná oficializa termo de cooperação com Sanepar para execução de programa de segurança hídrica e sustentabilidade no campo. 30 jan. 2025. Disponível em: https://www.idrparana.pr.gov.br/Noticia/IDR-Parana-oficializa-termo-de-cooperacao-com-Sanepar-para-execucao-de-programa-de. Acesso em: 27 nov. 2026."
+    },
+    "infosanbas_ne": {
+      "cit": "Infosanbas, Nova Esperança",
+      "ref": "INFOSANBAS (Projeto SanBas/UFMG). Nova Esperança (PR): indicadores de saneamento (SNIS 2020; Censo 2010; SISAGUA). Disponível em: https://infosanbas.org.br/municipio/nova-esperanca-pr/. Acesso em: 27 nov. 2026."
+    }
+  }
+}

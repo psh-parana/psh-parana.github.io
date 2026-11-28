@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 4247.6,
+ "pct_rede_principal_ate_60m_hidro": 39.4,
+ "n_linhas": 31459,
+ "n_cruzamentos": 2865,
+ "n_depressoes": 3578,
+ "limiar_fino_ha": 3.0,
+ "slug": "a01-rio-bandeirantes-do-norte",
+ "area_ha": 167110.1,
+ "soma_declividade_ha": 167110.1,
+ "soma_altimetria_ha": 167110.1,
+ "n_curvas": 397,
+ "falhas": []
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Painel regional · PSH Paraná</title>
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/icone.svg" alt="" /> <b>PSH Paraná</b> <span>painel regional</span></a>
+    <nav><a href="index.html">Início</a><a href="map.html" id="lnkMapa">Mapa interativo</a><a href="painel.html">Painel comparativo</a><a href="metodo.html">Método e fontes</a></nav>
+  </header>
+  <main id="c"><p class="muted">Carregando…</p></main>
+  <script>
+  (async () => {
+    const slug = new URLSearchParams(location.search).get('area') || 'r-noroeste-136';
+    if (!/^[a-z0-9-]+$/.test(slug)) { document.getElementById('c').innerHTML = '<p>Área inválida. <a href="index.html">Voltar</a>.</p>'; return; }
+    document.getElementById('lnkMapa').href = `map.html?area=${slug}`;
+    const R = await fetch(`data/regional/${slug}.json`).then(r => r.ok ? r.json() : null).catch(() => null);
+    const c = document.getElementById('c');
+    if (!R) { c.innerHTML = '<p>Painel não encontrado. <a href="index.html">Voltar</a>.</p>'; return; }
+    const fmt = (v, d = 0) => v == null ? '–' : Number(v).toLocaleString('pt-BR', { maximumFractionDigits: d });
+    const esc = s => `${s ?? ''}`.replace(/[&<>"]/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[x]));
+    const T = R.totais;
+    const outros = ['r-noroeste-116', 'r-noroeste-136', 'r-grandes-bacias'].filter(s => s !== slug);
+    c.innerHTML = `<p class="muted"><a href="index.html">Áreas prioritárias</a> › recorte regional · ver também ${outros.map(s => `<a href="regional.html?area=${s}">${s.replace('r-', '').replace('-', ' ')}</a>`).join(' · ')}</p>
+      <h1>${esc(R.nome)}</h1>
+      <p class="lead">${fmt(R.area_ha)} ha (${fmt(R.area_ha / 100)} km²) tocando ${R.n_municipios} municípios. ${esc(R.nota)}</p>
+      <p><a class="btn" href="map.html?area=${slug}">Ver no mapa</a></p>
+      <div class="kpis">${[[fmt(T.pop), 'habitantes dos municípios do recorte'], [`R$ ${fmt(T.vbp / 1e9, 1)} bi`, 'VBP agropecuário dos municípios'], [fmt(T.cad_familias), 'famílias no CadÚnico (municípios)'],
+        [fmt(T.pbf_familias), 'famílias no Bolsa Família (municípios)'], [fmt(T.car_imoveis), 'imóveis CAR (municípios)'], [fmt(T.nascentes), 'nascentes (municípios)'], [fmt(T.atendidos_idr), 'atendidos pelo IDR (municípios)']]
+        .map(([v, t]) => `<div class="kpi"><b>${v}</b><span>${t}</span></div>`).join('')}</div>
+      <div style="overflow-x:auto"><table><thead><tr><th>Município</th><th class="n">ha no recorte</th><th class="n">% do município</th><th class="n">População</th><th class="n">VBP (R$ mi)</th><th class="n">CadÚnico</th><th class="n">Bolsa Família</th><th class="n">Imóveis CAR</th><th class="n">Módulo fiscal (ha)</th><th class="n">Nascentes</th><th class="n">Atendidos IDR</th></tr></thead>
+      <tbody>${R.municipios.map(m => `<tr><td>${esc(m.nome)}</td><td class="n">${fmt(m.ha_na_area)}</td><td class="n">${fmt(m.pct_mun, 1)}</td><td class="n">${fmt(m.pop)}</td><td class="n">${m.vbp == null ? '–' : fmt(m.vbp / 1e6, 1)}</td><td class="n">${fmt(m.cad_familias)}</td><td class="n">${fmt(m.pbf_familias)}</td><td class="n">${fmt(m.car_imoveis)}</td><td class="n">${fmt(m.modulo_fiscal_ha)}</td><td class="n">${fmt(m.nascentes)}</td><td class="n">${fmt(m.atendidos_idr)}</td></tr>`).join('')}</tbody></table></div>
+      <p class="muted" style="font-size:.85rem">Fontes: ${esc(R.fontes)}.</p>`;
+  })();
+  </script>
+</body>
+</html>

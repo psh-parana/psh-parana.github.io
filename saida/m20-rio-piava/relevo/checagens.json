@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 11.9,
+ "pct_rede_principal_ate_60m_hidro": 78.9,
+ "n_linhas": 345,
+ "n_cruzamentos": 13,
+ "n_depressoes": 15,
+ "limiar_fino_ha": 1.0,
+ "slug": "m20-rio-piava",
+ "area_ha": 585.4,
+ "soma_declividade_ha": 585.4,
+ "soma_altimetria_ha": 585.4,
+ "n_curvas": 12,
+ "falhas": []
+}

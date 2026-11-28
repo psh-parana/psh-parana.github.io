@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 18.8,
+ "pct_rede_principal_ate_60m_hidro": 90.3,
+ "n_linhas": 597,
+ "n_cruzamentos": 9,
+ "n_depressoes": 24,
+ "limiar_fino_ha": 1.0,
+ "slug": "m12-ribeirao-cambira",
+ "area_ha": 1040.7,
+ "soma_declividade_ha": 1040.7,
+ "soma_altimetria_ha": 1040.7,
+ "n_curvas": 21,
+ "falhas": []
+}

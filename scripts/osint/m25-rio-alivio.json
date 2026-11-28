@@ -1,0 +1,146 @@
+{
+  "_nota": "Fatos levantados por OSINT (levantamento de 27/11/2026). Cada fato cita a chave da referência em 'ref'. Só constam fatos lidos em página consultada; lacunas ficam como seções vazias.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Rio Alívio",
+    "Alívio"
+  ],
+  "narrativa": {
+    "drenagem": "O Rio Alívio localiza-se na bacia do Piquiri e tem as nascentes em Toledo, na região da comunidade rural de Ouro Preto (Sanepar, RQA 2021; Gazeta de Toledo, 2026).",
+    "estradas": "A prefeitura, em parceria com a Itaipu Binacional, executou adequações de estradas rurais em trechos da bacia hidrográfica do Rio Alívio, como o Ramal Estrela, de 40 km (Prefeitura de Assis Chateaubriand, 31/08/2018).",
+    "usos": "A atividade predominante nos mananciais é a agrícola (Sanepar, RQA 2021).",
+    "outorgas": "Toledo recebe repasse de ICMS Ecológico pelo manancial Rio Alívio, por 7,137 km² de bacia em seu território (Gazeta de Toledo, 2026, dados do IAT).",
+    "governanca": "A bacia pertence ao Comitê das Bacias dos Rios Piquiri e Paraná 2, com Plano de Bacia em aprovação em julho de 2026 (AEN, 30/06/2026).",
+    "riscos": [
+      "Quantidade: o acúmulo de sedimentos no canal de captação reduziu o volume disponível e exigiu desassoreamento em 2019, com produção caindo de cerca de 5 para 2 milhões de litros por dia (O Paraná, 19/09/2019).",
+      "Pressão de demanda: Assis Chateaubriand recebeu o frigorífico de suínos da Frimesa (licença de operação em 13/12/2022) e a Sanepar prevê crescimento populacional em Bragantina (AEN, 23/06/2022; AEN, 13/12/2022)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "O Rio Alívio abastece a sede urbana de Assis Chateaubriand; o abastecimento público do município usa captação superficial (Rio Alívio, na bacia do Piquiri) e subterrânea (poços no Aquífero Serra Geral), em mananciais localizados na área rural, com tratamento completo (coagulação, floculação, decantação, filtração, desinfecção e fluoretação) e atividade predominante agrícola.",
+        "ref": "rqa_assis",
+        "data": "2021"
+      },
+      {
+        "texto": "O prestador é a Sanepar (SNIS 2020), com manancial Rio Alívio e subterrâneo, classificado como de baixa vulnerabilidade e índice de segurança hídrica alto; o Censo 2010 contou 32.976 habitantes no município (22.113 urbanos), com 96,63% dos domicílios com canalização interna.",
+        "ref": "infosanbas",
+        "data": "SNIS 2020; Censo 2010"
+      },
+      {
+        "texto": "Em setembro de 2019 a Sanepar anunciou a limpeza do fundo do canal de captação do Rio Alívio (desassoreamento até 30 de outubro), porque o acúmulo de solo reduziu o volume de água ao longo dos anos; durante a obra a produção diária cairia de cerca de 5 milhões para cerca de 2 milhões de litros, com os poços operando por mais tempo.",
+        "ref": "oparana2019",
+        "data": "19/09/2019"
+      },
+      {
+        "texto": "Segundo a notícia de 2025, a Sanepar aplicou R$ 10 milhões na ampliação do sistema de água de Assis Chateaubriand, incluindo a substituição da principal adutora, que abastece 50% da cidade.",
+        "ref": "aen_ete2025",
+        "data": "08/05/2025"
+      },
+      {
+        "texto": "O Distrito de Bragantina é abastecido por dois poços que tiveram redução de vazão na estiagem; novo poço (R$ 2 milhões) acrescenta 800 mil litros por dia, e a população deve crescer com a instalação do frigorífico de suínos.",
+        "ref": "aen_bragantina2022",
+        "data": "23/06/2022"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "Parte da bacia do Rio Alívio fica em Toledo, onde estão as nascentes (comunidade de Ouro Preto); a área considerada no repasse é de 7,137 km² e o Rio Alívio somou R$ 45,1 mil (R$ 45.092,53) de ICMS Ecológico por manancial para Toledo entre janeiro e outubro de 2026, valores brutos do IAT.",
+        "ref": "gazeta_toledo2026",
+        "data": "2026"
+      },
+      {
+        "texto": "A prefeitura de Assis Chateaubriand, com a Itaipu Binacional, adequa estradas rurais em comunidades da bacia do Rio Alívio, descrito como responsável pelo abastecimento do município (Ramal Estrela, 40 km; Ramais Iracema, Tangará, Beija-Flor, Estrada Alívio, Travessa Alívio, entre outros).",
+        "ref": "assis_pref2018",
+        "data": "31/08/2018"
+      },
+      {
+        "texto": "O Comitê das Bacias dos Rios Piquiri e Paraná 2 abrange cerca de 27.229 km² e 73 municípios, no todo ou em parte; em 03/07/2026 a 5ª Reunião Extraordinária tinha como ponto central a aprovação das especificidades do Plano de Bacia do Comitê.",
+        "ref": "aen_cbh2026",
+        "data": "30/06/2026"
+      },
+      {
+        "texto": "A 7ª Reunião Extraordinária do Comitê dos Rios Piquiri e Paraná 2 (28/11/2025) elegeria a Mesa Diretora 2025-2029; os comitês são normativos, deliberativos e consultivos, vinculados ao CERH/PR, com o IAT como Secretaria Executiva (Lei Estadual 12.726/1999 e Decreto Estadual 9.130/2010). A notícia não menciona enquadramento nem cobrança para este comitê.",
+        "ref": "aen_cbh2025",
+        "data": "2025"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O Programa de Segurança Hídrica (PSH) soma US$ 263 milhões (US$ 186 milhões do Banco Mundial e US$ 77 milhões de contrapartida estadual) e prioriza o Arenito Caiuá Expandido (116 municípios do Noroeste e parte do Centro do estado), com 116 microbacias de referência (uma por município do Noroeste), 50 a diagnosticar em 2025 e as 116 até o fim de 2026; as ações incluem terraceamento, plantio direto, plantas de cobertura, recuperação de mata ciliar, proteção de nascentes, saneamento rural, captação de água de chuva e irrigação por gotejamento.",
+        "ref": "aen_psh2025",
+        "data": "21/07/2025"
+      }
+    ],
+    "meio_fisico": [],
+    "socioeconomia": [
+      {
+        "texto": "A Frimesa recebeu a Licença de Operação do frigorífico de suínos de Assis Chateaubriand em 13/12/2022: investimento de R$ 1,3 bilhão, capacidade de 7.880 suínos por dia e meta de 15 mil por dia até 2032; a unidade prevê sistema de reaproveitamento de águas.",
+        "ref": "aen_frimesa2022",
+        "data": "13/12/2022"
+      }
+    ],
+    "saude": [],
+    "qualidade_agua": [
+      {
+        "texto": "A água captada nos mananciais (Rio Alívio e poços) enquadra-se nos padrões CONAMA 357/05 e 396/08, com monitoramento dos mananciais a cargo do IAT.",
+        "ref": "rqa_assis",
+        "data": "2021"
+      }
+    ],
+    "eventos": [
+      {
+        "texto": "Reduções de vazão na estiagem afetaram os poços de Bragantina (2022) e o desassoreamento do canal de captação do Alívio reduziu a produção de água tratada temporariamente (2019).",
+        "ref": "aen_bragantina2022",
+        "data": "2019; 2022"
+      }
+    ]
+  },
+  "referencias": {
+    "aen_bragantina2022": {
+      "cit": "AEN, 2022 (Bragantina)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar investe R$ 2 milhões e dobra produção de água em distrito de Assis Chateaubriand. 23 jun. 2022. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-investe-R-2-milhoes-e-dobra-producao-de-agua-em-distrito-de-Assis-Chateaubriand. Acesso em: 27 nov. 2026."
+    },
+    "aen_cbh2025": {
+      "cit": "AEN, 2025 (comitês)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Comitês de Bacias Hidrográficas do Paraná definem planejamento para 2026. Notícia, nov. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Comites-de-Bacias-Hidrograficas-do-Parana-definem-planejamento-para-2026. Acesso em: 27 nov. 2026."
+    },
+    "aen_cbh2026": {
+      "cit": "AEN, 2026 (CBH)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Três CBHs do Paraná se reúnem em julho para definir planos de bacias hidrográficas. 30 jun. 2026. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Tres-CBHs-do-Parana-se-reunem-em-julho-para-definir-planos-de-bacias-hidrograficas. Acesso em: 27 nov. 2026."
+    },
+    "aen_ete2025": {
+      "cit": "AEN, 2025 (ETE Rio Verde)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Qualidade de vida: Assis Chateaubriand ganha nova estação de tratamento de esgoto. 8 maio 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Qualidade-de-vida-Assis-Chateaubriand-ganha-nova-estacao-de-tratamento-de-esgoto. Acesso em: 27 nov. 2026."
+    },
+    "aen_frimesa2022": {
+      "cit": "AEN, 2022 (frigorífico)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Paraná ganha o maior frigorífico de suínos da América Latina. 13 dez. 2022. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Parana-ganha-o-maior-frigorifico-de-suinos-da-America-Latina. Acesso em: 27 nov. 2026."
+    },
+    "aen_psh2025": {
+      "cit": "AEN, 2025",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estado e Banco Mundial alinham próximas ações do Programa de Segurança Hídrica. 21 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Estado-e-Banco-Mundial-alinham-proximas-acoes-do-Programa-de-Seguranca-Hidrica. Acesso em: 27 nov. 2026."
+    },
+    "assis_pref2018": {
+      "cit": "Prefeitura de Assis Chateaubriand, 2018",
+      "ref": "PREFEITURA MUNICIPAL DE ASSIS CHATEAUBRIAND. Assis Chateaubriand é um canteiro de grandes obras. Notícia, 31 ago. 2018. Disponível em: https://assischateaubriand.pr.gov.br/index.php?id=1383506&sessao=b054603368vfb0. Acesso em: 27 nov. 2026."
+    },
+    "gazeta_toledo2026": {
+      "cit": "Gazeta de Toledo, 2026",
+      "ref": "GAZETA DE TOLEDO. Toledo recebe R$ 150,9 mil em ICMS Ecológico até outubro de 2026. Notícia, 2026 (dados do IAT, jan.-out. 2026). Disponível em: https://gazetadetoledo.com.br/toledo-recebe-r-1509-mil-em-icms-ecologico-ate-outubro-de-2026/. Acesso em: 27 nov. 2026."
+    },
+    "infosanbas": {
+      "cit": "Infosanbas (SNIS 2020)",
+      "ref": "INFOSANBAS. Assis Chateaubriand (PR): abastecimento de água (SNIS 2020; Censo IBGE 2010). Disponível em: https://infosanbas.org.br/municipio/assis-chateaubriand-pr/. Acesso em: 27 nov. 2026."
+    },
+    "oparana2019": {
+      "cit": "O Paraná, 2019",
+      "ref": "O PARANÁ. Sanepar fará limpeza do canal do Rio Alívio. Notícia, 19 set. 2019. Disponível em: https://oparana.com.br/noticia/sanepar-fara-limpeza-do-canal-do-rio-alivio/. Acesso em: 27 nov. 2026."
+    },
+    "rqa_assis": {
+      "cit": "Sanepar, RQA 2021 (Assis Chateaubriand)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de ASSIS CHATEAUBRIAND. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/047.pdf. Acesso em: 27 nov. 2026."
+    }
+  }
+}

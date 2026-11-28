@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 46.5,
+ "pct_rede_principal_ate_60m_hidro": 98.1,
+ "n_linhas": 1252,
+ "n_cruzamentos": 23,
+ "n_depressoes": 39,
+ "limiar_fino_ha": 1.0,
+ "slug": "m13-rio-marumbi",
+ "area_ha": 2411.3,
+ "soma_declividade_ha": 2411.3,
+ "soma_altimetria_ha": 2411.3,
+ "n_curvas": 25,
+ "falhas": []
+}

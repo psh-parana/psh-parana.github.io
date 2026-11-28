@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 2210.7,
+ "pct_rede_principal_ate_60m_hidro": 51.1,
+ "n_linhas": 20324,
+ "n_cruzamentos": 1623,
+ "n_depressoes": 1764,
+ "limiar_fino_ha": 3.0,
+ "slug": "a04-rio-verde",
+ "area_ha": 101711.9,
+ "soma_declividade_ha": 101711.9,
+ "soma_altimetria_ha": 101711.9,
+ "n_curvas": 276,
+ "falhas": []
+}

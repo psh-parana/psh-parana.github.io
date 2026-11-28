@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 25.8,
+ "pct_rede_principal_ate_60m_hidro": 76.2,
+ "n_linhas": 760,
+ "n_cruzamentos": 46,
+ "n_depressoes": 47,
+ "limiar_fino_ha": 1.0,
+ "slug": "m21-rio-jaborandi",
+ "area_ha": 1368.2,
+ "soma_declividade_ha": 1368.2,
+ "soma_altimetria_ha": 1368.2,
+ "n_curvas": 16,
+ "falhas": []
+}

@@ -1,0 +1,178 @@
+{
+  "_nota": "Fatos levantados por OSINT (fontes abertas) para o pré-diagnóstico da bacia; cada fato cita a chave da referência em 'ref'. Números vêm das fontes citadas, não do pipeline.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Ribeirão Florestas"
+  ],
+  "narrativa": {
+    "drenagem": "O Ribeirão Floresta é um dos formadores do Ribeirão Araras, bacia usada pela Sanepar para captar a água de Paranavaí (FATECIE et al., 2011).",
+    "solos": "Nas nascentes do Floresta, o solo foi descrito como acinzentado, arenoso, com braquiárias e gramíneas invasoras na área das nascentes (FATECIE et al., 2011), coerente com os solos arenosos do Caiuá, de alta suscetibilidade à erosão (Embrapa).",
+    "uso": "O projeto de 2010-2011 atribuiu aos proprietários o controle de voçorocas, a reserva legal e as curvas de nível no entorno das nascentes (FATECIE et al., 2011).",
+    "governanca": "Floresta e Araras abastecem Paranavaí por meio da Sanepar; a APA municipal do Ribeirão Araras foi criada em 2003 (Okawa et al., 2021).",
+    "riscos": [
+      "Quantidade: em 2022 os níveis dos ribeirões Arara e Floresta chegaram a ficar 40% menores no primeiro semestre, após estiagem desde meados de 2019 (Diário do Noroeste, 02/11/2022).",
+      "Nascentes e margens: as margens do Floresta foram descritas em péssimo estado, com necessidade de recuperação urgente (FATECIE et al., 2011), e o projeto Água Limpa já recuperou três nascentes nas microbacias do Araras e do Floresta (AEN, 04/06/2020)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "O Ribeirão Floresta é um dos formadores do Ribeirão Araras, de cuja bacia Paranavaí capta água.",
+        "ref": "fatecie2011",
+        "data": "2011"
+      },
+      {
+        "texto": "O Ribeirão Araras fornece 98% da água consumida em Paranavaí; o restante vem de poços particulares.",
+        "ref": "okawa2021",
+        "data": "2021"
+      },
+      {
+        "texto": "A Sanepar capta em média 200 L/s no lago da captação do Ribeirão Arara, na Estrada do Barbalho.",
+        "ref": "sanepar2013",
+        "data": "06/06/2013"
+      },
+      {
+        "texto": "Os ribeirões Araras e Floresta abastecem a cidade por meio da Sanepar (microbacias do projeto Água Limpa).",
+        "ref": "aen2020agualimpa",
+        "data": "04/06/2020"
+      },
+      {
+        "texto": "Poços da Sanepar já interligados à rede (Jardins São Jorge, Santos Dumont e Oásis e Distrito de Sumaré) complementam o abastecimento; novo poço no Jardim São Jorge terá mais de 40 m³/h e outro, estimado em R$ 600 mil, estava previsto para 2023.",
+        "ref": "dn2022",
+        "data": "02/11/2022"
+      },
+      {
+        "texto": "A Sanepar investiu cerca de R$ 5 milhões em reservatório, 3 mil m de tubulação e motobombas em Paranavaí, que tem mais de 38,5 mil imóveis atendidos e mais de 588 mil m de redes.",
+        "ref": "aen2025paranavai",
+        "data": "07/02/2025"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "A APA do Ribeirão Araras foi criada pela Lei Municipal nº 2.436/2003, com 1.922 ha; estudo multicritério elegeu a reativação do conselho gestor como principal prioridade.",
+        "ref": "okawa2021",
+        "data": "2021"
+      },
+      {
+        "texto": "O Plano de Manejo da APA do Araras foi revisado em 2013 (Sanepar, recursos do Fundo Azul) e previa readequação de estradas rurais contra erosão e assoreamento.",
+        "ref": "semam2013",
+        "data": "24/04/2013"
+      },
+      {
+        "texto": "O projeto 'Adote uma Nascente' (FATECIE, Sanepar, IAP, Emater, Iapar, Força Verde, SEAB) objetivou recuperar nascentes do Ribeirão Floresta como manancial de abastecimento, com visitas de campo a partir de maio de 2010.",
+        "ref": "fatecie2011",
+        "data": "2011"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O projeto Água Limpa (IDR-Paraná e Sanepar), em andamento desde o início de 2020, recuperou três nascentes nas microbacias dos ribeirões Araras e Floresta e tem meta de recuperar todas.",
+        "ref": "aen2020agualimpa",
+        "data": "04/06/2020"
+      },
+      {
+        "texto": "O PRNS do IDR-Paraná, em cooperação com a Sanepar (termo de 30/01/2025), atua em microbacias de abastecimento com manejo integrado, conservação de solo e água e recuperação de APP.",
+        "ref": "idr2025",
+        "data": "30/01/2025"
+      },
+      {
+        "texto": "O PSH (Governo do Paraná e Banco Mundial) soma US$ 263 milhões e prioriza o Arenito Caiuá Expandido, com controle de erosão e proteção de nascentes.",
+        "ref": "aen2025",
+        "data": "21/07/2025"
+      }
+    ],
+    "meio_fisico": [
+      {
+        "texto": "Na nascente do Floresta (nascentes 1, 2 e 3) o solo era acinzentado a esbranquiçado, de aspecto arenoso, com braquiária e grama-mato-grosso; o plantio de nativas foi acompanhado de coleta de solo.",
+        "ref": "fatecie2011",
+        "data": "2010-2011"
+      },
+      {
+        "texto": "O controle de voçorocas, reserva legal e curvas de nível no entorno das nascentes ficou sob responsabilidade dos proprietários, com assessoria técnica.",
+        "ref": "fatecie2011",
+        "data": "2011"
+      },
+      {
+        "texto": "Segundo a Embrapa, os solos do Arenito Caiuá concentram a maior área de solos altamente suscetíveis à erosão do estado.",
+        "ref": "carvalho_caiua",
+        "data": "s.d."
+      },
+      {
+        "texto": "Estudo em encosta de Paranavaí mostrou que o potencial erosivo cresce do Latossolo para o Argissolo e o Neossolo Quartzarênico.",
+        "ref": "minutorural2020",
+        "data": "11/03/2020"
+      },
+      {
+        "texto": "Os arenitos do Grupo Caiuá assentam-se sobre os basaltos da Formação Serra Geral.",
+        "ref": "usp_bauru",
+        "data": "2023"
+      }
+    ],
+    "eventos": [
+      {
+        "texto": "No primeiro semestre de 2022 os níveis dos ribeirões Arara e Floresta chegaram a ficar 40% menores; outubro de 2022 teve 194,8 mm (média histórica 149,8 mm), após estiagem desde meados de 2019; a Sanepar informou não haver risco de desabastecimento.",
+        "ref": "dn2022",
+        "data": "02/11/2022"
+      },
+      {
+        "texto": "O Araras perdeu cerca de 30% do volume em menos de dez anos, atribuído a desmatamento de mata ciliar, degradação de nascentes e captação por agricultores.",
+        "ref": "heckmann2010",
+        "data": "2010"
+      }
+    ]
+  },
+  "referencias": {
+    "aen2020agualimpa": {
+      "cit": "AEN, 2020",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Recuperação de nascentes em Paranavaí é tema de live nesta sexta-feira. 4 jun. 2020. Disponível em: https://www.parana.pr.gov.br/Audio/Recuperacao-de-nascentes-em-Paranavai-e-tema-de-live-nesta-sexta-feira. Acesso em: 27 nov. 2026."
+    },
+    "dn2022": {
+      "cit": "Diário do Noroeste, 2022",
+      "ref": "DIÁRIO DO NOROESTE. Chuvas 30% acima da média histórica permitem recuperação dos mananciais de Paranavaí. 2 nov. 2022. Disponível em: https://diariodonoroeste.com.br/chuvas-30-acima-da-media-historica-permitem-recuperacao-dos-mananciais-de-paranavai. Acesso em: 27 nov. 2026."
+    },
+    "aen2025paranavai": {
+      "cit": "AEN, 2025 (Paranavaí)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar investe R$ 5 milhões para melhorar sistemas de abastecimento de Paranavaí. 7 fev. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-investe-R-5-milhoes-para-melhorar-sistemas-de-abastecimento-de-Paranavai. Acesso em: 27 nov. 2026."
+    },
+    "fatecie2011": {
+      "cit": "FATECIE et al., 2011",
+      "ref": "FATECIE (Faculdade de Tecnologia e Ciências do Norte do Paraná); SANEPAR; IAP; EMATER; IAPAR; FORÇA VERDE; SEAB et al. Adote uma nascente (Ribeirão Floresta, Paranavaí). Mostra de Projetos 2011, Movimento Nós Podemos Paraná (FIEP). Disponível em: https://www.fiepr.org.br/nospodemosparana/uploadAddress/adote_uma_nascente[29486].pdf. Acesso em: 27 nov. 2026."
+    },
+    "okawa2021": {
+      "cit": "Okawa et al., 2021",
+      "ref": "OKAWA, C. M. P.; ZUFFO, A. C.; DESCOVI, C. S.; ARAÚJO, A. A. Gestão participativa das partes interessadas em área de manancial: uma abordagem usando análise multicritério. Engenharia Sanitária e Ambiental, v. 26, n. 2, mar./abr. 2021. Disponível em: https://www.scielo.br/j/esa/a/yZg8YV6rtw7trsSmhGkHz4m/?lang=pt. Acesso em: 27 nov. 2026."
+    },
+    "sanepar2013": {
+      "cit": "Sanepar, 2013",
+      "ref": "SANEPAR. Inaugurada trilha ecológica na captação do Ribeirão Arara. Notícia, 06 jun. 2013. Disponível em: https://www.sanepar.com.br/noticias/inaugurada-trilha-ecologica-na-captacao-do-ribeirao-arara. Acesso em: 27 nov. 2026."
+    },
+    "heckmann2010": {
+      "cit": "Heckmann, 2010",
+      "ref": "HECKMANN, M. Estudos sobre obras de engenharia previstas no Plano de Manejo da APA Ribeirão Araras de Paranavaí. Monografia (Especialização em Construção de Obras Públicas), UFPR, 2010. Disponível em: https://acervodigital.ufpr.br/xmlui/handle/1884/34356. Acesso em: 27 nov. 2026."
+    },
+    "semam2013": {
+      "cit": "SEMAM Paranavaí, 2013",
+      "ref": "SECRETARIA MUNICIPAL DO MEIO AMBIENTE DE PARANAVAÍ. Sanepar e Conselho Gestor da APA do Ribeirão Araras entregam Plano de Manejo ao Município. Blog institucional, 24 abr. 2013. Disponível em: https://semamparanavai.blogspot.com/2013/04/sanepar-e-conselho-gestor-da-apa-do.html. Acesso em: 27 nov. 2026."
+    },
+    "idr2025": {
+      "cit": "IDR-Paraná, 2025",
+      "ref": "IDR-PARANÁ. IDR-Paraná oficializa termo de cooperação com Sanepar para execução de programa de segurança hídrica e sustentabilidade no campo. Notícia, 30 jan. 2025. Disponível em: https://www.idrparana.pr.gov.br/Noticia/IDR-Parana-oficializa-termo-de-cooperacao-com-Sanepar-para-execucao-de-programa-de. Acesso em: 27 nov. 2026."
+    },
+    "aen2025": {
+      "cit": "AEN, 2025",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estado e Banco Mundial alinham próximas ações do Programa de Segurança Hídrica. 21 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Estado-e-Banco-Mundial-alinham-proximas-acoes-do-Programa-de-Seguranca-Hidrica. Acesso em: 27 nov. 2026."
+    },
+    "usp_bauru": {
+      "cit": "Geologia USP, 2023 (apud Fernandes e Coimbra, 1994)",
+      "ref": "A Supersequência Bauru no Paraná, revisão cartográfica e cronoestratigráfica. Geologia USP, Série Científica (revistas.usp.br/guspsc, artigo 215941), com base em FERNANDES, L. A.; COIMBRA, A. M. O Grupo Caiuá (Ks): revisão estratigráfica e contexto deposicional, 1994. Disponível em: https://revistas.usp.br/guspsc/article/view/215941. Acesso em: 27 nov. 2026."
+    },
+    "carvalho_caiua": {
+      "cit": "Carvalho, EMBRAPA",
+      "ref": "CARVALHO, A. P. de. Solos do Arenito Caiuá. In: Solos altamente suscetíveis à erosão (IX Reunião Brasileira de Manejo e Conservação do Solo e da Água). Centro Nacional de Pesquisa de Solos, EMBRAPA, Curitiba. Disponível em: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/303452/1/CARVALHO-A.-P.-Solos-do-Arenito-Caiua.pdf. Acesso em: 27 nov. 2026."
+    },
+    "minutorural2020": {
+      "cit": "Minuto Rural/AEN, 2020",
+      "ref": "MINUTO RURAL (a partir da AEN-PR). Estudo analisa potencial erosivo no Arenito Caiuá: pesquisa de Jonez Fidalski (Iapar-Emater) e Edivaldo Lopes Thomaz (Unicentro) publicada na Revista Brasileira de Ciência do Solo. 11 mar. 2020. Disponível em: https://www.minutorural.com.br/noticia/552/estudo-analisa-potencial-erosivo-no-arenito-caiua. Acesso em: 27 nov. 2026."
+    }
+  }
+}

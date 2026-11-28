@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 1324.2,
+ "pct_rede_principal_ate_60m_hidro": 41.1,
+ "n_linhas": 10912,
+ "n_cruzamentos": 945,
+ "n_depressoes": 1071,
+ "limiar_fino_ha": 3.0,
+ "slug": "a03-rio-encantado",
+ "area_ha": 54098.3,
+ "soma_declividade_ha": 54098.3,
+ "soma_altimetria_ha": 54098.3,
+ "n_curvas": 119,
+ "falhas": []
+}

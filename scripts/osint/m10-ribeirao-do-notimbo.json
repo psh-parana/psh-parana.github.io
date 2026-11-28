@@ -1,0 +1,59 @@
+{
+  "_nota": "Fatos levantados por OSINT (lote B_bandeirantes_alto_ivai). Cada fato cita a chave da referência em 'ref'. 'narrativa' traz frases específicas desta bacia que o gerador insere em cada seção (chaves opcionais). Astorga (PR). A grafia nas fontes é Noitimbó; abastecimento majoritariamente por poços. Poucas fontes abertas tratam do ribeirão.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Ribeirão Noitimbó",
+    "Ribeirão Noitibó",
+    "Ribeirão Notimbó"
+  ],
+  "narrativa": {
+    "riscos": [
+      "Quantidade: a Sanepar informa que as mudanças climáticas reduziram a vazão dos poços de Astorga, o que levou ao sétimo poço em abril de 2025 (AEN, 2025)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "A Sanepar abastece Astorga com água do Ribeirão Noitimbó e de manancial subterrâneo; a plataforma classifica o manancial como não vulnerável, com índice de segurança hídrica alto.",
+        "ref": "infosanbas_ast",
+        "data": "2020"
+      },
+      {
+        "texto": "Em 04/04/2025 entrou em operação o sétimo poço do sistema de Astorga, junto ao reservatório elevado, com ganho de 20 mil L/h (8% da capacidade de captação e tratamento), obra de interligação de R$ 300 mil em cerca de 15 dias.",
+        "ref": "aen2025_astorga",
+        "data": "07/04/2025"
+      },
+      {
+        "texto": "A Sanepar atribui a necessidade do poço à redução da vazão dos poços existentes pelas mudanças climáticas e ao aumento do consumo; a cidade tem mais de 9,5 mil imóveis urbanos atendidos e cerca de 245 mil m de tubulação.",
+        "ref": "aen2025_astorga",
+        "data": "07/04/2025"
+      },
+      {
+        "texto": "Astorga tinha 24.674 habitantes no Censo 2010 (22.147 urbanos e 2.527 rurais); consumo médio de 146,3 L/hab.dia e perdas de 24,21% (SNIS 2020).",
+        "ref": "infosanbas_ast",
+        "data": "2010; 2020"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O Programa de Recursos Naturais e Sustentabilidade (PRNS) do IDR-Paraná, em cooperação com a Sanepar (termo oficializado em 30/01/2025), começa por 25 microbacias de abastecimento, com manejo integrado de microbacias, conservação de solo e água, recuperação de áreas degradadas e apoio técnico a produtores.",
+        "ref": "idr2025",
+        "data": "30/01/2025"
+      }
+    ]
+  },
+  "referencias": {
+    "aen2025_astorga": {
+      "cit": "AEN, 2025c",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Novo poço incrementa em 20 mil litros de água por hora o abastecimento de Astorga. 7 abr. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Novo-poco-incrementa-em-20-mil-litros-de-agua-por-hora-o-abastecimento-de-Astorga. Acesso em: 27 nov. 2026."
+    },
+    "idr2025": {
+      "cit": "IDR-Paraná, 2025",
+      "ref": "IDR-PARANÁ. IDR-Paraná oficializa termo de cooperação com Sanepar para execução de programa de segurança hídrica e sustentabilidade no campo. 30 jan. 2025. Disponível em: https://www.idrparana.pr.gov.br/Noticia/IDR-Parana-oficializa-termo-de-cooperacao-com-Sanepar-para-execucao-de-programa-de. Acesso em: 27 nov. 2026."
+    },
+    "infosanbas_ast": {
+      "cit": "Infosanbas, Astorga",
+      "ref": "INFOSANBAS (Projeto SanBas/UFMG). Astorga (PR): indicadores de saneamento (SNIS 2020; Censo 2010). Disponível em: https://infosanbas.org.br/municipio/astorga-pr/. Acesso em: 27 nov. 2026."
+    }
+  }
+}

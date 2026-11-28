@@ -1,0 +1,12 @@
+saida/*/cache/
+saida/*/relevo/*.tif
+saida/*/relevo/*.shp
+saida/*/relevo/*.shx
+saida/*/relevo/*.dbf
+saida/*/relevo/*.prj
+saida/*/relevo/*.cpg
+saida/*.log
+scripts/__pycache__/
+.env
+perimetros/
+data/car.geojson_part-*

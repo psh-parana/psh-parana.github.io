@@ -1,0 +1,15 @@
+{
+ "pct_linhas_orientadas": 100.0,
+ "rede_principal_km": 500.9,
+ "pct_rede_principal_ate_60m_hidro": 48.4,
+ "n_linhas": 4726,
+ "n_cruzamentos": 485,
+ "n_depressoes": 421,
+ "limiar_fino_ha": 3.0,
+ "slug": "m25-rio-alivio",
+ "area_ha": 23150.2,
+ "soma_declividade_ha": 23150.2,
+ "soma_altimetria_ha": 23150.2,
+ "n_curvas": 60,
+ "falhas": []
+}

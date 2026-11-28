@@ -1,0 +1,197 @@
+{
+  "_nota": "Fatos levantados por OSINT (levantamento de 27/11/2026). Cada fato cita a chave da referência em 'ref'. Só constam fatos lidos em página consultada; lacunas ficam como seções vazias.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Rio Verde"
+  ],
+  "narrativa": {
+    "usos": "A bacia reúne a sede de Assis Chateaubriand (abastecida pelo Alívio e poços), a agroindústria de suínos da Frimesa e municípios abastecidos por poços do Aquífero Serra Geral (Nova Aurora, Jesuítas, Cafelândia, Formosa do Oeste) (Sanepar, RQA 2021; AEN, 13/12/2022).",
+    "outorgas": "Na sub-bacia vizinha do Rio Azul a demanda superou a vazão e levou à declaração de área crítica em 22/07/2020 (AEN, 20/12/2021).",
+    "governanca": "A bacia de manancial do Rio Alívio, com nascentes em Toledo, rende ICMS Ecológico por manancial a Toledo (R$ 45,1 mil de jan. a out. 2026); o Comitê Piquiri e Paraná 2 tem Plano de Bacia em aprovação (Gazeta de Toledo, 2026; AEN, 30/06/2026).",
+    "riscos": [
+      "Abastecimento de Assis Chateaubriand depende do Rio Alívio, que passou por desassoreamento em 2019 com queda da produção de 5 para 2 milhões de L/dia (O Paraná, 19/09/2019).",
+      "Demanda hídrica elevada pela agroindústria de suínos (7.880 suínos/dia, meta de 15 mil/dia até 2032) (AEN, 13/12/2022)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "O Rio Alívio abastece a sede urbana de Assis Chateaubriand; o abastecimento público do município usa captação superficial (Rio Alívio, na bacia do Piquiri) e subterrânea (poços no Aquífero Serra Geral), em mananciais localizados na área rural, com tratamento completo (coagulação, floculação, decantação, filtração, desinfecção e fluoretação) e atividade predominante agrícola.",
+        "ref": "rqa_assis",
+        "data": "2021"
+      },
+      {
+        "texto": "O prestador é a Sanepar (SNIS 2020), com manancial Rio Alívio e subterrâneo, classificado como de baixa vulnerabilidade e índice de segurança hídrica alto; o Censo 2010 contou 32.976 habitantes no município (22.113 urbanos), com 96,63% dos domicílios com canalização interna.",
+        "ref": "infosanbas",
+        "data": "SNIS 2020; Censo 2010"
+      },
+      {
+        "texto": "Em setembro de 2019 a Sanepar anunciou a limpeza do fundo do canal de captação do Rio Alívio (desassoreamento até 30 de outubro), porque o acúmulo de solo reduziu o volume de água ao longo dos anos; durante a obra a produção diária cairia de cerca de 5 milhões para cerca de 2 milhões de litros, com os poços operando por mais tempo.",
+        "ref": "oparana2019",
+        "data": "19/09/2019"
+      },
+      {
+        "texto": "Segundo a notícia de 2025, a Sanepar aplicou R$ 10 milhões na ampliação do sistema de água de Assis Chateaubriand, incluindo a substituição da principal adutora, que abastece 50% da cidade.",
+        "ref": "aen_ete2025",
+        "data": "08/05/2025"
+      },
+      {
+        "texto": "Nova Aurora é abastecida por poços do Aquífero Serra Geral (acima de 60 m), em área rural, com desinfecção e fluoretação.",
+        "ref": "rqa_novaaurora",
+        "data": "2021"
+      },
+      {
+        "texto": "Jesuítas é abastecida por poços rurais do Aquífero Serra Geral (acima de 30 m).",
+        "ref": "rqa_jesuitas",
+        "data": "2021"
+      },
+      {
+        "texto": "Cafelândia é abastecida por poços urbanos do Aquífero Serra Geral (acima de 30 m).",
+        "ref": "rqa_cafelandia",
+        "data": "2021"
+      },
+      {
+        "texto": "Formosa do Oeste é abastecida por poços rurais do Aquífero Serra Geral (acima de 40 m).",
+        "ref": "rqa_formosa",
+        "data": "2021"
+      },
+      {
+        "texto": "Cascavel (14.562 ha na bacia) é abastecida por captação superficial nos Rios Cascavel, Peroba e Saltinho (bacia do Baixo Iguaçu) e 16 poços do Aquífero Serra Geral, e não pelo Rio Verde.",
+        "ref": "rqa_cascavel",
+        "data": "2021"
+      },
+      {
+        "texto": "A Frimesa recebeu a Licença de Operação do frigorífico de suínos de Assis Chateaubriand em 13/12/2022: R$ 1,3 bilhão, 7.880 suínos por dia, meta de 15 mil por dia até 2032 em três etapas, e sistema de reaproveitamento de águas.",
+        "ref": "aen_frimesa2022",
+        "data": "13/12/2022"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "Toledo recebe ICMS Ecológico por manancial pelo Rio Alívio (R$ 45.092,53 de jan. a out. 2026), por 7,137 km² da bacia em seu território, onde ficam as nascentes (comunidade de Ouro Preto).",
+        "ref": "gazeta_toledo2026",
+        "data": "2026"
+      },
+      {
+        "texto": "Estradas rurais da bacia do Alívio são adequadas pela prefeitura de Assis Chateaubriand com a Itaipu Binacional.",
+        "ref": "assis_pref2018",
+        "data": "31/08/2018"
+      },
+      {
+        "texto": "O Comitê das Bacias dos Rios Piquiri e Paraná 2 abrange cerca de 27.229 km² e 73 municípios, no todo ou em parte; em 03/07/2026 a 5ª Reunião Extraordinária tinha como ponto central a aprovação das especificidades do Plano de Bacia do Comitê.",
+        "ref": "aen_cbh2026",
+        "data": "30/06/2026"
+      },
+      {
+        "texto": "A 7ª Reunião Extraordinária do Comitê dos Rios Piquiri e Paraná 2 (28/11/2025) elegeria a Mesa Diretora 2025-2029; os comitês são normativos, deliberativos e consultivos, vinculados ao CERH/PR, com o IAT como Secretaria Executiva (Lei Estadual 12.726/1999 e Decreto Estadual 9.130/2010). A notícia não menciona enquadramento nem cobrança para este comitê.",
+        "ref": "aen_cbh2025",
+        "data": "2025"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O Programa de Segurança Hídrica (PSH) soma US$ 263 milhões (US$ 186 milhões do Banco Mundial e US$ 77 milhões de contrapartida estadual) e prioriza o Arenito Caiuá Expandido (116 municípios do Noroeste e parte do Centro do estado), com 116 microbacias de referência (uma por município do Noroeste), 50 a diagnosticar em 2025 e as 116 até o fim de 2026; as ações incluem terraceamento, plantio direto, plantas de cobertura, recuperação de mata ciliar, proteção de nascentes, saneamento rural, captação de água de chuva e irrigação por gotejamento.",
+        "ref": "aen_psh2025",
+        "data": "21/07/2025"
+      }
+    ],
+    "meio_fisico": [],
+    "socioeconomia": [
+      {
+        "texto": "A sub-bacia do Rio Azul (bacia do Piquiri), que abrange parte de Assis Chateaubriand, Maripá e Palotina, foi declarada área crítica em 22/07/2020: tem mais de 160 usuários (irrigação, aquicultura, captação industrial e lançamento de efluentes) e o número de usuários superou a disponibilidade de vazão, o que levou à renegociação do uso da água; em dez. 2021 o IAT entregou 70 portarias de outorga a 60 produtores, em maioria para piscicultura.",
+        "ref": "aen_outorgas2021",
+        "data": "20/12/2021"
+      }
+    ],
+    "saude": [],
+    "qualidade_agua": [
+      {
+        "texto": "A ETE Rio Verde, em Assis Chateaubriand (SBR, 100,83 L/s; R$ 65,3 milhões; cerca de 2.525 famílias), elevou a coleta de esgoto do município a 66% em 2025; o corpo receptor não é informado na notícia.",
+        "ref": "aen_ete2025",
+        "data": "08/05/2025"
+      }
+    ],
+    "eventos": [
+      {
+        "texto": "Na crise hídrica de nov. 2020 a falta de chuvas reduziu a vazão de rios, poços e minas no Oeste; em Cascavel, poços e rios (incluindo o Rio São José) tiveram redução superior a 40%.",
+        "ref": "aen_estiagem2020",
+        "data": "05/11/2020"
+      },
+      {
+        "texto": "A Sanepar fez em 2019 o desassoreamento do canal de captação do Rio Alívio, com produção de água tratada reduzida a cerca de 2 milhões de L/dia durante a obra.",
+        "ref": "oparana2019",
+        "data": "19/09/2019"
+      }
+    ]
+  },
+  "referencias": {
+    "aen_cbh2025": {
+      "cit": "AEN, 2025 (comitês)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Comitês de Bacias Hidrográficas do Paraná definem planejamento para 2026. Notícia, nov. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Comites-de-Bacias-Hidrograficas-do-Parana-definem-planejamento-para-2026. Acesso em: 27 nov. 2026."
+    },
+    "aen_cbh2026": {
+      "cit": "AEN, 2026 (CBH)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Três CBHs do Paraná se reúnem em julho para definir planos de bacias hidrográficas. 30 jun. 2026. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Tres-CBHs-do-Parana-se-reunem-em-julho-para-definir-planos-de-bacias-hidrograficas. Acesso em: 27 nov. 2026."
+    },
+    "aen_estiagem2020": {
+      "cit": "AEN, 2020 (estiagem)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estiagem se agrava e aumenta risco de rodízio no Oeste e Sudoeste do Paraná. 5 nov. 2020. Disponível em: https://www.parana.pr.gov.br/Audio/Estiagem-se-agrava-e-aumenta-risco-de-rodizio-no-Oeste-e-Sudoeste-do-Parana. Acesso em: 27 nov. 2026."
+    },
+    "aen_ete2025": {
+      "cit": "AEN, 2025 (ETE Rio Verde)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Qualidade de vida: Assis Chateaubriand ganha nova estação de tratamento de esgoto. 8 maio 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Qualidade-de-vida-Assis-Chateaubriand-ganha-nova-estacao-de-tratamento-de-esgoto. Acesso em: 27 nov. 2026."
+    },
+    "aen_frimesa2022": {
+      "cit": "AEN, 2022 (frigorífico)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Paraná ganha o maior frigorífico de suínos da América Latina. 13 dez. 2022. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Parana-ganha-o-maior-frigorifico-de-suinos-da-America-Latina. Acesso em: 27 nov. 2026."
+    },
+    "aen_outorgas2021": {
+      "cit": "AEN, 2021 (outorgas)",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Produtores do Oeste do Estado recebem outorgas para uso dos recursos hídricos. 20 dez. 2021. Disponível em: https://www.parana.pr.gov.br/Audio/Produtores-do-Oeste-do-Estado-recebem-outorgas-para-uso-dos-recursos-hidricos. Acesso em: 27 nov. 2026."
+    },
+    "aen_psh2025": {
+      "cit": "AEN, 2025",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estado e Banco Mundial alinham próximas ações do Programa de Segurança Hídrica. 21 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Estado-e-Banco-Mundial-alinham-proximas-acoes-do-Programa-de-Seguranca-Hidrica. Acesso em: 27 nov. 2026."
+    },
+    "assis_pref2018": {
+      "cit": "Prefeitura de Assis Chateaubriand, 2018",
+      "ref": "PREFEITURA MUNICIPAL DE ASSIS CHATEAUBRIAND. Assis Chateaubriand é um canteiro de grandes obras. Notícia, 31 ago. 2018. Disponível em: https://assischateaubriand.pr.gov.br/index.php?id=1383506&sessao=b054603368vfb0. Acesso em: 27 nov. 2026."
+    },
+    "gazeta_toledo2026": {
+      "cit": "Gazeta de Toledo, 2026",
+      "ref": "GAZETA DE TOLEDO. Toledo recebe R$ 150,9 mil em ICMS Ecológico até outubro de 2026. Notícia, 2026 (dados do IAT, jan.-out. 2026). Disponível em: https://gazetadetoledo.com.br/toledo-recebe-r-1509-mil-em-icms-ecologico-ate-outubro-de-2026/. Acesso em: 27 nov. 2026."
+    },
+    "infosanbas": {
+      "cit": "Infosanbas (SNIS 2020)",
+      "ref": "INFOSANBAS. Assis Chateaubriand (PR): abastecimento de água (SNIS 2020; Censo IBGE 2010). Disponível em: https://infosanbas.org.br/municipio/assis-chateaubriand-pr/. Acesso em: 27 nov. 2026."
+    },
+    "oparana2019": {
+      "cit": "O Paraná, 2019",
+      "ref": "O PARANÁ. Sanepar fará limpeza do canal do Rio Alívio. Notícia, 19 set. 2019. Disponível em: https://oparana.com.br/noticia/sanepar-fara-limpeza-do-canal-do-rio-alivio/. Acesso em: 27 nov. 2026."
+    },
+    "rqa_assis": {
+      "cit": "Sanepar, RQA 2021 (Assis Chateaubriand)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de ASSIS CHATEAUBRIAND. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/047.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rqa_cafelandia": {
+      "cit": "Sanepar, RQA 2021 (Cafelândia)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de CAFELÂNDIA. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/297.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rqa_cascavel": {
+      "cit": "Sanepar, RQA 2021 (Cascavel)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de CASCAVEL. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/016.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rqa_formosa": {
+      "cit": "Sanepar, RQA 2021 (Formosa do Oeste)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de FORMOSA DO OESTE. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/101.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rqa_jesuitas": {
+      "cit": "Sanepar, RQA 2021 (Jesuítas)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de JESUÍTAS. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/295.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rqa_novaaurora": {
+      "cit": "Sanepar, RQA 2021 (Nova Aurora)",
+      "ref": "SANEPAR. Relatório Anual da Qualidade da Água 2021: Sistema de Abastecimento de NOVA AURORA. Disponível em: https://relatorioqualidadeagua.sanepar.com.br/2021/180.pdf. Acesso em: 27 nov. 2026."
+    }
+  }
+}

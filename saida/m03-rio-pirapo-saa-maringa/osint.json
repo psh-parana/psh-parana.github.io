@@ -1,0 +1,195 @@
+{
+  "_nota": "Fatos levantados por OSINT em 27/11/2026; cada fato cita a chave da referência em 'ref'. Fontes sobre esta bacia específica são escassas; os fatos municipais e da grande bacia do Pirapó são contexto e não medidas desta bacia. A vazão atual captada em Maringá não foi encontrada em fonte datada (o artigo da Sanepar usado não traz ano de publicação); a outorga de 1.440 L/s tinha validade até maio/2024 e deve ser reconfirmada.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Rio Pirapó, captação de Maringá"
+  ],
+  "narrativa": {
+    "drenagem": "A bacia é a área de drenagem da captação de Maringá no rio Pirapó (1.093,2 km² segundo a Sanepar), que abrange oito municípios (Sá et al., s.d.).",
+    "solos": "Na alta bacia do Pirapó, sobre o basalto da Serra Geral, ocorrem Latossolo Vermelho Eutroférrico e Nitossolo Vermelho Eutroférrico (Rigon e Passos, 2014).",
+    "outorgas": "A outorga do Instituto das Águas do Paraná, válida até maio/2024 à época do estudo, disponibilizava 1.440 L/s ao sistema de Maringá, descontados os usuários a montante, frente a Q95% calculada em 2.459,7 L/s (Sá et al., s.d.).",
+    "governanca": "Integra o Comitê Piraponema, com cobrança pelo uso da água aprovada em 10/07/2025 (AEN, 10/07/2025).",
+    "riscos": [
+      "Dependência: o Pirapó responde por 91,5% da água distribuída em Maringá e a cidade, no divisor Pirapó-Ivaí, tem poucos rios alternativos com vazão compatível (Sá et al., s.d.).",
+      "Cheias e qualidade: a captação foi inundada em janeiro de 2016 (Sanepar, 2017) e o ribeirão Sarandi, que aflui logo após a captação, tem qualidade muito comprometida por áreas urbanas de Marialva e Sarandi (Sá et al., s.d.)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "A captação no rio Pirapó responde por 91,5% da água distribuída em Maringá; os 8,5% restantes vêm de sete poços profundos (três na bacia do Pirapó e quatro na bacia do Alto Ivaí).",
+        "ref": "sa_abrhidro",
+        "data": "s.d."
+      },
+      {
+        "texto": "O sistema de Maringá foi inaugurado em 31/03/1960 no Pirapó (ETA original de 350 L/s); a captação foi deslocada nos anos 1990 para 146 m a montante da foz do ribeirão Sarandi por causa da poluição, e hoje opera com duas elevatórias (1960 e 1993), após ampliação em 2013.",
+        "ref": "sa_abrhidro",
+        "data": "s.d."
+      },
+      {
+        "texto": "Os poços do sistema de Maringá têm outorga de 12.062 m³/dia (explotação média de 9.939 m³/dia em 2015).",
+        "ref": "sa_abrhidro",
+        "data": "2015"
+      },
+      {
+        "texto": "A vazão de estiagem q95% do Pirapó na captação é de 4,5 L/s.km² (Q95% de 2.459,7 L/s), mas a outorga, descontados os usuários de montante, disponibilizava 1.440 L/s; a menor vazão diária observada em 2001-2015 foi de 2,62 m³/s (6 a 12/out/2001).",
+        "ref": "sa_abrhidro",
+        "data": "2001-2015"
+      },
+      {
+        "texto": "Em julho de 2025 a Sanepar instalou a segunda unidade de selo mecânico bipartido nas bombas da captação do Pirapó em Maringá, para reduzir perdas de água por alta pressão no envio à ETA.",
+        "ref": "aen_maringa2025",
+        "data": "04/07/2025"
+      },
+      {
+        "texto": "As captações de Apucarana e de Mandaguari estão contidas na bacia de captação de Maringá no rio Pirapó, cuja área de drenagem (1.093,2 km²) abrange Apucarana, Arapongas, Cambira, Jandaia do Sul, Mandaguari, Marialva, Sabáudia e Astorga.",
+        "ref": "sa_abrhidro",
+        "data": "s.d."
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "A bacia integra o Comitê Piraponema (rios Pirapó, Paranapanema 3 e 4), que reúne 56 municípios do Norte e Noroeste do Paraná; o principal contribuinte do Pirapó, o rio Bandeirantes do Norte, nasce em Arapongas, e o Pirapó recebe mais de 120 afluentes.",
+        "ref": "aen_piraponema2023",
+        "data": "26/09/2023"
+      },
+      {
+        "texto": "O CBH Piraponema aprovou em 10/07/2025 (47ª reunião ordinária) mecanismos de cobrança pelo uso da água, restritos a usuários sujeitos a outorga (consumo acima de 1,8 m³/h, como indústrias, estações de tratamento e prestadores públicos); a proposta segue ao CERH e os recursos devem ser reinvestidos na própria região.",
+        "ref": "aen_cobranca2025",
+        "data": "10/07/2025"
+      },
+      {
+        "texto": "O CBH Piraponema recebeu pedido de reavaliação do enquadramento de um trecho do rio Bandeirantes do Norte, principal contribuinte do Pirapó.",
+        "ref": "aen_piraponema2023",
+        "data": "26/09/2023"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "O Sistema de Abastecimento Integrado do Norte do Paraná (SAINP) atenderia Apucarana, Arapongas, Rolândia, Londrina e Cambé (capacidade total de 5,5 m³/s); a primeira etapa (1,2 m³/s, Apucarana, Arapongas e Rolândia) prevê nova captação no rio Taquaras, ampliação da captação do Ribeirão Apertados, ETA, adutoras e reservatórios, e a Sanepar cita a redução gradual das vazões dos rios Caviúna e Pirapó e eventos de estiagem em Apucarana como motivos.",
+        "ref": "aen_sainp_cp",
+        "data": "21/11/2025"
+      },
+      {
+        "texto": "O leilão do SAINP na B3 em 28/10/2026 foi vencido pelo Consórcio Águas do Paraná (Blueocean, TGA e PB Construções), que apresentou proposta única, com investimento de R$ 2 bilhões em 20 anos no modelo de locação de ativos à Sanepar.",
+        "ref": "b3_leilao",
+        "data": "28/10/2026"
+      }
+    ],
+    "meio_fisico": [
+      {
+        "texto": "A bacia do rio Pirapó (5.096,86 km², 35 municípios e 1.011.462 habitantes em 2010) tem a Formação Serra Geral (basalto) ocupando toda a alta bacia, onde estão as maiores cotas e declividades; a Formação Caiuá aparece sobretudo na baixa bacia. Entre 0% e 12% de declividade estão 94% da bacia. Na alta bacia ocorrem Latossolo Vermelho Eutroférrico, Nitossolo Vermelho Eutroférrico e, nas declividades mais acentuadas do vale, Neossolo Litólico Eutrófico.",
+        "ref": "rigon2014",
+        "data": "2014"
+      },
+      {
+        "texto": "O aquífero Serra Geral Norte predomina na bacia do Pirapó; os poços mais produtivos do AGUASPARANÁ estão nessa unidade, de derrames mais básicos, com espessuras de solo de 10 a 50 m.",
+        "ref": "sa_abrhidro",
+        "data": "s.d."
+      },
+      {
+        "texto": "Maringá localiza-se no divisor Pirapó-Ivaí, sobre Serra Geral Norte e Caiuá (predomínio do primeiro), e as nascentes locais estão urbanizadas, o que limita novos mananciais próximos.",
+        "ref": "sa_abrhidro",
+        "data": "s.d."
+      }
+    ],
+    "socioeconomia": [
+      {
+        "texto": "Mandaguari tinha 36.716 habitantes no Censo 2022 e área territorial de 335,81 km².",
+        "ref": "ibge_pop",
+        "data": "2022"
+      },
+      {
+        "texto": "Arapongas tinha 119.138 habitantes no Censo 2022 e área territorial de 382,22 km².",
+        "ref": "ibge_pop",
+        "data": "2022"
+      },
+      {
+        "texto": "Astorga tinha 25.475 habitantes no Censo 2022 e área territorial de 434,79 km².",
+        "ref": "ibge_pop",
+        "data": "2022"
+      },
+      {
+        "texto": "Em 2023 predominaram em Mandaguari soja (7.780 ha), trigo (4.200 ha) e milho (2.970 ha); em Astorga, soja (25.700 ha) e milho (18.700 ha); em Arapongas, soja (22.200 ha) e trigo (12.500 ha); em Sabáudia, soja (11.050 ha) e milho (8.250 ha).",
+        "ref": "ibge_pam",
+        "data": "2023"
+      },
+      {
+        "texto": "Os maiores rebanhos bovinos em 2023 entre os municípios da bacia eram os de Astorga (27.900) e Mandaguari (26.422).",
+        "ref": "ibge_ppm",
+        "data": "2023"
+      }
+    ],
+    "saude": [],
+    "qualidade_agua": [
+      {
+        "texto": "O ribeirão Sarandi, que aflui ao Pirapó logo após a captação de Maringá, tem qualidade da água muito comprometida por abrigar parcialmente as áreas urbanas de Marialva e Sarandi; já foi motivo de deslocamento da captação.",
+        "ref": "sa_abrhidro",
+        "data": "s.d."
+      },
+      {
+        "texto": "Os ribeirões Morangueira e Maringá e o Pinguim estão em avançada urbanização e recebem efluentes de ETEs, o que os inviabiliza como mananciais alternativos.",
+        "ref": "sa_abrhidro",
+        "data": "s.d."
+      }
+    ],
+    "eventos": [
+      {
+        "texto": "Em janeiro de 2016 chuvas intensas inundaram a captação do Pirapó e danificaram as centrais elétricas; a Sanepar instalou novas centrais mais de seis metros acima (R$ 4,6 milhões), totalizando mais de R$ 27 milhões em investimentos desde a cheia, com interrupção programada do abastecimento para 80% da população em 15/05/2017.",
+        "ref": "sanepar_cheia2017",
+        "data": "11/05/2017"
+      },
+      {
+        "texto": "A estiagem do inverno de 2006 foi a maior da série 2001-2015 e foi potencializada por uma estiagem severa no ano anterior.",
+        "ref": "sa_abrhidro",
+        "data": "2006"
+      }
+    ]
+  },
+  "referencias": {
+    "sa_abrhidro": {
+      "cit": "Sá et al., s.d.",
+      "ref": "SÁ, J. F. de; RIBEIRO, N. C.; PENIDO, L. R.; GORZONI, V. A.; NAKANDAKARE, K. C. (Sanepar). Avaliação integrada da disponibilidade hídrica superficial e subterrânea na bacia do rio Pirapó. In: Simpósio Brasileiro de Recursos Hídricos (ABRHidro), s.d. (dados de 2001-2015; cita Cobrape, 2016). Disponível em: https://files.abrhidro.org.br/Eventos/Trabalhos/60/PAP023045.pdf. Acesso em: 27 nov. 2026."
+    },
+    "rigon2014": {
+      "cit": "Rigon e Passos, 2014",
+      "ref": "RIGON, O.; PASSOS, M. M. dos. Estudo fisiográfico da bacia hidrográfica do rio Pirapó-PR. Geografia (Londrina), v. 23, n. 1, p. 35-56, jan./jun. 2014. Disponível em: https://ojs.uel.br/revistas/uel/index.php/geografia/article/view/13651. Acesso em: 27 nov. 2026."
+    },
+    "aen_piraponema2023": {
+      "cit": "AEN, 2023",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Comitê da Bacia do Piraponema, que agrega 56 municípios, se reúne na quinta-feira. 26 set. 2023. Disponível em: https://www.parana.pr.gov.br/Audio/Comite-da-Bacia-do-Piraponema-que-agrega-56-municipios-se-reune-na-quinta-feira. Acesso em: 27 nov. 2026."
+    },
+    "aen_cobranca2025": {
+      "cit": "AEN, 2025e",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). CBH Piraponema aprova mecanismos para cobrança pelo uso da água na região. 10 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/CBH-Piraponema-aprova-mecanismos-para-cobranca-pelo-uso-da-agua-na-regiao. Acesso em: 27 nov. 2026."
+    },
+    "aen_sainp_cp": {
+      "cit": "AEN, 2025a",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar faz consulta pública sobre integração do sistema de abastecimento no Norte do Paraná. 21 nov. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-faz-consulta-publica-sobre-integracao-do-sistema-de-abastecimento-no-Norte-do. Acesso em: 27 nov. 2026."
+    },
+    "b3_leilao": {
+      "cit": "B3, 2026",
+      "ref": "B3. Consórcio Águas do Paraná vence leilão na B3 para ampliar abastecimento de água com investimentos de R$ 2 bilhões no Norte do estado. 28 out. 2026. Disponível em: https://b3.com.br/pt_br/noticias/consorcio-aguas-do-parana-vence-leilao-na-b3-para-ampliar-abastecimento-de-agua-com-investimentos-de-r-2-bilhoes-no-norte-do-estado.htm. Acesso em: 27 nov. 2026."
+    },
+    "aen_maringa2025": {
+      "cit": "AEN, 2025d",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar adota nova tecnologia que aumenta eficiência na captação de água em Maringá. 4 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-adota-nova-tecnologia-que-aumenta-eficiencia-na-captacao-de-agua-em-Maringa. Acesso em: 27 nov. 2026."
+    },
+    "sanepar_cheia2017": {
+      "cit": "Sanepar, 2017",
+      "ref": "SANEPAR. Novas centrais elétricas na captação do Rio Pirapó, em Maringá (nota). Arquivo AEN, 11 maio 2017. Disponível em: https://arquivo2011.aen.pr.gov.br/sites/default/arquivos_restritos/files/documento/migrados/1105_centais_pirapo_e.doc. Acesso em: 27 nov. 2026."
+    },
+    "ibge_pop": {
+      "cit": "IBGE/SIDRA, Censo 2022",
+      "ref": "IBGE. SIDRA, tabela 4714 (Censo Demográfico 2022: população residente e área da unidade territorial). Disponível em: https://apisidra.ibge.gov.br/values/t/4714/n6/4101408,4101507,4112108,4103800,4122404,4102109,4102802,4114203,4122701/v/93,6318/p/2022. Acesso em: 27 nov. 2026."
+    },
+    "ibge_pam": {
+      "cit": "IBGE/PAM, 2023",
+      "ref": "IBGE. Produção Agrícola Municipal 2023, SIDRA tabela 5457 (área colhida, variável 216). Disponível em: https://apisidra.ibge.gov.br/values/t/5457/n6/4101408,4101507,4112108,4103800,4122404,4102109,4102802,4114203,4122701/v/216/p/2023/c782/all. Acesso em: 27 nov. 2026."
+    },
+    "ibge_ppm": {
+      "cit": "IBGE/PPM, 2023",
+      "ref": "IBGE. Pesquisa da Pecuária Municipal 2023, SIDRA tabela 3939 (efetivo de bovinos). Disponível em: https://apisidra.ibge.gov.br/values/t/3939/n6/4101408,4101507,4112108,4103800,4122404,4102109,4102802,4114203,4122701/v/105/p/2023/c79/2670. Acesso em: 27 nov. 2026."
+    }
+  }
+}

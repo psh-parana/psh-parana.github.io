@@ -1,0 +1,177 @@
+{
+  "_nota": "Fatos levantados por OSINT. Estrutura igual a m17-ribeirao-araras.json. As fontes tratam o sistema de Umuarama de forma agregada (Rio Piava, Ribeirão das Araras, três pontos de captação); nenhuma identifica qual ponto corresponde a cada unidade do pipeline (Ponto 1, 2, 3), então a associação a esta unidade é contextual, não confirmada. A captação atual (lat. -23,692; long. -53,2845, Secundini 2018) fica próxima ao centroide desta unidade, mas a correspondência não é confirmada.",
+  "levantado_em": "2026-11-27",
+  "nomes_alternativos": [
+    "Rio Piava",
+    "Ribeirão Piava",
+    "APA do Rio Piava"
+  ],
+  "narrativa": {
+    "drenagem": "O Rio Piava deságua no Rio das Antas, afluente do Ivaí (Secundini, 2018; Ito e Gomes, 2024).",
+    "estradas": "A captação é acessada pela Estrada Jaborandi, dentro da APA (Sanepar/AEN, 13/05/2025); a readequação de 52 km de carreadores na APA foi uma das principais ações de controle de erosão (Sanepar/IDR-Paraná/AEN, 24/06/2022).",
+    "governanca": "A APA do Rio Piava (Decreto 050/1998; área ampliada em 2012) e o programa municipal Conservador dos Mananciais (Lei 4.113/2015) protegem o manancial (Secundini, 2018; Ito e Gomes, 2024).",
+    "riscos": [
+      "Assoreamento: o leito natural de 50 km reduziu-se a 28 km (levantamento de 2021) e foi preciso dragar areia na captação desde 2016 (Sanepar/IDR-Paraná/AEN, 24/06/2022).",
+      "Quantidade: o Piava é a única fonte viável para Umuarama (Sanepar/AEN, 13/05/2025) e a estiagem de 2020 exigiu poço emergencial (Sanepar/AEN, 07/11/2020), enquanto a captação será ampliada de 290 para 440 L/s (Sanepar/AEN, 09/04/2025)."
+    ]
+  },
+  "fatos": {
+    "abastecimento": [
+      {
+        "texto": "A Sanepar descreve o Rio Piava como a única e mais viável fonte de captação para o abastecimento público de Umuarama; a captação abastece mais de 51 mil domicílios da cidade.",
+        "ref": "aen_caminhada2025",
+        "data": "13/05/2025"
+      },
+      {
+        "texto": "A captação atual da Sanepar fica no Rio Piava, na Estrada Jaborandi (km 7), dentro da APA do Rio Piava (lat. -23,692; long. -53,2845), de onde a água bruta é bombeada à ETA na zona urbana; eram extraídos 19.700 m³/dia (Sanepar, 2016, apud Secundini, 2018).",
+        "ref": "secundini2018",
+        "data": "2018"
+      },
+      {
+        "texto": "A Sanepar produz hoje 290 L/s para Umuarama e está ampliando a produção para 440 L/s (aumento de 50%, garantia operacional para a demanda atual e os 30 anos seguintes), com uma nova captação com barragens no Rio Piava e no Ribeirão das Araras; a cidade passará a ter três pontos distintos de captação, 14 km de adutoras de água bruta, estação de bombeamento e unidade de gerenciamento de lodo.",
+        "ref": "aen_obras2025",
+        "data": "09/04/2025"
+      },
+      {
+        "texto": "Em set. 2025 as obras da nova captação superavam 90% de execução, com investimento de mais de R$ 55 milhões (em abr. 2025 a notícia falava em mais de R$ 41 milhões); parte da estrutura deveria entrar em uso no verão seguinte. Umuarama é uma das 33 cidades com saneamento universalizado (100% de água tratada).",
+        "ref": "aen_reta2025",
+        "data": "11/09/2025"
+      },
+      {
+        "texto": "Em 2020, para compensar a queda de vazão dos mananciais na estiagem, a Sanepar conectou em caráter emergencial um poço na região do Aeroporto; outro poço operava desde dez. 2019 (Danieli/Colorado) e dois novos poços (Tarumã e perto da UEM) deveriam reforçar a produção em 20%. Em 2022 a água distribuída vinha do Rio Piava e de dois poços.",
+        "ref": "aen_70mi2020",
+        "data": "07/11/2020"
+      }
+    ],
+    "governanca": [
+      {
+        "texto": "O Decreto Municipal 050/1998 declarou como APA a parte da microbacia do Piava que abastece a sede de Umuarama (3.851 ha, 157 propriedades rurais); após a lei de 2012 a área passou a 8.344,66 ha, com 214 propriedades rurais e 3.172 imóveis urbanos (ADEMA, 2018, apud Secundini, 2018). Secundini cita a Lei 3.849/2012; Ito e Gomes (2024) citam a Lei 113/2012: o número da lei não foi conciliado.",
+        "ref": "secundini2018",
+        "data": "2018"
+      },
+      {
+        "texto": "O Programa Conservador dos Mananciais (PCMAPA), criado pela Lei Municipal 4.113 de 28/10/2015, paga por serviços ambientais a proprietários rurais da APA para aumentar a cobertura vegetal e reduzir a poluição rural por erosão; o artigo informa que a APA deverá ser estendida a território vizinho, com uma APA estadual.",
+        "ref": "ito2024",
+        "data": "31/05/2024"
+      },
+      {
+        "texto": "A microbacia do Piava integra a bacia do rio das Antas, da bacia do Ivaí; Umuarama situa-se sobre o divisor das bacias Ivaí e Piquiri.",
+        "ref": "ito2024",
+        "data": "31/05/2024"
+      }
+    ],
+    "programas": [
+      {
+        "texto": "Sanepar (Fundo Azul, R$ 500 mil) e IDR-Paraná, no Prosolo/subprograma Moringa Cheia, executaram na bacia do Piava terraceamento em cerca de 800 ha, adequação de drenagem pluvial em 269 ha e proteção de nascentes e cercamento da APP em 4.000 m (ago. 2021).",
+        "ref": "aen_prosolo2021",
+        "data": "03/08/2021"
+      },
+      {
+        "texto": "Em 13 meses, Sanepar e IDR-Paraná atuaram em 45 propriedades rurais da APA do Piava: 52 km de carreadores readequados, 4 km de APA cercados, 1 km de encosta estabilizado, 15 km de nascentes protegidos e controle de erosão em 188 ha; as áreas conservadas somam 1.337 ha.",
+        "ref": "aen_idr2022",
+        "data": "24/06/2022"
+      },
+      {
+        "texto": "O PRNS do IDR-Paraná, em cooperação com a Sanepar (termo de 30/01/2025), começa por 25 microbacias de abastecimento, com conservação de solo e água, recuperação de áreas degradadas, assistência a produtores e educação ambiental.",
+        "ref": "idr2025",
+        "data": "30/01/2025"
+      },
+      {
+        "texto": "O PSH (Governo do Paraná e Banco Mundial) soma US$ 263 milhões (US$ 186 milhões do Banco Mundial e US$ 77 milhões de contrapartida estadual), prioriza o Arenito Caiuá Expandido (116 municípios do Noroeste e parte do Centro) e prevê diagnosticar 50 microbacias em 2025 e as 116 unidades até o fim de 2026, com terraceamento, plantio direto, plantas de cobertura, recuperação de mata ciliar, proteção de nascentes e saneamento rural.",
+        "ref": "aen_psh2025",
+        "data": "21/07/2025"
+      }
+    ],
+    "meio_fisico": [
+      {
+        "texto": "O curso natural do Rio Piava tinha 50 km e restavam 28 km segundo levantamento topográfico de 2021; uma draga instalada em 2016 retirava areia da captação (cerca de 50 mil m³ no total) e deixou de ser necessária após as obras de recuperação.",
+        "ref": "aen_idr2022",
+        "data": "24/06/2022"
+      },
+      {
+        "texto": "Na bacia delimitada por Secundini (4.126,92 ha) a mata ciliar do Piava e afluentes ocupava 408,53 ha (cerca de 9,9%); o rio tinha 7,21 m de largura no ponto de captação e a mata ciliar atendia apenas parcialmente o Código Florestal (Lei 12.651/2012).",
+        "ref": "secundini2018",
+        "data": "2018"
+      },
+      {
+        "texto": "A atividade predominante na bacia do Piava é a agropecuária (Secundini, 2018); o Piava deságua no Rio das Antas, afluente do Ivaí.",
+        "ref": "secundini2018",
+        "data": "2018"
+      }
+    ],
+    "qualidade_agua": [
+      {
+        "texto": "Estudo da UTFPR (amostras em seca e chuva, sólidos dissolvidos, turbidez, pH, cor e E. coli) não achou diferença significativa entre os períodos nos pontos com mata conservada ou parcial, exceto a cor (maior na seca e com mata parcial); o corpo hídrico foi enquadrado parcialmente como classe III da Resolução CONAMA 357/2005, por falta de dados nas análises da Sanepar.",
+        "ref": "secundini2018",
+        "data": "2018"
+      },
+      {
+        "texto": "A Sanepar realiza mais de 9 mil análises mensais da água distribuída em Umuarama, que atende ao padrão de potabilidade do Ministério da Saúde.",
+        "ref": "aen_analises2022",
+        "data": "25/03/2022"
+      },
+      {
+        "texto": "A Sanepar monitora mananciais desde 2021 (análises de hora em hora) e interrompe a captação se detecta risco, até confirmar a segurança da água bruta.",
+        "ref": "aen_monitora2025",
+        "data": "22/07/2025"
+      }
+    ],
+    "eventos": [
+      {
+        "texto": "Em 2020 a queda de vazão dos mananciais por estiagem levou à conexão emergencial de poço em Umuarama.",
+        "ref": "aen_70mi2020",
+        "data": "07/11/2020"
+      }
+    ]
+  },
+  "referencias": {
+    "aen_caminhada2025": {
+      "cit": "Sanepar/AEN, 2025c",
+      "ref": "SANEPAR; AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Captação do Rio Piava será ponto de chegada da Caminhada Ecológica de Umuarama. Notícia, 13 maio 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Captacao-do-Rio-Piava-sera-ponto-de-chegada-da-Caminhada-Ecologica-de-Umuarama. Acesso em: 27 nov. 2026."
+    },
+    "secundini2018": {
+      "cit": "Secundini, 2018",
+      "ref": "SECUNDINI, W. H. Importância da mata ciliar (ripária) na qualidade da água de abastecimento do Rio Piava no ponto de captação de Umuarama - PR. Monografia (Especialização em Gestão Ambiental em Municípios), Universidade Tecnológica Federal do Paraná, Medianeira, 2018. Disponível em: https://repositorio.utfpr.edu.br/jspui/bitstream/1/22860/2/mataciliarqualidadeagua.pdf. Acesso em: 27 nov. 2026."
+    },
+    "aen_obras2025": {
+      "cit": "Sanepar/AEN, 2025a",
+      "ref": "SANEPAR; AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Com novas obras, Sanepar vai ampliar em 50% a capacidade de produção de água em Umuarama. Notícia, 09 abr. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Com-novas-obras-Sanepar-vai-ampliar-em-50-capacidade-producao-de-agua-em-Umuarama. Acesso em: 27 nov. 2026."
+    },
+    "aen_reta2025": {
+      "cit": "Sanepar/AEN, 2025b",
+      "ref": "SANEPAR; AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). 90% executadas, obras da Sanepar vão aumentar em 50% a produção de água em Umuarama. Notícia, 11 set. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/90-executadas-obras-da-Sanepar-vao-aumentar-em-50-producao-de-agua-em-Umuarama. Acesso em: 27 nov. 2026."
+    },
+    "aen_70mi2020": {
+      "cit": "Sanepar/AEN, 2020",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Umuarama, na Região Noroeste do Estado, recebe 70 milhões de reais para melhoria nos sistemas de água e esgoto. Notícia, 07 nov. 2020. Disponível em: https://www.parana.pr.gov.br/Audio/Umuarama-na-Regiao-Noroeste-do-Estado-recebe-70-milhoes-de-reais-para-melhoria-nos-sistemas. Acesso em: 27 nov. 2026."
+    },
+    "ito2024": {
+      "cit": "Ito e Gomes, 2024",
+      "ref": "ITO, F. M.; GOMES, V. C. O papel dos municípios na gestão de recursos hídricos: estudo de caso sobre o município de Umuarama/PR. Revista FT, v. 28, n. 134, maio 2024. Disponível em: https://revistaft.com.br/o-papel-dos-municipios-na-gestao-de-recursos-hidricos-estudo-de-caso-sobre-o-municipio-de-umuarama-pr/. Acesso em: 27 nov. 2026."
+    },
+    "aen_prosolo2021": {
+      "cit": "Sanepar/AEN, 2021",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar recupera Bacia do Rio Piava, em Umuarama. Notícia, 03 ago. 2021. Disponível em: https://www.parana.pr.gov.br/Noticia/Sanepar-recupera-Bacia-do-Rio-Piava-em-Umuarama. Acesso em: 27 nov. 2026."
+    },
+    "aen_idr2022": {
+      "cit": "Sanepar/IDR-Paraná/AEN, 2022",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar e IDR-Paraná recuperam o Rio Piava, em Umuarama. Notícia, 24 jun. 2022. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-e-IDR-Parana-recuperam-o-Rio-Piava-em-Umuarama. Acesso em: 27 nov. 2026."
+    },
+    "idr2025": {
+      "cit": "IDR-Paraná, 2025",
+      "ref": "IDR-PARANÁ. IDR-Paraná oficializa termo de cooperação com Sanepar para execução de programa de segurança hídrica e sustentabilidade no campo. Notícia, 30 jan. 2025. Disponível em: https://www.idrparana.pr.gov.br/Noticia/IDR-Parana-oficializa-termo-de-cooperacao-com-Sanepar-para-execucao-de-programa-de. Acesso em: 27 nov. 2026."
+    },
+    "aen_psh2025": {
+      "cit": "AEN, 2025e",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Estado e Banco Mundial alinham próximas ações do Programa de Segurança Hídrica. 21 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Estado-e-Banco-Mundial-alinham-proximas-acoes-do-Programa-de-Seguranca-Hidrica. Acesso em: 27 nov. 2026."
+    },
+    "aen_analises2022": {
+      "cit": "Sanepar/AEN, 2022",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Água distribuída em Umuarama passa por 9 mil análises mensais. Notícia, 25 mar. 2022. Disponível em: https://www.parana.pr.gov.br/Audio/Agua-distribuida-em-Umuarama-passa-por-9-mil-analises-mensais. Acesso em: 27 nov. 2026."
+    },
+    "aen_monitora2025": {
+      "cit": "Sanepar/AEN, 2025f",
+      "ref": "AGÊNCIA ESTADUAL DE NOTÍCIAS (AEN-PR). Sanepar monitora os mananciais em tempo real e garante qualidade da água distribuída. Notícia, 22 jul. 2025. Disponível em: https://www.parana.pr.gov.br/aen/Noticia/Sanepar-monitora-os-mananciais-em-tempo-real-e-garante-qualidade-da-agua-distribuida. Acesso em: 27 nov. 2026."
+    }
+  }
+}
