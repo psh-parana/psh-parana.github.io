@@ -145,13 +145,13 @@ def gerar(pasta):
     H("2. Identificação, localização e método")
     P(f"O centroide está em {str(abs(ID['centroide']['lat'])).replace('.', ',')}° S, {str(abs(ID['centroide']['lon'])).replace('.', ',')}° O; a área mede cerca de "
       f"{n(ID['extensao_ns_km'],1)} km no sentido norte-sul e {n(ID['extensao_eo_km'],1)} km leste-oeste. {narr('drenagem')}")
-    P("Método. O perímetro vem das áreas prioritárias do PSH. As camadas do DataGeo Paraná · Comando e as bases estaduais (uso da terra IAT 2012-2016, rede hidrográfica ottocodificada IAT 2020, "
+    P("Método. O perímetro vem das áreas prioritárias do PSH. As bases oficiais (IBGE, INCRA, FUNAI, IAT, MMA, ANEEL, EPE, Anatel, CONAB, SFB/SICAR, OpenStreetMap) (uso da terra IAT 2012-2016, rede hidrográfica ottocodificada IAT 2020, "
       "solos EMBRAPA/IAPAR) foram recortadas pelo perímetro em SIRGAS 2000 (EPSG:4674), e áreas e extensões calculadas em SIRGAS 2000 / UTM 22S (EPSG:31982). Declividade, altimetria, curvas de nível e "
       "o modelo de escoamento (D8) derivam do MDE ALOS PALSAR 12,5 m. Bases cadastrais com dado pessoal (CAF, ADAPAR, IDR, Receita Federal) entram apenas como contagens agregadas. Indicadores municipais "
       f"referem-se a {mun}, município com maior área dentro do perímetro, e estão rotulados como 'município'. Fatos de contexto vêm de pesquisa em fontes abertas (OSINT), com a referência de cada afirmação.")
     if O.get("_nota"): P("Nota do levantamento em fontes abertas: " + O["_nota"], italic=True, size=9)
     TAB("Municípios da área", ["Município", "ha na área", "% da área", "% do município", "População"],
-        [[m["nome"], n(m["ha"]), pc(m["pct_da_area"]), pc(m["pct_mun"]), n(m.get("pop"))] for m in D.get("municipios_area", [])], f"{C('psh')}; {C('dgp')}")
+        [[m["nome"], n(m["ha"]), pc(m["pct_da_area"]), pc(m["pct_mun"]), n(m.get("pop"))] for m in D.get("municipios_area", [])], f"{C('psh')}; {C('ibge_pop')}")
     FIG("g08_municipios", 13)
 
     H("3. Abastecimento, usos da água e governança")
@@ -223,15 +223,15 @@ def gerar(pasta):
     H("8. Estrutura fundiária, produção e sociedade")
     if car:
         P(f"CAR. Os imóveis do CAR cobrem {n(car['area_dentro_bacia_ha'])} ha ({pc(car['pct_bacia_coberta'])} do perímetro); por classe de módulos fiscais, "
-          f"{', '.join(f'{k} MF: {n(v['ha_na_bacia'])} ha' for k, v in car['por_modulos_fiscais'].items())} {C('sicar')}. O módulo fiscal de {mun} é de {g(M,'modulo_fiscal','mf') or 'n.d.'} ha {C('dgp')}.")
+          f"{', '.join(f'{k} MF: {n(v['ha_na_bacia'])} ha' for k, v in car['por_modulos_fiscais'].items())} {C('sicar')}. O módulo fiscal de {mun} é de {g(M,'modulo_fiscal','mf') or 'n.d.'} ha {C('incra_mf')}.")
     caf, ex = D.get("caf", {}), D.get("adapar_exploracoes", {})
     P((f"Agricultura familiar e pecuária. O CAF registra menos de 3 unidades familiares dentro do perímetro (detalhes suprimidos, LGPD) {C('caf')}. " if caf.get("faixa") else f"Agricultura familiar e pecuária. O CAF registra {n(caf.get('n'))} unidades familiares ({n(caf.get('area_ha'))} ha declarados) dentro do perímetro {C('caf')}. ")
       + (f"A ADAPAR cadastra {n(ex.get('n_pontos'))} propriedades com exploração pecuária ({', '.join(f'{k} {v}' for k, v in list(ex.get('por_atividade', {}).items())[:6])}) {C('adapar')}. " if ex else "")
-      + (f"Há {n(g(D,'fontes_protegidas','n'))} fontes protegidas pelo IDR-Paraná, {n(g(D,'urs_getec','n'))} unidades de referência e {n(g(D,'agroindustrias_idr','n'))} agroindústrias cadastradas {C('dgp')}." ))
+      + (f"Há {n(g(D,'fontes_protegidas','n'))} fontes protegidas pelo IDR-Paraná, {n(g(D,'urs_getec','n'))} unidades de referência e {n(g(D,'agroindustrias_idr','n'))} agroindústrias cadastradas {C('idr')}." ))
     FIG("06_car_territorios", 15); FIG("g06_car", 13); FIG("g07_exploracoes", 13)
     terr = [(k, D.get(k)) for k in ["ucs", "ucs_federais", "assentamentos", "terras_indigenas", "quilombolas", "faxinais_territorios"] if D.get(k)]
     if terr:
-        P("Territórios e áreas protegidas: " + "; ".join(f"{k.replace('_', ' ')}: " + ", ".join(f"{x['nome']} ({n(x['ha'])} ha)" for x in v) for k, v in terr) + f" {C('dgp')}.")
+        P("Territórios e áreas protegidas: " + "; ".join(f"{k.replace('_', ' ')}: " + ", ".join(f"{x['nome']} ({n(x['ha'])} ha)" for x in v) for k, v in terr) + f" {C('territorios')}.")
     fatos("socioeconomia")
     cs = M.get("censos", {})
     if cs:
@@ -247,7 +247,7 @@ def gerar(pasta):
         P(f"O emprego formal na agropecuária de {mun} teve saldo de {n(cg[yc]['saldo'])} vagas em {yc} {C('caged')}.")
     ps = M.get("protecao_social", {})
     if ps.get("cad_familias"):
-        P(f"Proteção social em {mun}: {n(ps.get('cad_familias'))} famílias no CadÚnico e {n(ps.get('pbf_familias'))} no Bolsa Família {C('dgp')}.")
+        P(f"Proteção social em {mun}: {n(ps.get('cad_familias'))} famílias no CadÚnico e {n(ps.get('pbf_familias'))} no Bolsa Família {C('mds')}.")
     fatos("saude"); P(narr("agrotoxicos"))
     FIG("g11_populacao", 13); FIG("g12_vbp", 15); FIG("g14_caged", 13)
 
@@ -257,7 +257,7 @@ def gerar(pasta):
       f"A rede de distribuição tem {', '.join(f'{k} kV {n(v,1)} km' for k, v in en.get('distribuicao_km_por_tensao_kv', {}).items()) or 'n.d.'}; transmissão {n(en.get('transmissao_km'),1)} km; "
       f"{n(en.get('gd_solar_n'))} sistemas de geração solar distribuída ({n(en.get('gd_solar_kw'))} kW) {C('aneel')}. "
       + (f"Há {len(D['armazens'])} armazém(ns) da CONAB. " if D.get("armazens") else "")
-      + (f"Conectividade: {D['conectividade']['torres_n']} estações rádio base e {n(D['conectividade']['sem_cobertura_ha'])} ha sem cobertura {C('dgp')}." if D.get("conectividade") else ""))
+      + (f"Conectividade: {D['conectividade']['torres_n']} estações rádio base e {n(D['conectividade']['sem_cobertura_ha'])} ha sem cobertura {C('anatel')}." if D.get("conectividade") else ""))
     FIG("08_infraestrutura", 15)
 
     H("10. Síntese diagnóstica para o PSH")

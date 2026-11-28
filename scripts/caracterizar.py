@@ -228,7 +228,7 @@ def coletar_camadas(s, per, per_geom, D, L, total, cache, sem_api):
                     "pct_bacia_coberta": r2(min(100.0, 100 * uni(cu) / total)),
                     "por_modulos_fiscais": {k: {"n": int((cu.clas_mod == k).sum()), "ha_na_bacia": r2(uni(cu[cu.clas_mod == k]))}
                                             for k in ["0-4", "4-10", "10-20", "20-50", ">50"]},
-                    "nota": "Contagem de polígonos do grid do DGP-comando; imóveis que cruzam a borda das células de 0,25° aparecem partidos."}
+                    "nota": "Contagem de polígonos do CAR (SICAR/SFB) recortados por célula de 0,25° no tratamento IDR-Paraná; imóveis que cruzam a borda das células de 0,25° aparecem partidos."}
     hid = lin("hidrografia")
     D["hidrografia"] = {"km": r2(km(hid)), "densidade_drenagem_km_km2": r2(km(hid) / (total / 100)),
                         "por_strahler": {str(int(k)): r2(km(v)) for k, v in hid.groupby("nustrahler")} if len(hid) else {},
@@ -342,7 +342,7 @@ def coletar_privados(per_geom, D, total):
             if len(g) and cat in g.columns:
                 D[chave]["por_" + slug(cat).replace("-", "_")] = g[cat].value_counts().head(10).to_dict()
     tot = PRIV / "adapar-exploracoes-municipios.json"
-    D["_lgpd"] = "Bases privadas do datageo-command agregadas por perímetro; nenhum dado pessoal é publicado."
+    D["_lgpd"] = "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado."
 
 
 def contexto_municipal(cod_ibge, nome_mun, cache, sem_api):

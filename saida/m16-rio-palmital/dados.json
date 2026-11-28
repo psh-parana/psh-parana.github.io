@@ -195,7 +195,7 @@
     "ha_na_bacia": 0.0
    }
   },
-  "nota": "Contagem de polígonos do grid do DGP-comando; imóveis que cruzam a borda das células de 0,25° aparecem partidos."
+  "nota": "Contagem de polígonos do CAR (SICAR/SFB) recortados por célula de 0,25° no tratamento IDR-Paraná; imóveis que cruzam a borda das células de 0,25° aparecem partidos."
  },
  "hidrografia": {
   "km": 11.39,
@@ -412,7 +412,7 @@
  "empresas_agro": {
   "n": 0,
   "por_cnae": {},
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 0,
@@ -440,7 +440,7 @@
  "estacoes_idr": {
   "n": 0
  },
- "_lgpd": "Bases privadas do datageo-command agregadas por perímetro; nenhum dado pessoal é publicado.",
+ "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
   {
    "cod": "4118006",
@@ -472,7 +472,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -1760,7 +1760,7 @@
   },
   "08_infraestrutura": {
    "arquivo": "figuras/08_infraestrutura.png",
-   "legenda": "Malha viária (OpenStreetMap; rodovias DNIT/DER-PR), rede de distribuição de média tensão (ANEEL BDGD COPEL-DIS) e linhas de transmissão (EPE), via DGP-comando."
+   "legenda": "Malha viária (OpenStreetMap; rodovias DNIT/DER-PR), rede de distribuição de média tensão (ANEEL BDGD COPEL-DIS) e linhas de transmissão (EPE); tratamento IDR-Paraná."
   },
   "09_escoamento": {
    "arquivo": "figuras/09_escoamento.png",
@@ -1788,11 +1788,11 @@
   },
   "g06_car": {
    "arquivo": "figuras/g06_car.png",
-   "legenda": "Área dos imóveis do CAR dentro do perímetro por classe de tamanho em módulos fiscais (SICAR/SFB via DGP-comando)."
+   "legenda": "Área dos imóveis do CAR dentro do perímetro por classe de tamanho em módulos fiscais (SICAR/SFB; tratamento IDR-Paraná)."
   },
   "g07_exploracoes": {
    "arquivo": "figuras/g07_exploracoes.png",
-   "legenda": "Número de propriedades com exploração pecuária por atividade principal (ADAPAR, cadastro agropecuário; agregado por perímetro, sem dado pessoal)."
+   "legenda": "Número de propriedades com exploração pecuária por atividade principal (ADAPAR, cadastro agropecuário; agregação por perímetro pelo IDR-Paraná, sem dado pessoal)."
   },
   "g08_municipios": {
    "arquivo": "figuras/g08_municipios.png",
@@ -1804,15 +1804,15 @@
   },
   "g11_populacao": {
    "arquivo": "figuras/g11_populacao.png",
-   "legenda": "População residente total, urbana e rural de Paraíso do Norte, município com maior área no perímetro (IBGE, Censos, via censo-parana)."
+   "legenda": "População residente total, urbana e rural de Paraíso do Norte, município com maior área no perímetro (IBGE, Censos Demográficos)."
   },
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
-   "legenda": "Valor Bruto da Produção agropecuária de Paraíso do Norte por cadeia produtiva, R$ correntes (SEAB/DERAL, via vbp-parana)."
+   "legenda": "Valor Bruto da Produção agropecuária de Paraíso do Norte por cadeia produtiva, R$ correntes (SEAB/DERAL)."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",
-   "legenda": "Saldo (admissões menos desligamentos) do emprego formal na agropecuária (CNAE seção A), Novo CAGED/MTE, via emprego-agro-parana."
+   "legenda": "Saldo (admissões menos desligamentos) do emprego formal na agropecuária (CNAE seção A), Novo CAGED/MTE."
   }
  },
  "arquivos": {

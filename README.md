@@ -9,7 +9,7 @@ Mapa interativo e pré-diagnóstico das áreas prioritárias do Programa de Segu
 - `saida/<slug>/` `dados.json`, figuras, OSINT e relatório `.docx` de cada bacia.
 - `scripts/` pipeline: `areas.py` → `recortar.py` → `relevo.py` → `caracterizar.py` → `caracterizar_docx.py` → `publicar.py`. OSINT em `scripts/osint/<slug>.json`.
 
-Fontes locais: repositórios vizinhos `datageo-command`, `censo-parana`, `vbp-parana`, `precos-de-terras`, `emprego-agro-parana`, e bases estaduais no H: (uso do solo IAT 2012-2016, rede otto IAT 2020, MDE ALOS 12,5 m, solos).
+Fontes: bases oficiais (IBGE, IAT, INCRA, FUNAI, MMA, ANEEL, EPE, Anatel, CONAB, SFB/SICAR, MDS, SEAB/DERAL, MTE, ADAPAR, MDA/CAF, ALOS PALSAR, OpenStreetMap), tratadas pelo IDR-Paraná. Os caminhos locais de entrada estão nos scripts.
 
 LGPD: bases com dado pessoal entram só agregadas por perímetro; nenhum dado pessoal é publicado.
 

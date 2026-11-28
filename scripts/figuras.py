@@ -124,7 +124,7 @@ def figuras(D, L, per, out):
         r = clip("rodovias")
         if r is not None: r.plot(ax=ax, color="#6a040f", linewidth=2); h.append(Patch(color="#6a040f", label="Rodovias federais/estaduais"))
         per3857.boundary.plot(ax=ax, color="k", linewidth=2); ax.legend(handles=h, loc="lower left", fontsize=7, framealpha=.9)
-        salvar(fig, "08_infraestrutura", "Malha viária (OpenStreetMap; rodovias DNIT/DER-PR), rede de distribuição de média tensão (ANEEL BDGD COPEL-DIS) e linhas de transmissão (EPE), via DGP-comando.")
+        salvar(fig, "08_infraestrutura", "Malha viária (OpenStreetMap; rodovias DNIT/DER-PR), rede de distribuição de média tensão (ANEEL BDGD COPEL-DIS) e linhas de transmissão (EPE); tratamento IDR-Paraná.")
     except Exception as e: print("  [fig] infra", e)
     try:  # 9 escoamento
         f = L.get("escoamento__fluxo")
@@ -154,10 +154,10 @@ def figuras(D, L, per, out):
         barras("g05_app", D["conflito_app"]["por_classe"], "Uso antrópico dentro da APP (ha)", "Área de uso não natural dentro da APP mínima, por classe de uso (IAT 2012-2016 x rede IAT 2020).", cor="#ff006e")
     if D.get("car", {}).get("por_modulos_fiscais"):
         barras("g06_car", {f"{k} MF": {"ha": v["ha_na_bacia"]} for k, v in D["car"]["por_modulos_fiscais"].items()}, "Área do CAR dentro do perímetro por classe de módulos fiscais (ha)",
-               "Área dos imóveis do CAR dentro do perímetro por classe de tamanho em módulos fiscais (SICAR/SFB via DGP-comando).", xlabel="hectares")
+               "Área dos imóveis do CAR dentro do perímetro por classe de tamanho em módulos fiscais (SICAR/SFB; tratamento IDR-Paraná).", xlabel="hectares")
     if D.get("adapar_exploracoes", {}).get("por_atividade"):
         barras("g07_exploracoes", {k: {"ha": v} for k, v in D["adapar_exploracoes"]["por_atividade"].items()}, "Explorações pecuárias cadastradas por atividade (nº de pontos)",
-               "Número de propriedades com exploração pecuária por atividade principal (ADAPAR, cadastro agropecuário; agregado por perímetro, sem dado pessoal).", cor="#8d5035", xlabel="propriedades")
+               "Número de propriedades com exploração pecuária por atividade principal (ADAPAR, cadastro agropecuário; agregação por perímetro pelo IDR-Paraná, sem dado pessoal).", cor="#8d5035", xlabel="propriedades")
     ma = D.get("municipios_area") or []
     if len(ma) > 1:
         barras("g08_municipios", {m["nome"]: {"ha": m["ha"], "pct": m["pct_da_area"]} for m in ma[:15]}, "Municípios: área dentro do perímetro (ha e % da área)",
@@ -183,7 +183,7 @@ def figuras(D, L, per, out):
         for sit, cor in [("Total", "#333"), ("Urbana", "#2a9d8f"), ("Rural", "#e76f51")]:
             ax.plot(ys, [cens[y].get(sit) for y in ys], "o-", color=cor, label=sit)
         ax.set_title(f"População de {mun} nos Censos (IBGE)"); ax.legend(); ax.spines[["top", "right"]].set_visible(False)
-        salvar(fig, "g11_populacao", f"População residente total, urbana e rural de {mun}, município com maior área no perímetro (IBGE, Censos, via censo-parana).")
+        salvar(fig, "g11_populacao", f"População residente total, urbana e rural de {mun}, município com maior área no perímetro (IBGE, Censos Demográficos).")
     vbp = M.get("vbp_serie", {})
     if vbp:
         ys = sorted(vbp); cad = Counter()
@@ -194,11 +194,11 @@ def figuras(D, L, per, out):
             vals = [(vbp[y]["por_cadeia"].get(c, 0) if c != "Outras" else vbp[y]["total"] - sum(vbp[y]["por_cadeia"].get(t, 0) for t in top)) / 1e6 for y in ys]
             ax.bar(ys, vals, bottom=bottom, color=cor, label=c); bottom = [b + v for b, v in zip(bottom, vals)]
         ax.set_title(f"VBP agropecuário de {mun} por cadeia (R$ milhões correntes)"); ax.legend(fontsize=7, ncol=2); ax.spines[["top", "right"]].set_visible(False); plt.xticks(rotation=45)
-        salvar(fig, "g12_vbp", f"Valor Bruto da Produção agropecuária de {mun} por cadeia produtiva, R$ correntes (SEAB/DERAL, via vbp-parana).")
+        salvar(fig, "g12_vbp", f"Valor Bruto da Produção agropecuária de {mun} por cadeia produtiva, R$ correntes (SEAB/DERAL).")
     cg = M.get("caged_agro", {})
     if cg:
         fig, ax = plt.subplots(figsize=(7, 3.4)); ys = sorted(cg)
         ax.bar(ys, [cg[y]["saldo"] for y in ys], color=["#2a9d8f" if cg[y]["saldo"] >= 0 else "#e76f51" for y in ys]); ax.axhline(0, color="k", lw=.6)
         ax.set_title(f"Saldo anual de empregos formais na agropecuária: {mun}"); ax.spines[["top", "right"]].set_visible(False)
-        salvar(fig, "g14_caged", "Saldo (admissões menos desligamentos) do emprego formal na agropecuária (CNAE seção A), Novo CAGED/MTE, via emprego-agro-parana.")
+        salvar(fig, "g14_caged", "Saldo (admissões menos desligamentos) do emprego formal na agropecuária (CNAE seção A), Novo CAGED/MTE.")
     return figs

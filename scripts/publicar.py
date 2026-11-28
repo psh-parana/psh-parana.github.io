@@ -69,7 +69,7 @@ def regional():
                            "alt_med": g(f_, "alt", "med"), "atendidos_idr": g(gt.get(c, {}), "publico", "atendido")})
         tot = {k: sum(l[k] or 0 for l in linhas) for k in ["ha_na_area", "pop", "vbp", "cad_familias", "pbf_familias", "car_imoveis", "nascentes", "drenagem_km", "atendidos_idr"]}
         out = {"slug": a["slug"], "nome": a["nome"], "area_ha": a["area_ha"], "n_municipios": len(linhas), "totais": tot, "municipios": linhas,
-               "fontes": "datageo-command: municipios-info (IBGE/SEAB), protecao-social (MDS/SAGI), car-municipios (SICAR), aspectos-fisicos (IAT/ALOS), modulos-fiscais (INCRA), getec (IDR-Paraná)",
+               "fontes": "IBGE (população), SEAB/DERAL (VBP), MDS/SAGI (CadÚnico e Bolsa Família), SFB/SICAR (imóveis CAR), IAT e ALOS PALSAR (nascentes, drenagem, altitude), INCRA (módulo fiscal), IDR-Paraná (atendimentos GETEC); agregação municipal pelo IDR-Paraná",
                "nota": "Municípios que tocam o recorte (mais de 1 ha). Valores municipais inteiros, não ponderados pela fração dentro do recorte."}
         (DATA / "regional" / f"{a['slug']}.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
         print("regional:", a["slug"], len(linhas), "municípios")

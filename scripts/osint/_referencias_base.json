@@ -31,13 +31,9 @@
   "cit": "Brasil, 2012",
   "ref": "BRASIL. Lei nº 12.651, de 25 de maio de 2012. Dispõe sobre a proteção da vegetação nativa. Diário Oficial da União, Brasília, 28 maio 2012."
  },
- "dgp": {
-  "cit": "DGP-comando, 2026",
-  "ref": "DATAGEO PARANÁ · COMANDO (DGP-comando). Camadas estaduais e indicadores municipais (municipios-info, aspectos-fisicos, car-municipios, protecao-social, modulos-fiscais, getec). Disponível em: https://dgp-comando.github.io/. Acesso em: 27 nov. 2026."
- },
  "sicar": {
   "cit": "SICAR/SFB, 2026",
-  "ref": "SERVIÇO FLORESTAL BRASILEIRO. Sistema Nacional de Cadastro Ambiental Rural (SICAR): imóveis ativos do Paraná (WFS). Disponível em: https://www.car.gov.br/. Acesso em: 27 nov. 2026."
+  "ref": "SERVIÇO FLORESTAL BRASILEIRO (SFB). Sistema Nacional de Cadastro Ambiental Rural (SICAR): imóveis ativos do Paraná. Disponível em: https://www.car.gov.br/. Acesso em: 27 nov. 2026; recorte e agregação por perímetro pelo IDR-Paraná."
  },
  "sigarh": {
   "cit": "IAT/SIGARH, 2026",
@@ -45,11 +41,11 @@
  },
  "caf": {
   "cit": "MDA/CAF, 2026",
-  "ref": "BRASIL. Ministério do Desenvolvimento Agrário. Cadastro Nacional da Agricultura Familiar (CAF), base georreferenciada do Paraná agregada por perímetro (sem dado pessoal), via DGP-comando. 2026."
+  "ref": "BRASIL. Ministério do Desenvolvimento Agrário e Agricultura Familiar (MDA). Cadastro Nacional da Agricultura Familiar (CAF), extração do Paraná; geocodificação e agregação por perímetro (sem dado pessoal) pelo IDR-Paraná, 2026."
  },
  "adapar": {
   "cit": "ADAPAR, 2026",
-  "ref": "AGÊNCIA DE DEFESA AGROPECUÁRIA DO PARANÁ (ADAPAR). Cadastro de explorações pecuárias, agregado por perímetro (sem dado pessoal), via DGP-comando. 2026."
+  "ref": "AGÊNCIA DE DEFESA AGROPECUÁRIA DO PARANÁ (ADAPAR). Cadastro de explorações pecuárias; agregação por perímetro (sem dado pessoal) pelo IDR-Paraná, 2026."
  },
  "idr_normais": {
   "cit": "IDR-Paraná, médias históricas",
@@ -61,7 +57,7 @@
  },
  "brdwgd": {
   "cit": "Xavier et al., 2022",
-  "ref": "XAVIER, A. C. et al. New improved Brazilian daily weather gridded data (1961-2020). International Journal of Climatology, v. 42, n. 16, p. 8390-8404, 2022. Normal 1990-2019 por município via DGP-comando."
+  "ref": "XAVIER, A. C. et al. New improved Brazilian daily weather gridded data (1961-2020). International Journal of Climatology, v. 42, n. 16, p. 8390-8404, 2022. Normal 1990-2019 agregada por município pelo IDR-Paraná."
  },
  "ibge_sidra": {
   "cit": "IBGE/SIDRA, 2026",
@@ -69,19 +65,19 @@
  },
  "censo_parana": {
   "cit": "IBGE, Censos 1991-2022",
-  "ref": "INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). Censos Demográficos 1991, 2000, 2010 e 2022: população residente por situação do domicílio (compilação censo-parana)."
+  "ref": "INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). Censos Demográficos 1991, 2000, 2010 e 2022: população residente por situação do domicílio. Disponível em: https://sidra.ibge.gov.br/. Acesso em: 27 nov. 2026."
  },
  "vbp": {
   "cit": "SEAB/DERAL, VBP",
-  "ref": "PARANÁ. Secretaria da Agricultura e do Abastecimento (SEAB/DERAL). Valor Bruto da Produção Agropecuária por município (compilação vbp-parana). Disponível em: https://www.agricultura.pr.gov.br/. Acesso em: 27 nov. 2026."
+  "ref": "PARANÁ. Secretaria da Agricultura e do Abastecimento (SEAB/DERAL). Valor Bruto da Produção Agropecuária por município. Disponível em: https://www.agricultura.pr.gov.br/. Acesso em: 27 nov. 2026."
  },
  "caged": {
   "cit": "MTE/Novo CAGED",
-  "ref": "BRASIL. Ministério do Trabalho e Emprego. Novo CAGED: movimentação do emprego formal, CNAE seção A (compilação emprego-agro-parana)."
+  "ref": "BRASIL. Ministério do Trabalho e Emprego (MTE). Novo CAGED: movimentação do emprego formal, CNAE seção A. Disponível em: https://www.gov.br/trabalho-e-emprego/. Acesso em: 27 nov. 2026."
  },
  "aneel": {
   "cit": "ANEEL/EPE, 2025",
-  "ref": "AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA (ANEEL). BDGD COPEL-DIS e relação de empreendimentos de geração distribuída; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Linhas de transmissão. Via DGP-comando."
+  "ref": "AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA (ANEEL). BDGD COPEL-DIS e relação de empreendimentos de geração distribuída; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Linhas de transmissão. Tratamento IDR-Paraná."
  },
  "osm": {
   "cit": "OpenStreetMap, 2026",
@@ -90,5 +86,33 @@
  "esri": {
   "cit": "Esri",
   "ref": "ESRI. World Imagery e World Gray Canvas (fundos cartográficos dos mapas)."
+ },
+ "ibge_pop": {
+  "cit": "IBGE, 2025",
+  "ref": "INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). Estimativas da população residente nos municípios brasileiros. Rio de Janeiro: IBGE, 2025. Disponível em: https://www.ibge.gov.br/. Acesso em: 27 nov. 2026."
+ },
+ "incra_mf": {
+  "cit": "INCRA",
+  "ref": "INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRÁRIA (INCRA). Tabela de módulos fiscais por município. Brasília: INCRA. Disponível em: https://www.gov.br/incra/. Acesso em: 27 nov. 2026."
+ },
+ "idr": {
+  "cit": "IDR-Paraná, 2026",
+  "ref": "INSTITUTO DE DESENVOLVIMENTO RURAL DO PARANÁ (IDR-Paraná). Cadastros institucionais de proteção de fontes, unidades de referência e agroindústrias, agregados por perímetro (sem dado pessoal). Curitiba: IDR-Paraná, 2026."
+ },
+ "territorios": {
+  "cit": "INCRA/FUNAI/IAT/MMA",
+  "ref": "INCRA (assentamentos e territórios quilombolas); FUNAI (terras indígenas); IAT (unidades de conservação estaduais e territórios faxinalenses); MMA/CNUC (unidades de conservação federais). Bases oficiais; recorte e tratamento IDR-Paraná, 2026."
+ },
+ "mds": {
+  "cit": "MDS/SAGI",
+  "ref": "BRASIL. Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS/SAGI). Cadastro Único e Programa Bolsa Família: dados municipais. Disponível em: https://aplicacoes.mds.gov.br/sagi/. Acesso em: 27 nov. 2026."
+ },
+ "anatel": {
+  "cit": "Anatel, 2026",
+  "ref": "AGÊNCIA NACIONAL DE TELECOMUNICAÇÕES (Anatel). Estações rádio base licenciadas e áreas sem cobertura móvel. Disponível em: https://www.gov.br/anatel/. Acesso em: 27 nov. 2026; tratamento IDR-Paraná."
+ },
+ "sipt": {
+  "cit": "SEAB/DERAL, SIPT",
+  "ref": "PARANÁ. Secretaria da Agricultura e do Abastecimento (SEAB/DERAL). Preços de terras agrícolas (SIPT). Disponível em: https://www.agricultura.pr.gov.br/. Acesso em: 27 nov. 2026."
  }
 }

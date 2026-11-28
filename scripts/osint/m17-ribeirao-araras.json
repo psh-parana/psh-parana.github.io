@@ -143,9 +143,9 @@
   ],
   "saude": [
    {
-    "texto": "No c2-parana (InfoDengue/Fiocruz, consulta em 06/11/2026) Paranavaí registrou 1.809 casos notificados de dengue em 2025 e 884 até a semana epidemiológica 43 de 2026; o índice de risco territorial composto (IRTC) do município era 31,67 (nível médio) em 06/11/2026.",
-    "ref": "c2parana",
-    "data": "06/11/2026"
+    "texto": "Segundo o InfoDengue (Fiocruz), Paranavaí registrou 3.418 casos notificados de dengue em 2025 e 976 até a semana epidemiológica 46 de 2026.",
+    "ref": "infodengue",
+    "data": "27/11/2026"
    }
   ]
  },
@@ -222,10 +222,6 @@
    "cit": "IDR-Paraná/IAPAR, 1975-2020",
    "ref": "IDR-PARANÁ (IAPAR). Resumo climatológico da estação Paranavaí (código 02352017, 23,05 S / 52,26 W, 480 m), período 1975/2020, emitido em 24/09/2021. Disponível em: https://www.idrparana.pr.gov.br/system/files/publico/agrometeorologia/medias-historicas/Paranavai.pdf. Acesso em: 06 nov. 2026."
   },
-  "brdwgd": {
-   "cit": "Xavier et al., 2022",
-   "ref": "XAVIER, A. C.; SCANLON, B. R.; KING, C. W.; ALVES, A. I. New improved Brazilian daily weather gridded data (1961-2020). International Journal of Climatology, v. 42, n. 16, p. 8390-8404, 2022. DOI 10.1002/joc.7731. Normal 1990-2019 por município calculada no DataGeo Paraná (clima-historico-pr.json)."
-  },
   "era5": {
    "cit": "ERA5-Land/Open-Meteo, 1991-2020",
    "ref": "MUÑOZ-SABATER, J. et al. ERA5-Land (ECMWF/Copernicus C3S), extraído pela API Open-Meteo Historical Weather para o centroide da bacia, 1991-2020. Disponível em: https://open-meteo.com/en/docs/historical-weather-api. Acesso em: 06 nov. 2026."
@@ -245,10 +241,6 @@
   "geopr": {
    "cit": "IAT/GeoPR",
    "ref": "INSTITUTO ÁGUA E TERRA (IAT). GeoPR: Mapeamento de Uso e Cobertura da Terra do Paraná 2012-2016; ZEE-PR declividade; rede hidrográfica ottocodificada 2020; nascentes (FBDS); levantamento de solos do Paraná (EMBRAPA/IAPAR 2008, 1:250.000); altimetria. Recortes por ottobacia do Programa Água Segura. Disponível em: https://geopr.iat.pr.gov.br/. Acesso em: 06 nov. 2026."
-  },
-  "sicar": {
-   "cit": "SICAR/SFB",
-   "ref": "SERVIÇO FLORESTAL BRASILEIRO. Sistema Nacional de Cadastro Ambiental Rural (SICAR), imóveis ativos do Paraná (WFS sicar_imoveis_pr), recorte do Programa Água Segura; agregação municipal do DataGeo Paraná em 14/10/2026."
   },
   "ibge_setores": {
    "cit": "IBGE, Censo 2022 (setores)",
@@ -273,26 +265,6 @@
   "ibge_pam": {
    "cit": "IBGE/PAM, 2023",
    "ref": "IBGE. Produção Agrícola Municipal 2023, tabelas 1612 e 1613 (SIDRA). Acesso em: 06 nov. 2026."
-  },
-  "censo_parana": {
-   "cit": "IBGE, Censos 1991-2022 (censo-parana)",
-   "ref": "IBGE. Censos Demográficos 1991, 2000, 2010 e 2022, população total, urbana e rural, consolidados no painel Censo Paraná (ecossistema DataGeo Paraná). Disponível em: https://avnergomes.github.io/censo-parana/. Acesso em: 06 nov. 2026."
-  },
-  "vbp": {
-   "cit": "SEAB/DERAL, VBP 2012-2025",
-   "ref": "SEAB/DERAL. Valor Bruto da Produção Agropecuária do Paraná por município e produto, 2012-2025 (valores correntes), consolidado no painel VBP Paraná (DataGeo Paraná). Disponível em: https://avnergomes.github.io/vbp-parana/. Acesso em: 06 nov. 2026."
-  },
-  "sipt": {
-   "cit": "SEAB/DERAL, SIPT 1998-2025",
-   "ref": "SEAB/DERAL. Sistema de Informação de Preços de Terras (SIPT), boletins 1998-2025, extraídos no painel Preços de Terras (DataGeo Paraná). Disponível em: https://avnergomes.github.io/precos-de-terras/. Acesso em: 06 nov. 2026."
-  },
-  "caged": {
-   "cit": "MTE/Novo CAGED, 2020-2026",
-   "ref": "MINISTÉRIO DO TRABALHO E EMPREGO. Novo CAGED, microdados (CAGEDMOV, CAGEDFOR, CAGEDEXC), CNAE seção A, 2020-2026, consolidados no painel Emprego Agro Paraná (DataGeo Paraná). Disponível em: https://avnergomes.github.io/emprego-agro-parana/. Acesso em: 06 nov. 2026."
-  },
-  "datageo_mun": {
-   "cit": "DataGeo Paraná, 2026",
-   "ref": "DATAGEO PARANÁ (DataGeo Command). Bases municipais: municipios-info.json (TSE 2024; VBP 2024-2025), aspectos-fisicos-pr.json (MDE ALOS PALSAR 12,5 m; ZEE-PR; GeoPR), car-municipios.json (SICAR, 14/10/2026), protecao-social-pr.json (MDS/SAGI, CadÚnico set. 2026, Bolsa Família out. 2026), modulos-fiscais-pr.json (INCRA), getec-acomp-municipios.json (IDR GETEC 2026). Disponível em: https://datageoparana.github.io/. Acesso em: 06 nov. 2026."
   },
   "adapar": {
    "cit": "ADAPAR",
@@ -326,10 +298,6 @@
    "cit": "IAT (degradação e aptidão)",
    "ref": "INSTITUTO ÁGUA E TERRA (IAT). Mapas de degradação do solo (classes DFRACA/DMEDIA/DFORTE) e de aptidão agrícola das terras, recortes do Programa Água Segura (curadoria 2026-09). Acesso em: 06 nov. 2026."
   },
-  "c2parana": {
-   "cit": "C2 Paraná, 2026",
-   "ref": "C2 PARANÁ (centro de comando de dados, Supabase). Tabelas dengue_data (InfoDengue/Fiocruz) e irtc_scores, consulta em 06/11/2026."
-  },
   "villela": {
    "cit": "Villela e Mattos, 1975",
    "ref": "VILLELA, S. M.; MATTOS, A. Hidrologia aplicada. São Paulo: McGraw-Hill do Brasil, 1975 (coeficiente de compacidade Kc: 1,00-1,25 alta propensão a enchentes; 1,25-1,50 média; >1,50 baixa)."
@@ -337,6 +305,10 @@
   "esri": {
    "cit": "Esri",
    "ref": "ESRI. World Imagery (Esri, Maxar, Earthstar Geographics e comunidade GIS) e World Gray Canvas, usados como fundo dos mapas. Acesso em: 06 nov. 2026."
+  },
+  "infodengue": {
+   "cit": "InfoDengue/Fiocruz, 2026",
+   "ref": "FUNDAÇÃO OSWALDO CRUZ (Fiocruz); FGV EMAp. InfoDengue: sistema de alerta de arboviroses, série municipal de Paranavaí (PR), geocódigo 4118402 (API alertcity). Disponível em: https://info.dengue.mat.br/. Acesso em: 27 nov. 2026."
   }
  }
 }

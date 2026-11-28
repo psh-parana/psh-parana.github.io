@@ -4,7 +4,7 @@
    "terras_indigenas.geojson_part-001.gz"
   ],
   "n": 11,
-  "fonte": "FUNAI via datageo-command (DGP-comando)",
+  "fonte": "FUNAI; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 15284
  },
@@ -13,7 +13,7 @@
    "conectividade_torres.geojson_part-001.gz"
   ],
   "n": 1431,
-  "fonte": "Anatel, estações rádio base via datageo-command (DGP-comando)",
+  "fonte": "Anatel, estações rádio base; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 14591
  },
@@ -22,7 +22,7 @@
    "gd_solar.geojson_part-001.gz"
   ],
   "n": 144847,
-  "fonte": "ANEEL · Relação de empreendimentos de GD (ref. 10/2026) · posição e data de conexão: SIGEL/ANEEL via datageo-command (DGP-comando)",
+  "fonte": "ANEEL · Relação de empreendimentos de GD (ref. 10/2026) · posição e data de conexão: SIGEL/ANEEL; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 950891
  },
@@ -32,7 +32,7 @@
    "estradas.geojson_part-002.gz"
   ],
   "n": 150873,
-  "fonte": "© colaboradores do OpenStreetMap (ODbL), extrato Geofabrik Sul via datageo-command (DGP-comando)",
+  "fonte": "© colaboradores do OpenStreetMap (ODbL), extrato Geofabrik Sul; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 4653229
  },
@@ -41,7 +41,7 @@
    "municipios.geojson_part-001.gz"
   ],
   "n": 518,
-  "fonte": "IBGE, malha municipal 2022 via datageo-command (DGP-comando)",
+  "fonte": "IBGE, malha municipal 2022; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 743182
  },
@@ -50,7 +50,7 @@
    "quilombolas.geojson_part-001.gz"
   ],
   "n": 1,
-  "fonte": "INCRA via datageo-command (DGP-comando)",
+  "fonte": "INCRA; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 253
  },
@@ -59,7 +59,7 @@
    "assentamentos.geojson_part-001.gz"
   ],
   "n": 136,
-  "fonte": "INCRA via datageo-command (DGP-comando)",
+  "fonte": "INCRA; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 94873
  },
@@ -68,7 +68,7 @@
    "faxinais_territorios.geojson_part-001.gz"
   ],
   "n": 11,
-  "fonte": "IAT via datageo-command (DGP-comando)",
+  "fonte": "IAT; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 7401
  },
@@ -77,7 +77,7 @@
    "faxinais.geojson_part-001.gz"
   ],
   "n": 44,
-  "fonte": "IAT, inventário 2010 via datageo-command (DGP-comando)",
+  "fonte": "IAT, inventário 2010; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 1455
  },
@@ -86,7 +86,7 @@
    "ucs_federais.geojson_part-001.gz"
   ],
   "n": 10,
-  "fonte": "MMA/CNUC via datageo-command (DGP-comando)",
+  "fonte": "MMA/CNUC; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 38848
  },
@@ -95,7 +95,7 @@
    "ucs_estaduais.geojson_part-001.gz"
   ],
   "n": 7,
-  "fonte": "IAT/CNUC via datageo-command (DGP-comando)",
+  "fonte": "IAT/CNUC; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 17143
  },
@@ -104,7 +104,7 @@
    "regionais_idr.geojson_part-001.gz"
   ],
   "n": 181,
-  "fonte": "IDR-Paraná via datageo-command (DGP-comando)",
+  "fonte": "IDR-Paraná; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 789878
  },
@@ -113,7 +113,7 @@
    "associacoes_municipios.geojson_part-001.gz"
   ],
   "n": 172,
-  "fonte": "Associações de municípios via datageo-command (DGP-comando)",
+  "fonte": "Associações de municípios; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 875326
  },
@@ -122,7 +122,7 @@
    "equipamentos_suas.geojson_part-001.gz"
   ],
   "n": 360,
-  "fonte": "MDS/SUAS via datageo-command (DGP-comando)",
+  "fonte": "MDS/SUAS; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 17171
  },
@@ -131,7 +131,7 @@
    "ferrovias.geojson_part-001.gz"
   ],
   "n": 302,
-  "fonte": "OpenStreetMap via datageo-command (DGP-comando)",
+  "fonte": "OpenStreetMap; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 20663
  },
@@ -140,7 +140,7 @@
    "rodovias.geojson_part-001.gz"
   ],
   "n": 6496,
-  "fonte": "DNIT/DER-PR via datageo-command (DGP-comando)",
+  "fonte": "DNIT/DER-PR; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 280730
  },
@@ -149,7 +149,7 @@
    "linhas_transmissao.geojson_part-001.gz"
   ],
   "n": 156,
-  "fonte": "EPE via datageo-command (DGP-comando)",
+  "fonte": "EPE; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 25864
  },
@@ -158,7 +158,7 @@
    "subestacoes.geojson_part-001.gz"
   ],
   "n": 11,
-  "fonte": "EPE/ANEEL via datageo-command (DGP-comando)",
+  "fonte": "EPE/ANEEL; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 524
  },
@@ -167,7 +167,7 @@
    "usinas.geojson_part-001.gz"
   ],
   "n": 183,
-  "fonte": "ANEEL/SIGEL via datageo-command (DGP-comando)",
+  "fonte": "ANEEL/SIGEL; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 4519
  },
@@ -176,7 +176,7 @@
    "armazens.geojson_part-001.gz"
   ],
   "n": 1062,
-  "fonte": "CONAB, versão pública via datageo-command (DGP-comando)",
+  "fonte": "CONAB, versão pública; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 25056
  },
@@ -185,7 +185,7 @@
    "ceasas.geojson_part-001.gz"
   ],
   "n": 1,
-  "fonte": "CEASA-PR via datageo-command (DGP-comando)",
+  "fonte": "CEASA-PR; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 225
  },
@@ -194,7 +194,7 @@
    "rotas_turisticas.geojson_part-001.gz"
   ],
   "n": 17,
-  "fonte": "Turismo PR via datageo-command (DGP-comando)",
+  "fonte": "Turismo PR; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 2489
  },
@@ -203,7 +203,7 @@
    "adapar_unidades.geojson_part-001.gz"
   ],
   "n": 59,
-  "fonte": "ADAPAR via datageo-command (DGP-comando)",
+  "fonte": "ADAPAR; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 5943
  },
@@ -214,7 +214,7 @@
    "distribuicao.geojson_part-003.gz"
   ],
   "n": 285648,
-  "fonte": "ANEEL · BDGD COPEL-DIS 2022-12-31 V11 (SSDMT, média tensão) via datageo-command (DGP-comando)",
+  "fonte": "ANEEL · BDGD COPEL-DIS 2022-12-31 V11 (SSDMT, média tensão); tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 3047430
  },
@@ -223,7 +223,7 @@
    "car.geojson_part-001.gz"
   ],
   "n": 25951,
-  "fonte": "SICAR/SFB · CAR, imóveis ativos (WFS sicar_imoveis_pr) via datageo-command (DGP-comando)",
+  "fonte": "SICAR/SFB · CAR, imóveis ativos (WFS sicar_imoveis_pr); tratamento IDR-Paraná",
   "escopo": "bacias",
   "bytes_gz": 861443
  },
@@ -278,7 +278,7 @@
    "pivos.geojson_part-001.gz"
   ],
   "n": 356,
-  "fonte": "ANA/Embrapa, pivôs centrais via datageo-command (DGP-comando) (sem titular da outorga)",
+  "fonte": "ANA/Embrapa, pivôs centrais; tratamento IDR-Paraná (sem titular da outorga)",
   "escopo": "todas",
   "bytes_gz": 195366
  },
@@ -287,7 +287,7 @@
    "conectividade_sem_cobertura.geojson_part-001.gz"
   ],
   "n": 574,
-  "fonte": "Anatel via datageo-command (DGP-comando)",
+  "fonte": "Anatel; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 258830
  },
@@ -296,7 +296,7 @@
    "ottobacias_idr.geojson_part-001.gz"
   ],
   "n": 3490,
-  "fonte": "IDR-Paraná/ANA via datageo-command (DGP-comando)",
+  "fonte": "IDR-Paraná/ANA; tratamento IDR-Paraná",
   "escopo": "todas",
   "bytes_gz": 1020522
  },

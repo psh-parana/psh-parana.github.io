@@ -237,7 +237,7 @@ def conflito_app(uso, hid, nas):
 # ---------------------------------------------------------------- catálogo
 def camadas():
     """(nome, função -> (gdf, fonte), escopo). Ordem = ordem de execução."""
-    D = "datageo-command (DGP-comando)"
+    D = "tratamento IDR-Paraná"
     L = [
         ("municipios", lambda: (dgc_geojson("municipios-pr.geojson"), "IBGE, malha municipal 2022 via " + D), "todas"),
         ("terras_indigenas", lambda: (dgc_geojson("terras-indigenas-pr.geojson"), "FUNAI via " + D), "todas"),
@@ -265,10 +265,10 @@ def camadas():
         ("conectividade_sem_cobertura", lambda: (dgc_geojson("conectividade-sem-cobertura.geojson"), "Anatel via " + D), "todas"),
         ("conectividade_torres", lambda: (conectividade_torres(), "Anatel, estações rádio base via " + D), "todas"),
         ("ottobacias_idr", lambda: (dgc_geojson("ottobacias-idr-pr.geojson"), "IDR-Paraná/ANA via " + D), "todas"),
-        ("gd_solar", lambda: (lambda g, f: (g, f + " via " + D))(*gd_solar()), "todas"),
-        ("estradas", lambda: (lambda g, f: (g, f + " via " + D))(*dgc_grid("estradas", "todas")), "todas"),
-        ("distribuicao", lambda: (lambda g, f: (g, f + " via " + D))(*dgc_grid("distribuicao", "todas")), "todas"),
-        ("car", lambda: (lambda g, f: (g.rename(columns={"grupo": "clas_mod"}), f + " via " + D))(*dgc_grid("car", "bacias", poligono=True)), "bacias"),
+        ("gd_solar", lambda: (lambda g, f: (g, f + "; " + D))(*gd_solar()), "todas"),
+        ("estradas", lambda: (lambda g, f: (g, f + "; " + D))(*dgc_grid("estradas", "todas")), "todas"),
+        ("distribuicao", lambda: (lambda g, f: (g, f + "; " + D))(*dgc_grid("distribuicao", "todas")), "todas"),
+        ("car", lambda: (lambda g, f: (g.rename(columns={"grupo": "clas_mod"}), f + "; " + D))(*dgc_grid("car", "bacias", poligono=True)), "bacias"),
         ("solos", lambda: (gpd.read_file(SOLOS_SHP), "IAT/GeoPR, Levantamento de solos do Paraná (EMBRAPA/IAPAR 2008, 1:250.000)"), "todas"),
     ]
     return L
