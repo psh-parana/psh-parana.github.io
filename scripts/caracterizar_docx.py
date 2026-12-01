@@ -225,6 +225,16 @@ def gerar(pasta):
             TAB(f"Uso e cobertura da terra no manancial, {U['ano_ini']} e {U['ano_fim']} (MapBiomas, série do InfoHidro)", ["Classe", f"{U['ano_ini']} (ha)", f"{U['ano_fim']} (ha)", "Variação (ha)"],
                 [[k, n(v["ha_ini"], 1), n(v["ha_fim"], 1), n(v["var_ha"], 1)] for k, v in U["por_classe"].items()], f"{C('infohidro')}. {I.get('nota', '')}")
             FIG("g20_mapbiomas_infohidro", 13)
+    Q = D.get("saude_saneamento") or {}
+    if Q.get("municipios"):
+        v = lambda x: x if isinstance(x, str) else n(x)
+        piores = sorted([m for m in Q["municipios"] if m.get("pct_fossa_rudimentar") is not None], key=lambda m: -m["pct_fossa_rudimentar"])[:3]
+        P(f"Esgotamento sanitário e saúde. No Censo 2022, a fossa rudimentar é a solução de " + "; ".join(f"{n(m['pct_fossa_rudimentar'], 1)}% dos domicílios de {m['nome']}" for m in piores)
+          + f" {C('ibge_esgoto')}. As internações por doenças infecciosas intestinais no SUS ({Q['periodo_sih']}) aparecem por município na tabela; a média do Paraná no período é de "
+          f"{n(Q.get('taxa_pr_intestinais_10mil_ano'), 1)} por 10 mil habitantes ao ano {C('datasus_sih')}.")
+        TAB("Esgotamento sanitário (2022) e internações por doenças de veiculação hídrica nos municípios da área", ["Município", "Rede geral (%)", "Fossa séptica (%)", "Fossa rudimentar (%)", "Sem banheiro (%)", f"Intern. intestinais {Q['periodo_sih']}", "Taxa /10 mil/ano", "Intern. leptospirose"],
+            [[m["nome"], n(m["pct_rede"], 1), n(m["pct_fossa_septica"], 1), n(m["pct_fossa_rudimentar"], 1), n(m["pct_sem_banheiro"], 1), v(m["intern_intestinais"]), n(m["taxa_intestinais_10mil_ano"], 1), v(m["intern_leptospirose"])] for m in Q["municipios"]],
+            f"{C('ibge_esgoto')}; {C('datasus_sih')}. {Q.get('nota', '')}")
     fatos("governanca"); P(narr("governanca")); fatos("programas")
 
     H("4. Meio físico")

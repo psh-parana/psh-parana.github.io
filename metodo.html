@@ -23,6 +23,7 @@
       <li>Outorgas: SIGARH (IAT, GeoPR) descrito por tipo de interferência, finalidade, situação da portaria e vazão (m³/h, maior vazão mensal declarada; só as deferidas entram na soma). Requerente e empreendimento ficam fora.</li>
       <li>Licenças ambientais: IAT (SIA/SGA, GeoPR) por grupo de atividade, atividade e modalidade, com vigência pela data de validade. Razão social e protocolo ficam fora.</li>
       <li>InfoHidro (SIMEPAR): para as 27 bacias de manancial, indicadores da área de contribuição do manancial (cargas potenciais de DBO, N e P; agrotóxico estimado; erosão EMBRAPA; uso e cobertura MapBiomas 1985 e 2022). Coleta única em 01/12/2026, guardada em fontes/infohidro_psh.json, sem atualização automática.</li>
+      <li>Saneamento e saúde, por município da área: esgotamento sanitário do Censo 2022 (IBGE, SIDRA 6805) e internações no SUS por doenças infecciosas intestinais (CID-10 A00-A09) e leptospirose (A27), 2021-2025 (DATASUS, SIH/TabNet). Contagens de 1 ou 2 aparecem como &lt;3. Coleta sob demanda em fontes/saude_saneamento_pr.json (scripts/saude_saneamento.py).</li>
       <li>Painéis regionais por município: Noroeste 116 e 136, Grandes Bacias, municípios das bacias de manancial (32) e municípios das bacias de alta demanda (26).</li>
       <li>Bases estaduais por bacia: uso e cobertura da terra IAT 2012-2016 (nível II), rede hidrográfica ottocodificada IAT 2020, solos EMBRAPA/IAPAR 1:250.000. Nascentes derivadas do início dos trechos de 1ª ordem; APP mínima de 30 m dos cursos d'água e 50 m das nascentes (Lei 12.651/2012).</li>
       <li>Relevo: MDE ALOS PALSAR 12,5 m. Declividade e faixas de altitude a 25 m (sieve de 0,5 ha), curvas de 20 m, e modelo de escoamento D8 a 30 m (WhiteboxTools): caminhos da enxurrada, estradas cortando a enxurrada (mais de 5 ha a montante) e depressões. É um modelo pelo relevo, não um laudo.</li>
@@ -40,6 +41,7 @@
 py -3.12 scripts/recortar.py
 py -3.12 scripts/relevo.py
 py -3.12 scripts/sisagua.py
+py -3.12 scripts/saude_saneamento.py
 py -3.12 scripts/caracterizar.py --todas
 py -3.12 scripts/outorgas.py
 py -3.12 scripts/caracterizar_docx.py --todas

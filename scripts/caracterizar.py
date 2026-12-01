@@ -580,6 +580,42 @@ def infohidro(ID):
             "nota": "Valores calculados pelo InfoHidro para a área de contribuição do manancial, que pode diferir do perímetro do PSH. Uso do solo nas classes MapBiomas da série publicada no InfoHidro. O indicador de rebanho bovino do InfoHidro foi omitido por inconsistência nos campos."}
 
 
+
+SS_F = REPO / "fontes" / "saude_saneamento_pr.json"  # scripts/saude_saneamento.py (IBGE Censo 2022 e DATASUS/SIH)
+ESG = {"rede": "Rede geral, rede pluvial ou fossa ligada à rede", "fossa_septica": "Fossa séptica ou fossa filtro não ligada à rede",
+       "fossa_rudimentar": "Fossa rudimentar ou buraco", "vala_rio_outra": ("Vala", "Rio, lago, córrego ou mar", "Outra forma"),
+       "sem_banheiro": "Não tinham banheiro nem sanitário"}
+
+
+def saude_saneamento(D):
+    """Esgotamento (Censo 2022) e internações por doenças de veiculação hídrica (SIH) dos municípios inteiros da área."""
+    if not SS_F.exists() or not D.get("municipios_area"):
+        return None
+    S = json.loads(SS_F.read_text(encoding="utf-8"))
+    anos = S["anos_sih"]
+    mi = json.load(open(DGC / "municipios-info.json", encoding="utf-8")).get("municipios", {})
+    pop = lambda c: ((mi.get(c) or {}).get("pop") or {}).get("valor")
+    faixa = lambda n: n if n == 0 or n >= MIN_AGREG else "<3"  # contagem municipal pequena não é publicada (LGPD)
+    tot_pr = sum(sum(v.get("intestinais", {}).values()) for v in S["sih_cod6"].values())
+    pop_pr = sum(pop(c) or 0 for c in mi)
+    linhas = []
+    for m in D["municipios_area"]:
+        c = m["cod"]; e = S["esgoto_2022"].get(c, {}); h = S["sih_cod6"].get(c[:6], {})
+        tot = e.get("Total") or 0
+        pc_ = lambda k: r2(100 * (sum(e.get(x, 0) for x in k) if isinstance(k, tuple) else e.get(k, 0)) / tot) if tot else None
+        ni, nl = sum(h.get("intestinais", {}).values()), sum(h.get("leptospirose", {}).values())
+        p = pop(c) or m.get("pop")
+        linhas.append({"cod": c, "nome": m["nome"], "domicilios": tot, **{f"pct_{k}": pc_(v) for k, v in ESG.items()},
+                       "intern_intestinais": faixa(ni), "taxa_intestinais_10mil_ano": r2(1e4 * ni / len(anos) / p) if p and ni >= MIN_AGREG else None,
+                       "intern_leptospirose": faixa(nl)})
+    return {"municipios": linhas, "periodo_sih": f"{anos[0]}-{anos[-1]}",
+            "taxa_pr_intestinais_10mil_ano": r2(1e4 * tot_pr / len(anos) / pop_pr) if pop_pr else None,
+            "fonte": S["fonte_esgoto"] + "; " + S["fonte_sih"] + "; tratamento IDR-Paraná",
+            "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, "
+                    "amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; "
+                    "contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."}
+
+
 def vbp_produtos(ID):
     """VBP por produto (SEAB/DERAL) do último ano, somando os municípios inteiros que tocam a área; top por município."""
     arqs = sorted((GH / "vbp-parana" / "dashboard" / "public" / "data").glob("detailed_municipio_*.json"))
@@ -711,6 +747,7 @@ def coletar(area, out, sem_api):
     D["vbp_produtos"] = vbp_produtos(ID)
     D["infohidro"] = infohidro(ID)
     sisagua(ID, per_geom, D)
+    D["saude_saneamento"] = saude_saneamento(D)
     D["municipio"] = contexto_municipal(ID["CodIBGE"], ID["NomeMunicipio"], cache, sem_api)
     D["clima"] = clima(ID, cache) if not sem_api else {}
     return D, L, per

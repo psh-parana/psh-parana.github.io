@@ -56,6 +56,9 @@ def regional():
     J = lambda n: json.loads((DGC / n).read_text(encoding="utf-8"))
     mi, af, cm, ps, mf, gt = (J(n).get("municipios", {}) for n in ["municipios-info.json", "aspectos-fisicos-pr.json", "car-municipios.json",
                                                                      "protecao-social-pr.json", "modulos-fiscais-pr.json", "getec-acomp-municipios.json"])
+    ss = json.loads((REPO / "fontes" / "saude_saneamento_pr.json").read_text(encoding="utf-8")) if (REPO / "fontes" / "saude_saneamento_pr.json").exists() else {}
+    esg = lambda c, k: (lambda e: round(100 * e.get(k, 0) / e["Total"], 1) if e.get("Total") else None)(ss.get("esgoto_2022", {}).get(c, {}))
+    sih = lambda c: (lambda n: n if n == 0 or n >= 3 else None)(sum(ss.get("sih_cod6", {}).get(c[:6], {}).get("intestinais", {}).values())) if ss else None
     (DATA / "regional").mkdir(exist_ok=True)
     for a in [x for x in areas if x["tipo"] == "regional"]:
         linhas = []
@@ -66,10 +69,13 @@ def regional():
                            "cad_familias": p.get("cad_familias"), "pbf_familias": p.get("pbf_familias"),
                            "car_imoveis": sum(cm.get(c, {}).get("n", []) or []) if isinstance(cm.get(c, {}).get("n"), list) else cm.get(c, {}).get("n"),
                            "modulo_fiscal_ha": mf.get(c, {}).get("mf"), "nascentes": f_.get("nascentes"), "drenagem_km": f_.get("drenKm"),
-                           "alt_med": g(f_, "alt", "med"), "atendidos_idr": g(gt.get(c, {}), "publico", "atendido")})
-        tot = {k: sum(l[k] or 0 for l in linhas) for k in ["ha_na_area", "pop", "vbp", "cad_familias", "pbf_familias", "car_imoveis", "nascentes", "drenagem_km", "atendidos_idr"]}
+                           "alt_med": g(f_, "alt", "med"), "atendidos_idr": g(gt.get(c, {}), "publico", "atendido"),
+                           "esgoto_rede_pct": esg(c, "Rede geral, rede pluvial ou fossa ligada à rede"), "fossa_rudimentar_pct": esg(c, "Fossa rudimentar ou buraco"),
+                           "intern_intestinais_2021_2025": sih(c)})
+        tot = {k: sum(l[k] or 0 for l in linhas) for k in ["ha_na_area", "pop", "vbp", "cad_familias", "pbf_familias", "car_imoveis", "nascentes", "drenagem_km", "atendidos_idr", "intern_intestinais_2021_2025"]}
+        tot["intern_intestinais_2021_2025"] = sum(sum(ss.get("sih_cod6", {}).get(l["cod"][:6], {}).get("intestinais", {}).values()) for l in linhas) if ss else None  # total da região com os valores brutos
         out = {"slug": a["slug"], "nome": a["nome"], "area_ha": a["area_ha"], "n_municipios": len(linhas), "totais": tot, "municipios": linhas,
-               "fontes": "IBGE (população), SEAB/DERAL (VBP), MDS/SAGI (CadÚnico e Bolsa Família), SFB/SICAR (imóveis CAR), IAT e ALOS PALSAR (nascentes, drenagem, altitude), INCRA (módulo fiscal), IDR-Paraná (atendimentos GETEC); agregação municipal pelo IDR-Paraná",
+               "fontes": "IBGE (população), SEAB/DERAL (VBP), MDS/SAGI (CadÚnico e Bolsa Família), SFB/SICAR (imóveis CAR), IAT e ALOS PALSAR (nascentes, drenagem, altitude), INCRA (módulo fiscal), IDR-Paraná (atendimentos GETEC), IBGE Censo 2022 (esgotamento), MS/DATASUS SIH (internações por doenças intestinais, A00-A09, 2021-2025; menos de 3 não publicado); agregação municipal pelo IDR-Paraná",
                "nota": "Municípios que tocam o recorte (mais de 1 ha). Valores municipais inteiros, não ponderados pela fração dentro do recorte."}
         (DATA / "regional" / f"{a['slug']}.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
         print("regional:", a["slug"], len(linhas), "municípios")
