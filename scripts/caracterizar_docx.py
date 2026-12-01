@@ -150,8 +150,10 @@ def gerar(pasta):
       "o modelo de escoamento (D8) derivam do MDE ALOS PALSAR 12,5 m. Bases cadastrais com dado pessoal (CAF, ADAPAR, IDR, Receita Federal) entram apenas como contagens agregadas. Indicadores municipais "
       f"referem-se a {mun}, município com maior área dentro do perímetro, e estão rotulados como 'município'. Fatos de contexto vêm de pesquisa em fontes abertas (OSINT), com a referência de cada afirmação.")
     if O.get("_nota"): P("Nota do levantamento em fontes abertas: " + O["_nota"], italic=True, size=9)
-    TAB("Municípios da área", ["Município", "ha na área", "% da área", "% do município", "População"],
-        [[m["nome"], n(m["ha"]), pc(m["pct_da_area"]), pc(m["pct_mun"]), n(m.get("pop"))] for m in D.get("municipios_area", [])], f"{C('psh')}; {C('ibge_pop')}")
+    TAB("Municípios da área", ["Município", "ha na área", "% da área", "% do município", "População (2022)", "VBP agropecuário (R$ mi)"],
+        [[m["nome"], n(m["ha"]), pc(m["pct_da_area"]), pc(m["pct_mun"]), n(m.get("pop")), n((m.get("vbp") or 0) / 1e6, 1) if m.get("vbp") else "n.d."] for m in D.get("municipios_area", [])],
+        f"{C('psh')}; {C('ibge_pop')}; {C('vbp')}. Valores do município inteiro.")
+    FIG("g15_vbp_municipios", 14)
     FIG("g08_municipios", 13)
 
     H("3. Abastecimento, usos da água e governança")
@@ -159,6 +161,19 @@ def gerar(pasta):
         P(f"Usos de água cadastrados. O SIGARH registra {sg['n']} outorgas ou cadastros dentro do perímetro"
           + (": " + "; ".join(f"{v} {k.lower()}" for k, v in sg.get("por_tipo", {}).items()) if sg.get("por_tipo") else "")
           + (f". Por finalidade: {'; '.join(f'{k} {v}' for k, v in sg.get('por_uso', {}).items())}" if sg.get("por_uso") else "") + f" {C('sigarh')}. {narr('outorgas')}")
+    lc = D.get("licencas_ambientais") or {}
+    if lc.get("n"):
+        pa = lc.get("por_atividade") or {}
+        P(f"Licenciamento ambiental. O IAT registra {n(lc['n'])} licenças com ponto dentro do perímetro"
+          + (f", {n(lc['vigentes'])} vigentes" if lc.get("vigentes") is not None else "")
+          + (". Por grupo de atividade: " + "; ".join(f"{k} {v}" for k, v in pa.items()) if pa else "") + f" {C('licencas_iat')}.")
+    eq = D.get("estacoes_qualidade_agua") or {}
+    if eq:
+        if eq.get("n"):
+            TAB("Estações de coleta de água do IAT no perímetro ou a até 2 km", ["Código", "Corpo hídrico", "Local", "Município", "Posição"],
+                [[e["codigo"], e["corpo_hidrico"], e["local"], e["municipio"], "dentro" if e["dentro"] else "até 2 km"] for e in eq["lista"]], C("estacoes_iat"))
+        P(("Nenhuma estação de coleta de água do IAT dentro do perímetro ou a até 2 km. " if not eq.get("n") else "")
+          + f"Os laudos de qualidade da água não estão no serviço público; devem ser pedidos ao IAT e à Sanepar {C('estacoes_iat')}.")
     fatos("governanca"); P(narr("governanca")); fatos("programas")
 
     H("4. Meio físico")
@@ -178,6 +193,11 @@ def gerar(pasta):
         P(f"O levantamento de solos do Paraná (1:250.000) mapeia as unidades {', '.join(f'{k} ({pc(v['pct'])})' for k, v in sol['unidades_sbcs'].items())}, ou seja, "
           f"{', '.join(f'{k} {pc(v['pct'])}' for k, v in sol['classes'].items())} {C('solos')}. {narr('solos')}")
     FIG("04_solos", 14); FIG("g03_solos", 13)
+    for k, tit, ref in [("geologia", "Geologia (unidades litológicas)", "litologia"), ("geomorfologia", "Geomorfologia (subunidades)", "geomorf_zee")]:
+        cl = (D.get(k) or {}).get("classes")
+        if cl:
+            TAB(f"{tit}: {nome}", ["Unidade", "ha", "%"], [[u, n(v["ha"]), pc(v["pct"])] for u, v in cl.items()], C(ref))
+            FIG(f"g18_{k}", 13)
     H("4.3 Hidrografia", 2)
     P(f"A rede ottocodificada do IAT soma {n(hid.get('km'),1)} km de cursos d'água (densidade de drenagem de {n(hid.get('densidade_drenagem_km_km2'),2)} km/km²)"
       + (f"; por ordem de Strahler: {', '.join(f'{k}ª {n(v,1)} km' for k, v in hid.get('por_strahler', {}).items())}" if hid.get("por_strahler") else "")
@@ -239,8 +259,19 @@ def gerar(pasta):
         P(f"No município de {mun}, a população passou de {n(cs[y0].get('Total'))} habitantes em {y0} para {n(cs[y1].get('Total'))} em {y1}, com a rural indo de {n(cs[y0].get('Rural'))} para {n(cs[y1].get('Rural'))} {C('censo_parana')}.")
     vb = M.get("vbp_serie", {})
     if vb:
-        y1 = max(vb); top = list(vb[y1]["por_cadeia"].items())[:4]
-        P(f"O VBP agropecuário de {mun} foi de R$ {n(vb[y1]['total']/1e6,1)} milhões em {y1}, liderado por {', '.join(f'{k} (R$ {n(v/1e6,1)} mi)' for k, v in top)} {C('vbp')}.")
+        y1 = max(vb); prod = list(vb[y1].get("top_produtos", {}).items())[:5]; cad = list(vb[y1]["por_cadeia"].items())[:3]
+        P(f"O VBP agropecuário de {mun} foi de R$ {n(vb[y1]['total']/1e6,1)} milhões em {y1}. "
+          + (f"Os principais produtos foram {', '.join(f'{k.capitalize()} (R$ {n(v/1e6,1)} mi)' for k, v in prod)}. " if prod else "")
+          + f"Por cadeia produtiva, que soma vários produtos, a ordem é {', '.join(f'{k} (R$ {n(v/1e6,1)} mi)' for k, v in cad)} {C('vbp')}.")
+    vp = D.get("vbp_produtos") or {}
+    if vp.get("top_produtos") and vp.get("n_municipios", 1) > 1:
+        P(f"Somando os {vp['n_municipios']} municípios que tocam a área (municípios inteiros), o VBP agropecuário de {vp['ano']} foi de R$ {n(vp['total']/1e6,1)} milhões; "
+          f"os principais produtos foram {', '.join(f'{t['produto']} (R$ {n(t['valor']/1e6,1)} mi, {pc(t['pct'])})' for t in vp['top_produtos'][:5])} {C('vbp')}.")
+    if vp.get("top_produtos"):
+        TAB(f"Principais produtos do VBP agropecuário, {vp['ano']}" + (" (soma dos municípios da área)" if vp.get("n_municipios", 1) > 1 else f" ({mun})"),
+            ["Produto", "VBP (R$ mi)", "% do total"], [[t["produto"], n(t["valor"] / 1e6, 1), pc(t["pct"])] for t in vp["top_produtos"]],
+            f"{C('vbp')}. Municípios inteiros, não só a parte dentro do perímetro.")
+        FIG("g13_vbp_produtos", 14)
     cg = M.get("caged_agro", {})
     if cg:
         yc = sorted(cg)[-2] if len(cg) > 1 else max(cg)
@@ -249,6 +280,17 @@ def gerar(pasta):
     if ps.get("cad_familias"):
         P(f"Proteção social em {mun}: {n(ps.get('cad_familias'))} famílias no CadÚnico e {n(ps.get('pbf_familias'))} no Bolsa Família {C('mds')}.")
     fatos("saude"); P(narr("agrotoxicos"))
+    ag = D.get("agrotoxicos") or {}
+    if ag.get("cobertura") is False:
+        P(f"Agrotóxicos: {ag['nota']} {C('adapar_receit')}")
+    elif ag.get("faixa"):
+        P(f"Agrotóxicos: menos de 3 receituários no perímetro (detalhes suprimidos, LGPD) {C('adapar_receit')}.")
+    elif ag.get("n_receituarios"):
+        P(f"Agrotóxicos. {n(ag['n_receituarios'])} receituários agronômicos têm ponto dentro do perímetro, com {n(ag['ingredientes_unicos'])} ingredientes ativos; os mais receitados são "
+          + ", ".join(f"{k} ({v})" for k, v in list((ag.get('top_ingredientes') or {}).items())[:6]) + f" {C('adapar_receit')}. {ag.get('nota', '')}")
+        TAB("Receituários de agrotóxicos por classe de uso", ["Classe", "Receituários", "kg", "L"],
+            [[k, n(v["n"]), n(v["kg"]), n(v["L"])] for k, v in (ag.get("por_classe") or {}).items()], C("adapar_receit"))
+        FIG("g16_agrotoxicos", 13); FIG("g17_ingredientes", 13)
     FIG("g11_populacao", 13); FIG("g12_vbp", 15); FIG("g14_caged", 13)
 
     H("9. Infraestrutura")

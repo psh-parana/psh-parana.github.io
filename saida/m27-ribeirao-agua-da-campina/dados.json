@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-12-01",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -372,14 +372,16 @@
  "outorgas_sigarh": {
   "n": 5,
   "por_tipo": {
-   "Captação subterrânea (Poço tubular)": 4,
-   "Captação superficial": 1
+   "Captação subterrânea (Poço tubular)": 4
   },
   "por_documento": {
-   "Declaração de anuência prévia para perfuração de poço": 3,
-   "Portaria de outorga de direito": 2
+   "Declaração de anuência prévia para perfuração de poço": 3
   },
-  "por_uso": {},
+  "por_uso": {
+   "Sanitário (consumo humano + limpeza)": 4,
+   "Outras (categorias com menos de 3)": 3
+  },
+  "nota_uso": "uma outorga pode ter mais de uma finalidade",
   "campos_fonte": [
    "geometry",
    "objectid",
@@ -423,11 +425,70 @@
    "qtd_hora_dia_jun"
   ]
  },
+ "licencas_ambientais": {
+  "n": 171,
+  "vigentes": 10,
+  "por_modalidade": {
+   "Dispensa de Licenciamento Ambiental Estadual": 55,
+   "Declaração de Inexigibilidade de Licenciamento Ambiental": 51,
+   "Licença Prévia": 15,
+   "Autorização Ambiental": 13,
+   "Renovação de Licença de Operação": 12,
+   "Licença de Instalação": 11,
+   "Licença de Operação": 6,
+   "Outras (categorias com menos de 3)": 8
+  },
+  "por_atividade": {
+   "Empreedimentos comerciais e de serviços": 82,
+   "Empreendimentos imobiliários": 14,
+   "Agropecuária": 13,
+   "Comércio e Serviço": 10,
+   "Agrotóxicos": 10,
+   "n.d.": 9,
+   "Beneficiamento de produtos agrícolas": 7,
+   "Indústria de produtos alimentares e bebidas": 7,
+   "Imobiliário": 5,
+   "Linhas de transmissão": 4,
+   "Saneamento básico e drenagem": 4,
+   "Disposição de resíduos sólidos industriais, urbanos e de serviços de saúde": 3,
+   "Outras (categorias com menos de 3)": 3
+  },
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
+ },
+ "estacoes_qualidade_agua": {
+  "n": 0,
+  "n_dentro": 0,
+  "lista": [],
+  "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+  "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."
+ },
+ "geologia": {
+  "classes": {
+   "Formação Paranapanema": {
+    "ha": 1026.26,
+    "pct": 100.0
+   }
+  },
+  "fonte": "SGB/MINEROPAR, litologia do Paraná (GeoPR)"
+ },
+ "geomorfologia": {
+  "classes": {
+   "Planalto de Campo Mourão": {
+    "ha": 1026.26,
+    "pct": 100.0
+   }
+  },
+  "fonte": "ZEE-PR, unidades geomorfológicas (GeoPR)"
+ },
  "caf": {
-  "n": null,
-  "faixa": "<3",
-  "nota": "menos de 3 registros: detalhes suprimidos (LGPD)",
-  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná"
+  "n": 3,
+  "ativas": 3,
+  "area_ha": 13.72,
+  "por_grupo": {
+   "Outras (categorias com menos de 3)": 3
+  },
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
+  "referencia": "2026-11-30"
  },
  "fontes_protegidas": {
   "n": 0,
@@ -451,7 +512,7 @@
  "empresas_agro": {
   "n": 0,
   "por_cnae": {},
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 5,
@@ -487,6 +548,64 @@
  "estacoes_idr": {
   "n": 0
  },
+ "agrotoxicos": {
+  "cobertura": true,
+  "n_receituarios": 405,
+  "ingredientes_unicos": 53,
+  "por_classe": {
+   "Inseticida": {
+    "n": 129,
+    "kg": 2790.0,
+    "L": 1395.0
+   },
+   "Herbicida": {
+    "n": 120,
+    "kg": 2126.7,
+    "L": 4067.0
+   },
+   "Fungicida": {
+    "n": 82,
+    "kg": 2180.0,
+    "L": 1102.0
+   },
+   "Sem classe na fonte": {
+    "n": 58,
+    "kg": 0.0,
+    "L": 0.0
+   },
+   "Bio-inseticida": {
+    "n": 9,
+    "kg": 132.0,
+    "L": 0.0
+   },
+   "Regulador": {
+    "n": 4,
+    "kg": 0.0,
+    "L": 145.0
+   },
+   "Acaricida/inseticida": {
+    "n": 3,
+    "kg": 0.0,
+    "L": 15.0
+   }
+  },
+  "top_ingredientes": {
+   "acefato": 30,
+   "clorotalonil": 30,
+   "atrazina": 24,
+   "cletodim": 21,
+   "ciproconazol": 20,
+   "lambda cialotrina": 19,
+   "metomil": 18,
+   "bifentrina": 16,
+   "equivalente acido de glifosato": 15,
+   "lufenurom": 14,
+   "acetamiprido": 12,
+   "etiprole": 12
+  },
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
+ },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
   {
@@ -501,6 +620,81 @@
    "prefeito": null
   }
  ],
+ "vbp_produtos": {
+  "ano": "2025",
+  "total": 790192760.0,
+  "n_municipios": 1,
+  "top_produtos": [
+   {
+    "produto": "Soja (1ª safra)",
+    "valor": 274110802.0,
+    "pct": 34.69
+   },
+   {
+    "produto": "Milho (2ª safra)",
+    "valor": 216908055.0,
+    "pct": 27.45
+   },
+   {
+    "produto": "Frango de corte (aves de corte)",
+    "valor": 110639582.0,
+    "pct": 14.0
+   },
+   {
+    "produto": "Bezerros",
+    "valor": 35690366.0,
+    "pct": 4.52
+   },
+   {
+    "produto": "Vaca (para corte)",
+    "valor": 34508450.0,
+    "pct": 4.37
+   },
+   {
+    "produto": "Bezerras",
+    "valor": 23371200.0,
+    "pct": 2.96
+   },
+   {
+    "produto": "Bovinos (boi gordo)",
+    "valor": 22872570.0,
+    "pct": 2.89
+   },
+   {
+    "produto": "Leite",
+    "valor": 14979234.0,
+    "pct": 1.9
+   },
+   {
+    "produto": "Garrotes",
+    "valor": 12768902.0,
+    "pct": 1.62
+   },
+   {
+    "produto": "Suíno(para corte)",
+    "valor": 11690700.0,
+    "pct": 1.48
+   }
+  ],
+  "por_municipio": {
+   "Campina da Lagoa": [
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 274110802.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 216908055.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 110639582.0
+    }
+   ]
+  },
+  "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+  "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
  "municipio": {
   "cod_ibge": "4103909",
   "nome": "Campina da Lagoa",
@@ -508,7 +702,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -1822,6 +2016,30 @@
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
    "legenda": "Valor Bruto da Produção agropecuária de Campina da Lagoa por cadeia produtiva, R$ correntes (SEAB/DERAL)."
+  },
+  "g15_vbp_municipios": {
+   "arquivo": "figuras/g15_vbp_municipios.png",
+   "legenda": "Valor Bruto da Produção agropecuária de cada município que toca o perímetro, 2025, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área."
+  },
+  "g13_vbp_produtos": {
+   "arquivo": "figuras/g13_vbp_produtos.png",
+   "legenda": "Valor Bruto da Produção agropecuária por produto, 2025, R$ correntes (SEAB/DERAL), município de Campina da Lagoa."
+  },
+  "g16_agrotoxicos": {
+   "arquivo": "figuras/g16_agrotoxicos.png",
+   "legenda": "Número de receituários agronômicos dentro do perímetro por classe de uso do produto (ADAPAR, SIAGRO; agregação IDR-Paraná, sem ponto, produtor ou imóvel)."
+  },
+  "g17_ingredientes": {
+   "arquivo": "figuras/g17_ingredientes.png",
+   "legenda": "Ingredientes ativos com mais receituários dentro do perímetro (ADAPAR, SIAGRO; agregação IDR-Paraná)."
+  },
+  "g18_geologia": {
+   "arquivo": "figuras/g18_geologia.png",
+   "legenda": "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."
+  },
+  "g18_geomorfologia": {
+   "arquivo": "figuras/g18_geomorfologia.png",
+   "legenda": "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",

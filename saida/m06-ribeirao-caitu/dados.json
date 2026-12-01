@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-12-01",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -346,10 +346,15 @@
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 5,
-   "Declaração de anuência prévia para perfuração de poço": 4,
-   "Portaria de outorga de direito": 1
+   "Declaração de anuência prévia para perfuração de poço": 4
   },
-  "por_uso": {},
+  "por_uso": {
+   "Sanitário (consumo humano + limpeza)": 7,
+   "Combate a incêndio": 4,
+   "Criação animal": 3,
+   "Outras (categorias com menos de 3)": 9
+  },
+  "nota_uso": "uma outorga pode ter mais de uma finalidade",
   "campos_fonte": [
    "geometry",
    "objectid",
@@ -393,11 +398,56 @@
    "qtd_hora_dia_jun"
   ]
  },
+ "licencas_ambientais": {
+  "n": 21,
+  "vigentes": 3,
+  "por_modalidade": {
+   "Licença Prévia": 6,
+   "Dispensa de Licenciamento Ambiental Estadual": 4,
+   "Licença de Instalação": 4,
+   "Outras (categorias com menos de 3)": 7
+  },
+  "por_atividade": {
+   "Agropecuária": 9,
+   "Obras viárias": 7,
+   "Industrial": 3
+  },
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
+ },
+ "estacoes_qualidade_agua": {
+  "n": 0,
+  "n_dentro": 0,
+  "lista": [],
+  "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+  "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."
+ },
+ "geologia": {
+  "classes": {
+   "Formação Pitanga": {
+    "ha": 340.53,
+    "pct": 53.89
+   },
+   "Formação Paranapanema": {
+    "ha": 291.35,
+    "pct": 46.11
+   }
+  },
+  "fonte": "SGB/MINEROPAR, litologia do Paraná (GeoPR)"
+ },
+ "geomorfologia": {
+  "classes": {
+   "Planalto de Apucarana": {
+    "ha": 631.88,
+    "pct": 100.0
+   }
+  },
+  "fonte": "ZEE-PR, unidades geomorfológicas (GeoPR)"
+ },
  "caf": {
   "n": null,
   "faixa": "<3",
   "nota": "menos de 3 registros: detalhes suprimidos (LGPD)",
-  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná"
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30"
  },
  "fontes_protegidas": {
   "n": 0,
@@ -421,7 +471,7 @@
  "empresas_agro": {
   "n": 0,
   "por_cnae": {},
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 1,
@@ -451,6 +501,54 @@
  "estacoes_idr": {
   "n": 0
  },
+ "agrotoxicos": {
+  "cobertura": true,
+  "n_receituarios": 292,
+  "ingredientes_unicos": 72,
+  "por_classe": {
+   "Herbicida": {
+    "n": 137,
+    "kg": 530.93,
+    "L": 1324.05
+   },
+   "Inseticida": {
+    "n": 56,
+    "kg": 147.0,
+    "L": 168.45
+   },
+   "Sem classe na fonte": {
+    "n": 45,
+    "kg": 0.0,
+    "L": 0.0
+   },
+   "Fungicida": {
+    "n": 40,
+    "kg": 111.0,
+    "L": 216.0
+   },
+   "Acaricida/inseticida": {
+    "n": 13,
+    "kg": 4.0,
+    "L": 51.0
+   }
+  },
+  "top_ingredientes": {
+   "glifosato": 33,
+   "cletodim": 24,
+   "metsulfurom-metilico": 20,
+   "azoxistrobina": 13,
+   "acetamiprido": 12,
+   "glifosato potassico": 11,
+   "ciproconazol": 10,
+   "atrazina": 8,
+   "abamectina": 8,
+   "epoxiconazol": 6,
+   "imidacloprido": 6,
+   "acefato": 6
+  },
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
+ },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
   {
@@ -465,6 +563,81 @@
    "prefeito": null
   }
  ],
+ "vbp_produtos": {
+  "ano": "2025",
+  "total": 642438742.0,
+  "n_municipios": 1,
+  "top_produtos": [
+   {
+    "produto": "Frango de corte (aves de corte)",
+    "valor": 254021503.0,
+    "pct": 39.54
+   },
+   {
+    "produto": "Ovos de galinha (para consumo)",
+    "valor": 53815024.0,
+    "pct": 8.38
+   },
+   {
+    "produto": "Soja (1ª safra)",
+    "valor": 49303683.0,
+    "pct": 7.67
+   },
+   {
+    "produto": "Café",
+    "valor": 40911572.0,
+    "pct": 6.37
+   },
+   {
+    "produto": "Milho (2ª safra)",
+    "valor": 34543618.0,
+    "pct": 5.38
+   },
+   {
+    "produto": "Bezerros",
+    "valor": 21560515.0,
+    "pct": 3.36
+   },
+   {
+    "produto": "Bovinos (boi gordo)",
+    "valor": 14585405.0,
+    "pct": 2.27
+   },
+   {
+    "produto": "Alface",
+    "valor": 13144995.0,
+    "pct": 2.05
+   },
+   {
+    "produto": "Bezerras",
+    "valor": 12499752.0,
+    "pct": 1.95
+   },
+   {
+    "produto": "Novilhas",
+    "valor": 11139450.0,
+    "pct": 1.73
+   }
+  ],
+  "por_municipio": {
+   "Mandaguari": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 254021503.0
+    },
+    {
+     "produto": "Ovos de galinha (para consumo)",
+     "valor": 53815024.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 49303683.0
+    }
+   ]
+  },
+  "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+  "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
  "municipio": {
   "cod_ibge": "4114203",
   "nome": "Mandaguari",
@@ -472,7 +645,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -1794,6 +1967,30 @@
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
    "legenda": "Valor Bruto da Produção agropecuária de Mandaguari por cadeia produtiva, R$ correntes (SEAB/DERAL)."
+  },
+  "g15_vbp_municipios": {
+   "arquivo": "figuras/g15_vbp_municipios.png",
+   "legenda": "Valor Bruto da Produção agropecuária de cada município que toca o perímetro, 2025, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área."
+  },
+  "g13_vbp_produtos": {
+   "arquivo": "figuras/g13_vbp_produtos.png",
+   "legenda": "Valor Bruto da Produção agropecuária por produto, 2025, R$ correntes (SEAB/DERAL), município de Mandaguari."
+  },
+  "g16_agrotoxicos": {
+   "arquivo": "figuras/g16_agrotoxicos.png",
+   "legenda": "Número de receituários agronômicos dentro do perímetro por classe de uso do produto (ADAPAR, SIAGRO; agregação IDR-Paraná, sem ponto, produtor ou imóvel)."
+  },
+  "g17_ingredientes": {
+   "arquivo": "figuras/g17_ingredientes.png",
+   "legenda": "Ingredientes ativos com mais receituários dentro do perímetro (ADAPAR, SIAGRO; agregação IDR-Paraná)."
+  },
+  "g18_geologia": {
+   "arquivo": "figuras/g18_geologia.png",
+   "legenda": "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."
+  },
+  "g18_geomorfologia": {
+   "arquivo": "figuras/g18_geomorfologia.png",
+   "legenda": "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",

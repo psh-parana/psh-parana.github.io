@@ -48,11 +48,38 @@ def figuras(D, L, per, out):
         except Exception as e: print("  [fig] basemap", e)
         per3857.boundary.plot(ax=ax, color="#ffffff" if sat else "#000000", linewidth=2)
         ax.set_title(title); ax.set_axis_off()
-        ax.text(.01, .01, "Fundo: Esri World Imagery" if sat else "Fundo: Esri World Gray Canvas", transform=ax.transAxes, fontsize=6,
+        ax.text(.99, .01, ("Fundo: Esri World Imagery" if sat else "Fundo: Esri World Gray Canvas") + " · SIRGAS 2000", transform=ax.transAxes, fontsize=6, ha="right",
                 color="w" if sat else "k", bbox=dict(facecolor="k" if sat else "w", alpha=.4, pad=1, lw=0))
         ax.set_xlim(xmin - pad, xmax + pad); ax.set_ylim(ymin - pad, ymax + pad)
+        moldura(ax)
+
+    def moldura(ax):
+        """Elementos de mapa: coordenadas geográficas nas bordas, barra de escala e seta de norte."""
+        import math
+        import numpy as np
+        from pyproj import Transformer
+        T = Transformer.from_crs(3857, 4674, always_xy=True)
+        x0, x1 = ax.get_xlim(); y0, y1 = ax.get_ylim()
+        ax.set_axis_on(); ax.tick_params(labelsize=6, length=2, direction="in")
+        xt, yt = np.linspace(x0, x1, 5)[1:-1], np.linspace(y0, y1, 5)[1:-1]
+        ax.set_xticks(xt); ax.set_xticklabels([f"{abs(T.transform(x, y0)[0]):.2f}° O".replace(".", ",") for x in xt])
+        ax.set_yticks(yt); ax.set_yticklabels([f"{abs(T.transform(x0, y)[1]):.2f}° S".replace(".", ",") for y in yt], rotation=90, va="center")
+        k = math.cos(math.radians(T.transform((x0 + x1) / 2, (y0 + y1) / 2)[1]))  # Web Mercator -> metros reais
+        alvo = (x1 - x0) * k / 5; e = 10 ** math.floor(math.log10(alvo))
+        m = max(v * e for v in (1, 2, 5) if v * e <= alvo)
+        bx, by, seg = x0 + (x1 - x0) * .05, y0 + (y1 - y0) * .95, m / k
+        ax.plot([bx, bx + seg], [by, by], color="w", lw=5, solid_capstyle="butt", zorder=9)
+        ax.plot([bx, bx + seg / 2], [by, by], color="k", lw=3, solid_capstyle="butt", zorder=10)
+        ax.plot([bx + seg / 2, bx + seg], [by, by], color="#888", lw=3, solid_capstyle="butt", zorder=10)
+        ax.text(bx + seg / 2, by - (y1 - y0) * .025, f"{m/1000:g} km".replace(".", ",") if m >= 1000 else f"{m:g} m", ha="center", va="top", fontsize=7,
+                zorder=10, bbox=dict(facecolor="w", alpha=.7, pad=1, lw=0))
+        ax.annotate("N", xy=(.96, .97), xytext=(.96, .87), xycoords="axes fraction", ha="center", va="center", fontsize=9, fontweight="bold",
+                    arrowprops=dict(facecolor="k", edgecolor="w", width=3, headwidth=9, headlength=8), zorder=10)
 
     def salvar(fig, name, legenda):
+        for ax in fig.axes:  # rótulos "Easting/Northing [metre]" que o geopandas/contextily põem nos mapas
+            if "metre" in ax.get_xlabel(): ax.set_xlabel("")
+            if "metre" in ax.get_ylabel(): ax.set_ylabel("")
         p = figdir / f"{name}.png"; fig.savefig(p, dpi=150, bbox_inches="tight"); plt.close(fig)
         figs[name] = {"arquivo": str(p), "legenda": legenda}; print("  fig", name)
 
@@ -96,6 +123,11 @@ def figuras(D, L, per, out):
                             ("terras_indigenas", "#b0603c", "Terra indígena"), ("faxinais_territorios", "#8e44ad", "Faxinal (território)")]:
             g = clip(k)
             if g is not None: g.plot(ax=ax, facecolor="none", edgecolor=cor, linewidth=1.6, hatch="//"); h.append(Patch(facecolor="none", edgecolor=cor, label=lab))
+        from matplotlib.lines import Line2D
+        if not h:
+            ax.text(.5, .5, "Sem assentamentos, unidades de conservação,\nterras indígenas ou faxinais no perímetro", transform=ax.transAxes, ha="center",
+                    va="center", fontsize=9, bbox=dict(facecolor="w", alpha=.85, lw=0))
+        h.append(Line2D([], [], color="k", lw=2, label="Perímetro da área prioritária"))
         per3857.boundary.plot(ax=ax, color="k", linewidth=2); ax.legend(handles=h, loc="lower left", fontsize=7, framealpha=.9)
         salvar(fig, "06_car_territorios", "Assentamentos (INCRA), unidades de conservação (IAT/MMA), terras indígenas (FUNAI) e territórios faxinalenses (IAT).")
     except Exception as e: print("  [fig] car", e)
@@ -195,6 +227,31 @@ def figuras(D, L, per, out):
             ax.bar(ys, vals, bottom=bottom, color=cor, label=c); bottom = [b + v for b, v in zip(bottom, vals)]
         ax.set_title(f"VBP agropecuário de {mun} por cadeia (R$ milhões correntes)"); ax.legend(fontsize=7, ncol=2); ax.spines[["top", "right"]].set_visible(False); plt.xticks(rotation=45)
         salvar(fig, "g12_vbp", f"Valor Bruto da Produção agropecuária de {mun} por cadeia produtiva, R$ correntes (SEAB/DERAL).")
+    vm = {m["nome"]: {"ha": m["vbp"] / 1e6} for m in ma if m.get("vbp")}
+    if vm:
+        ano = next((m.get("vbp_ano") for m in ma if m.get("vbp_ano")), "")
+        barras("g15_vbp_municipios", dict(sorted(vm.items(), key=lambda kv: -kv[1]["ha"])), f"VBP agropecuário dos municípios da área, {ano} (R$ milhões)",
+               f"Valor Bruto da Produção agropecuária de cada município que toca o perímetro, {ano}, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área.",
+               cor="#2a9d8f", xlabel="R$ milhões")
+    vp = D.get("vbp_produtos") or {}
+    if vp.get("top_produtos"):
+        multi = vp.get("n_municipios", 1) > 1
+        barras("g13_vbp_produtos", {t["produto"]: {"ha": t["valor"] / 1e6, "pct": t["pct"]} for t in vp["top_produtos"]},
+               f"Principais produtos do VBP agropecuário, {vp['ano']} (R$ milhões e %)",
+               f"Valor Bruto da Produção agropecuária por produto, {vp['ano']}, R$ correntes (SEAB/DERAL), "
+               + ("somando os municípios inteiros que tocam a área." if multi else f"município de {mun}."), cor="#2a9d8f", xlabel="R$ milhões")
+    ag = D.get("agrotoxicos", {})
+    if ag.get("por_classe"):
+        barras("g16_agrotoxicos", {k: {"ha": v["n"]} for k, v in ag["por_classe"].items()}, "Receituários de agrotóxicos por classe de uso (nº)",
+               "Número de receituários agronômicos dentro do perímetro por classe de uso do produto (ADAPAR, SIAGRO; agregação IDR-Paraná, sem ponto, produtor ou imóvel).",
+               cor="#9d4edd", xlabel="receituários")
+    if ag.get("top_ingredientes"):
+        barras("g17_ingredientes", {k: {"ha": v} for k, v in ag["top_ingredientes"].items()}, "Ingredientes ativos mais receitados (nº de receituários)",
+               "Ingredientes ativos com mais receituários dentro do perímetro (ADAPAR, SIAGRO; agregação IDR-Paraná).", cor="#c77dff", xlabel="receituários")
+    for k, cor, tit, fonte in [("geologia", "#8d6e63", "Unidades litológicas (ha e %)", "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."),
+                               ("geomorfologia", "#a1887f", "Subunidades geomorfológicas (ha e %)", "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro.")]:
+        if D.get(k, {}).get("classes"):
+            barras(f"g18_{k}", D[k]["classes"], tit, fonte, cor=cor)
     cg = M.get("caged_agro", {})
     if cg:
         fig, ax = plt.subplots(figsize=(7, 3.4)); ys = sorted(cg)

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-12-01",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -373,15 +373,16 @@
   "n": 10,
   "por_tipo": {
    "Captação superficial": 6,
-   "Captação subterrânea (Poço tubular)": 2,
-   "Captação subterrânea (Poço cacimba)": 2
+   "Outras (categorias com menos de 3)": 4
   },
   "por_documento": {
-   "Declaração de uso independente de outorga": 8,
-   "Declaração de anuência prévia para perfuração de poço": 1,
-   "Declaração de cancelamento": 1
+   "Declaração de uso independente de outorga": 8
   },
-  "por_uso": {},
+  "por_uso": {
+   "Sanitário (consumo humano + limpeza)": 6,
+   "Outras (categorias com menos de 3)": 5
+  },
+  "nota_uso": "uma outorga pode ter mais de uma finalidade",
   "campos_fonte": [
    "geometry",
    "objectid",
@@ -425,15 +426,65 @@
    "qtd_hora_dia_jun"
   ]
  },
- "caf": {
-  "n": 5,
-  "ativas": 5,
-  "area_ha": 90.16,
-  "por_grupo": {
-   "Aves e suínos": 3
+ "licencas_ambientais": {
+  "n": 7,
+  "vigentes": 1,
+  "por_modalidade": {
+   "Outras (categorias com menos de 3)": 7
   },
-  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná",
-  "referencia": "2025-10-08"
+  "por_atividade": {
+   "Agropecuária": 7
+  },
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
+ },
+ "estacoes_qualidade_agua": {
+  "n": 1,
+  "n_dentro": 0,
+  "lista": [
+   {
+    "codigo": "64519800",
+    "corpo_hidrico": "Ribeirão do Capim",
+    "local": "Porecatu",
+    "municipio": "Porecatu",
+    "dentro": false,
+    "lat": -23.28,
+    "lon": -51.64
+   }
+  ],
+  "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+  "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."
+ },
+ "geologia": {
+  "classes": {
+   "Formação Paranapanema": {
+    "ha": 568.35,
+    "pct": 62.56
+   },
+   "Formação Santo Anastácio": {
+    "ha": 340.17,
+    "pct": 37.44
+   }
+  },
+  "fonte": "SGB/MINEROPAR, litologia do Paraná (GeoPR)"
+ },
+ "geomorfologia": {
+  "classes": {
+   "Planalto de Maringá": {
+    "ha": 908.52,
+    "pct": 100.0
+   }
+  },
+  "fonte": "ZEE-PR, unidades geomorfológicas (GeoPR)"
+ },
+ "caf": {
+  "n": 6,
+  "ativas": 2,
+  "area_ha": 97.42,
+  "por_grupo": {
+   "Aves e suínos": 4
+  },
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
+  "referencia": "2026-11-30"
  },
  "fontes_protegidas": {
   "n": 0,
@@ -459,7 +510,7 @@
  "empresas_agro": {
   "n": 0,
   "por_cnae": {},
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 0,
@@ -487,6 +538,59 @@
  "estacoes_idr": {
   "n": 0
  },
+ "agrotoxicos": {
+  "cobertura": true,
+  "n_receituarios": 517,
+  "ingredientes_unicos": 49,
+  "por_classe": {
+   "Herbicida": {
+    "n": 248,
+    "kg": 1205.87,
+    "L": 6857.0
+   },
+   "Inseticida": {
+    "n": 120,
+    "kg": 1417.5,
+    "L": 587.0
+   },
+   "Fungicida": {
+    "n": 71,
+    "kg": 246.0,
+    "L": 672.0
+   },
+   "Sem classe na fonte": {
+    "n": 49,
+    "kg": 0.0,
+    "L": 0.0
+   },
+   "Acaricida/inseticida": {
+    "n": 22,
+    "kg": 0.0,
+    "L": 166.0
+   },
+   "Regulador": {
+    "n": 5,
+    "kg": 0.0,
+    "L": 48.0
+   }
+  },
+  "top_ingredientes": {
+   "glifosato": 89,
+   "cletodim": 43,
+   "acefato": 36,
+   "bifentrina": 22,
+   "ciproconazol": 22,
+   "abamectina": 22,
+   "glufosinato - sal de amonio": 20,
+   "atrazina": 17,
+   "diquate": 17,
+   "acetamiprido": 16,
+   "tebuconazol": 15,
+   "lambda cialotrina": 14
+  },
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
+ },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
   {
@@ -501,6 +605,81 @@
    "prefeito": null
   }
  ],
+ "vbp_produtos": {
+  "ano": "2025",
+  "total": 1162366849.0,
+  "n_municipios": 1,
+  "top_produtos": [
+   {
+    "produto": "Frango de corte (aves de corte)",
+    "valor": 567621236.0,
+    "pct": 48.83
+   },
+   {
+    "produto": "Soja (1ª safra)",
+    "valor": 155745900.0,
+    "pct": 13.4
+   },
+   {
+    "produto": "Milho (2ª safra)",
+    "valor": 131357362.0,
+    "pct": 11.3
+   },
+   {
+    "produto": "Ovos de galinha (para consumo)",
+    "valor": 53775390.0,
+    "pct": 4.63
+   },
+   {
+    "produto": "Bovinos (boi gordo)",
+    "valor": 49403924.0,
+    "pct": 4.25
+   },
+   {
+    "produto": "Vaca (para corte)",
+    "valor": 42263248.0,
+    "pct": 3.64
+   },
+   {
+    "produto": "Bezerros",
+    "valor": 21908224.0,
+    "pct": 1.88
+   },
+   {
+    "produto": "Cana-de-açúcar",
+    "valor": 19852221.0,
+    "pct": 1.71
+   },
+   {
+    "produto": "Novilhas",
+    "valor": 17109574.0,
+    "pct": 1.47
+   },
+   {
+    "produto": "Cama de aviário",
+    "valor": 15564059.0,
+    "pct": 1.34
+   }
+  ],
+  "por_municipio": {
+   "Astorga": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 567621236.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 155745900.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 131357362.0
+    }
+   ]
+  },
+  "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+  "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
  "municipio": {
   "cod_ibge": "4102109",
   "nome": "Astorga",
@@ -508,7 +687,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -1937,6 +2116,30 @@
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
    "legenda": "Valor Bruto da Produção agropecuária de Astorga por cadeia produtiva, R$ correntes (SEAB/DERAL)."
+  },
+  "g15_vbp_municipios": {
+   "arquivo": "figuras/g15_vbp_municipios.png",
+   "legenda": "Valor Bruto da Produção agropecuária de cada município que toca o perímetro, 2025, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área."
+  },
+  "g13_vbp_produtos": {
+   "arquivo": "figuras/g13_vbp_produtos.png",
+   "legenda": "Valor Bruto da Produção agropecuária por produto, 2025, R$ correntes (SEAB/DERAL), município de Astorga."
+  },
+  "g16_agrotoxicos": {
+   "arquivo": "figuras/g16_agrotoxicos.png",
+   "legenda": "Número de receituários agronômicos dentro do perímetro por classe de uso do produto (ADAPAR, SIAGRO; agregação IDR-Paraná, sem ponto, produtor ou imóvel)."
+  },
+  "g17_ingredientes": {
+   "arquivo": "figuras/g17_ingredientes.png",
+   "legenda": "Ingredientes ativos com mais receituários dentro do perímetro (ADAPAR, SIAGRO; agregação IDR-Paraná)."
+  },
+  "g18_geologia": {
+   "arquivo": "figuras/g18_geologia.png",
+   "legenda": "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."
+  },
+  "g18_geomorfologia": {
+   "arquivo": "figuras/g18_geomorfologia.png",
+   "legenda": "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",

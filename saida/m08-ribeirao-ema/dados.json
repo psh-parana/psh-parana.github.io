@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-12-01",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -386,7 +386,16 @@
    "Portaria de outorga de direito": 6,
    "Declaração de anuência prévia para perfuração de poço": 6
   },
-  "por_uso": {},
+  "por_uso": {
+   "Sanitário (consumo humano + limpeza)": 13,
+   "Limpeza": 8,
+   "Criação animal": 4,
+   "Resfriamento": 3,
+   "Irrigação": 3,
+   "Abastecimento público": 3,
+   "Outras (categorias com menos de 3)": 4
+  },
+  "nota_uso": "uma outorga pode ter mais de uma finalidade",
   "campos_fonte": [
    "geometry",
    "objectid",
@@ -430,17 +439,75 @@
    "qtd_hora_dia_jun"
   ]
  },
+ "licencas_ambientais": {
+  "n": 79,
+  "vigentes": 15,
+  "por_modalidade": {
+   "Dispensa de Licenciamento Ambiental Estadual": 32,
+   "Licença Prévia": 14,
+   "Renovação de Licença de Operação": 8,
+   "Licença de Operação": 7,
+   "Licença de Instalação": 5,
+   "Declaração de Inexigibilidade de Licenciamento Ambiental": 5,
+   "Autorização Ambiental": 4,
+   "Outras (categorias com menos de 3)": 4
+  },
+  "por_atividade": {
+   "Comércio e Serviço": 22,
+   "Industrial": 12,
+   "Agropecuária": 11,
+   "Empreedimentos comerciais e de serviços": 9,
+   "Indústria de madeira": 7,
+   "Linhas de transmissão": 6,
+   "Indústria de borracha": 3,
+   "Outras (categorias com menos de 3)": 9
+  },
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
+ },
+ "estacoes_qualidade_agua": {
+  "n": 0,
+  "n_dentro": 0,
+  "lista": [],
+  "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+  "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."
+ },
+ "geologia": {
+  "classes": {
+   "Formação Paranapanema": {
+    "ha": 1454.2,
+    "pct": 61.79
+   },
+   "Formação Pitanga": {
+    "ha": 481.9,
+    "pct": 20.48
+   },
+   "Formação Santo Anastácio": {
+    "ha": 417.31,
+    "pct": 17.73
+   }
+  },
+  "fonte": "SGB/MINEROPAR, litologia do Paraná (GeoPR)"
+ },
+ "geomorfologia": {
+  "classes": {
+   "Planalto de Maringá": {
+    "ha": 2353.41,
+    "pct": 100.0
+   }
+  },
+  "fonte": "ZEE-PR, unidades geomorfológicas (GeoPR)"
+ },
  "caf": {
-  "n": 22,
-  "ativas": 22,
-  "area_ha": 351.39,
+  "n": 24,
+  "ativas": 23,
+  "area_ha": 577.28,
   "por_grupo": {
    "Soja": 12,
-   "Hortaliças e frutas": 7,
+   "Hortaliças e frutas": 9,
    "Outras (categorias com menos de 3)": 3
   },
-  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná",
-  "referencia": "2025-10-08"
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
+  "referencia": "2026-11-30"
  },
  "fontes_protegidas": {
   "n": 1,
@@ -468,7 +535,7 @@
  "empresas_agro": {
   "n": 0,
   "por_cnae": {},
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 0,
@@ -496,6 +563,59 @@
  "estacoes_idr": {
   "n": 0
  },
+ "agrotoxicos": {
+  "cobertura": true,
+  "n_receituarios": 1242,
+  "ingredientes_unicos": 69,
+  "por_classe": {
+   "Herbicida": {
+    "n": 518,
+    "kg": 1898.34,
+    "L": 15471.0
+   },
+   "Inseticida": {
+    "n": 334,
+    "kg": 2675.5,
+    "L": 2198.8
+   },
+   "Sem classe na fonte": {
+    "n": 185,
+    "kg": 0.0,
+    "L": 0.0
+   },
+   "Fungicida": {
+    "n": 159,
+    "kg": 1666.0,
+    "L": 2632.0
+   },
+   "Acaricida/inseticida": {
+    "n": 37,
+    "kg": 0.0,
+    "L": 219.0
+   },
+   "Bio-inseticida": {
+    "n": 7,
+    "kg": 20.0,
+    "L": 0.0
+   }
+  },
+  "top_ingredientes": {
+   "glifosato": 182,
+   "cletodim": 80,
+   "acetamiprido": 65,
+   "2,4-d": 56,
+   "lambda cialotrina": 54,
+   "acefato": 45,
+   "metsulfurom-metilico": 43,
+   "glufosinato - sal de amonio": 41,
+   "bifentrina": 41,
+   "lufenurom": 39,
+   "abamectina": 37,
+   "tebuconazol": 32
+  },
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
+ },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
   {
@@ -521,6 +641,95 @@
    "prefeito": null
   }
  ],
+ "vbp_produtos": {
+  "ano": "2025",
+  "total": 1701632775.0,
+  "n_municipios": 2,
+  "top_produtos": [
+   {
+    "produto": "Pintinho < 1 semana (pinto para corte)",
+    "valor": 396623938.0,
+    "pct": 23.31
+   },
+   {
+    "produto": "Soja (1ª safra)",
+    "valor": 388849560.0,
+    "pct": 22.85
+   },
+   {
+    "produto": "Frango de corte (aves de corte)",
+    "valor": 270298320.0,
+    "pct": 15.88
+   },
+   {
+    "produto": "Ovos de galinha (para consumo)",
+    "valor": 177728743.0,
+    "pct": 10.44
+   },
+   {
+    "produto": "Milho (2ª safra)",
+    "valor": 177424502.0,
+    "pct": 10.43
+   },
+   {
+    "produto": "Trigo",
+    "valor": 58035824.0,
+    "pct": 3.41
+   },
+   {
+    "produto": "Ovos de galinha (fecundado)",
+    "valor": 40398104.0,
+    "pct": 2.37
+   },
+   {
+    "produto": "Datura (seco/desidratado)",
+    "valor": 24800000.0,
+    "pct": 1.46
+   },
+   {
+    "produto": "Leite",
+    "valor": 22948650.0,
+    "pct": 1.35
+   },
+   {
+    "produto": "Café",
+    "valor": 13746000.0,
+    "pct": 0.81
+   }
+  ],
+  "por_municipio": {
+   "Rolândia": [
+    {
+     "produto": "Pintinho < 1 semana (pinto para corte)",
+     "valor": 396623938.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 230725860.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 154060368.0
+    }
+   ],
+   "Arapongas": [
+    {
+     "produto": "Ovos de galinha (para consumo)",
+     "valor": 177728743.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 158123700.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 116237952.0
+    }
+   ]
+  },
+  "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+  "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
  "municipio": {
   "cod_ibge": "4122404",
   "nome": "Rolândia",
@@ -528,7 +737,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -1863,6 +2072,30 @@
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
    "legenda": "Valor Bruto da Produção agropecuária de Rolândia por cadeia produtiva, R$ correntes (SEAB/DERAL)."
+  },
+  "g15_vbp_municipios": {
+   "arquivo": "figuras/g15_vbp_municipios.png",
+   "legenda": "Valor Bruto da Produção agropecuária de cada município que toca o perímetro, 2025, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área."
+  },
+  "g13_vbp_produtos": {
+   "arquivo": "figuras/g13_vbp_produtos.png",
+   "legenda": "Valor Bruto da Produção agropecuária por produto, 2025, R$ correntes (SEAB/DERAL), somando os municípios inteiros que tocam a área."
+  },
+  "g16_agrotoxicos": {
+   "arquivo": "figuras/g16_agrotoxicos.png",
+   "legenda": "Número de receituários agronômicos dentro do perímetro por classe de uso do produto (ADAPAR, SIAGRO; agregação IDR-Paraná, sem ponto, produtor ou imóvel)."
+  },
+  "g17_ingredientes": {
+   "arquivo": "figuras/g17_ingredientes.png",
+   "legenda": "Ingredientes ativos com mais receituários dentro do perímetro (ADAPAR, SIAGRO; agregação IDR-Paraná)."
+  },
+  "g18_geologia": {
+   "arquivo": "figuras/g18_geologia.png",
+   "legenda": "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."
+  },
+  "g18_geomorfologia": {
+   "arquivo": "figuras/g18_geomorfologia.png",
+   "legenda": "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",

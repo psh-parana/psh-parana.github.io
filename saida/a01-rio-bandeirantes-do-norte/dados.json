@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-12-01",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -688,8 +688,7 @@
    "Lançamento de efluentes": 42,
    "Captação subterrânea (Poço cacimba)": 33,
    "Barragem/soleira": 18,
-   "Travessia": 7,
-   "Bueiro": 2
+   "Travessia": 7
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 309,
@@ -703,7 +702,37 @@
    "Portaria de revogação": 6,
    "Declaração de desativação permanente de poço": 3
   },
-  "por_uso": {},
+  "por_uso": {
+   "Sanitário (consumo humano + limpeza)": 476,
+   "Criação animal": 271,
+   "Limpeza": 148,
+   "Processo fabril": 129,
+   "Irrigação": 62,
+   "Combate a incêndio": 34,
+   "Abastecimento de pulverizadores": 24,
+   "Diluição de efluente industrial": 24,
+   "Lavagem de veículos": 21,
+   "Aquicultura": 21,
+   "Diluição de efluente sanitário": 19,
+   "Abastecimento público": 18,
+   "Lazer com captação": 16,
+   "Irrigação de jardins": 14,
+   "Acumulação": 10,
+   "Resfriamento": 8,
+   "Processo fabril (matadouro)": 6,
+   "Captação": 5,
+   "Lavagem de produtos vegetais": 5,
+   "Sistema viário": 5,
+   "Abastecimento coletivo tipo I (abastecimento comunitário)": 5,
+   "Abastecimento coletivo tipo II (associação de moradores)": 5,
+   "Aquicultura comercial": 4,
+   "Diluição de efluente agropecuário": 3,
+   "Construção de sistema viário": 3,
+   "Paisagismo com captação": 3,
+   "Controle de emissão de partículas": 3,
+   "Outras (categorias com menos de 3)": 11
+  },
+  "nota_uso": "uma outorga pode ter mais de uma finalidade",
   "campos_fonte": [
    "geometry",
    "objectid",
@@ -747,21 +776,177 @@
    "qtd_hora_dia_jun"
   ]
  },
- "caf": {
-  "n": 445,
-  "ativas": 438,
-  "area_ha": 6513.42,
-  "por_grupo": {
-   "Hortaliças e frutas": 106,
-   "Soja": 99,
-   "Bovinos de corte": 79,
-   "Leite": 72,
-   "Outras atividades": 42,
-   "Aves e suínos": 31,
-   "Milho": 14
+ "licencas_ambientais": {
+  "n": 4286,
+  "vigentes": 685,
+  "por_modalidade": {
+   "Dispensa de Licenciamento Ambiental Estadual": 1039,
+   "Licença Prévia": 843,
+   "Renovação de Licença de Operação": 515,
+   "Licença de Operação": 463,
+   "Licença de Instalação": 444,
+   "Autorização Ambiental": 374,
+   "Licença Ambiental Simplificada": 179,
+   "Declaração de Inexigibilidade de Licenciamento Ambiental": 163,
+   "Licença de Operação de Regularização": 67,
+   "Renovação de Licença de Instalação": 53,
+   "Licença Ambiental Simplificada de Regularização": 33,
+   "Licença Prévia (Ampliação)": 31,
+   "Renovação de Licença Ambiental Simplificada": 30,
+   "Licença de Operação (Ampliação)": 20,
+   "Licença de Instalação (Ampliação)": 17,
+   "n.d.": 8,
+   "Licença Ambiental por Adesão e Compromisso": 4,
+   "Renovação de Licença de Instalação (Ampliação)": 3
   },
-  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná",
-  "referencia": "2025-10-08"
+  "por_atividade": {
+   "Agropecuária": 1004,
+   "Comércio e Serviço": 499,
+   "Industrial": 484,
+   "Empreedimentos comerciais e de serviços": 410,
+   "Indústria de madeira": 338,
+   "Empreendimentos imobiliários": 317,
+   "Destinação final de resíduos sólidos industriais, urbanos ou de serviço de saúde e efluentes": 166,
+   "Indústria de produtos alimentares e bebidas": 164,
+   "Imobiliário": 122,
+   "Saneamento básico e drenagem": 77,
+   "Linhas de transmissão": 63,
+   "Indústria metalúrgica": 55,
+   "Obras viárias": 54,
+   "Beneficiamento de produtos agrícolas": 51,
+   "Indústria química": 48,
+   "Indústria de produtos de matéria plástica": 48,
+   "Extração e tratamento de minerais": 47,
+   "Indústria de couros e peles": 36,
+   "Disposição de resíduos sólidos industriais, urbanos e de serviços de saúde": 35,
+   "Agrotóxicos": 33,
+   "Geração e Transmissão de Energia": 31,
+   "Indústrias diversas": 27,
+   "Indústria têxtil, de vestuário, calçados e artefatos de tecidos": 20,
+   "n.d.": 20,
+   "Indústria de borracha": 19,
+   "Gerenciamento de resíduos sólidos e/ou efluentes": 15,
+   "Indústria de material elétrico, eletrônico e de comunicações": 15,
+   "Beneficiamento de minerais não metálicos": 14,
+   "Açúcar e álcool": 13,
+   "Indústria de papel e celulose": 12,
+   "Turismo e lazer": 10,
+   "Indústria mecânica": 7,
+   "Usinas de geração de energia": 6,
+   "Transporte, terminais e depósitos": 5,
+   "Manejo de Fauna Silvestre": 5,
+   "Substituição de Espécies Exóticas": 4,
+   "Beneficiamento de mandioca": 4,
+   "Corte Isolado": 3,
+   "Aqüicultura": 3
+  },
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
+ },
+ "estacoes_qualidade_agua": {
+  "n": 4,
+  "n_dentro": 2,
+  "lista": [
+   {
+    "codigo": "64546900",
+    "corpo_hidrico": "Rio Bandeirantes do Norte",
+    "local": "Santa Fé",
+    "municipio": "Santa Fé",
+    "dentro": true,
+    "lat": -23.03,
+    "lon": -51.75
+   },
+   {
+    "codigo": "64519800",
+    "corpo_hidrico": "Ribeirão do Capim",
+    "local": "Porecatu",
+    "municipio": "Porecatu",
+    "dentro": false,
+    "lat": -23.28,
+    "lon": -51.64
+   },
+   {
+    "codigo": "64515000",
+    "corpo_hidrico": "Rio Paranapanema",
+    "local": "Paranapanema",
+    "municipio": "Porecatu",
+    "dentro": true,
+    "lat": -23.08,
+    "lon": -51.62
+   },
+   {
+    "codigo": "-",
+    "corpo_hidrico": "-",
+    "local": "Nascente do Córrego Cafezal",
+    "municipio": "Rolândia",
+    "dentro": false,
+    "lat": -23.33,
+    "lon": -51.39
+   }
+  ],
+  "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+  "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."
+ },
+ "geologia": {
+  "classes": {
+   "Formação Paranapanema": {
+    "ha": 76348.59,
+    "pct": 45.69
+   },
+   "Formação Goio Erê": {
+    "ha": 34942.01,
+    "pct": 20.91
+   },
+   "Formação Santo Anastácio": {
+    "ha": 34453.56,
+    "pct": 20.62
+   },
+   "Formação Pitanga": {
+    "ha": 16900.93,
+    "pct": 10.11
+   },
+   "Formação Vale do Rio do Peixe": {
+    "ha": 3824.45,
+    "pct": 2.29
+   },
+   "Formação Rio Paraná": {
+    "ha": 640.6,
+    "pct": 0.38
+   }
+  },
+  "fonte": "SGB/MINEROPAR, litologia do Paraná (GeoPR)"
+ },
+ "geomorfologia": {
+  "classes": {
+   "Planalto de Maringá": {
+    "ha": 166940.0,
+    "pct": 99.9
+   },
+   "Planalto de Londrina": {
+    "ha": 166.1,
+    "pct": 0.1
+   },
+   "Planalto de Apucarana": {
+    "ha": 4.03,
+    "pct": 0.0
+   }
+  },
+  "fonte": "ZEE-PR, unidades geomorfológicas (GeoPR)"
+ },
+ "caf": {
+  "n": 527,
+  "ativas": 452,
+  "area_ha": 7730.89,
+  "por_grupo": {
+   "Hortaliças e frutas": 134,
+   "Soja": 112,
+   "Bovinos de corte": 96,
+   "Leite": 76,
+   "Outras atividades": 51,
+   "Aves e suínos": 36,
+   "Milho": 20
+  },
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
+  "referencia": "2026-11-30"
  },
  "fontes_protegidas": {
   "n": 45,
@@ -816,7 +1001,7 @@
    "Serviços de agronomia e de consultoria às atividades agrícolas e pecuárias": 5,
    "Outras sociedades de participação, exceto holdings": 5
   },
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 325,
@@ -867,6 +1052,11 @@
  },
  "estacoes_idr": {
   "n": 0
+ },
+ "agrotoxicos": {
+  "cobertura": false,
+  "nota": "Perímetro fora da área coberta pelo extrato de receituários disponível.",
+  "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
  },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
@@ -1025,6 +1215,263 @@
    "prefeito": null
   }
  ],
+ "vbp_produtos": {
+  "ano": "2025",
+  "total": 7018261088.0,
+  "n_municipios": 14,
+  "top_produtos": [
+   {
+    "produto": "Frango de corte (aves de corte)",
+    "valor": 2483879422.0,
+    "pct": 35.39
+   },
+   {
+    "produto": "Soja (1ª safra)",
+    "valor": 991089392.0,
+    "pct": 14.12
+   },
+   {
+    "produto": "Cana-de-açúcar",
+    "valor": 675184512.0,
+    "pct": 9.62
+   },
+   {
+    "produto": "Milho (2ª safra)",
+    "valor": 630903888.0,
+    "pct": 8.99
+   },
+   {
+    "produto": "Pintinho < 1 semana (pinto para corte)",
+    "valor": 596817834.0,
+    "pct": 8.5
+   },
+   {
+    "produto": "Ovos de galinha (para consumo)",
+    "valor": 239036589.0,
+    "pct": 3.41
+   },
+   {
+    "produto": "Ovos de galinha (fecundado)",
+    "valor": 191317061.0,
+    "pct": 2.73
+   },
+   {
+    "produto": "Vaca (para corte)",
+    "valor": 126190176.0,
+    "pct": 1.8
+   },
+   {
+    "produto": "Bezerros",
+    "valor": 118996220.0,
+    "pct": 1.7
+   },
+   {
+    "produto": "Bovinos (boi gordo)",
+    "valor": 105343023.0,
+    "pct": 1.5
+   }
+  ],
+  "por_municipio": {
+   "Jaguapitã": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 290099718.0
+    },
+    {
+     "produto": "Pintinho < 1 semana (pinto para corte)",
+     "valor": 181732362.0
+    },
+    {
+     "produto": "Cana-de-açúcar",
+     "valor": 87238541.0
+    }
+   ],
+   "Santa Fé": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 186385776.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 46308428.0
+    },
+    {
+     "produto": "Cana-de-açúcar",
+     "valor": 45336480.0
+    }
+   ],
+   "Rolândia": [
+    {
+     "produto": "Pintinho < 1 semana (pinto para corte)",
+     "valor": 396623938.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 230725860.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 154060368.0
+    }
+   ],
+   "Astorga": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 567621236.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 155745900.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 131357362.0
+    }
+   ],
+   "Colorado": [
+    {
+     "produto": "Cana-de-açúcar",
+     "valor": 148368880.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 87073145.0
+    },
+    {
+     "produto": "Garrotes",
+     "valor": 12972845.0
+    }
+   ],
+   "Munhoz de Melo": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 320804771.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 38044800.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 30140789.0
+    }
+   ],
+   "Pitangueiras": [
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 58945662.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 53016303.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 47223982.0
+    }
+   ],
+   "Lobato": [
+    {
+     "produto": "Cana-de-açúcar",
+     "valor": 87274688.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 58999206.0
+    },
+    {
+     "produto": "Bezerros",
+     "valor": 28798007.0
+    }
+   ],
+   "Guaraci": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 314876106.0
+    },
+    {
+     "produto": "Cana-de-açúcar",
+     "valor": 39250772.0
+    },
+    {
+     "produto": "Garrotes",
+     "valor": 21811525.0
+    }
+   ],
+   "Nossa Senhora das Graças": [
+    {
+     "produto": "Cana-de-açúcar",
+     "valor": 74442475.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 34108532.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 8418244.0
+    }
+   ],
+   "Sabáudia": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 116833075.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 82826700.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 52902213.0
+    }
+   ],
+   "Arapongas": [
+    {
+     "produto": "Ovos de galinha (para consumo)",
+     "valor": 177728743.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 158123700.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 116237952.0
+    }
+   ],
+   "Iguaraçu": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 170317910.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 60670558.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 57540363.0
+    }
+   ],
+   "Paranacity": [
+    {
+     "produto": "Cana-de-açúcar",
+     "valor": 139645418.0
+    },
+    {
+     "produto": "Urucum (so grãos c/caroço - desidratado)",
+     "valor": 17233325.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 15356625.0
+    }
+   ]
+  },
+  "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+  "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
  "municipio": {
   "cod_ibge": "4111902",
   "nome": "Jaguapitã",
@@ -1032,7 +1479,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -2418,6 +2865,22 @@
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
    "legenda": "Valor Bruto da Produção agropecuária de Jaguapitã por cadeia produtiva, R$ correntes (SEAB/DERAL)."
+  },
+  "g15_vbp_municipios": {
+   "arquivo": "figuras/g15_vbp_municipios.png",
+   "legenda": "Valor Bruto da Produção agropecuária de cada município que toca o perímetro, 2025, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área."
+  },
+  "g13_vbp_produtos": {
+   "arquivo": "figuras/g13_vbp_produtos.png",
+   "legenda": "Valor Bruto da Produção agropecuária por produto, 2025, R$ correntes (SEAB/DERAL), somando os municípios inteiros que tocam a área."
+  },
+  "g18_geologia": {
+   "arquivo": "figuras/g18_geologia.png",
+   "legenda": "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."
+  },
+  "g18_geomorfologia": {
+   "arquivo": "figuras/g18_geomorfologia.png",
+   "legenda": "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",

@@ -51,7 +51,7 @@
       [fmt(esc_.cruzamentos_estrada_n), 'estradas cortando enxurrada'], [pc(car.pct_bacia_coberta), 'da área coberta pelo CAR'],
       [D.caf?.faixa || fmt(D.caf?.n), 'famílias no CAF'], [fmt(D.outorgas_sigarh?.n), 'outorgas/usos (SIGARH)']
     ];
-    const muns = (D.municipios_area || []).map(m => `<tr><td>${esc(m.nome)}</td><td class="n">${fmt(m.ha)}</td><td class="n">${pc(m.pct_da_area)}</td><td class="n">${pc(m.pct_mun)}</td><td class="n">${fmt(m.pop)}</td></tr>`).join('');
+    const muns = (D.municipios_area || []).map(m => `<tr><td>${esc(m.nome)}</td><td class="n">${fmt(m.ha)}</td><td class="n">${pc(m.pct_da_area)}</td><td class="n">${pc(m.pct_mun)}</td><td class="n">${fmt(m.pop)}</td><td class="n">${m.vbp == null ? '–' : fmt(m.vbp / 1e6, 1)}</td></tr>`).join('');
     const docx = (D.arquivos || {}).docx;
     el.innerHTML = `
       <p class="muted"><a href="index.html">Áreas prioritárias</a> › ${esc(tipoTxt)}</p>
@@ -65,6 +65,9 @@
       <h2>1. Abastecimento, usos da água e governança</h2>
       ${listaFatos('abastecimento', 'Abastecimento e usos da água')}${narr('outorgas')}
       ${D.outorgas_sigarh ? `<p>O SIGARH (IAT) registra ${fmt(D.outorgas_sigarh.n)} outorgas ou cadastros de uso de água dentro do perímetro${Object.keys(D.outorgas_sigarh.por_tipo || {}).length ? ': ' + esc(Object.entries(D.outorgas_sigarh.por_tipo).map(([k, v]) => `${v} ${k.toLowerCase()}`).join('; ')) : ''}.</p>` : ''}
+      ${Object.keys(D.outorgas_sigarh?.por_uso || {}).length ? `<p>Finalidades declaradas (uma outorga pode ter mais de uma): ${esc(Object.entries(D.outorgas_sigarh.por_uso).map(([k, v]) => `${k} ${v}`).join('; '))}.</p>` : ''}
+      ${D.licencas_ambientais ? `<p>Licenciamento ambiental (IAT, SIA/SGA): ${fmt(D.licencas_ambientais.n)} licenças com ponto dentro do perímetro${D.licencas_ambientais.n && D.licencas_ambientais.vigentes != null ? `, ${fmt(D.licencas_ambientais.vigentes)} vigentes` : ''}${Object.keys(D.licencas_ambientais.por_atividade || {}).length ? `. Por grupo de atividade: ${esc(Object.entries(D.licencas_ambientais.por_atividade).map(([k, v]) => `${k} ${v}`).join('; '))}` : ''}.</p>` : ''}
+      ${D.estacoes_qualidade_agua ? (D.estacoes_qualidade_agua.n ? `<h3>Estações de coleta de água (IAT)</h3><table><thead><tr><th>Código</th><th>Corpo hídrico</th><th>Local</th><th>Município</th><th>Posição</th></tr></thead><tbody>${D.estacoes_qualidade_agua.lista.map(e => `<tr><td>${esc(e.codigo)}</td><td>${esc(e.corpo_hidrico)}</td><td>${esc(e.local)}</td><td>${esc(e.municipio)}</td><td><a href="map.html?area=${slug}#${e.lat},${e.lon}">${e.dentro ? 'dentro' : 'até 2 km do perímetro'}</a></td></tr>`).join('')}</tbody></table><p class="muted" style="font-size:.85rem">${esc(D.estacoes_qualidade_agua.nota)}</p>` : `<p class="muted">Nenhuma estação de coleta de água do IAT dentro do perímetro ou a até 2 km. Laudos de qualidade: pedir ao IAT/Sanepar.</p>`) : ''}
       ${listaFatos('governanca', 'Governança e proteção')}${narr('governanca')}${listaFatos('programas', 'Programas e ações em curso')}
       <h2>2. Meio físico</h2>
       ${rel.min_m != null ? `<p>Altitudes de ${fmt(rel.min_m)} a ${fmt(rel.max_m)} m (média ${fmt(rel.media_m)} m; amplitude ${fmt(rel.amplitude_m)} m), pelo MDE ALOS PALSAR 12,5 m. Coeficiente de compacidade Kc = ${fmt(ID.kc_gravelius, 2)}.</p>` : ''}
@@ -72,6 +75,9 @@
       <div class="figs">${fig('03_declividade')}${fig('g02_declividade')}${fig('05_altimetria')}${fig('g04_altimetria')}${fig('04_solos')}${fig('g03_solos')}</div>
       <h3>Declividade</h3>${tabela(dec, 'Classe', DECL)}
       <h3>Solos (classes SiBCS)</h3>${tabela(D.solos?.classes, 'Classe')}${narr('solos')}
+      ${D.geologia ? `<h3>Geologia (litologia)</h3>${tabela(D.geologia.classes, 'Unidade (SGB/MINEROPAR)')}` : ''}
+      ${D.geomorfologia ? `<h3>Geomorfologia</h3>${tabela(D.geomorfologia.classes, 'Subunidade (ZEE-PR)')}` : ''}
+      <div class="figs">${fig('g18_geologia')}${fig('g18_geomorfologia')}</div>
       <h3>Hidrografia</h3><p>${fmt(hid.km, 1)} km de cursos d'água (densidade de drenagem ${fmt(hid.densidade_drenagem_km_km2, 2)} km/km²) e ${fmt(D.nascentes?.n)} nascentes (${fmt(D.nascentes?.por_km2, 2)}/km²). ${hid.nomeados?.length ? 'Cursos nomeados: ' + esc(hid.nomeados.slice(0, 15).join(', ')) + '.' : ''}</p>
       <h2>3. Clima</h2>
       ${D.clima?.idr_normais ? `<p>Estação ${esc(D.clima.idr_normais.estacao)} (IAPAR/IDR-Paraná, ${esc(D.clima.idr_normais.periodo)}): ${fmt(D.clima.idr_normais.prec_anual_mm)} mm/ano e ${fmt(D.clima.idr_normais.tmed_anual, 1)} °C de média.</p>` : ''}
@@ -92,10 +98,19 @@
       <p>${D.caf ? (D.caf.faixa ? `Menos de 3 unidades familiares no CAF (detalhes suprimidos, LGPD). ` : `${fmt(D.caf.n)} unidades familiares no CAF (${fmt(D.caf.area_ha)} ha declarados). `) : ''}${D.adapar_exploracoes ? (D.adapar_exploracoes.faixa ? 'Menos de 3 propriedades com exploração pecuária cadastrada. ' : `${fmt(D.adapar_exploracoes.n_pontos)} propriedades com exploração pecuária cadastrada na ADAPAR. `) : ''}${D.fontes_protegidas ? `${fmt(D.fontes_protegidas.n)} fontes protegidas pelo IDR-Paraná. ` : ''}${D.empresas_agro ? `${fmt(D.empresas_agro.n)} empresas do agro (CNPJ). ` : ''}${D.urs_getec?.n ? `${fmt(D.urs_getec.n)} unidades de referência do IDR. ` : ''}</p>
       <p class="muted" style="font-size:.85rem">Bases cadastrais (CAF, ADAPAR, IDR, Receita) agregadas por perímetro; nenhum dado pessoal é publicado.</p>
       <div class="figs">${fig('06_car_territorios')}${fig('g06_car')}${fig('g07_exploracoes')}${fig('g08_municipios')}</div>
-      ${narr('agrotoxicos')}${listaFatos('socioeconomia', 'Economia e produção')}${listaFatos('saude', 'Saúde')}${listaFatos('qualidade_agua', 'Qualidade da água')}
+      ${narr('agrotoxicos')}
+      ${D.agrotoxicos ? `<h3>Agrotóxicos (receituários agronômicos)</h3><p>${D.agrotoxicos.cobertura === false ? esc(D.agrotoxicos.nota) : D.agrotoxicos.faixa ? 'Menos de 3 receituários no perímetro (detalhes suprimidos, LGPD).' : `${fmt(D.agrotoxicos.n_receituarios)} receituários com ponto dentro do perímetro, ${fmt(D.agrotoxicos.ingredientes_unicos)} ingredientes ativos. ${esc(D.agrotoxicos.nota)}`} Fonte: ${esc(D.agrotoxicos.fonte)}.</p>
+        ${Object.keys(D.agrotoxicos.por_classe || {}).length ? `<table><thead><tr><th>Classe de uso</th><th class="n">Receituários</th><th class="n">kg</th><th class="n">L</th></tr></thead><tbody>${Object.entries(D.agrotoxicos.por_classe).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="n">${fmt(v.n)}</td><td class="n">${fmt(v.kg)}</td><td class="n">${fmt(v.L)}</td></tr>`).join('')}</tbody></table>` : ''}
+        <div class="figs">${fig('g16_agrotoxicos')}${fig('g17_ingredientes')}</div>` : ''}${listaFatos('socioeconomia', 'Economia e produção')}${listaFatos('saude', 'Saúde')}${listaFatos('qualidade_agua', 'Qualidade da água')}
       <h3>Municípios da área</h3>
-      <table><thead><tr><th>Município</th><th class="n">ha na área</th><th class="n">% da área</th><th class="n">% do município</th><th class="n">População</th></tr></thead><tbody>${muns}</tbody></table>
-      <div class="figs">${fig('g11_populacao')}${fig('g12_vbp')}${fig('g14_caged')}</div>
+      <table><thead><tr><th>Município</th><th class="n">ha na área</th><th class="n">% da área</th><th class="n">% do município</th><th class="n">População (2022)</th><th class="n">VBP agropecuário (R$ mi)</th></tr></thead><tbody>${muns}</tbody></table>
+      <p class="muted" style="font-size:.85rem">População: IBGE, Censo 2022. VBP: SEAB/DERAL, ${esc((D.municipios_area || []).find(m => m.vbp_ano)?.vbp_ano || '')}. Valores do município inteiro.</p>
+      ${D.vbp_produtos?.top_produtos?.length ? `<h3>Principais produtos do VBP agropecuário (${esc(D.vbp_produtos.ano)})</h3>
+        <p>${D.vbp_produtos.n_municipios > 1 ? `Soma dos ${D.vbp_produtos.n_municipios} municípios que tocam a área` : `Município de ${esc(ID.NomeMunicipio)}`}: R$ ${fmt(D.vbp_produtos.total / 1e6, 1)} milhões.</p>
+        <table><thead><tr><th>Produto</th><th class="n">VBP (R$ mi)</th><th class="n">% do total</th></tr></thead><tbody>${D.vbp_produtos.top_produtos.map(t => `<tr><td>${esc(t.produto)}</td><td class="n">${fmt(t.valor / 1e6, 1)}</td><td class="n">${pc(t.pct)}</td></tr>`).join('')}</tbody></table>
+        ${D.vbp_produtos.n_municipios > 1 ? `<p class="muted" style="font-size:.85rem">Principais produtos por município: ${esc(Object.entries(D.vbp_produtos.por_municipio || {}).map(([m, l]) => `${m}: ${l.map(x => x.produto).join(', ')}`).join('; '))}.</p>` : ''}
+        <p class="muted" style="font-size:.85rem">${esc(D.vbp_produtos.fonte)}. ${esc(D.vbp_produtos.nota)}</p>` : ''}
+      <div class="figs">${fig('g13_vbp_produtos')}${fig('g15_vbp_municipios')}${fig('g11_populacao')}${fig('g12_vbp')}${fig('g14_caged')}</div>
       <h2>7. Infraestrutura</h2>
       <p>${fmt(es.km)} km de estradas (${fmt(es.densidade_km_km2, 2)} km/km²; ${esc(Object.entries(es.por_classe || {}).map(([k, v]) => `${k} ${fmt(v)} km`).join(', '))}), ${fmt(es.rodovias_km)} km de rodovias${es.nomeadas?.length ? ' (' + esc(es.nomeadas.join(', ')) + ')' : ''} e ${fmt(D.ferrovias_km)} km de ferrovias. Rede de distribuição: ${esc(Object.entries(en.distribuicao_km_por_tensao_kv || {}).map(([k, v]) => `${k} kV ${fmt(v)} km`).join(', ') || 'n.d.')}; transmissão ${fmt(en.transmissao_km)} km; ${fmt(en.gd_solar_n)} sistemas de geração solar distribuída (${fmt(en.gd_solar_kw)} kW).</p>
       ${fig('08_infraestrutura')}

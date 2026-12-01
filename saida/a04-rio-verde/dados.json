@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-12-01",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -624,8 +624,7 @@
    "Captação subterrânea (Poço cacimba)": 46,
    "Travessia": 14,
    "Barragem/soleira": 9,
-   "Bueiro": 9,
-   "Aproveitamento hidrelétrico com barragem/soleira": 1
+   "Bueiro": 9
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 306,
@@ -636,10 +635,37 @@
    "Declaração de cancelamento": 16,
    "Declaração de interferência independente de outorga": 6,
    "Portaria de revogação": 5,
-   "Declaração de desativação permanente de poço": 2,
-   "Declaração de desativação temporária de poço": 1
+   "Outras (categorias com menos de 3)": 3
   },
-  "por_uso": {},
+  "por_uso": {
+   "Criação animal": 365,
+   "Sanitário (consumo humano + limpeza)": 347,
+   "Aquicultura": 159,
+   "Limpeza": 143,
+   "Aquicultura comercial": 58,
+   "Diluição de efluente de aquicultura comercial": 25,
+   "Irrigação": 22,
+   "Processo fabril": 20,
+   "Abastecimento de pulverizadores": 18,
+   "Resfriamento": 16,
+   "Diluição de efluente agropecuário": 13,
+   "Abastecimento coletivo tipo II (associação de moradores)": 12,
+   "Construção de sistema viário": 10,
+   "Diluição de efluente industrial": 9,
+   "Diluição de efluente sanitário": 8,
+   "Travessia aérea": 8,
+   "Aquicultura não comercial": 7,
+   "Sistema viário": 6,
+   "Captação": 6,
+   "Abastecimento coletivo tipo I (abastecimento comunitário)": 5,
+   "Lazer com captação": 5,
+   "Irrigação de jardins": 4,
+   "Lavagem de veículos": 3,
+   "Acumulação": 3,
+   "Transporte de efluente de aquicultura comercial": 3,
+   "Outras (categorias com menos de 3)": 8
+  },
+  "nota_uso": "uma outorga pode ter mais de uma finalidade",
   "campos_fonte": [
    "geometry",
    "objectid",
@@ -683,22 +709,114 @@
    "qtd_hora_dia_jun"
   ]
  },
- "caf": {
-  "n": 616,
-  "ativas": 608,
-  "area_ha": 11142.96,
-  "por_grupo": {
-   "Soja": 358,
-   "Milho": 149,
-   "Aves e suínos": 53,
-   "Outras atividades": 27,
-   "Leite": 15,
-   "Hortaliças e frutas": 8,
-   "Bovinos de corte": 3,
+ "licencas_ambientais": {
+  "n": 2009,
+  "vigentes": 403,
+  "por_modalidade": {
+   "Dispensa de Licenciamento Ambiental Estadual": 424,
+   "Renovação de Licença de Operação": 363,
+   "Licença Prévia": 291,
+   "Licença de Instalação": 214,
+   "Licença de Operação": 207,
+   "Renovação de Licença Ambiental Simplificada": 82,
+   "Licença Ambiental Simplificada": 82,
+   "Autorização Ambiental": 82,
+   "Licença de Operação de Regularização": 59,
+   "Declaração de Inexigibilidade de Licenciamento Ambiental": 50,
+   "Licença Prévia (Ampliação)": 40,
+   "Licença de Instalação (Ampliação)": 36,
+   "Licença de Operação (Ampliação)": 35,
+   "Renovação de Licença de Instalação": 20,
+   "Licença Ambiental Simplificada de Regularização": 18,
+   "Licença Ambiental por Adesão e Compromisso": 3,
    "Outras (categorias com menos de 3)": 3
   },
-  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná",
-  "referencia": "2025-10-08"
+  "por_atividade": {
+   "Agropecuária": 1232,
+   "Comércio e Serviço": 192,
+   "Industrial": 90,
+   "Empreedimentos comerciais e de serviços": 87,
+   "Imobiliário": 48,
+   "Beneficiamento de produtos agrícolas": 47,
+   "Empreendimentos imobiliários": 36,
+   "Obras viárias": 31,
+   "Agrotóxicos": 29,
+   "n.d.": 28,
+   "Aqüicultura": 21,
+   "Indústria de produtos alimentares e bebidas": 19,
+   "Extração e tratamento de minerais": 16,
+   "Saneamento básico e drenagem": 16,
+   "Disposição de resíduos sólidos industriais, urbanos e de serviços de saúde": 15,
+   "Manejo de Fauna Silvestre": 13,
+   "Destinação final de resíduos sólidos industriais, urbanos ou de serviço de saúde e efluentes": 12,
+   "Geração e Transmissão de Energia": 12,
+   "Usinas de geração de energia": 12,
+   "Gerenciamento de resíduos sólidos e/ou efluentes": 10,
+   "Linhas de transmissão": 10,
+   "Indústria de produtos de matéria plástica": 7,
+   "Corte Isolado": 4,
+   "Indústria de madeira": 4,
+   "Substituição de Espécies Exóticas": 3,
+   "Indústrias diversas": 3,
+   "Transporte, terminais e depósitos": 3,
+   "Outras (categorias com menos de 3)": 9
+  },
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
+ },
+ "estacoes_qualidade_agua": {
+  "n": 1,
+  "n_dentro": 1,
+  "lista": [
+   {
+    "codigo": "64824800",
+    "corpo_hidrico": "Rio Alívio",
+    "local": "ETA - ASSIS CHATEAUBRIAND",
+    "municipio": "ASSIS CHATEAUBRIAND",
+    "dentro": true,
+    "lat": -24.42,
+    "lon": -53.49
+   }
+  ],
+  "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+  "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."
+ },
+ "geologia": {
+  "classes": {
+   "Formação Paranapanema": {
+    "ha": 101711.95,
+    "pct": 100.0
+   }
+  },
+  "fonte": "SGB/MINEROPAR, litologia do Paraná (GeoPR)"
+ },
+ "geomorfologia": {
+  "classes": {
+   "Planalto de Cascavel": {
+    "ha": 84215.92,
+    "pct": 82.8
+   },
+   "Planalto de Umuarama": {
+    "ha": 17496.03,
+    "pct": 17.2
+   }
+  },
+  "fonte": "ZEE-PR, unidades geomorfológicas (GeoPR)"
+ },
+ "caf": {
+  "n": 686,
+  "ativas": 646,
+  "area_ha": 12480.81,
+  "por_grupo": {
+   "Soja": 396,
+   "Milho": 163,
+   "Aves e suínos": 59,
+   "Outras atividades": 35,
+   "Leite": 19,
+   "Hortaliças e frutas": 8,
+   "Bovinos de corte": 4
+  },
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
+  "referencia": "2026-11-30"
  },
  "fontes_protegidas": {
   "n": 67,
@@ -755,7 +873,7 @@
    "Atividades de limpeza não especificadas anteriormente": 2,
    "Serviço de poda de árvores para lavouras": 2
   },
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 65,
@@ -799,6 +917,79 @@
  },
  "estacoes_idr": {
   "n": 0
+ },
+ "agrotoxicos": {
+  "cobertura": true,
+  "n_receituarios": 72120,
+  "ingredientes_unicos": 166,
+  "por_classe": {
+   "Herbicida": {
+    "n": 28509,
+    "kg": 254430.83,
+    "L": 843065.25
+   },
+   "Inseticida": {
+    "n": 18866,
+    "kg": 304610.14,
+    "L": 132728.98
+   },
+   "Fungicida": {
+    "n": 14201,
+    "kg": 228711.71,
+    "L": 152819.37
+   },
+   "Sem classe na fonte": {
+    "n": 7549,
+    "kg": 0.0,
+    "L": 0.0
+   },
+   "Acaricida/inseticida": {
+    "n": 1214,
+    "kg": 1.7,
+    "L": 6056.96
+   },
+   "Regulador": {
+    "n": 1010,
+    "kg": 0.0,
+    "L": 7555.9
+   },
+   "Bio-inseticida": {
+    "n": 563,
+    "kg": 5586.28,
+    "L": 0.0
+   },
+   "Bio-fungicida": {
+    "n": 158,
+    "kg": 5601.9,
+    "L": 0.0
+   },
+   "Bio-nematicida": {
+    "n": 38,
+    "kg": 119.2,
+    "L": 0.0
+   },
+   "Bioproduto": {
+    "n": 12,
+    "kg": 0.0,
+    "L": 116.0
+   }
+  },
+  "top_ingredientes": {
+   "glifosato": 6534,
+   "cletodim": 4694,
+   "acefato": 4576,
+   "glifosato potassico": 3642,
+   "atrazina": 3493,
+   "metomil": 2755,
+   "clorotalonil": 2744,
+   "bifentrina": 2614,
+   "lambda cialotrina": 2549,
+   "diquate": 2481,
+   "ciproconazol": 2309,
+   "acetamiprido": 2104
+  },
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
  },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
@@ -891,6 +1082,179 @@
    "prefeito": null
   }
  ],
+ "vbp_produtos": {
+  "ano": "2025",
+  "total": 17059386580.0,
+  "n_municipios": 8,
+  "top_produtos": [
+   {
+    "produto": "Frango de corte (aves de corte)",
+    "valor": 4466418228.0,
+    "pct": 26.18
+   },
+   {
+    "produto": "Soja (1ª safra)",
+    "valor": 2675827408.0,
+    "pct": 15.69
+   },
+   {
+    "produto": "Milho (2ª safra)",
+    "valor": 2289659514.0,
+    "pct": 13.42
+   },
+   {
+    "produto": "Suíno(para corte)",
+    "valor": 2147176629.0,
+    "pct": 12.59
+   },
+   {
+    "produto": "Pintinho < 1 semana (pinto para corte)",
+    "valor": 944104448.0,
+    "pct": 5.53
+   },
+   {
+    "produto": "Tilapia",
+    "valor": 822446768.0,
+    "pct": 4.82
+   },
+   {
+    "produto": "Suíno < 2 meses (leitão p/terminação)",
+    "valor": 790508312.0,
+    "pct": 4.63
+   },
+   {
+    "produto": "Ovos de galinha (fecundado)",
+    "valor": 703635003.0,
+    "pct": 4.12
+   },
+   {
+    "produto": "Leite",
+    "valor": 416936814.0,
+    "pct": 2.44
+   },
+   {
+    "produto": "Silagem de milho e/ou sorgo",
+    "valor": 301688236.0,
+    "pct": 1.77
+   }
+  ],
+  "por_municipio": {
+   "Assis Chateaubriand": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 827452150.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 448280690.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 445447412.0
+    }
+   ],
+   "Tupãssi": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 193782878.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 182015141.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 173167176.0
+    }
+   ],
+   "Cascavel": [
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 885748135.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 628090281.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 595855587.0
+    }
+   ],
+   "Jesuítas": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 311193311.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 95468670.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 84068712.0
+    }
+   ],
+   "Cafelândia": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 571124700.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 205690856.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 176051200.0
+    }
+   ],
+   "Formosa do Oeste": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 356068585.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 97815261.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 91197577.0
+    }
+   ],
+   "Nova Aurora": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 534005159.0
+    },
+    {
+     "produto": "Tilapia",
+     "valor": 245470894.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 239666229.0
+    }
+   ],
+   "Toledo": [
+    {
+     "produto": "Suíno(para corte)",
+     "valor": 1406205741.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 1076935858.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 521142426.0
+    }
+   ]
+  },
+  "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+  "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
  "municipio": {
   "cod_ibge": "4102000",
   "nome": "Assis Chateaubriand",
@@ -898,7 +1262,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -2188,6 +2552,30 @@
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
    "legenda": "Valor Bruto da Produção agropecuária de Assis Chateaubriand por cadeia produtiva, R$ correntes (SEAB/DERAL)."
+  },
+  "g15_vbp_municipios": {
+   "arquivo": "figuras/g15_vbp_municipios.png",
+   "legenda": "Valor Bruto da Produção agropecuária de cada município que toca o perímetro, 2025, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área."
+  },
+  "g13_vbp_produtos": {
+   "arquivo": "figuras/g13_vbp_produtos.png",
+   "legenda": "Valor Bruto da Produção agropecuária por produto, 2025, R$ correntes (SEAB/DERAL), somando os municípios inteiros que tocam a área."
+  },
+  "g16_agrotoxicos": {
+   "arquivo": "figuras/g16_agrotoxicos.png",
+   "legenda": "Número de receituários agronômicos dentro do perímetro por classe de uso do produto (ADAPAR, SIAGRO; agregação IDR-Paraná, sem ponto, produtor ou imóvel)."
+  },
+  "g17_ingredientes": {
+   "arquivo": "figuras/g17_ingredientes.png",
+   "legenda": "Ingredientes ativos com mais receituários dentro do perímetro (ADAPAR, SIAGRO; agregação IDR-Paraná)."
+  },
+  "g18_geologia": {
+   "arquivo": "figuras/g18_geologia.png",
+   "legenda": "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."
+  },
+  "g18_geomorfologia": {
+   "arquivo": "figuras/g18_geomorfologia.png",
+   "legenda": "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",

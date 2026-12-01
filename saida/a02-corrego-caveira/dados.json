@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-12-01",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -492,8 +492,7 @@
    "Captação subterrânea (Poço cacimba)": 62,
    "Captação subterrânea (Poço tubular)": 60,
    "Captação superficial": 60,
-   "Barragem/soleira": 9,
-   "Lançamento de efluentes": 2
+   "Barragem/soleira": 9
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 135,
@@ -503,7 +502,18 @@
    "Parecer Negativo": 4,
    "Declaração de cancelamento": 3
   },
-  "por_uso": {},
+  "por_uso": {
+   "Criação animal": 130,
+   "Sanitário (consumo humano + limpeza)": 96,
+   "Irrigação": 29,
+   "Limpeza": 13,
+   "Acumulação": 9,
+   "Aquicultura": 6,
+   "Irrigação de jardins": 4,
+   "Aquicultura comercial": 3,
+   "Outras (categorias com menos de 3)": 8
+  },
+  "nota_uso": "uma outorga pode ter mais de uma finalidade",
   "campos_fonte": [
    "geometry",
    "objectid",
@@ -547,20 +557,84 @@
    "qtd_hora_dia_jun"
   ]
  },
+ "licencas_ambientais": {
+  "n": 210,
+  "vigentes": 46,
+  "por_modalidade": {
+   "Dispensa de Licenciamento Ambiental Estadual": 61,
+   "Licença Prévia": 34,
+   "Licença de Operação": 19,
+   "Renovação de Licença de Operação": 19,
+   "Autorização Ambiental": 18,
+   "Declaração de Inexigibilidade de Licenciamento Ambiental": 16,
+   "Licença de Instalação": 15,
+   "Licença Ambiental Simplificada": 11,
+   "Renovação de Licença Ambiental Simplificada": 6,
+   "Outras (categorias com menos de 3)": 11
+  },
+  "por_atividade": {
+   "Agropecuária": 49,
+   "Comércio e Serviço": 36,
+   "Industrial": 31,
+   "Beneficiamento de produtos agrícolas": 19,
+   "Obras viárias": 14,
+   "Empreedimentos comerciais e de serviços": 10,
+   "Agrotóxicos": 10,
+   "Empreendimentos imobiliários": 8,
+   "Saneamento básico e drenagem": 7,
+   "Indústria de produtos alimentares e bebidas": 6,
+   "n.d.": 4,
+   "Outras (categorias com menos de 3)": 16
+  },
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
+ },
+ "estacoes_qualidade_agua": {
+  "n": 0,
+  "n_dentro": 0,
+  "lista": [],
+  "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+  "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."
+ },
+ "geologia": {
+  "classes": {
+   "Formação Rio Paraná": {
+    "ha": 10903.87,
+    "pct": 82.08
+   },
+   "Formação Baixo Rio Ivaí": {
+    "ha": 2378.87,
+    "pct": 17.91
+   }
+  },
+  "fonte": "SGB/MINEROPAR, litologia do Paraná (GeoPR)"
+ },
+ "geomorfologia": {
+  "classes": {
+   "Planalto de Paranavaí": {
+    "ha": 10340.37,
+    "pct": 77.84
+   },
+   "Planícies Fluviais": {
+    "ha": 2943.58,
+    "pct": 22.16
+   }
+  },
+  "fonte": "ZEE-PR, unidades geomorfológicas (GeoPR)"
+ },
  "caf": {
-  "n": 213,
-  "ativas": 211,
-  "area_ha": 79796.02,
+  "n": 223,
+  "ativas": 190,
+  "area_ha": 26791.04,
   "por_grupo": {
-   "Hortaliças e frutas": 76,
-   "Leite": 47,
-   "Bovinos de corte": 41,
+   "Bovinos de corte": 76,
+   "Leite": 63,
    "Outras atividades": 36,
-   "Milho": 8,
+   "Hortaliças e frutas": 35,
+   "Milho": 7,
    "Soja": 4
   },
-  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná",
-  "referencia": "2025-10-08"
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
+  "referencia": "2026-11-30"
  },
  "fontes_protegidas": {
   "n": 0,
@@ -602,7 +676,7 @@
    "Serviços domésticos": 1,
    "Cooperativas de crédito mútuo": 1
   },
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 18,
@@ -642,6 +716,11 @@
  "estacoes_idr": {
   "n": 0
  },
+ "agrotoxicos": {
+  "cobertura": false,
+  "nota": "Perímetro fora da área coberta pelo extrato de receituários disponível.",
+  "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
+ },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
   {
@@ -667,6 +746,95 @@
    "prefeito": null
   }
  ],
+ "vbp_produtos": {
+  "ano": "2025",
+  "total": 756662839.0,
+  "n_municipios": 2,
+  "top_produtos": [
+   {
+    "produto": "Arroz irrigado",
+    "valor": 98833898.0,
+    "pct": 13.06
+   },
+   {
+    "produto": "Bovinos (boi gordo)",
+    "valor": 94080275.0,
+    "pct": 12.43
+   },
+   {
+    "produto": "Mandioca indústria/consumo animal",
+    "valor": 76812451.0,
+    "pct": 10.15
+   },
+   {
+    "produto": "Frango de corte (aves de corte)",
+    "valor": 68716934.0,
+    "pct": 9.08
+   },
+   {
+    "produto": "Vaca (para corte)",
+    "valor": 59969967.0,
+    "pct": 7.93
+   },
+   {
+    "produto": "Garrotes",
+    "valor": 59057037.0,
+    "pct": 7.8
+   },
+   {
+    "produto": "Soja (1ª safra)",
+    "valor": 54590325.0,
+    "pct": 7.21
+   },
+   {
+    "produto": "Bezerros",
+    "valor": 53681072.0,
+    "pct": 7.09
+   },
+   {
+    "produto": "Milho (2ª safra)",
+    "valor": 41226003.0,
+    "pct": 5.45
+   },
+   {
+    "produto": "Leite",
+    "valor": 40181978.0,
+    "pct": 5.31
+   }
+  ],
+  "por_municipio": {
+   "Querência do Norte": [
+    {
+     "produto": "Arroz irrigado",
+     "valor": 75977265.0
+    },
+    {
+     "produto": "Bovinos (boi gordo)",
+     "valor": 57331997.0
+    },
+    {
+     "produto": "Mandioca indústria/consumo animal",
+     "valor": 55028493.0
+    }
+   ],
+   "Santa Cruz de Monte Castelo": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 68716934.0
+    },
+    {
+     "produto": "Bovinos (boi gordo)",
+     "valor": 36748278.0
+    },
+    {
+     "produto": "Vaca (para corte)",
+     "valor": 35668884.0
+    }
+   ]
+  },
+  "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+  "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
  "municipio": {
   "cod_ibge": "4121000",
   "nome": "Querência do Norte",
@@ -674,7 +842,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -1977,6 +2145,22 @@
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
    "legenda": "Valor Bruto da Produção agropecuária de Querência do Norte por cadeia produtiva, R$ correntes (SEAB/DERAL)."
+  },
+  "g15_vbp_municipios": {
+   "arquivo": "figuras/g15_vbp_municipios.png",
+   "legenda": "Valor Bruto da Produção agropecuária de cada município que toca o perímetro, 2025, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área."
+  },
+  "g13_vbp_produtos": {
+   "arquivo": "figuras/g13_vbp_produtos.png",
+   "legenda": "Valor Bruto da Produção agropecuária por produto, 2025, R$ correntes (SEAB/DERAL), somando os municípios inteiros que tocam a área."
+  },
+  "g18_geologia": {
+   "arquivo": "figuras/g18_geologia.png",
+   "legenda": "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."
+  },
+  "g18_geomorfologia": {
+   "arquivo": "figuras/g18_geomorfologia.png",
+   "legenda": "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",

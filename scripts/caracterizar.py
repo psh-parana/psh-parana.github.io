@@ -144,8 +144,8 @@ def geojson_priv(arq, per_geom):
     return g[g.within(per_geom)]
 
 
-def arcgis_query(cache, nome, servico, per_geom, layer=0):
-    """Consulta GeoPR (ArcGIS REST) pelo envelope e filtra localmente pelo perímetro."""
+def arcgis_query(cache, nome, servico, per_geom, layer=0, dentro=True):
+    """Consulta GeoPR (ArcGIS REST) pelo envelope e filtra localmente pelo perímetro (dentro=False: só intersecta, p/ polígonos)."""
     minx, miny, maxx, maxy = per_geom.bounds
     url = f"https://geopr.iat.pr.gov.br/server/rest/services/00_PUBLICACOES/{servico}/MapServer/{layer}/query"
     feats, off = [], 0
@@ -163,7 +163,8 @@ def arcgis_query(cache, nome, servico, per_geom, layer=0):
     if not feats:
         return gpd.GeoDataFrame(geometry=[], crs=CRS_GEO)
     g = gpd.GeoDataFrame.from_features(feats, crs=CRS_GEO)
-    return g[g.geometry.notna() & g.within(per_geom)]
+    g = g[g.geometry.notna()]
+    return g[g.within(per_geom)] if dentro else g[g.intersects(per_geom)]
 
 
 # ---------------------------------------------------------------- coleta
@@ -287,11 +288,46 @@ def coletar_camadas(s, per, per_geom, D, L, total, cache, sem_api):
         sg = arcgis_query(cache, "sigarh", "outorgas_sigarh", per_geom)
         if len(sg):
             col = lambda *c: next((x for x in c if x in sg.columns), None)
-            ct, cd, cu = col("nm_tipo_in", "tipo", "nm_tipo_interferencia"), col("nm_tipo_do", "nm_tipo_documento"), col("nm_finalid", "finalidade", "nm_finalidade")
-            D["outorgas_sigarh"] = {"n": int(len(sg)), "por_tipo": sg[ct].value_counts().to_dict() if ct else {},
-                                    "por_documento": sg[cd].value_counts().to_dict() if cd else {}, "por_uso": sg[cu].value_counts().to_dict() if cu else {},
+            ct, cd, cu = col("nm_tipo_in", "tipo", "nm_tipo_interferencia"), col("nm_tipo_do", "nm_tipo_documento"), col("desc_finalidades", "nm_finalid", "finalidade", "nm_finalidade")
+            # finalidades vêm em lista separada por vírgula ("Criação animal,Sanitário (...)"): conta cada uma
+            fin = sg[cu].dropna().astype(str).str.split(",").explode().str.strip() if cu else pd.Series(dtype=str)
+            D["outorgas_sigarh"] = {"n": int(len(sg)), "por_tipo": agrupa_pequenas(sg[ct].value_counts().to_dict()) if ct else {},
+                                    "por_documento": agrupa_pequenas(sg[cd].value_counts().to_dict()) if cd else {},
+                                    "por_uso": agrupa_pequenas(fin[fin != ""].value_counts().to_dict()), "nota_uso": "uma outorga pode ter mais de uma finalidade",
                                     "campos_fonte": list(sg.columns)[:40]}
             L["sigarh"] = sg
+        geopr_extras(cache, per, per_geom, D, L)
+
+
+def geopr_extras(cache, per, per_geom, D, L):
+    """Licenças ambientais, estações de coleta de água, geologia e geomorfologia (GeoPR/IAT). Só agregados."""
+    lc = arcgis_query(cache, "licencas", "licencas_ambientais_sia_sga", per_geom)
+    if len(lc):
+        vc = lambda c: agrupa_pequenas(lc[c].fillna("n.d.").value_counts().to_dict()) if c in lc.columns else {}  # campo some do serviço: não derruba a bacia
+        val = pd.to_datetime(pd.to_numeric(lc["dt_validade"], errors="coerce"), unit="ms", errors="coerce") if "dt_validade" in lc.columns else pd.Series(dtype="datetime64[ns]")
+        D["licencas_ambientais"] = {"n": int(len(lc)), "vigentes": int((val >= pd.Timestamp(HOJE)).sum()) if len(val) else None,
+                                    "por_modalidade": vc("desc_modalidade"), "por_atividade": vc("desc_grupo_atividade"),
+                                    "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"}
+        L["licencas"] = lc
+    else:
+        D["licencas_ambientais"] = {"n": 0, "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"}
+    zona = per_geom.buffer(0.02)  # ~2 km: a estação de coleta costuma ficar no exutório ou na captação, na borda
+    eq = arcgis_query(cache, "estacoes_agua", "estacoes_coleta_agua_iat", zona)
+    D["estacoes_qualidade_agua"] = {"n": int(len(eq)), "n_dentro": int(eq.within(per_geom).sum()) if len(eq) else 0,
+                                    "lista": [{"codigo": r.get("codigo"), "corpo_hidrico": r.get("corpo_hidr"), "local": r.get("local_do_p"), "municipio": r.get("municipio"),
+                                               "dentro": bool(r.geometry.within(per_geom)), "lat": r2(r.geometry.y), "lon": r2(r.geometry.x)} for _, r in eq.iterrows()],
+                                    "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+                                    "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."}
+    if len(eq): L["estacoes_agua"] = eq
+    for chave, serv, campo, fonte in [("geologia", "litologia_pr", "nome_unida", "SGB/MINEROPAR, litologia do Paraná (GeoPR)"),
+                                      ("geomorfologia", "zee_unidades_geomorfologicas", "sub_unid_m", "ZEE-PR, unidades geomorfológicas (GeoPR)")]:
+        g = clip_polys(arcgis_query(cache, chave, serv, per_geom, dentro=False), per)
+        if len(g) and campo in g.columns:
+            g[campo] = g[campo].fillna("n.d.")
+            if "hierarquia" in g.columns:  # "Formação Rio Paraná", não só "Rio Paraná"
+                g[campo] = [f"{h} {n}" if h and h not in ("Não definida", "") else n for h, n in zip(g["hierarquia"], g[campo])]
+            D[chave] = {"classes": pct_table(g.groupby(g[campo].fillna("n.d."))["ha_bacia"].sum().to_dict(), D["identificacao"]["area_ha"]), "fonte": fonte}
+            L[chave] = g
 
 
 def agrupa_pequenas(d):
@@ -341,7 +377,7 @@ def coletar_privados(per_geom, D, total):
         for cat in ("tipo", "Projeto", "Tipo de empreendimento"):
             if len(g) and cat in g.columns:
                 D[chave]["por_" + slug(cat).replace("-", "_")] = g[cat].value_counts().head(10).to_dict()
-    tot = PRIV / "adapar-exploracoes-municipios.json"
+    agrotoxicos(per_geom, D)
     D["_lgpd"] = "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado."
 
 
@@ -393,6 +429,34 @@ def contexto_municipal(cod_ibge, nome_mun, cache, sem_api):
                      "pam_perm_2023": sidra(cache, "pam_perm", 1613, "2023", "216,214", cod_ibge, "82[2717,2723,2728,2731,2732]"),
                      "censo_agro_2017": sidra(cache, "censoagro", 6754, "2017", "183,184", cod_ibge)}
     return M
+
+
+_VBP = {}
+
+
+def vbp_produtos(ID):
+    """VBP por produto (SEAB/DERAL) do último ano, somando os municípios inteiros que tocam a área; top por município."""
+    arqs = sorted((GH / "vbp-parana" / "dashboard" / "public" / "data").glob("detailed_municipio_*.json"))
+    if not arqs:
+        return {}
+    arq = arqs[-1]; ano = arq.stem.rsplit("_", 1)[-1]
+    if arq not in _VBP:
+        _VBP[arq] = json.loads(arq.read_text(encoding="utf-8"))
+    nome = lambda t: re.sub(r"\s+", " ", str(t)).strip().capitalize()
+    tot, por_mun = Counter(), {}
+    for m in ID["municipios"]:
+        c = Counter()
+        for x in _VBP[arq]:
+            if str(x.get("cod")) == str(m["cod"]): c[nome(x["n"])] += x["v"]
+        tot.update(c)
+        por_mun[m["nome"]] = [{"produto": k, "valor": r2(v)} for k, v in c.most_common(3)]
+    if not tot:
+        return {}
+    soma = sum(tot.values())
+    return {"ano": ano, "total": r2(soma), "n_municipios": len(ID["municipios"]),
+            "top_produtos": [{"produto": k, "valor": r2(v), "pct": r2(100 * v / soma)} for k, v in tot.most_common(10)],
+            "por_municipio": por_mun, "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+            "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."}
 
 
 def resumo_municipios(ID):
@@ -450,6 +514,42 @@ def clima(ID, cache):
     return C
 
 
+RECEIT = Path("H:/IDR-PARANA/RECURSOS NATURAIS E SUSTENTABILIDADE/BIDI/xlsx/outputs5/receituarios_classificados.xlsx")
+_REC = {}
+
+
+def agrotoxicos(per_geom, D):
+    """Receituários agronômicos (ADAPAR/SIAGRO) agregados por grupo químico e ingrediente. Sem ponto, produtor ou imóvel (LGPD)."""
+    if not RECEIT.exists():
+        return
+    if "df" not in _REC:
+        x = pd.read_excel(RECEIT, usecols=["Ingredient", "Quantidade", "Latitude G", "Longitude", "nome_padrao", "grupo", "unidade"])
+        x["q"] = pd.to_numeric(x["Quantidade"].astype(str).str.replace(".", "", regex=False).str.replace(",", "."), errors="coerce").fillna(0)
+        x["classe"] = x["grupo"].fillna("").str.split().str[0].fillna("Sem_classe").str.capitalize()  # vazio ou NaN -> Sem_classe
+        x = x[x["Longitude"].between(-54.7, -48.0) & x["Latitude G"].between(-26.8, -22.4)]  # ponto fora do PR (0,0, lat/lon trocadas) não estica a cobertura
+        g = gpd.GeoDataFrame(x, geometry=gpd.points_from_xy(x["Longitude"], x["Latitude G"]), crs=CRS_GEO)
+        _REC["df"], _REC["hull"] = g, g.geometry.union_all().convex_hull
+    g, hull = _REC["df"], _REC["hull"]
+    fonte = "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
+    if not per_geom.within(hull.buffer(0.01)):
+        D["agrotoxicos"] = {"cobertura": False, "nota": "Perímetro fora da área coberta pelo extrato de receituários disponível.", "fonte": fonte}
+        return
+    a = g[g.within(per_geom)]
+    if len(a) < MIN_AGREG:
+        D["agrotoxicos"] = {"cobertura": True, "n_receituarios": None, "faixa": f"<{MIN_AGREG}", "fonte": fonte}
+        return
+    cl = a.groupby("classe").agg(n=("q", "size"), kg=("q", lambda v: v[a.loc[v.index, "unidade"] == "kg"].sum()), L=("q", lambda v: v[a.loc[v.index, "unidade"] == "L"].sum()))
+    peq = cl[cl["n"] < MIN_AGREG].sum()
+    cl = cl[cl["n"] >= MIN_AGREG].sort_values("n", ascending=False).rename(index={"Sem_classe": "Sem classe na fonte"})
+    if peq["n"] >= MIN_AGREG: cl.loc["Outras (classes com menos de 3)"] = peq
+    ing = a.groupby(a["nome_padrao"].fillna(a["Ingredient"]))["q"].size().sort_values(ascending=False)
+    D["agrotoxicos"] = {"cobertura": True, "n_receituarios": int(len(a)), "ingredientes_unicos": int(a["nome_padrao"].nunique()),
+                        "por_classe": {k: {"n": int(r["n"]), "kg": r2(r["kg"]), "L": r2(r["L"])} for k, r in cl.iterrows()},
+                        "top_ingredientes": {k: int(v) for k, v in ing[ing >= MIN_AGREG].head(12).items()},
+                        "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+                        "fonte": fonte}
+
+
 def coletar(area, out, sem_api):
     cache = out / "cache"; cache.mkdir(parents=True, exist_ok=True)
     per = gpd.GeoDataFrame({"slug": [area["slug"]]}, geometry=[area.geometry], crs=CRS_GEO)
@@ -462,6 +562,7 @@ def coletar(area, out, sem_api):
     coletar_camadas(area["slug"], per, per_geom, D, L, total, cache, sem_api)
     coletar_privados(per_geom, D, total)
     D["municipios_area"] = resumo_municipios(ID)
+    D["vbp_produtos"] = vbp_produtos(ID)
     D["municipio"] = contexto_municipal(ID["CodIBGE"], ID["NomeMunicipio"], cache, sem_api)
     D["clima"] = clima(ID, cache) if not sem_api else {}
     return D, L, per

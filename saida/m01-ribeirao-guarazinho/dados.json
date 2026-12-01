@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-12-01",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -301,11 +301,57 @@
   "p90": 605.78,
   "n_celulas": 16996
  },
+ "licencas_ambientais": {
+  "n": 4,
+  "vigentes": 0,
+  "por_modalidade": {
+   "Renovação de Licença de Operação": 3
+  },
+  "por_atividade": {
+   "Outras (categorias com menos de 3)": 4
+  },
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
+ },
+ "estacoes_qualidade_agua": {
+  "n": 1,
+  "n_dentro": 0,
+  "lista": [
+   {
+    "codigo": "64515900",
+    "corpo_hidrico": "Rio Guarazinho",
+    "local": "ETA - BELA VISTA DO PARAISO",
+    "municipio": "Bela Vista do Paraíso",
+    "dentro": false,
+    "lat": -23.04,
+    "lon": -51.23
+   }
+  ],
+  "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+  "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."
+ },
+ "geologia": {
+  "classes": {
+   "Formação Paranapanema": {
+    "ha": 1530.19,
+    "pct": 100.0
+   }
+  },
+  "fonte": "SGB/MINEROPAR, litologia do Paraná (GeoPR)"
+ },
+ "geomorfologia": {
+  "classes": {
+   "Planalto de Maringá": {
+    "ha": 1530.19,
+    "pct": 100.0
+   }
+  },
+  "fonte": "ZEE-PR, unidades geomorfológicas (GeoPR)"
+ },
  "caf": {
   "n": null,
   "faixa": "<3",
   "nota": "menos de 3 registros: detalhes suprimidos (LGPD)",
-  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná"
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30"
  },
  "fontes_protegidas": {
   "n": 0,
@@ -321,7 +367,7 @@
  "empresas_agro": {
   "n": 0,
   "por_cnae": {},
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 0,
@@ -349,6 +395,59 @@
  "estacoes_idr": {
   "n": 0
  },
+ "agrotoxicos": {
+  "cobertura": true,
+  "n_receituarios": 175,
+  "ingredientes_unicos": 49,
+  "por_classe": {
+   "Herbicida": {
+    "n": 72,
+    "kg": 8054.38,
+    "L": 16085.0
+   },
+   "Inseticida": {
+    "n": 40,
+    "kg": 10503.0,
+    "L": 2175.0
+   },
+   "Sem classe na fonte": {
+    "n": 35,
+    "kg": 0.0,
+    "L": 0.0
+   },
+   "Fungicida": {
+    "n": 15,
+    "kg": 1020.0,
+    "L": 1990.0
+   },
+   "Bio-inseticida": {
+    "n": 7,
+    "kg": 860.0,
+    "L": 0.0
+   },
+   "Acaricida/inseticida": {
+    "n": 4,
+    "kg": 440.0,
+    "L": 200.0
+   }
+  },
+  "top_ingredientes": {
+   "glifosato": 19,
+   "cletodim": 14,
+   "azoxistrobina": 10,
+   "diquate": 9,
+   "2,4-d": 9,
+   "acetamiprido": 8,
+   "atrazina": 7,
+   "bifentrina": 7,
+   "lufenurom": 6,
+   "glufosinato - sal de amonio": 5,
+   "carfentrazona-etilica": 5,
+   "triclopir-butotilico": 5
+  },
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
+ },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
   {
@@ -363,6 +462,81 @@
    "prefeito": null
   }
  ],
+ "vbp_produtos": {
+  "ano": "2025",
+  "total": 293545158.0,
+  "n_municipios": 1,
+  "top_produtos": [
+   {
+    "produto": "Soja (1ª safra)",
+    "valor": 118835509.0,
+    "pct": 40.48
+   },
+   {
+    "produto": "Milho (2ª safra)",
+    "valor": 74727744.0,
+    "pct": 25.46
+   },
+   {
+    "produto": "Frango de corte (aves de corte)",
+    "valor": 62327229.0,
+    "pct": 21.23
+   },
+   {
+    "produto": "Tilapia",
+    "valor": 9407948.0,
+    "pct": 3.2
+   },
+   {
+    "produto": "Alface",
+    "valor": 7302775.0,
+    "pct": 2.49
+   },
+   {
+    "produto": "Trigo",
+    "valor": 3922812.0,
+    "pct": 1.34
+   },
+   {
+    "produto": "Silagem outras (seca)",
+    "valor": 1558515.0,
+    "pct": 0.53
+   },
+   {
+    "produto": "Bovinos (boi gordo)",
+    "valor": 1446615.0,
+    "pct": 0.49
+   },
+   {
+    "produto": "Cama de aviário",
+    "valor": 1238941.0,
+    "pct": 0.42
+   },
+   {
+    "produto": "Café",
+    "valor": 917664.0,
+    "pct": 0.31
+   }
+  ],
+  "por_municipio": {
+   "Bela Vista do Paraíso": [
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 118835509.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 74727744.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 62327229.0
+    }
+   ]
+  },
+  "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+  "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
  "municipio": {
   "cod_ibge": "4102802",
   "nome": "Bela Vista do Paraíso",
@@ -370,7 +544,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -1698,6 +1872,30 @@
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
    "legenda": "Valor Bruto da Produção agropecuária de Bela Vista do Paraíso por cadeia produtiva, R$ correntes (SEAB/DERAL)."
+  },
+  "g15_vbp_municipios": {
+   "arquivo": "figuras/g15_vbp_municipios.png",
+   "legenda": "Valor Bruto da Produção agropecuária de cada município que toca o perímetro, 2025, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área."
+  },
+  "g13_vbp_produtos": {
+   "arquivo": "figuras/g13_vbp_produtos.png",
+   "legenda": "Valor Bruto da Produção agropecuária por produto, 2025, R$ correntes (SEAB/DERAL), município de Bela Vista do Paraíso."
+  },
+  "g16_agrotoxicos": {
+   "arquivo": "figuras/g16_agrotoxicos.png",
+   "legenda": "Número de receituários agronômicos dentro do perímetro por classe de uso do produto (ADAPAR, SIAGRO; agregação IDR-Paraná, sem ponto, produtor ou imóvel)."
+  },
+  "g17_ingredientes": {
+   "arquivo": "figuras/g17_ingredientes.png",
+   "legenda": "Ingredientes ativos com mais receituários dentro do perímetro (ADAPAR, SIAGRO; agregação IDR-Paraná)."
+  },
+  "g18_geologia": {
+   "arquivo": "figuras/g18_geologia.png",
+   "legenda": "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."
+  },
+  "g18_geomorfologia": {
+   "arquivo": "figuras/g18_geomorfologia.png",
+   "legenda": "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",

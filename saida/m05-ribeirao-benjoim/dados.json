@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-12-01",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -367,10 +367,13 @@
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 5,
-   "Portaria de outorga de direito": 2,
-   "Declaração de anuência prévia para perfuração de poço": 2
+   "Outras (categorias com menos de 3)": 4
   },
-  "por_uso": {},
+  "por_uso": {
+   "Sanitário (consumo humano + limpeza)": 6,
+   "Outras (categorias com menos de 3)": 6
+  },
+  "nota_uso": "uma outorga pode ter mais de uma finalidade",
   "campos_fonte": [
    "geometry",
    "objectid",
@@ -414,16 +417,59 @@
    "qtd_hora_dia_jun"
   ]
  },
- "caf": {
-  "n": 9,
-  "ativas": 8,
-  "area_ha": 129.11,
-  "por_grupo": {
-   "Hortaliças e frutas": 4,
-   "Soja": 3
+ "licencas_ambientais": {
+  "n": 8,
+  "vigentes": 1,
+  "por_modalidade": {
+   "Dispensa de Licenciamento Ambiental Estadual": 5,
+   "Outras (categorias com menos de 3)": 3
   },
-  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná",
-  "referencia": "2025-10-08"
+  "por_atividade": {
+   "Agropecuária": 5,
+   "Outras (categorias com menos de 3)": 3
+  },
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
+ },
+ "estacoes_qualidade_agua": {
+  "n": 0,
+  "n_dentro": 0,
+  "lista": [],
+  "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+  "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."
+ },
+ "geologia": {
+  "classes": {
+   "Formação Paranapanema": {
+    "ha": 1265.78,
+    "pct": 71.8
+   },
+   "Formação Pitanga": {
+    "ha": 497.08,
+    "pct": 28.2
+   }
+  },
+  "fonte": "SGB/MINEROPAR, litologia do Paraná (GeoPR)"
+ },
+ "geomorfologia": {
+  "classes": {
+   "Planalto de Apucarana": {
+    "ha": 1762.86,
+    "pct": 100.0
+   }
+  },
+  "fonte": "ZEE-PR, unidades geomorfológicas (GeoPR)"
+ },
+ "caf": {
+  "n": 16,
+  "ativas": 15,
+  "area_ha": 246.63,
+  "por_grupo": {
+   "Hortaliças e frutas": 9,
+   "Soja": 3,
+   "Outras (categorias com menos de 3)": 4
+  },
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
+  "referencia": "2026-11-30"
  },
  "fontes_protegidas": {
   "n": 0,
@@ -449,7 +495,7 @@
  "empresas_agro": {
   "n": 0,
   "por_cnae": {},
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 2,
@@ -480,6 +526,59 @@
  "estacoes_idr": {
   "n": 0
  },
+ "agrotoxicos": {
+  "cobertura": true,
+  "n_receituarios": 784,
+  "ingredientes_unicos": 83,
+  "por_classe": {
+   "Herbicida": {
+    "n": 295,
+    "kg": 1391.81,
+    "L": 11164.0
+   },
+   "Inseticida": {
+    "n": 189,
+    "kg": 1524.74,
+    "L": 2747.8
+   },
+   "Fungicida": {
+    "n": 136,
+    "kg": 4040.95,
+    "L": 3102.0
+   },
+   "Sem classe na fonte": {
+    "n": 117,
+    "kg": 0.0,
+    "L": 0.0
+   },
+   "Acaricida/inseticida": {
+    "n": 39,
+    "kg": 0.5,
+    "L": 382.0
+   },
+   "Bio-inseticida": {
+    "n": 8,
+    "kg": 190.0,
+    "L": 0.0
+   }
+  },
+  "top_ingredientes": {
+   "glifosato": 80,
+   "cletodim": 60,
+   "abamectina": 38,
+   "clorotalonil": 34,
+   "lambda cialotrina": 32,
+   "bifentrina": 32,
+   "ciproconazol": 30,
+   "metsulfurom-metilico": 28,
+   "2,4-d": 27,
+   "azoxistrobina": 26,
+   "carfentrazona-etilica": 25,
+   "acetamiprido": 25
+  },
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
+ },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
   {
@@ -505,6 +604,95 @@
    "prefeito": null
   }
  ],
+ "vbp_produtos": {
+  "ano": "2025",
+  "total": 1137832950.0,
+  "n_municipios": 2,
+  "top_produtos": [
+   {
+    "produto": "Frango de corte (aves de corte)",
+    "valor": 437991782.0,
+    "pct": 38.49
+   },
+   {
+    "produto": "Soja (1ª safra)",
+    "valor": 225573960.0,
+    "pct": 19.82
+   },
+   {
+    "produto": "Café",
+    "valor": 117488800.0,
+    "pct": 10.33
+   },
+   {
+    "produto": "Milho (2ª safra)",
+    "valor": 105049963.0,
+    "pct": 9.23
+   },
+   {
+    "produto": "Abacate",
+    "valor": 26059600.0,
+    "pct": 2.29
+   },
+   {
+    "produto": "Bezerros",
+    "valor": 14230300.0,
+    "pct": 1.25
+   },
+   {
+    "produto": "Trigo",
+    "valor": 13620875.0,
+    "pct": 1.2
+   },
+   {
+    "produto": "Milho (1ª safra)",
+    "valor": 13544700.0,
+    "pct": 1.19
+   },
+   {
+    "produto": "Novilhas",
+    "valor": 13508974.0,
+    "pct": 1.19
+   },
+   {
+    "produto": "Vaca (para corte)",
+    "valor": 12447047.0,
+    "pct": 1.09
+   }
+  ],
+  "por_municipio": {
+   "Cambira": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 103400294.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 60614085.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 42124173.0
+    }
+   ],
+   "Apucarana": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 334591488.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 164959875.0
+    },
+    {
+     "produto": "Café",
+     "valor": 90376000.0
+    }
+   ]
+  },
+  "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+  "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
  "municipio": {
   "cod_ibge": "4103800",
   "nome": "Cambira",
@@ -512,7 +700,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -1790,6 +1978,30 @@
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
    "legenda": "Valor Bruto da Produção agropecuária de Cambira por cadeia produtiva, R$ correntes (SEAB/DERAL)."
+  },
+  "g15_vbp_municipios": {
+   "arquivo": "figuras/g15_vbp_municipios.png",
+   "legenda": "Valor Bruto da Produção agropecuária de cada município que toca o perímetro, 2025, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área."
+  },
+  "g13_vbp_produtos": {
+   "arquivo": "figuras/g13_vbp_produtos.png",
+   "legenda": "Valor Bruto da Produção agropecuária por produto, 2025, R$ correntes (SEAB/DERAL), somando os municípios inteiros que tocam a área."
+  },
+  "g16_agrotoxicos": {
+   "arquivo": "figuras/g16_agrotoxicos.png",
+   "legenda": "Número de receituários agronômicos dentro do perímetro por classe de uso do produto (ADAPAR, SIAGRO; agregação IDR-Paraná, sem ponto, produtor ou imóvel)."
+  },
+  "g17_ingredientes": {
+   "arquivo": "figuras/g17_ingredientes.png",
+   "legenda": "Ingredientes ativos com mais receituários dentro do perímetro (ADAPAR, SIAGRO; agregação IDR-Paraná)."
+  },
+  "g18_geologia": {
+   "arquivo": "figuras/g18_geologia.png",
+   "legenda": "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."
+  },
+  "g18_geomorfologia": {
+   "arquivo": "figuras/g18_geomorfologia.png",
+   "legenda": "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",

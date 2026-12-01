@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-12-01",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -376,16 +376,19 @@
   "n": 11,
   "por_tipo": {
    "Captação subterrânea (Poço tubular)": 8,
-   "Captação superficial": 2,
-   "Desassoreamento": 1
+   "Outras (categorias com menos de 3)": 3
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 7,
-   "Declaração de anuência prévia para perfuração de poço": 2,
-   "Declaração de interferência independente de outorga": 1,
-   "Portaria de outorga de direito": 1
+   "Outras (categorias com menos de 3)": 4
   },
-  "por_uso": {},
+  "por_uso": {
+   "Sanitário (consumo humano + limpeza)": 8,
+   "Processo fabril": 4,
+   "Combate a incêndio": 3,
+   "Outras (categorias com menos de 3)": 5
+  },
+  "nota_uso": "uma outorga pode ter mais de uma finalidade",
   "campos_fonte": [
    "geometry",
    "objectid",
@@ -429,11 +432,74 @@
    "qtd_hora_dia_jun"
   ]
  },
+ "licencas_ambientais": {
+  "n": 149,
+  "vigentes": 28,
+  "por_modalidade": {
+   "Dispensa de Licenciamento Ambiental Estadual": 66,
+   "Licença Prévia": 24,
+   "Renovação de Licença de Operação": 13,
+   "Licença de Operação": 9,
+   "Autorização Ambiental": 8,
+   "Licença de Instalação": 7,
+   "Declaração de Inexigibilidade de Licenciamento Ambiental": 7,
+   "Licença de Operação de Regularização": 5,
+   "Licença Ambiental Simplificada": 4,
+   "Outras (categorias com menos de 3)": 6
+  },
+  "por_atividade": {
+   "Industrial": 44,
+   "Comércio e Serviço": 41,
+   "Empreedimentos comerciais e de serviços": 19,
+   "Empreendimentos imobiliários": 8,
+   "Indústrias diversas": 7,
+   "Beneficiamento de produtos agrícolas": 4,
+   "Beneficiamento de minerais não metálicos": 3,
+   "Indústria química": 3,
+   "Indústria têxtil, de vestuário, calçados e artefatos de tecidos": 3,
+   "Indústria de produtos alimentares e bebidas": 3,
+   "Outras (categorias com menos de 3)": 14
+  },
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
+ },
+ "estacoes_qualidade_agua": {
+  "n": 0,
+  "n_dentro": 0,
+  "lista": [],
+  "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+  "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."
+ },
+ "geologia": {
+  "classes": {
+   "Formação Goio Erê": {
+    "ha": 2387.64,
+    "pct": 100.0
+   }
+  },
+  "fonte": "SGB/MINEROPAR, litologia do Paraná (GeoPR)"
+ },
+ "geomorfologia": {
+  "classes": {
+   "Planalto de Maringá": {
+    "ha": 2337.58,
+    "pct": 97.9
+   },
+   "Planalto de Umuarama": {
+    "ha": 50.07,
+    "pct": 2.1
+   }
+  },
+  "fonte": "ZEE-PR, unidades geomorfológicas (GeoPR)"
+ },
  "caf": {
-  "n": null,
-  "faixa": "<3",
-  "nota": "menos de 3 registros: detalhes suprimidos (LGPD)",
-  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná"
+  "n": 3,
+  "ativas": 3,
+  "area_ha": 63.14,
+  "por_grupo": {
+   "Outras (categorias com menos de 3)": 3
+  },
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
+  "referencia": "2026-11-30"
  },
  "fontes_protegidas": {
   "n": 2,
@@ -462,7 +528,7 @@
    "Serviço de preparação de terreno, cultivo e colheita": 1,
    "Criação de outros animais não especificados anteriormente": 1
   },
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 1,
@@ -492,6 +558,59 @@
  "estacoes_idr": {
   "n": 0
  },
+ "agrotoxicos": {
+  "cobertura": true,
+  "n_receituarios": 572,
+  "ingredientes_unicos": 60,
+  "por_classe": {
+   "Herbicida": {
+    "n": 330,
+    "kg": 9922.6,
+    "L": 10881.0
+   },
+   "Inseticida": {
+    "n": 120,
+    "kg": 21.0,
+    "L": 6711.65
+   },
+   "Sem classe na fonte": {
+    "n": 98,
+    "kg": 0.0,
+    "L": 0.0
+   },
+   "Fungicida": {
+    "n": 13,
+    "kg": 175.0,
+    "L": 152.0
+   },
+   "Acaricida/inseticida": {
+    "n": 6,
+    "kg": 0.0,
+    "L": 55.0
+   },
+   "Bio-fungicida": {
+    "n": 3,
+    "kg": 84.21,
+    "L": 0.0
+   }
+  },
+  "top_ingredientes": {
+   "lambda cialotrina": 63,
+   "glifosato": 46,
+   "msma": 37,
+   "triclopir-butotilico": 36,
+   "tebutiurom": 31,
+   "flumioxazina": 31,
+   "hexazinona": 31,
+   "metribuzim": 25,
+   "piroxasulfona": 22,
+   "acetamiprido": 20,
+   "ametrina": 19,
+   "diurom": 17
+  },
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
+ },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
   {
@@ -517,6 +636,95 @@
    "prefeito": null
   }
  ],
+ "vbp_produtos": {
+  "ano": "2025",
+  "total": 1083063351.0,
+  "n_municipios": 2,
+  "top_produtos": [
+   {
+    "produto": "Frango de corte (aves de corte)",
+    "valor": 353730973.0,
+    "pct": 32.66
+   },
+   {
+    "produto": "Cana-de-açúcar",
+    "valor": 105722715.0,
+    "pct": 9.76
+   },
+   {
+    "produto": "Pintinho < 1 semana (pinto para corte)",
+    "valor": 93017223.0,
+    "pct": 8.59
+   },
+   {
+    "produto": "Laranja",
+    "valor": 83416366.0,
+    "pct": 7.7
+   },
+   {
+    "produto": "Bovinos (boi gordo)",
+    "valor": 60458759.0,
+    "pct": 5.58
+   },
+   {
+    "produto": "Soja (1ª safra)",
+    "valor": 53589668.0,
+    "pct": 4.95
+   },
+   {
+    "produto": "Bezerros",
+    "valor": 40707674.0,
+    "pct": 3.76
+   },
+   {
+    "produto": "Mandioca indústria/consumo animal",
+    "valor": 37269435.0,
+    "pct": 3.44
+   },
+   {
+    "produto": "Bezerras",
+    "valor": 37085885.0,
+    "pct": 3.42
+   },
+   {
+    "produto": "Novilhas",
+    "valor": 29312771.0,
+    "pct": 2.71
+   }
+  ],
+  "por_municipio": {
+   "Nova Esperança": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 254775962.0
+    },
+    {
+     "produto": "Laranja",
+     "valor": 72447512.0
+    },
+    {
+     "produto": "Cana-de-açúcar",
+     "valor": 59041689.0
+    }
+   ],
+   "Presidente Castelo Branco": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 98955011.0
+    },
+    {
+     "produto": "Pintinho < 1 semana (pinto para corte)",
+     "valor": 93017223.0
+    },
+    {
+     "produto": "Cana-de-açúcar",
+     "valor": 46681026.0
+    }
+   ]
+  },
+  "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+  "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
  "municipio": {
   "cod_ibge": "4116901",
   "nome": "Nova Esperança",
@@ -524,7 +732,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -1928,6 +2136,30 @@
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
    "legenda": "Valor Bruto da Produção agropecuária de Nova Esperança por cadeia produtiva, R$ correntes (SEAB/DERAL)."
+  },
+  "g15_vbp_municipios": {
+   "arquivo": "figuras/g15_vbp_municipios.png",
+   "legenda": "Valor Bruto da Produção agropecuária de cada município que toca o perímetro, 2025, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área."
+  },
+  "g13_vbp_produtos": {
+   "arquivo": "figuras/g13_vbp_produtos.png",
+   "legenda": "Valor Bruto da Produção agropecuária por produto, 2025, R$ correntes (SEAB/DERAL), somando os municípios inteiros que tocam a área."
+  },
+  "g16_agrotoxicos": {
+   "arquivo": "figuras/g16_agrotoxicos.png",
+   "legenda": "Número de receituários agronômicos dentro do perímetro por classe de uso do produto (ADAPAR, SIAGRO; agregação IDR-Paraná, sem ponto, produtor ou imóvel)."
+  },
+  "g17_ingredientes": {
+   "arquivo": "figuras/g17_ingredientes.png",
+   "legenda": "Ingredientes ativos com mais receituários dentro do perímetro (ADAPAR, SIAGRO; agregação IDR-Paraná)."
+  },
+  "g18_geologia": {
+   "arquivo": "figuras/g18_geologia.png",
+   "legenda": "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."
+  },
+  "g18_geomorfologia": {
+   "arquivo": "figuras/g18_geomorfologia.png",
+   "legenda": "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",

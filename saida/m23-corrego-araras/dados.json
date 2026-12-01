@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-12-01",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -378,9 +378,7 @@
    "Captação subterrânea (Poço tubular)": 70,
    "Captação superficial": 11,
    "Bueiro": 4,
-   "Captação subterrânea (Poço cacimba)": 1,
-   "Barragem/soleira": 1,
-   "Lançamento de efluentes": 1
+   "Outras (categorias com menos de 3)": 3
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 51,
@@ -388,7 +386,15 @@
    "Portaria de outorga de direito": 9,
    "Portaria de outorga prévia": 4
   },
-  "por_uso": {},
+  "por_uso": {
+   "Sanitário (consumo humano + limpeza)": 67,
+   "Criação animal": 30,
+   "Limpeza": 8,
+   "Irrigação": 4,
+   "Drenagem de rodovia": 3,
+   "Outras (categorias com menos de 3)": 10
+  },
+  "nota_uso": "uma outorga pode ter mais de uma finalidade",
   "campos_fonte": [
    "geometry",
    "objectid",
@@ -432,18 +438,56 @@
    "qtd_hora_dia_jun"
   ]
  },
- "caf": {
-  "n": 27,
-  "ativas": 26,
-  "area_ha": 502.38,
-  "por_grupo": {
-   "Bovinos de corte": 8,
-   "Outras atividades": 6,
-   "Hortaliças e frutas": 6,
-   "Leite": 6
+ "licencas_ambientais": {
+  "n": 15,
+  "vigentes": 9,
+  "por_modalidade": {
+   "Dispensa de Licenciamento Ambiental Estadual": 9,
+   "Outras (categorias com menos de 3)": 6
   },
-  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná",
-  "referencia": "2025-10-08"
+  "por_atividade": {
+   "Agropecuária": 12,
+   "Outras (categorias com menos de 3)": 3
+  },
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
+ },
+ "estacoes_qualidade_agua": {
+  "n": 0,
+  "n_dentro": 0,
+  "lista": [],
+  "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+  "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."
+ },
+ "geologia": {
+  "classes": {
+   "Formação Rio Paraná": {
+    "ha": 4485.8,
+    "pct": 100.0
+   }
+  },
+  "fonte": "SGB/MINEROPAR, litologia do Paraná (GeoPR)"
+ },
+ "geomorfologia": {
+  "classes": {
+   "Planalto de Umuarama": {
+    "ha": 4485.8,
+    "pct": 100.0
+   }
+  },
+  "fonte": "ZEE-PR, unidades geomorfológicas (GeoPR)"
+ },
+ "caf": {
+  "n": 31,
+  "ativas": 28,
+  "area_ha": 624.31,
+  "por_grupo": {
+   "Bovinos de corte": 12,
+   "Hortaliças e frutas": 8,
+   "Outras atividades": 5,
+   "Leite": 5
+  },
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
+  "referencia": "2026-11-30"
  },
  "fontes_protegidas": {
   "n": 0,
@@ -472,7 +516,7 @@
    "Comércio atacadista de cereais e leguminosas beneficiados, farinhas, amidos e féculas, com atividade de fracionamento e acondicionamento associada": 1,
    "Cultivo de soja": 1
   },
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 0,
@@ -503,6 +547,54 @@
  "estacoes_idr": {
   "n": 0
  },
+ "agrotoxicos": {
+  "cobertura": true,
+  "n_receituarios": 161,
+  "ingredientes_unicos": 28,
+  "por_classe": {
+   "Herbicida": {
+    "n": 83,
+    "kg": 640.85,
+    "L": 3668.0
+   },
+   "Sem classe na fonte": {
+    "n": 31,
+    "kg": 0.0,
+    "L": 0.0
+   },
+   "Inseticida": {
+    "n": 28,
+    "kg": 682.0,
+    "L": 332.09
+   },
+   "Fungicida": {
+    "n": 9,
+    "kg": 241.0,
+    "L": 40.5
+   },
+   "Acaricida/inseticida": {
+    "n": 8,
+    "kg": 0.0,
+    "L": 212.0
+   }
+  },
+  "top_ingredientes": {
+   "glifosato": 35,
+   "cipermetrina": 11,
+   "diquate": 10,
+   "cletodim": 10,
+   "2,4-d": 9,
+   "zetacipermetrina": 9,
+   "ametrina": 8,
+   "abamectina": 8,
+   "diflubenzurom": 6,
+   "acefato": 6,
+   "bifentrina": 6,
+   "equivalente acido de glifosato": 5
+  },
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
+ },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
   {
@@ -528,6 +620,95 @@
    "prefeito": null
   }
  ],
+ "vbp_produtos": {
+  "ano": "2025",
+  "total": 1609543271.0,
+  "n_municipios": 2,
+  "top_produtos": [
+   {
+    "produto": "Bovinos (boi gordo)",
+    "valor": 449389623.0,
+    "pct": 27.92
+   },
+   {
+    "produto": "Frango de corte (aves de corte)",
+    "valor": 254675233.0,
+    "pct": 15.82
+   },
+   {
+    "produto": "Mandioca indústria/consumo animal",
+    "valor": 182470685.0,
+    "pct": 11.34
+   },
+   {
+    "produto": "Bezerros",
+    "valor": 112039470.0,
+    "pct": 6.96
+   },
+   {
+    "produto": "Garrotes",
+    "valor": 111688141.0,
+    "pct": 6.94
+   },
+   {
+    "produto": "Vaca (para corte)",
+    "valor": 90812789.0,
+    "pct": 5.64
+   },
+   {
+    "produto": "Cana-de-açúcar",
+    "valor": 61144801.0,
+    "pct": 3.8
+   },
+   {
+    "produto": "Leite",
+    "valor": 57009706.0,
+    "pct": 3.54
+   },
+   {
+    "produto": "Novilhas",
+    "valor": 53880517.0,
+    "pct": 3.35
+   },
+   {
+    "produto": "Bezerras",
+    "valor": 39954301.0,
+    "pct": 2.48
+   }
+  ],
+  "por_municipio": {
+   "Maria Helena": [
+    {
+     "produto": "Mandioca indústria/consumo animal",
+     "valor": 68827241.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 41114830.0
+    },
+    {
+     "produto": "Bezerros",
+     "valor": 34734811.0
+    }
+   ],
+   "Umuarama": [
+    {
+     "produto": "Bovinos (boi gordo)",
+     "valor": 424404863.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 213560403.0
+    },
+    {
+     "produto": "Mandioca indústria/consumo animal",
+     "valor": 113643444.0
+    }
+   ]
+  },
+  "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+  "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
  "municipio": {
   "cod_ibge": "4114708",
   "nome": "Maria Helena",
@@ -535,7 +716,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -1778,6 +1959,30 @@
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
    "legenda": "Valor Bruto da Produção agropecuária de Maria Helena por cadeia produtiva, R$ correntes (SEAB/DERAL)."
+  },
+  "g15_vbp_municipios": {
+   "arquivo": "figuras/g15_vbp_municipios.png",
+   "legenda": "Valor Bruto da Produção agropecuária de cada município que toca o perímetro, 2025, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área."
+  },
+  "g13_vbp_produtos": {
+   "arquivo": "figuras/g13_vbp_produtos.png",
+   "legenda": "Valor Bruto da Produção agropecuária por produto, 2025, R$ correntes (SEAB/DERAL), somando os municípios inteiros que tocam a área."
+  },
+  "g16_agrotoxicos": {
+   "arquivo": "figuras/g16_agrotoxicos.png",
+   "legenda": "Número de receituários agronômicos dentro do perímetro por classe de uso do produto (ADAPAR, SIAGRO; agregação IDR-Paraná, sem ponto, produtor ou imóvel)."
+  },
+  "g17_ingredientes": {
+   "arquivo": "figuras/g17_ingredientes.png",
+   "legenda": "Ingredientes ativos com mais receituários dentro do perímetro (ADAPAR, SIAGRO; agregação IDR-Paraná)."
+  },
+  "g18_geologia": {
+   "arquivo": "figuras/g18_geologia.png",
+   "legenda": "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."
+  },
+  "g18_geomorfologia": {
+   "arquivo": "figuras/g18_geomorfologia.png",
+   "legenda": "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",

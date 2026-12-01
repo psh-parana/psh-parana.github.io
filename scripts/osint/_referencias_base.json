@@ -114,5 +114,25 @@
  "sipt": {
   "cit": "SEAB/DERAL, SIPT",
   "ref": "PARANÁ. Secretaria da Agricultura e do Abastecimento (SEAB/DERAL). Preços de terras agrícolas (SIPT). Disponível em: https://www.agricultura.pr.gov.br/. Acesso em: 27 nov. 2026."
+ },
+ "licencas_iat": {
+  "cit": "IAT, 2026",
+  "ref": "INSTITUTO ÁGUA E TERRA (IAT). Licenças ambientais SIA/SGA (serviço licencas_ambientais_sia_sga, GeoPR). Consulta por perímetro em dez. 2026; agregação IDR-Paraná. Disponível em: https://geopr.iat.pr.gov.br/."
+ },
+ "estacoes_iat": {
+  "cit": "IAT, 2026",
+  "ref": "INSTITUTO ÁGUA E TERRA (IAT). Estações de coleta de água (serviço estacoes_coleta_agua_iat, GeoPR). Consulta em dez. 2026. Disponível em: https://geopr.iat.pr.gov.br/."
+ },
+ "litologia": {
+  "cit": "SGB/MINEROPAR",
+  "ref": "SERVIÇO GEOLÓGICO DO BRASIL (SGB); MINEROPAR. Litologia do Paraná (serviço litologia_pr, GeoPR). Recorte pelo perímetro pelo IDR-Paraná, 2026. Disponível em: https://geopr.iat.pr.gov.br/."
+ },
+ "geomorf_zee": {
+  "cit": "ZEE-PR",
+  "ref": "PARANÁ. Zoneamento Ecológico-Econômico do Paraná (ZEE-PR): unidades geomorfológicas (serviço zee_unidades_geomorfologicas, GeoPR). Recorte pelo perímetro pelo IDR-Paraná, 2026."
+ },
+ "adapar_receit": {
+  "cit": "ADAPAR, SIAGRO",
+  "ref": "AGÊNCIA DE DEFESA AGROPECUÁRIA DO PARANÁ (ADAPAR). Receituários agronômicos de agrotóxicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação por perímetro sem ponto, produtor ou imóvel (LGPD) pelo IDR-Paraná, 2026."
  }
 }

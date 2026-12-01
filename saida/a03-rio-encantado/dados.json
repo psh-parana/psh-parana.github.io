@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-12-01",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -535,12 +535,27 @@
    "Portaria de outorga prévia": 57,
    "Declaração de anuência prévia para perfuração de poço": 43,
    "Parecer Negativo": 12,
-   "Declaração de cancelamento": 2,
-   "Declaração de interferência independente de outorga": 2,
-   "Declaração de desativação temporária de poço": 1,
-   "Declaração de desativação permanente de poço": 1
+   "Outras (categorias com menos de 3)": 6
   },
-  "por_uso": {},
+  "por_uso": {
+   "Sanitário (consumo humano + limpeza)": 157,
+   "Criação animal": 127,
+   "Aquicultura": 60,
+   "Limpeza": 34,
+   "Aquicultura comercial": 24,
+   "Irrigação": 22,
+   "Processo fabril": 13,
+   "Abastecimento de pulverizadores": 11,
+   "Diluição de efluente de aquicultura comercial": 10,
+   "Resfriamento": 8,
+   "Construção de sistema viário": 8,
+   "Captação": 5,
+   "Diluição de efluente industrial": 4,
+   "Controle de emissão de partículas": 3,
+   "Diluição de efluente agropecuário": 3,
+   "Outras (categorias com menos de 3)": 18
+  },
+  "nota_uso": "uma outorga pode ter mais de uma finalidade",
   "campos_fonte": [
    "geometry",
    "objectid",
@@ -584,20 +599,101 @@
    "qtd_hora_dia_jun"
   ]
  },
- "caf": {
-  "n": 231,
-  "ativas": 230,
-  "area_ha": 4549.44,
-  "por_grupo": {
-   "Soja": 132,
-   "Milho": 63,
-   "Outras atividades": 13,
-   "Aves e suínos": 11,
-   "Leite": 8,
-   "Hortaliças e frutas": 3
+ "licencas_ambientais": {
+  "n": 1235,
+  "vigentes": 139,
+  "por_modalidade": {
+   "Licença Prévia": 228,
+   "Renovação de Licença de Operação": 217,
+   "Licença de Instalação": 139,
+   "Licença de Operação": 137,
+   "Dispensa de Licenciamento Ambiental Estadual": 130,
+   "Autorização Ambiental": 119,
+   "Licença de Operação de Regularização": 58,
+   "Licença Ambiental Simplificada": 55,
+   "Renovação de Licença Ambiental Simplificada": 34,
+   "Declaração de Inexigibilidade de Licenciamento Ambiental": 33,
+   "Licença Prévia (Ampliação)": 24,
+   "Licença de Instalação (Ampliação)": 21,
+   "Renovação de Licença de Instalação": 14,
+   "Licença de Operação (Ampliação)": 12,
+   "Licença Ambiental Simplificada de Regularização": 11,
+   "Outras (categorias com menos de 3)": 3
   },
-  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná",
-  "referencia": "2025-10-08"
+  "por_atividade": {
+   "Agropecuária": 671,
+   "Empreedimentos comerciais e de serviços": 102,
+   "Beneficiamento de produtos agrícolas": 71,
+   "Empreendimentos imobiliários": 53,
+   "Obras viárias": 52,
+   "Industrial": 49,
+   "Comércio e Serviço": 43,
+   "Agrotóxicos": 29,
+   "n.d.": 22,
+   "Imobiliário": 18,
+   "Aqüicultura": 16,
+   "Extração e tratamento de minerais": 13,
+   "Indústria de produtos alimentares e bebidas": 11,
+   "Indústria de madeira": 10,
+   "Saneamento básico e drenagem": 10,
+   "Beneficiamento de mandioca": 9,
+   "Destinação final de resíduos sólidos industriais, urbanos ou de serviço de saúde e efluentes": 6,
+   "Indústria metalúrgica": 6,
+   "Turismo e lazer": 6,
+   "Geração e Transmissão de Energia": 5,
+   "Linhas de transmissão": 4,
+   "Indústria de produtos de matéria plástica": 4,
+   "Açúcar e álcool": 3,
+   "Indústria mecânica": 3,
+   "Indústria têxtil, de vestuário, calçados e artefatos de tecidos": 3,
+   "Indústria química": 3,
+   "Outras (categorias com menos de 3)": 13
+  },
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
+ },
+ "estacoes_qualidade_agua": {
+  "n": 0,
+  "n_dentro": 0,
+  "lista": [],
+  "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+  "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."
+ },
+ "geologia": {
+  "classes": {
+   "Formação Paranapanema": {
+    "ha": 54098.31,
+    "pct": 100.0
+   }
+  },
+  "fonte": "SGB/MINEROPAR, litologia do Paraná (GeoPR)"
+ },
+ "geomorfologia": {
+  "classes": {
+   "Planalto de Cascavel": {
+    "ha": 51903.71,
+    "pct": 95.94
+   },
+   "Planalto de Campo Mourão": {
+    "ha": 2194.6,
+    "pct": 4.06
+   }
+  },
+  "fonte": "ZEE-PR, unidades geomorfológicas (GeoPR)"
+ },
+ "caf": {
+  "n": 264,
+  "ativas": 241,
+  "area_ha": 5203.34,
+  "por_grupo": {
+   "Soja": 146,
+   "Milho": 73,
+   "Outras atividades": 15,
+   "Aves e suínos": 15,
+   "Leite": 9,
+   "Hortaliças e frutas": 4
+  },
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
+  "referencia": "2026-11-30"
  },
  "fontes_protegidas": {
   "n": 0,
@@ -642,7 +738,7 @@
    "Transporte rodoviário de carga, exceto produtos perigosos e mudanças, intermunicipal, interestadual e internacional": 2,
    "Comércio varejista de madeira e artefatos": 1
   },
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 6,
@@ -675,6 +771,11 @@
  },
  "estacoes_idr": {
   "n": 0
+ },
+ "agrotoxicos": {
+  "cobertura": false,
+  "nota": "Perímetro fora da área coberta pelo extrato de receituários disponível.",
+  "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
  },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
@@ -723,6 +824,123 @@
    "prefeito": null
   }
  ],
+ "vbp_produtos": {
+  "ano": "2025",
+  "total": 10084257382.0,
+  "n_municipios": 4,
+  "top_produtos": [
+   {
+    "produto": "Frango de corte (aves de corte)",
+    "valor": 2790734038.0,
+    "pct": 27.67
+   },
+   {
+    "produto": "Suíno(para corte)",
+    "valor": 1730229929.0,
+    "pct": 17.16
+   },
+   {
+    "produto": "Soja (1ª safra)",
+    "valor": 1452217572.0,
+    "pct": 14.4
+   },
+   {
+    "produto": "Milho (2ª safra)",
+    "valor": 1377941877.0,
+    "pct": 13.66
+   },
+   {
+    "produto": "Tilapia",
+    "valor": 525721077.0,
+    "pct": 5.21
+   },
+   {
+    "produto": "Pintinho < 1 semana (pinto para corte)",
+    "valor": 464871621.0,
+    "pct": 4.61
+   },
+   {
+    "produto": "Suíno < 2 meses (leitão p/terminação)",
+    "valor": 449019043.0,
+    "pct": 4.45
+   },
+   {
+    "produto": "Ovos de galinha (fecundado)",
+    "valor": 273196706.0,
+    "pct": 2.71
+   },
+   {
+    "produto": "Leite",
+    "valor": 251717721.0,
+    "pct": 2.5
+   },
+   {
+    "produto": "Suínofemea p/ reproducao",
+    "valor": 196228812.0,
+    "pct": 1.95
+   }
+  ],
+  "por_municipio": {
+   "Assis Chateaubriand": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 827452150.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 448280690.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 445447412.0
+    }
+   ],
+   "Toledo": [
+    {
+     "produto": "Suíno(para corte)",
+     "valor": 1406205741.0
+    },
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 1076935858.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 521142426.0
+    }
+   ],
+   "Palotina": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 641212352.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 325711044.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 278262048.0
+    }
+   ],
+   "Maripá": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 245133678.0
+    },
+    {
+     "produto": "Suíno(para corte)",
+     "valor": 187927387.0
+    },
+    {
+     "produto": "Milho (2ª safra)",
+     "valor": 164460316.0
+    }
+   ]
+  },
+  "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+  "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
  "municipio": {
   "cod_ibge": "4102000",
   "nome": "Assis Chateaubriand",
@@ -730,7 +948,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -2020,6 +2238,22 @@
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
    "legenda": "Valor Bruto da Produção agropecuária de Assis Chateaubriand por cadeia produtiva, R$ correntes (SEAB/DERAL)."
+  },
+  "g15_vbp_municipios": {
+   "arquivo": "figuras/g15_vbp_municipios.png",
+   "legenda": "Valor Bruto da Produção agropecuária de cada município que toca o perímetro, 2025, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área."
+  },
+  "g13_vbp_produtos": {
+   "arquivo": "figuras/g13_vbp_produtos.png",
+   "legenda": "Valor Bruto da Produção agropecuária por produto, 2025, R$ correntes (SEAB/DERAL), somando os municípios inteiros que tocam a área."
+  },
+  "g18_geologia": {
+   "arquivo": "figuras/g18_geologia.png",
+   "legenda": "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."
+  },
+  "g18_geomorfologia": {
+   "arquivo": "figuras/g18_geomorfologia.png",
+   "legenda": "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",

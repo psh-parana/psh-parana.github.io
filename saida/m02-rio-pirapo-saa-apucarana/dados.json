@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-12-01",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -453,9 +453,7 @@
   "por_tipo": {
    "Captação subterrânea (Poço tubular)": 58,
    "Captação superficial": 25,
-   "Travessia": 7,
-   "Desassoreamento": 1,
-   "Lançamento de efluentes": 1
+   "Travessia": 7
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 39,
@@ -463,10 +461,21 @@
    "Portaria de outorga de direito": 12,
    "Declaração de interferência independente de outorga": 6,
    "Portaria de outorga prévia": 5,
-   "Declaração de desativação permanente de poço": 4,
-   "Declaração de cancelamento": 2
+   "Declaração de desativação permanente de poço": 4
   },
-  "por_uso": {},
+  "por_uso": {
+   "Sanitário (consumo humano + limpeza)": 51,
+   "Limpeza": 23,
+   "Irrigação": 15,
+   "Processo fabril": 12,
+   "Lavagem de veículos": 7,
+   "Combate a incêndio": 6,
+   "Criação animal": 6,
+   "Irrigação de jardins": 6,
+   "Sistema viário": 5,
+   "Outras (categorias com menos de 3)": 13
+  },
+  "nota_uso": "uma outorga pode ter mais de uma finalidade",
   "campos_fonte": [
    "geometry",
    "objectid",
@@ -510,17 +519,133 @@
    "qtd_hora_dia_jun"
   ]
  },
- "caf": {
-  "n": 26,
-  "ativas": 25,
-  "area_ha": 200.93,
-  "por_grupo": {
-   "Hortaliças e frutas": 16,
-   "Outras atividades": 3,
-   "Outras (categorias com menos de 3)": 7
+ "licencas_ambientais": {
+  "n": 980,
+  "vigentes": 127,
+  "por_modalidade": {
+   "Autorização Ambiental": 236,
+   "Dispensa de Licenciamento Ambiental Estadual": 203,
+   "Licença Prévia": 146,
+   "Renovação de Licença de Operação": 114,
+   "Licença de Operação": 113,
+   "Licença de Instalação": 71,
+   "Declaração de Inexigibilidade de Licenciamento Ambiental": 38,
+   "Licença Ambiental Simplificada": 28,
+   "Licença de Operação de Regularização": 17,
+   "Renovação de Licença de Instalação": 10,
+   "Renovação de Licença Ambiental Simplificada": 3
   },
-  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná",
-  "referencia": "2025-10-08"
+  "por_atividade": {
+   "Destinação final de resíduos sólidos industriais, urbanos ou de serviço de saúde e efluentes": 174,
+   "Industrial": 155,
+   "Comércio e Serviço": 127,
+   "Empreedimentos comerciais e de serviços": 113,
+   "Indústria têxtil, de vestuário, calçados e artefatos de tecidos": 87,
+   "Empreendimentos imobiliários": 51,
+   "Saneamento básico e drenagem": 33,
+   "Agropecuária": 30,
+   "Indústria de produtos alimentares e bebidas": 29,
+   "Disposição de resíduos sólidos industriais, urbanos e de serviços de saúde": 24,
+   "Imobiliário": 20,
+   "Linhas de transmissão": 18,
+   "Indústria de produtos de matéria plástica": 12,
+   "Indústria de madeira": 12,
+   "Obras viárias": 12,
+   "n.d.": 12,
+   "Agrotóxicos": 11,
+   "Indústria de material elétrico, eletrônico e de comunicações": 11,
+   "Indústria química": 10,
+   "Indústria metalúrgica": 8,
+   "Indústria mecânica": 7,
+   "Indústrias diversas": 6,
+   "Gerenciamento de resíduos sólidos e/ou efluentes": 3,
+   "Transporte, terminais e depósitos": 3,
+   "Turismo e lazer": 3,
+   "Outras (categorias com menos de 3)": 9
+  },
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
+ },
+ "estacoes_qualidade_agua": {
+  "n": 4,
+  "n_dentro": 0,
+  "lista": [
+   {
+    "codigo": "-",
+    "corpo_hidrico": "Lago Jabuti",
+    "local": "Biguaçu-Lago Jaboti",
+    "municipio": "Apucarana",
+    "dentro": false,
+    "lat": -23.56,
+    "lon": -51.47
+   },
+   {
+    "codigo": "-",
+    "corpo_hidrico": "Rio Biguaçú",
+    "local": "Montante Lago Jabuti",
+    "municipio": "Apucarana",
+    "dentro": false,
+    "lat": -23.56,
+    "lon": -51.47
+   },
+   {
+    "codigo": "-",
+    "corpo_hidrico": "Lago Jaboti",
+    "local": "Lago Jaboti-Barragem",
+    "municipio": "Apucarana",
+    "dentro": false,
+    "lat": -23.57,
+    "lon": -51.47
+   },
+   {
+    "codigo": "-",
+    "corpo_hidrico": "Lago Jaboti",
+    "local": "Lago Jaboti-Barragem",
+    "municipio": "Apucarana",
+    "dentro": false,
+    "lat": -23.57,
+    "lon": -51.47
+   }
+  ],
+  "fonte": "IAT, estações de coleta de água (GeoPR); perímetro mais 2 km",
+  "nota": "Localização das estações. Os laudos de qualidade não estão no serviço público; pedir ao IAT/Sanepar."
+ },
+ "geologia": {
+  "classes": {
+   "Formação Paranapanema": {
+    "ha": 4034.25,
+    "pct": 85.77
+   },
+   "Formação Pitanga": {
+    "ha": 669.06,
+    "pct": 14.23
+   }
+  },
+  "fonte": "SGB/MINEROPAR, litologia do Paraná (GeoPR)"
+ },
+ "geomorfologia": {
+  "classes": {
+   "Planalto de Apucarana": {
+    "ha": 4559.77,
+    "pct": 96.95
+   },
+   "Planalto de Londrina": {
+    "ha": 143.54,
+    "pct": 3.05
+   }
+  },
+  "fonte": "ZEE-PR, unidades geomorfológicas (GeoPR)"
+ },
+ "caf": {
+  "n": 34,
+  "ativas": 31,
+  "area_ha": 322.09,
+  "por_grupo": {
+   "Hortaliças e frutas": 25,
+   "Outras atividades": 3,
+   "Outras (categorias com menos de 3)": 6
+  },
+  "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
+  "referencia": "2026-11-30"
  },
  "fontes_protegidas": {
   "n": 4,
@@ -564,7 +689,7 @@
    "Cultivo de outras plantas de lavoura temporária não especificadas anteriormente": 1,
    "Frigorífico - abate de bovinos": 1
   },
-  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação IDR-Paraná (BDGEO/CEP/município)"
+  "fonte": "Receita Federal · Dados Abertos do CNPJ (jul/2026) · geocodificação gestaodeater (BDGEO/CEP/município)"
  },
  "saude_cnes": {
   "n": 87,
@@ -608,6 +733,74 @@
  "estacoes_idr": {
   "n": 0
  },
+ "agrotoxicos": {
+  "cobertura": true,
+  "n_receituarios": 1898,
+  "ingredientes_unicos": 117,
+  "por_classe": {
+   "Herbicida": {
+    "n": 843,
+    "kg": 1950.62,
+    "L": 22206.0
+   },
+   "Inseticida": {
+    "n": 417,
+    "kg": 1854.3,
+    "L": 3010.85
+   },
+   "Fungicida": {
+    "n": 283,
+    "kg": 2486.62,
+    "L": 2665.1
+   },
+   "Sem classe na fonte": {
+    "n": 236,
+    "kg": 0.0,
+    "L": 0.0
+   },
+   "Acaricida/inseticida": {
+    "n": 74,
+    "kg": 3.5,
+    "L": 486.0
+   },
+   "Bio-inseticida": {
+    "n": 22,
+    "kg": 183.0,
+    "L": 0.0
+   },
+   "Regulador": {
+    "n": 14,
+    "kg": 0.0,
+    "L": 135.25
+   },
+   "Bio-fungicida": {
+    "n": 4,
+    "kg": 16.0,
+    "L": 0.0
+   },
+   "Bioproduto": {
+    "n": 3,
+    "kg": 0.0,
+    "L": 3.0
+   }
+  },
+  "top_ingredientes": {
+   "glifosato": 224,
+   "cletodim": 154,
+   "glifosato potassico": 145,
+   "acetamiprido": 78,
+   "lambda cialotrina": 75,
+   "abamectina": 71,
+   "ciproconazol": 67,
+   "azoxistrobina": 62,
+   "metsulfurom-metilico": 60,
+   "bifentrina": 47,
+   "2,4-d": 46,
+   "glufosinato - sal de amonio": 42
+  },
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
+ },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
  "municipios_area": [
   {
@@ -622,6 +815,81 @@
    "prefeito": null
   }
  ],
+ "vbp_produtos": {
+  "ano": "2025",
+  "total": 841240018.0,
+  "n_municipios": 1,
+  "top_produtos": [
+   {
+    "produto": "Frango de corte (aves de corte)",
+    "valor": 334591488.0,
+    "pct": 39.77
+   },
+   {
+    "produto": "Soja (1ª safra)",
+    "valor": 164959875.0,
+    "pct": 19.61
+   },
+   {
+    "produto": "Café",
+    "valor": 90376000.0,
+    "pct": 10.74
+   },
+   {
+    "produto": "Milho (2ª safra)",
+    "valor": 62925790.0,
+    "pct": 7.48
+   },
+   {
+    "produto": "Abacate",
+    "valor": 25569280.0,
+    "pct": 3.04
+   },
+   {
+    "produto": "Trigo",
+    "valor": 11768436.0,
+    "pct": 1.4
+   },
+   {
+    "produto": "Milho (1ª safra)",
+    "valor": 11679850.0,
+    "pct": 1.39
+   },
+   {
+    "produto": "Bezerros",
+    "valor": 9455101.0,
+    "pct": 1.12
+   },
+   {
+    "produto": "Novilhas",
+    "valor": 8949210.0,
+    "pct": 1.06
+   },
+   {
+    "produto": "Aveia preta",
+    "valor": 8640000.0,
+    "pct": 1.03
+   }
+  ],
+  "por_municipio": {
+   "Apucarana": [
+    {
+     "produto": "Frango de corte (aves de corte)",
+     "valor": 334591488.0
+    },
+    {
+     "produto": "Soja (1ª safra)",
+     "valor": 164959875.0
+    },
+    {
+     "produto": "Café",
+     "valor": 90376000.0
+    }
+   ]
+  },
+  "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
+  "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
  "municipio": {
   "cod_ibge": "4101408",
   "nome": "Apucarana",
@@ -629,7 +897,7 @@
    "gerado": "2026-09-11",
    "fontes": {
     "prefeito": "TSE resultados oficiais 2024 (mandato 2025-2028)",
-    "vbp": "SEAB/DERAL (2024->2025, R$ correntes)",
+    "vbp": "SEAB/DERAL via vbp-parana (2024->2025, R$ correntes)",
     "vbpHa": "SEAB/DERAL / IBGE — VBP por hectare do territorio municipal (2024->2025). Denominador = area total do municipio (IBGE Censo 2022), nao area plantada, porque metade do VBP vem de criacoes que nao declaram area. Area fixa nos dois anos: a variacao do R$/ha e igual a do valor; o que o indicador acrescenta e o nivel, comparavel entre municipios.",
     "areaKm2": "IBGE — area da unidade territorial (Censo 2022, km2)",
     "cadeia": "SEAB/DERAL — cadeia produtiva de maior valor em 2025",
@@ -1946,6 +2214,30 @@
   "g12_vbp": {
    "arquivo": "figuras/g12_vbp.png",
    "legenda": "Valor Bruto da Produção agropecuária de Apucarana por cadeia produtiva, R$ correntes (SEAB/DERAL)."
+  },
+  "g15_vbp_municipios": {
+   "arquivo": "figuras/g15_vbp_municipios.png",
+   "legenda": "Valor Bruto da Produção agropecuária de cada município que toca o perímetro, 2025, R$ correntes (SEAB/DERAL). Valor do município inteiro, não só da parte dentro da área."
+  },
+  "g13_vbp_produtos": {
+   "arquivo": "figuras/g13_vbp_produtos.png",
+   "legenda": "Valor Bruto da Produção agropecuária por produto, 2025, R$ correntes (SEAB/DERAL), município de Apucarana."
+  },
+  "g16_agrotoxicos": {
+   "arquivo": "figuras/g16_agrotoxicos.png",
+   "legenda": "Número de receituários agronômicos dentro do perímetro por classe de uso do produto (ADAPAR, SIAGRO; agregação IDR-Paraná, sem ponto, produtor ou imóvel)."
+  },
+  "g17_ingredientes": {
+   "arquivo": "figuras/g17_ingredientes.png",
+   "legenda": "Ingredientes ativos com mais receituários dentro do perímetro (ADAPAR, SIAGRO; agregação IDR-Paraná)."
+  },
+  "g18_geologia": {
+   "arquivo": "figuras/g18_geologia.png",
+   "legenda": "Litologia do Paraná (SGB/MINEROPAR, GeoPR) recortada pelo perímetro."
+  },
+  "g18_geomorfologia": {
+   "arquivo": "figuras/g18_geomorfologia.png",
+   "legenda": "Unidades geomorfológicas do ZEE-PR (GeoPR) recortadas pelo perímetro."
   },
   "g14_caged": {
    "arquivo": "figuras/g14_caged.png",
