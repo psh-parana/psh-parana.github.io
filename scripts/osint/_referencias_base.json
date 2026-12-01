@@ -150,5 +150,9 @@
  "datasus_sih": {
   "cit": "MS/DATASUS, SIH/SUS",
   "ref": "BRASIL. Ministério da Saúde. DATASUS. Sistema de Informações Hospitalares do SUS (SIH/SUS): morbidade hospitalar por local de residência, Paraná, 2021-2025 (TabNet). Acesso em 1 dez. 2026; tratamento IDR-Paraná."
+ },
+ "ibge_setores": {
+  "cit": "IBGE, Censo 2022, setores",
+  "ref": "INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). Censo Demográfico 2022: agregados por setores censitários, características do domicílio (parte 2), e malha de setores censitários do Paraná. Rio de Janeiro: IBGE, 2025; acesso em 1 dez. 2026; ponderação por área pelo IDR-Paraná."
  }
 }

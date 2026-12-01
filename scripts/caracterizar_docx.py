@@ -225,6 +225,16 @@ def gerar(pasta):
             TAB(f"Uso e cobertura da terra no manancial, {U['ano_ini']} e {U['ano_fim']} (MapBiomas, série do InfoHidro)", ["Classe", f"{U['ano_ini']} (ha)", f"{U['ano_fim']} (ha)", "Variação (ha)"],
                 [[k, n(v["ha_ini"], 1), n(v["ha_fim"], 1), n(v["var_ha"], 1)] for k, v in U["por_classe"].items()], f"{C('infohidro')}. {I.get('nota', '')}")
             FIG("g20_mapbiomas_infohidro", 13)
+    E = D.get("esgoto_bacia") or {}
+    if (E.get("total") or {}).get("domicilios"):
+        fs = lambda r: (r.get("pct_fossa_septica") or 0) + (r.get("pct_fossa_septica_ligada_rede") or 0)
+        P(f"Esgotamento dentro da bacia. Pelos setores censitários do Censo 2022, estimam-se {n(E['total']['domicilios'])} domicílios dentro do perímetro, "
+          f"{n(E['rural']['domicilios'])} rurais. Nos rurais, {n(E['rural'].get('pct_fossa_rudimentar'), 1)}% usam fossa rudimentar e {n(fs(E['rural']), 1)}% fossa séptica; "
+          f"nos urbanos, {n(E['urbano'].get('pct_rede'), 1)}% estão ligados à rede geral {C('ibge_setores')}.")
+        TAB("Esgotamento sanitário dentro da bacia, Censo 2022 (estimativa por setor censitário)", ["Domicílios", "Estimados", "Rede geral (%)", "Fossa séptica (%)", "Fossa rudimentar (%)", "Vala, rio ou outra (%)", "Sem banheiro (%)"],
+            [[k, n(r["domicilios"]), n(r.get("pct_rede"), 1), n(fs(r), 1), n(r.get("pct_fossa_rudimentar"), 1), n((r.get("pct_vala") or 0) + (r.get("pct_rio_lago") or 0) + (r.get("pct_outra") or 0), 1), n(r.get("pct_sem_banheiro"), 1)]
+             for k, r in [("Rurais", E["rural"]), ("Urbanos", E["urbano"]), ("Todos", E["total"])]],
+            f"{C('ibge_setores')}. {E.get('nota', '')}")
     Q = D.get("saude_saneamento") or {}
     if Q.get("municipios"):
         v = lambda x: x if isinstance(x, str) else n(x)

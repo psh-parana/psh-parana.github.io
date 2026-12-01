@@ -390,5 +390,14 @@
   "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR); tratamento IDR-Paraná. Sem razão social nem protocolo.",
   "escopo": "bacias",
   "bytes_gz": 400200
+ },
+ "esgoto_setores": {
+  "files": [
+   "esgoto_setores.geojson_part-001.gz"
+  ],
+  "n": 1563,
+  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná. Valores por setor inteiro.",
+  "escopo": "bacias",
+  "bytes_gz": 447640
  }
 }

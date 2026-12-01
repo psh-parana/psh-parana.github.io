@@ -587,6 +587,18 @@ ESG = {"rede": "Rede geral, rede pluvial ou fossa ligada à rede", "fossa_septic
        "sem_banheiro": "Não tinham banheiro nem sanitário"}
 
 
+EB_F = REPO / "fontes" / "esgoto_bacias.json"  # scripts/esgoto_setores.py (setores do Censo 2022 ponderados por área)
+
+
+def esgoto_bacia(ID):
+    if not EB_F.exists():
+        return None
+    d = json.loads(EB_F.read_text(encoding="utf-8"))
+    b = d["bacias"].get(ID["slug"])
+    return {**b, "fonte": d["fonte"], "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia "
+            "(supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."} if b else None
+
+
 def saude_saneamento(D):
     """Esgotamento (Censo 2022) e internações por doenças de veiculação hídrica (SIH) dos municípios inteiros da área."""
     if not SS_F.exists() or not D.get("municipios_area"):
@@ -748,6 +760,7 @@ def coletar(area, out, sem_api):
     D["infohidro"] = infohidro(ID)
     sisagua(ID, per_geom, D)
     D["saude_saneamento"] = saude_saneamento(D)
+    D["esgoto_bacia"] = esgoto_bacia(ID)
     D["municipio"] = contexto_municipal(ID["CodIBGE"], ID["NomeMunicipio"], cache, sem_api)
     D["clima"] = clima(ID, cache) if not sem_api else {}
     return D, L, per

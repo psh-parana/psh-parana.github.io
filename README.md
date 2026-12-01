@@ -18,7 +18,7 @@ O Programa de Segurança Hídrica do Paraná (PSH) é uma iniciativa do Governo 
 - `index.html` lista das áreas · `map.html` mapa (Leaflet + 3D Cesium) · `ficha.html?area=<slug>` pré-diagnóstico · `painel.html` comparativo · `regional.html?area=<slug>` painel regional · `metodo.html` método e fontes.
 - `data/` camadas recortadas (`*.geojson_part-NNN.gz`, EPSG:4674, campo `areas`) e `manifest.json`.
 - `saida/<slug>/` `dados.json`, figuras, OSINT e relatório `.docx` de cada bacia.
-- `scripts/` pipeline: `areas.py` → `recortar.py` → `relevo.py` → `sisagua.py` → `saude_saneamento.py` → `caracterizar.py` → `outorgas.py` → `caracterizar_docx.py` → `publicar.py`. OSINT em `scripts/osint/<slug>.json`.
+- `scripts/` pipeline: `areas.py` → `recortar.py` → `relevo.py` → `sisagua.py` → `saude_saneamento.py` → `esgoto_setores.py` → `caracterizar.py` → `outorgas.py` → `caracterizar_docx.py` → `publicar.py`. OSINT em `scripts/osint/<slug>.json`.
 
 Fontes: bases oficiais (Ministério da Saúde/Vigiagua-SISAGUA, SIMEPAR/InfoHidro, DATASUS/SIH, IBGE, IAT, INCRA, FUNAI, MMA, ANEEL, EPE, Anatel, CONAB, SFB/SICAR, MDS, SEAB/DERAL, MTE, ADAPAR, MDA/CAF, ALOS PALSAR, OpenStreetMap), tratadas pelo IDR-Paraná. Os caminhos locais de entrada estão nos scripts.
 
