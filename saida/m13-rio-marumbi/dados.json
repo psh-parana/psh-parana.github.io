@@ -784,6 +784,281 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": "Marumbi",
+    "tipo_captacao": "Superficial",
+    "sistema": "JANDAIA DO SUL UT1381",
+    "operador": "SANEPAR",
+    "municipio": "Jandaia Do Sul",
+    "outorga": "Sim",
+    "vazao_captada": 45.0,
+    "pop_abastecida_sistema": 17771.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.64,
+    "lon": -51.61
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "JANDAIA DO SUL UT1381",
+    "operador": "SANEPAR",
+    "municipio": "Jandaia Do Sul",
+    "outorga": "Sim",
+    "vazao_captada": 9.0,
+    "pop_abastecida_sistema": 17771.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.59,
+    "lon": -51.64
+   }
+  ],
+  "n_captacoes_superficiais": 1,
+  "n_pocos_saa": 1,
+  "mananciais_captados": [
+   "Marumbi"
+  ],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 3,
+    "pop_estimada": 25910,
+    "pop_rural": 0
+   },
+   "SAC": {
+    "n_solucoes": 20,
+    "pop_estimada": 290,
+    "pop_rural": 272
+   },
+   "SAI": {
+    "n_solucoes": 28,
+    "pop_estimada": 999,
+    "pop_rural": 79
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": null,
+     "faixa": "<3"
+    },
+    "SAC": {
+     "n": 19,
+     "fora": 5,
+     "pct_fora": 26.32
+    },
+    "SAI": {
+     "n": 194,
+     "fora": 105,
+     "pct_fora": 54.12
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": null,
+     "faixa": "<3"
+    },
+    "SAC": {
+     "n": 19,
+     "fora": 11,
+     "pct_fora": 57.89
+    },
+    "SAI": {
+     "n": 194,
+     "fora": 165,
+     "pct_fora": 85.05
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 236,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 19,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 194,
+     "fora": 8,
+     "pct_fora": 4.12
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 235,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 100,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Jandaia do Sul",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 18377,
+      "pop_rural": 0,
+      "pop_urbana": 18377
+     },
+     "SAC": {
+      "n_solucoes": 6,
+      "pop_estimada": 248,
+      "pop_rural": 242,
+      "pop_urbana": 6
+     },
+     "SAI": {
+      "n_solucoes": 17,
+      "pop_estimada": 382,
+      "pop_rural": 79,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAC": {
+       "n": 6,
+       "fora": 1
+      },
+      "SAI": {
+       "n": 106,
+       "fora": 57
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAC": {
+       "n": 6,
+       "fora": 4
+      },
+      "SAI": {
+       "n": 106,
+       "fora": 89
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 137,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 6,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 106,
+       "fora": 8
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 136,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 50,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Cambira",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 7533,
+      "pop_rural": 0,
+      "pop_urbana": 7533
+     },
+     "SAC": {
+      "n_solucoes": 14,
+      "pop_estimada": 42,
+      "pop_rural": 30,
+      "pop_urbana": 12
+     },
+     "SAI": {
+      "n_solucoes": 11,
+      "pop_estimada": 617,
+      "pop_rural": 0,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAC": {
+       "n": 13,
+       "fora": 4
+      },
+      "SAI": {
+       "n": 88,
+       "fora": 48
+      }
+     },
+     "Coliformes totais": {
+      "SAC": {
+       "n": 13,
+       "fora": 7
+      },
+      "SAI": {
+       "n": 88,
+       "fora": 76
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 99,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 13,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 88,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 99,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 50,
+       "fora": 0
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4112108",
   "nome": "Jandaia do Sul",

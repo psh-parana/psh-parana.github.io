@@ -134,5 +134,9 @@
  "adapar_receit": {
   "cit": "ADAPAR, SIAGRO",
   "ref": "AGÊNCIA DE DEFESA AGROPECUÁRIA DO PARANÁ (ADAPAR). Receituários agronômicos de agrotóxicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação por perímetro sem ponto, produtor ou imóvel (LGPD) pelo IDR-Paraná, 2026."
+ },
+ "sisagua": {
+  "cit": "MS/Vigiagua, SISAGUA",
+  "ref": "BRASIL. Ministério da Saúde. Programa Nacional de Vigilância da Qualidade da Água para Consumo Humano (Vigiagua): SISAGUA, cadastros de pontos de captação, população abastecida e tratamento, e vigilância de parâmetros básicos. Dados abertos, Portal de Dados Abertos do SUS, acesso em 1 dez. 2026; tratamento IDR-Paraná."
  }
 }

@@ -432,6 +432,51 @@ def contexto_municipal(cod_ibge, nome_mun, cache, sem_api):
 
 
 _VBP = {}
+SISAGUA = REPO / ".cache" / "sisagua"
+PARAM_SISAGUA = ["Escherichia coli", "Coliformes totais", "Turbidez (uT)", "Cloro residual livre (mg/L)", "Fluoreto (mg/L)"]
+
+
+def sisagua(ID, per_geom, D):
+    """Vigiagua/SISAGUA (scripts/sisagua.py): captações públicas no perímetro (+1 km) e agregados dos municípios inteiros."""
+    cf, mf = SISAGUA / "captacoes_saa_pr.parquet", SISAGUA / "municipios.json"
+    if not (cf.exists() and mf.exists()):
+        print("  [sisagua] rode scripts/sisagua.py antes"); return
+    cap = gpd.read_parquet(cf)
+    zona = gpd.GeoSeries([per_geom], crs=CRS_GEO).to_crs(CRS_UTM).buffer(1000).to_crs(CRS_GEO).iloc[0]
+    c = cap[cap.within(zona)].copy()
+    c["dentro"] = c.within(per_geom)
+    c = c.sort_values(["tipo_captacao", "vazao_captada"], ascending=[False, False])
+    campos = ["manancial", "tipo_captacao", "sistema", "operador", "municipio", "outorga", "vazao_captada", "pop_abastecida_sistema", "filtracao", "dentro", "lat", "lon"]
+    sup = c[c["tipo_captacao"] == "Superficial"]
+    M = json.loads(mf.read_text(encoding="utf-8"))
+    muns, tot_ab, vig = [], {}, {}
+    for m in ID["municipios"]:
+        x = M.get(str(m["cod"])[:6], {})
+        ab = x.get("abastecimento", {})
+        for tp, v in ab.items():
+            t = tot_ab.setdefault(tp, {"n_solucoes": 0, "pop_estimada": 0, "pop_rural": 0})
+            for k in t: t[k] += v.get(k, 0)
+        linha = {"nome": m["nome"], "abastecimento": ab, "vigilancia": {}}
+        for par in PARAM_SISAGUA:
+            for tp, v in (x.get("vigilancia", {}).get(par) or {}).items():
+                tv = vig.setdefault(par, {}).setdefault(tp, {"n": 0, "fora": 0}); tv["n"] += v["n"]; tv["fora"] += v["fora"]
+                linha["vigilancia"].setdefault(par, {})[tp] = v if v["n"] >= MIN_AGREG else {"n": None, "faixa": f"<{MIN_AGREG}"}
+        muns.append(linha)
+    for par in vig:  # LGPD: poucas amostras de solução individual não aparecem
+        for tp, v in vig[par].items():
+            v["pct_fora"] = r2(100 * v["fora"] / v["n"]) if v["n"] >= MIN_AGREG else None
+            if v["n"] < MIN_AGREG: vig[par][tp] = {"n": None, "faixa": f"<{MIN_AGREG}"}
+    ano = next((x.get("ano_vigilancia") for x in M.values() if x.get("ano_vigilancia")), None)
+    D["sisagua"] = {"captacoes": [{k: (r2(r[k]) if isinstance(r[k], float) else r[k]) for k in campos} for _, r in c.iterrows()],
+                    "n_captacoes_superficiais": int(len(sup)), "n_pocos_saa": int((c["tipo_captacao"] != "Superficial").sum()),
+                    "mananciais_captados": sorted(sup["manancial"].dropna().unique().tolist()),
+                    "abastecimento_municipios": tot_ab, "vigilancia_municipios": vig, "por_municipio": muns,
+                    "ano_vigilancia": ano, "ano_cadastro": next((x.get("ano_cadastro") for x in M.values() if x.get("ano_cadastro")), None),
+                    "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+                    "nota": ("Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. "
+                             "Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, "
+                             "cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; "
+                             "SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna).")}
 
 
 def vbp_produtos(ID):
@@ -563,6 +608,7 @@ def coletar(area, out, sem_api):
     coletar_privados(per_geom, D, total)
     D["municipios_area"] = resumo_municipios(ID)
     D["vbp_produtos"] = vbp_produtos(ID)
+    sisagua(ID, per_geom, D)
     D["municipio"] = contexto_municipal(ID["CodIBGE"], ID["NomeMunicipio"], cache, sem_api)
     D["clima"] = clima(ID, cache) if not sem_api else {}
     return D, L, per

@@ -21,6 +21,8 @@
       <li>Bases oficiais tratadas pelo IDR-Paraná (municípios IBGE, UCs, terras indígenas, quilombolas, faxinais, assentamentos, pivôs, rodovias, ferrovias, estradas OSM, rede de distribuição e transmissão, usinas, subestações, armazéns, CEASAs, equipamentos SUAS, ADAPAR, conectividade, GD solar, ottobacias, CAR SICAR/SFB) recortadas pela união das áreas. O CAR entra só agregado por bacia, sem polígono de imóvel.</li>
       <li>Bases estaduais por bacia: uso e cobertura da terra IAT 2012-2016 (nível II), rede hidrográfica ottocodificada IAT 2020, solos EMBRAPA/IAPAR 1:250.000. Nascentes derivadas do início dos trechos de 1ª ordem; APP mínima de 30 m dos cursos d'água e 50 m das nascentes (Lei 12.651/2012).</li>
       <li>Relevo: MDE ALOS PALSAR 12,5 m. Declividade e faixas de altitude a 25 m (sieve de 0,5 ha), curvas de 20 m, e modelo de escoamento D8 a 30 m (WhiteboxTools): caminhos da enxurrada, estradas cortando a enxurrada (mais de 5 ha a montante) e depressões. É um modelo pelo relevo, não um laudo.</li>
+      <li>Água para consumo humano: Vigiagua/SISAGUA (Ministério da Saúde, dados abertos). Captações de sistemas públicos com vazão, operador, outorga e população abastecida; formas de abastecimento (sistema público, solução coletiva e individual) e amostras de vigilância fora do padrão da Portaria GM/MS 888/2021, somadas por município. Soluções individuais e coletivas entram só agregadas.</li>
+      <li>Também do GeoPR (IAT): finalidade das outorgas SIGARH, licenças ambientais, estações de coleta de água, litologia e geomorfologia (ZEE-PR). Agrotóxicos: receituários agronômicos da ADAPAR (SIAGRO) agregados por classe e ingrediente.</li>
       <li>Camadas do GeoPR ao vivo no mapa (outorgas, licenciamento, nascentes FBDS, solos, litologia, geomorfologia, curvas 1:50.000), sem recorte.</li>
       <li>Toda feição publicada traz o campo <code>areas</code> com as áreas que intercepta; o filtro do mapa usa esse campo. Armazenamento em SIRGAS 2000 (EPSG:4674); áreas e extensões em SIRGAS 2000 / UTM 22S (EPSG:31982).</li>
     </ul>
@@ -32,6 +34,7 @@
     <pre style="background:#fff;border:1px solid var(--linha);padding:12px;border-radius:8px;overflow:auto">py -3.12 scripts/areas.py
 py -3.12 scripts/recortar.py
 py -3.12 scripts/relevo.py
+py -3.12 scripts/sisagua.py
 py -3.12 scripts/caracterizar.py --todas
 py -3.12 scripts/caracterizar_docx.py --todas
 py -3.12 scripts/publicar.py</pre>

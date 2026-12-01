@@ -174,6 +174,28 @@ def gerar(pasta):
                 [[e["codigo"], e["corpo_hidrico"], e["local"], e["municipio"], "dentro" if e["dentro"] else "até 2 km"] for e in eq["lista"]], C("estacoes_iat"))
         P(("Nenhuma estação de coleta de água do IAT dentro do perímetro ou a até 2 km. " if not eq.get("n") else "")
           + f"Os laudos de qualidade da água não estão no serviço público; devem ser pedidos ao IAT e à Sanepar {C('estacoes_iat')}.")
+    S = D.get("sisagua") or {}
+    if S:
+        TPN = {"SAA": "sistema público (SAA)", "SAC": "solução coletiva (SAC)", "SAI": "solução individual (SAI)"}
+        cp = S.get("captacoes") or []
+        if cp:
+            sup = [c for c in cp if c["tipo_captacao"] == "Superficial"]
+            P(f"Captações para abastecimento. O SISAGUA registra {len(sup)} captação(ões) superficial(is) e {S.get('n_pocos_saa', 0)} poço(s) de sistemas públicos no perímetro ou a até 1 km"
+              + (": " + "; ".join(f"{c['manancial']} ({c['sistema']}, {c['operador']}, {n(c['vazao_captada'],1)} L/s captados, sistema com {n(c['pop_abastecida_sistema'])} pessoas)" for c in sup[:4]) if sup else "")
+              + f" {C('sisagua')}.")
+            TAB("Captações de sistemas públicos de abastecimento (SISAGUA)", ["Manancial", "Captação", "Sistema", "Operador", "Vazão (L/s)", "Pop. do sistema", "Outorga", "Posição"],
+                [[c["manancial"], c["tipo_captacao"], c["sistema"], c["operador"], n(c["vazao_captada"], 1), n(c["pop_abastecida_sistema"]), c["outorga"] or "n.d.", "dentro" if c["dentro"] else "até 1 km"] for c in cp[:25]],
+                C("sisagua"))
+        else:
+            P(f"O SISAGUA não registra captação de sistema público no perímetro ou a até 1 km {C('sisagua')}.")
+        ab = S.get("abastecimento_municipios") or {}
+        if ab:
+            P(f"Formas de abastecimento nos municípios da área ({S.get('ano_cadastro')}): " + "; ".join(f"{TPN[t]}: {n(v['n_solucoes'])} sistemas/soluções, {n(v['pop_estimada'])} pessoas ({n(v['pop_rural'])} rurais)" for t, v in ab.items() if t in TPN) + f" {C('sisagua')}.")
+        vg = S.get("vigilancia_municipios") or {}
+        if vg:
+            cel = lambda v: "n.d." if not v else ("<3 amostras" if v.get("faixa") else f"{pc(v['pct_fora'])} ({v['fora']}/{v['n']})")
+            TAB(f"Qualidade da água para consumo humano: amostras fora do padrão nos municípios da área, Vigiagua {S.get('ano_vigilancia')}", ["Parâmetro", "SAA", "SAC", "SAI"],
+                [[p] + [cel(v.get(t)) for t in ("SAA", "SAC", "SAI")] for p, v in vg.items()], f"{C('sisagua')}. {S.get('nota', '')}")
     fatos("governanca"); P(narr("governanca")); fatos("programas")
 
     H("4. Meio físico")

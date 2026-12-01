@@ -857,6 +857,323 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": "Rio Pirapo",
+    "tipo_captacao": "Superficial",
+    "sistema": "APUCARANA UT0081",
+    "operador": "SANEPAR",
+    "municipio": "Apucarana",
+    "outorga": "Sim",
+    "vazao_captada": 260.0,
+    "pop_abastecida_sistema": 83277.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.5,
+    "lon": -51.5
+   },
+   {
+    "manancial": "Ribeirao Caviuna",
+    "tipo_captacao": "Superficial",
+    "sistema": "APUCARANA UT0081",
+    "operador": "SANEPAR",
+    "municipio": "Apucarana",
+    "outorga": "Sim",
+    "vazao_captada": 260.0,
+    "pop_abastecida_sistema": 83277.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.49,
+    "lon": -51.5
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "APUCARANA UT0082",
+    "operador": "SANEPAR",
+    "municipio": "Apucarana",
+    "outorga": "Sim",
+    "vazao_captada": 20.0,
+    "pop_abastecida_sistema": 1233.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.53,
+    "lon": -51.44
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "NOVO HORIZONTE",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 14.7,
+    "pop_abastecida_sistema": 3742.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.48,
+    "lon": -51.47
+   }
+  ],
+  "n_captacoes_superficiais": 2,
+  "n_pocos_saa": 2,
+  "mananciais_captados": [
+   "Ribeirao Caviuna",
+   "Rio Pirapo"
+  ],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 4,
+    "pop_estimada": 185070,
+    "pop_rural": 0
+   },
+   "SAC": {
+    "n_solucoes": 57,
+    "pop_estimada": 1007,
+    "pop_rural": 137
+   },
+   "SAI": {
+    "n_solucoes": 30,
+    "pop_estimada": 1032,
+    "pop_rural": 295
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": null,
+     "faixa": "<3"
+    },
+    "SAC": {
+     "n": 239,
+     "fora": 67,
+     "pct_fora": 28.03
+    },
+    "SAI": {
+     "n": 221,
+     "fora": 78,
+     "pct_fora": 35.29
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": null,
+     "faixa": "<3"
+    },
+    "SAC": {
+     "n": 239,
+     "fora": 132,
+     "pct_fora": 55.23
+    },
+    "SAI": {
+     "n": 221,
+     "fora": 194,
+     "pct_fora": 87.78
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 463,
+     "fora": 4,
+     "pct_fora": 0.86
+    },
+    "SAC": {
+     "n": 226,
+     "fora": 3,
+     "pct_fora": 1.33
+    },
+    "SAI": {
+     "n": 217,
+     "fora": 4,
+     "pct_fora": 1.84
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 466,
+     "fora": 30,
+     "pct_fora": 6.44
+    },
+    "SAC": {
+     "n": 183,
+     "fora": 163,
+     "pct_fora": 89.07
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 171,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Arapongas",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 3,
+      "pop_estimada": 101793,
+      "pop_rural": 0,
+      "pop_urbana": 101793
+     },
+     "SAC": {
+      "n_solucoes": 35,
+      "pop_estimada": 1006,
+      "pop_rural": 136,
+      "pop_urbana": 870
+     },
+     "SAI": {
+      "n_solucoes": 27,
+      "pop_estimada": 979,
+      "pop_rural": 295,
+      "pop_urbana": 147
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAC": {
+       "n": 60,
+       "fora": 12
+      },
+      "SAI": {
+       "n": 164,
+       "fora": 39
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAC": {
+       "n": 60,
+       "fora": 31
+      },
+      "SAI": {
+       "n": 164,
+       "fora": 139
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 231,
+       "fora": 4
+      },
+      "SAC": {
+       "n": 74,
+       "fora": 3
+      },
+      "SAI": {
+       "n": 164,
+       "fora": 4
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 230,
+       "fora": 7
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 5
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 97,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Apucarana",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 83277,
+      "pop_rural": 0,
+      "pop_urbana": 83277
+     },
+     "SAC": {
+      "n_solucoes": 22,
+      "pop_estimada": 1,
+      "pop_rural": 1,
+      "pop_urbana": 0
+     },
+     "SAI": {
+      "n_solucoes": 3,
+      "pop_estimada": 53,
+      "pop_rural": 0,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAC": {
+       "n": 179,
+       "fora": 55
+      },
+      "SAI": {
+       "n": 57,
+       "fora": 39
+      }
+     },
+     "Coliformes totais": {
+      "SAC": {
+       "n": 179,
+       "fora": 101
+      },
+      "SAI": {
+       "n": 57,
+       "fora": 55
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 232,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 152,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 53,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 236,
+       "fora": 23
+      },
+      "SAC": {
+       "n": 178,
+       "fora": 158
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 74,
+       "fora": 0
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4101507",
   "nome": "Arapongas",

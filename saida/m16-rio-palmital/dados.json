@@ -650,6 +650,317 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PARAISO DO NORTE UT0241",
+    "operador": "SANEPAR",
+    "municipio": "Paraiso Do Norte",
+    "outorga": "Sim",
+    "vazao_captada": 17.0,
+    "pop_abastecida_sistema": 3240.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.28,
+    "lon": -52.59
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PARAISO DO NORTE UT0241",
+    "operador": "SANEPAR",
+    "municipio": "Paraiso Do Norte",
+    "outorga": "Sim",
+    "vazao_captada": 9.62,
+    "pop_abastecida_sistema": 3240.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.29,
+    "lon": -52.59
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PARAISO DO NORTE UT0241",
+    "operador": "SANEPAR",
+    "municipio": "Paraiso Do Norte",
+    "outorga": "Sim",
+    "vazao_captada": 8.0,
+    "pop_abastecida_sistema": 3240.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.29,
+    "lon": -52.59
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PARAISO DO NORTE UT0241",
+    "operador": "SANEPAR",
+    "municipio": "Paraiso Do Norte",
+    "outorga": "Sim",
+    "vazao_captada": 4.87,
+    "pop_abastecida_sistema": 3240.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.29,
+    "lon": -52.59
+   }
+  ],
+  "n_captacoes_superficiais": 0,
+  "n_pocos_saa": 4,
+  "mananciais_captados": [],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 3,
+    "pop_estimada": 4582,
+    "pop_rural": 0
+   },
+   "SAC": {
+    "n_solucoes": 6,
+    "pop_estimada": 1465,
+    "pop_rural": 952
+   },
+   "SAI": {
+    "n_solucoes": 45,
+    "pop_estimada": 768,
+    "pop_rural": 587
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 12,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 15,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 175,
+     "fora": 34,
+     "pct_fora": 19.43
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 12,
+     "fora": 1,
+     "pct_fora": 8.33
+    },
+    "SAC": {
+     "n": 15,
+     "fora": 2,
+     "pct_fora": 13.33
+    },
+    "SAI": {
+     "n": 175,
+     "fora": 116,
+     "pct_fora": 66.29
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 132,
+     "fora": 1,
+     "pct_fora": 0.76
+    },
+    "SAC": {
+     "n": 14,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 176,
+     "fora": 3,
+     "pct_fora": 1.7
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 406,
+     "fora": 16,
+     "pct_fora": 3.94
+    },
+    "SAC": {
+     "n": null,
+     "faixa": "<3"
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 106,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": null,
+     "faixa": "<3"
+    },
+    "SAI": {
+     "n": null,
+     "faixa": "<3"
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Paraíso do Norte",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 4320,
+      "pop_rural": 0,
+      "pop_urbana": 4320
+     },
+     "SAC": {
+      "n_solucoes": 4,
+      "pop_estimada": 1457,
+      "pop_rural": 944,
+      "pop_urbana": 513
+     },
+     "SAI": {
+      "n_solucoes": 27,
+      "pop_estimada": 589,
+      "pop_rural": 584,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 12,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 15,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 76,
+       "fora": 21
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 12,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 15,
+       "fora": 2
+      },
+      "SAI": {
+       "n": 76,
+       "fora": 62
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 132,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 14,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 77,
+       "fora": 1
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 274,
+       "fora": 2
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 51,
+       "fora": 0
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAI": {
+       "n": null,
+       "faixa": "<3"
+      }
+     }
+    }
+   },
+   {
+    "nome": "Tamboara",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 262,
+      "pop_rural": 0,
+      "pop_urbana": 262
+     },
+     "SAC": {
+      "n_solucoes": 2,
+      "pop_estimada": 8,
+      "pop_rural": 8,
+      "pop_urbana": 0
+     },
+     "SAI": {
+      "n_solucoes": 18,
+      "pop_estimada": 179,
+      "pop_rural": 3,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAI": {
+       "n": 99,
+       "fora": 13
+      }
+     },
+     "Coliformes totais": {
+      "SAI": {
+       "n": 99,
+       "fora": 54
+      }
+     },
+     "Turbidez (uT)": {
+      "SAI": {
+       "n": 99,
+       "fora": 2
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 132,
+       "fora": 14
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 55,
+       "fora": 0
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4118006",
   "nome": "Paraíso do Norte",

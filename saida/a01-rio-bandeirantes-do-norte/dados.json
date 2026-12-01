@@ -1472,6 +1472,2162 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": "Ribeirao Ema",
+    "tipo_captacao": "Superficial",
+    "sistema": "ROLANDIA UT2301",
+    "operador": "SANEPAR",
+    "municipio": "Rolandia",
+    "outorga": "Sim",
+    "vazao_captada": 141.6,
+    "pop_abastecida_sistema": 55200.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.31,
+    "lon": -51.42
+   },
+   {
+    "manancial": "Ribeirao Jau",
+    "tipo_captacao": "Superficial",
+    "sistema": "ROLANDIA UT2301",
+    "operador": "SANEPAR",
+    "municipio": "Rolandia",
+    "outorga": "Sim",
+    "vazao_captada": 36.1,
+    "pop_abastecida_sistema": 55200.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.28,
+    "lon": -51.45
+   },
+   {
+    "manancial": "Rio Noitimbo",
+    "tipo_captacao": "Superficial",
+    "sistema": "ASTORGA UT0111",
+    "operador": "SANEPAR",
+    "municipio": "Astorga",
+    "outorga": "Sim",
+    "vazao_captada": 20.75,
+    "pop_abastecida_sistema": 22961.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.24,
+    "lon": -51.62
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PITANGUEIRAS SAAE",
+    "operador": null,
+    "municipio": "Pitangueiras",
+    "outorga": "Sim",
+    "vazao_captada": 44.3,
+    "pop_abastecida_sistema": 2728.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.24,
+    "lon": -51.58
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "MADRE RAFAELA YBARRA",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 38.89,
+    "pop_abastecida_sistema": 4886.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.29,
+    "lon": -51.48
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SANTA FE UT2401",
+    "operador": "SANEPAR",
+    "municipio": "Santa Fe",
+    "outorga": "Sim",
+    "vazao_captada": 36.34,
+    "pop_abastecida_sistema": 10640.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.05,
+    "lon": -51.8
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CAIXA MARTELO",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 25.0,
+    "pop_abastecida_sistema": 2839.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.29,
+    "lon": -51.47
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA COLORADO",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Sim",
+    "vazao_captada": 22.0,
+    "pop_abastecida_sistema": 17371.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -22.84,
+    "lon": -51.96
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SANTA FE UT2401",
+    "operador": "SANEPAR",
+    "municipio": "Santa Fe",
+    "outorga": "Sim",
+    "vazao_captada": 21.12,
+    "pop_abastecida_sistema": 10640.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.03,
+    "lon": -51.79
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "RESERVATORIO RESIDENCIAIS",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 20.0,
+    "pop_abastecida_sistema": 2047.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.28,
+    "lon": -51.46
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CJ JOAO OLIMPIO DA ROCHA",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 20.0,
+    "pop_abastecida_sistema": 792.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.29,
+    "lon": -51.48
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "RESERVATORIO CAMPO",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 15.28,
+    "pop_abastecida_sistema": 4755.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.29,
+    "lon": -51.48
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PARQUE DA UVA",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 15.0,
+    "pop_abastecida_sistema": 1277.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.3,
+    "lon": -51.46
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "RESERVATORIO ZAMBALDI",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 15.0,
+    "pop_abastecida_sistema": 1968.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.28,
+    "lon": -51.48
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PITANGUEIRAS SAAE",
+    "operador": null,
+    "municipio": "Pitangueiras",
+    "outorga": "Sim",
+    "vazao_captada": 14.76,
+    "pop_abastecida_sistema": 2728.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.23,
+    "lon": -51.58
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "GUARACI UT1111",
+    "operador": "SANEPAR",
+    "municipio": "Guaraci",
+    "outorga": "Sim",
+    "vazao_captada": 13.9,
+    "pop_abastecida_sistema": 3900.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -22.99,
+    "lon": -51.67
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PITANGUEIRAS SAAE",
+    "operador": null,
+    "municipio": "Pitangueiras",
+    "outorga": "Sim",
+    "vazao_captada": 13.9,
+    "pop_abastecida_sistema": 2728.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.24,
+    "lon": -51.58
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "JUSSIARA",
+    "operador": null,
+    "municipio": "Kalore",
+    "outorga": "Não",
+    "vazao_captada": 13.0,
+    "pop_abastecida_sistema": 461.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.0,
+    "lon": -51.83
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA COLORADO",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Sim",
+    "vazao_captada": 13.0,
+    "pop_abastecida_sistema": 17371.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -22.82,
+    "lon": -51.97
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA COLORADO",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Sim",
+    "vazao_captada": 13.0,
+    "pop_abastecida_sistema": 17371.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -22.84,
+    "lon": -51.96
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "MADRE RAFAELA YBARRA",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 12.5,
+    "pop_abastecida_sistema": 4886.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.29,
+    "lon": -51.47
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "JAGUAPITA SAMAE",
+    "operador": null,
+    "municipio": "Jaguapita",
+    "outorga": "Sim",
+    "vazao_captada": 12.5,
+    "pop_abastecida_sistema": 15179.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.1,
+    "lon": -51.54
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ASTORGA UT0111",
+    "operador": "SANEPAR",
+    "municipio": "Astorga",
+    "outorga": "Sim",
+    "vazao_captada": 12.48,
+    "pop_abastecida_sistema": 22961.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.24,
+    "lon": -51.66
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "RESERVATORIO CSU",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 12.0,
+    "pop_abastecida_sistema": 1500.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.29,
+    "lon": -51.47
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "NOVO HORIZONTE",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 11.11,
+    "pop_abastecida_sistema": 3742.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.28,
+    "lon": -51.47
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA COLORADO",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Sim",
+    "vazao_captada": 11.0,
+    "pop_abastecida_sistema": 17371.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -22.83,
+    "lon": -51.97
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA COLORADO",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Sim",
+    "vazao_captada": 11.0,
+    "pop_abastecida_sistema": 17371.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -22.83,
+    "lon": -51.97
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA COLORADO",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Sim",
+    "vazao_captada": 11.0,
+    "pop_abastecida_sistema": 17371.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -22.83,
+    "lon": -51.97
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA COLORADO",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Sim",
+    "vazao_captada": 10.0,
+    "pop_abastecida_sistema": 17371.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -22.84,
+    "lon": -51.97
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "JARDIM HAMADA",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 9.44,
+    "pop_abastecida_sistema": 3552.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.29,
+    "lon": -51.48
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "RESERVATORIO IBC",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Sim",
+    "vazao_captada": 9.44,
+    "pop_abastecida_sistema": 1196.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.28,
+    "lon": -51.48
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ASTORGA UT0111",
+    "operador": "SANEPAR",
+    "municipio": "Astorga",
+    "outorga": "Sim",
+    "vazao_captada": 9.41,
+    "pop_abastecida_sistema": 22961.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.23,
+    "lon": -51.65
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "JAGUAPITA SAMAE",
+    "operador": null,
+    "municipio": "Jaguapita",
+    "outorga": "Sim",
+    "vazao_captada": 9.3,
+    "pop_abastecida_sistema": 15179.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.11,
+    "lon": -51.53
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CAMPINHO UT8011",
+    "operador": "SANEPAR",
+    "municipio": "Arapongas",
+    "outorga": "Sim",
+    "vazao_captada": 9.16,
+    "pop_abastecida_sistema": 390.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.35,
+    "lon": -51.48
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ASTORGA UT0111",
+    "operador": "SANEPAR",
+    "municipio": "Astorga",
+    "outorga": "Sim",
+    "vazao_captada": 9.07,
+    "pop_abastecida_sistema": 22961.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.22,
+    "lon": -51.65
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA ALTO ALEGRE",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Não",
+    "vazao_captada": 9.0,
+    "pop_abastecida_sistema": 1932.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -22.9,
+    "lon": -51.89
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ROLANDIA UT2301",
+    "operador": "SANEPAR",
+    "municipio": "Rolandia",
+    "outorga": "Sim",
+    "vazao_captada": 8.8,
+    "pop_abastecida_sistema": 55200.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.33,
+    "lon": -51.41
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "AMERICA",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 8.5,
+    "pop_abastecida_sistema": 1920.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.28,
+    "lon": -51.48
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "LOBATO SAA",
+    "operador": null,
+    "municipio": "Lobato",
+    "outorga": "Não",
+    "vazao_captada": 8.33,
+    "pop_abastecida_sistema": 3206.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -22.99,
+    "lon": -51.94
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA ALTO ALEGRE",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Não",
+    "vazao_captada": 8.0,
+    "pop_abastecida_sistema": 1932.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -22.9,
+    "lon": -51.89
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SABAUDIA UT2331",
+    "operador": "SANEPAR",
+    "municipio": "Arapongas",
+    "outorga": "Sim",
+    "vazao_captada": 7.5,
+    "pop_abastecida_sistema": 6027.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.35,
+    "lon": -51.46
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SABAUDIA UT2331",
+    "operador": "SANEPAR",
+    "municipio": "Sabaudia",
+    "outorga": "Sim",
+    "vazao_captada": 7.0,
+    "pop_abastecida_sistema": 6027.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.32,
+    "lon": -51.55
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA COLORADO",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Sim",
+    "vazao_captada": 7.0,
+    "pop_abastecida_sistema": 17371.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -22.83,
+    "lon": -51.97
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA COLORADO",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Não",
+    "vazao_captada": 7.0,
+    "pop_abastecida_sistema": 17371.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -22.83,
+    "lon": -51.97
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA COLORADO",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Sim",
+    "vazao_captada": 7.0,
+    "pop_abastecida_sistema": 17371.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -22.84,
+    "lon": -51.97
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ASTORGA UT0111",
+    "operador": "SANEPAR",
+    "municipio": "Astorga",
+    "outorga": "Sim",
+    "vazao_captada": 6.04,
+    "pop_abastecida_sistema": 22961.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.24,
+    "lon": -51.67
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA ALTO ALEGRE",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Sim",
+    "vazao_captada": 6.0,
+    "pop_abastecida_sistema": 1932.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -22.9,
+    "lon": -51.89
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "JOAO DE BARRO ESCOLA",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 6.0,
+    "pop_abastecida_sistema": 908.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.28,
+    "lon": -51.49
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PLANALTO ESCOLA",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 6.0,
+    "pop_abastecida_sistema": 3011.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.28,
+    "lon": -51.48
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "JARDIM SAO PEDRO",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 6.0,
+    "pop_abastecida_sistema": 1255.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.28,
+    "lon": -51.48
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SANTA FE UT2401",
+    "operador": "SANEPAR",
+    "municipio": "Santa Fe",
+    "outorga": "Sim",
+    "vazao_captada": 5.97,
+    "pop_abastecida_sistema": 10640.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.04,
+    "lon": -51.81
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "JALOTO",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 5.6,
+    "pop_abastecida_sistema": 50.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.28,
+    "lon": -51.5
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "RESERVATORIO CAMPO",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 5.56,
+    "pop_abastecida_sistema": 4755.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.29,
+    "lon": -51.47
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "MADRE RAFAELA YBARRA",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 5.56,
+    "pop_abastecida_sistema": 4886.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.29,
+    "lon": -51.47
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "MINASGAS",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 5.56,
+    "pop_abastecida_sistema": 1395.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.28,
+    "lon": -51.49
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SANTA ZELIA UT6241",
+    "operador": "SANEPAR",
+    "municipio": "Astorga",
+    "outorga": "Sim",
+    "vazao_captada": 4.45,
+    "pop_abastecida_sistema": 2232.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.18,
+    "lon": -51.68
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ASTORGA UT0111",
+    "operador": "SANEPAR",
+    "municipio": "Astorga",
+    "outorga": "Não",
+    "vazao_captada": 4.44,
+    "pop_abastecida_sistema": 22961.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.23,
+    "lon": -51.66
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SANTA FE UT2401",
+    "operador": "SANEPAR",
+    "municipio": "Santa Fe",
+    "outorga": "Sim",
+    "vazao_captada": 4.25,
+    "pop_abastecida_sistema": 10640.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.04,
+    "lon": -51.79
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ALTO CAFEZAL",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 4.2,
+    "pop_abastecida_sistema": 285.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.27,
+    "lon": -51.5
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "LOBATO SAA",
+    "operador": null,
+    "municipio": "Lobato",
+    "outorga": "Não",
+    "vazao_captada": 4.16,
+    "pop_abastecida_sistema": 3206.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.01,
+    "lon": -51.95
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ICARA UT7411",
+    "operador": "SANEPAR",
+    "municipio": "Astorga",
+    "outorga": "Sim",
+    "vazao_captada": 3.93,
+    "pop_abastecida_sistema": 798.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.17,
+    "lon": -51.64
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PARQUE DA UVA",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 3.89,
+    "pop_abastecida_sistema": 1277.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.29,
+    "lon": -51.46
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "RESERVATORIO CAMPO",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 3.33,
+    "pop_abastecida_sistema": 4755.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.29,
+    "lon": -51.47
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SABAUDIA UT2331",
+    "operador": "SANEPAR",
+    "municipio": "Sabaudia",
+    "outorga": "Não",
+    "vazao_captada": 3.2,
+    "pop_abastecida_sistema": 6027.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.32,
+    "lon": -51.55
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA COLORADO",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Não",
+    "vazao_captada": 3.0,
+    "pop_abastecida_sistema": 17371.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -22.83,
+    "lon": -51.96
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAA COLORADO",
+    "operador": null,
+    "municipio": "Colorado",
+    "outorga": "Sim",
+    "vazao_captada": 3.0,
+    "pop_abastecida_sistema": 17371.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -22.83,
+    "lon": -51.97
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ROLANDIA UT2301",
+    "operador": "SANEPAR",
+    "municipio": "Rolandia",
+    "outorga": "Sim",
+    "vazao_captada": 2.9,
+    "pop_abastecida_sistema": 55200.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.31,
+    "lon": -51.38
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "YAMANAKA",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 2.78,
+    "pop_abastecida_sistema": 1141.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.28,
+    "lon": -51.49
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SANTA FE DO PIRAPO SAA",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 2.78,
+    "pop_abastecida_sistema": 167.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.22,
+    "lon": -51.48
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "MADRE RAFAELA YBARRA",
+    "operador": null,
+    "municipio": "Marialva",
+    "outorga": "Não",
+    "vazao_captada": 2.1,
+    "pop_abastecida_sistema": 4886.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.29,
+    "lon": -51.48
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ASTORGA UT0111",
+    "operador": "SANEPAR",
+    "municipio": "Astorga",
+    "outorga": "Sim",
+    "vazao_captada": 1.92,
+    "pop_abastecida_sistema": 22961.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.22,
+    "lon": -51.67
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CAMPINHO UT8011",
+    "operador": "SANEPAR",
+    "municipio": "Arapongas",
+    "outorga": "Sim",
+    "vazao_captada": 1.81,
+    "pop_abastecida_sistema": 390.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.35,
+    "lon": -51.48
+   }
+  ],
+  "n_captacoes_superficiais": 3,
+  "n_pocos_saa": 69,
+  "mananciais_captados": [
+   "Ribeirao Ema",
+   "Ribeirao Jau",
+   "Rio Noitimbo"
+  ],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 28,
+    "pop_estimada": 266413,
+    "pop_rural": 716
+   },
+   "SAC": {
+    "n_solucoes": 112,
+    "pop_estimada": 3223,
+    "pop_rural": 818
+   },
+   "SAI": {
+    "n_solucoes": 115,
+    "pop_estimada": 5067,
+    "pop_rural": 3802
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 843,
+     "fora": 6,
+     "pct_fora": 0.71
+    },
+    "SAI": {
+     "n": 539,
+     "fora": 159,
+     "pct_fora": 29.5
+    },
+    "SAC": {
+     "n": 171,
+     "fora": 20,
+     "pct_fora": 11.7
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 843,
+     "fora": 52,
+     "pct_fora": 6.17
+    },
+    "SAI": {
+     "n": 539,
+     "fora": 398,
+     "pct_fora": 73.84
+    },
+    "SAC": {
+     "n": 171,
+     "fora": 73,
+     "pct_fora": 42.69
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 1675,
+     "fora": 19,
+     "pct_fora": 1.13
+    },
+    "SAI": {
+     "n": 539,
+     "fora": 14,
+     "pct_fora": 2.6
+    },
+    "SAC": {
+     "n": 225,
+     "fora": 3,
+     "pct_fora": 1.33
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 1675,
+     "fora": 55,
+     "pct_fora": 3.28
+    },
+    "SAC": {
+     "n": 114,
+     "fora": 21,
+     "pct_fora": 18.42
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 796,
+     "fora": 4,
+     "pct_fora": 0.5
+    },
+    "SAI": {
+     "n": 245,
+     "fora": 1,
+     "pct_fora": 0.41
+    },
+    "SAC": {
+     "n": 66,
+     "fora": 1,
+     "pct_fora": 1.52
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Jaguapitã",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 15179,
+      "pop_rural": 0,
+      "pop_urbana": 15179
+     },
+     "SAC": {
+      "n_solucoes": 2,
+      "pop_estimada": 6,
+      "pop_rural": 0,
+      "pop_urbana": 6
+     },
+     "SAI": {
+      "n_solucoes": 7,
+      "pop_estimada": 133,
+      "pop_rural": 0,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 101,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 4,
+       "fora": 1
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 101,
+       "fora": 14
+      },
+      "SAI": {
+       "n": 4,
+       "fora": 4
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 101,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 4,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 93,
+       "fora": 5
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 101,
+       "fora": 4
+      },
+      "SAI": {
+       "n": 4,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Santa Fé",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 10640,
+      "pop_rural": 0,
+      "pop_urbana": 10640
+     },
+     "SAC": {
+      "n_solucoes": 4,
+      "pop_estimada": 115,
+      "pop_rural": 9,
+      "pop_urbana": 106
+     },
+     "SAI": {
+      "n_solucoes": 3,
+      "pop_estimada": 7,
+      "pop_rural": 4,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 64,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 29,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 21,
+       "fora": 0
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 63,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 29,
+       "fora": 9
+      },
+      "SAI": {
+       "n": 21,
+       "fora": 14
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 64,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 29,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 21,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 85,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 23,
+       "fora": 6
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 49,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 15,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 9,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Rolândia",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 3,
+      "pop_estimada": 58293,
+      "pop_rural": 0,
+      "pop_urbana": 58293
+     },
+     "SAC": {
+      "n_solucoes": 39,
+      "pop_estimada": 1294,
+      "pop_rural": 231,
+      "pop_urbana": 1063
+     },
+     "SAI": {
+      "n_solucoes": 7,
+      "pop_estimada": 2398,
+      "pop_rural": 2398,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 43,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 36,
+       "fora": 4
+      },
+      "SAI": {
+       "n": 128,
+       "fora": 67
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 44,
+       "fora": 6
+      },
+      "SAC": {
+       "n": 36,
+       "fora": 14
+      },
+      "SAI": {
+       "n": 128,
+       "fora": 109
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 196,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 71,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 128,
+       "fora": 4
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 196,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 64,
+       "fora": 7
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 44,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 39,
+       "fora": 1
+      },
+      "SAI": {
+       "n": 128,
+       "fora": 1
+      }
+     }
+    }
+   },
+   {
+    "nome": "Astorga",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 4,
+      "pop_estimada": 25991,
+      "pop_rural": 0,
+      "pop_urbana": 25991
+     },
+     "SAC": {
+      "n_solucoes": 5,
+      "pop_estimada": 15,
+      "pop_rural": 12,
+      "pop_urbana": 3
+     },
+     "SAI": {
+      "n_solucoes": 8,
+      "pop_estimada": 154,
+      "pop_rural": 154,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 114,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 9,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 10,
+       "fora": 3
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 114,
+       "fora": 2
+      },
+      "SAC": {
+       "n": 9,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 10,
+       "fora": 8
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 126,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 9,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 10,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 126,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 8,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 77,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 6,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Colorado",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 19303,
+      "pop_rural": 0,
+      "pop_urbana": 19303
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 125,
+       "fora": 0
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 125,
+       "fora": 9
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 98,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 126,
+       "fora": 1
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 85,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Munhoz de Melo",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 2876,
+      "pop_rural": 0,
+      "pop_urbana": 2876
+     },
+     "SAI": {
+      "n_solucoes": 12,
+      "pop_estimada": 131,
+      "pop_rural": 44,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 26,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 36,
+       "fora": 6
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 26,
+       "fora": 1
+      },
+      "SAI": {
+       "n": 36,
+       "fora": 23
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 162,
+       "fora": 12
+      },
+      "SAI": {
+       "n": 37,
+       "fora": 4
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 164,
+       "fora": 3
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 15,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 22,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Pitangueiras",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 2728,
+      "pop_rural": 0,
+      "pop_urbana": 2728
+     },
+     "SAC": {
+      "n_solucoes": 2,
+      "pop_estimada": 233,
+      "pop_rural": 233,
+      "pop_urbana": 0
+     },
+     "SAI": {
+      "n_solucoes": 3,
+      "pop_estimada": 22,
+      "pop_rural": 14,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 56,
+       "fora": 2
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAI": {
+       "n": 8,
+       "fora": 1
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 56,
+       "fora": 3
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAI": {
+       "n": 8,
+       "fora": 4
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 92,
+       "fora": 0
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAI": {
+       "n": 8,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 92,
+       "fora": 3
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 56,
+       "fora": 0
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAI": {
+       "n": 8,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Lobato",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 3206,
+      "pop_rural": 0,
+      "pop_urbana": 3206
+     },
+     "SAC": {
+      "n_solucoes": 1,
+      "pop_estimada": 0,
+      "pop_rural": 0,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 72,
+       "fora": 1
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 72,
+       "fora": 2
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 133,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 133,
+       "fora": 11
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 48,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Guaraci",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 4108,
+      "pop_rural": 0,
+      "pop_urbana": 4108
+     },
+     "SAI": {
+      "n_solucoes": 12,
+      "pop_estimada": 160,
+      "pop_rural": 3,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 39,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 31,
+       "fora": 10
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 39,
+       "fora": 1
+      },
+      "SAI": {
+       "n": 31,
+       "fora": 21
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 108,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 31,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 67,
+       "fora": 2
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 39,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 31,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Nossa Senhora das Graças",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 3354,
+      "pop_rural": 0,
+      "pop_urbana": 3354
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 72,
+       "fora": 1
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 72,
+       "fora": 12
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 102,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 102,
+       "fora": 14
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 48,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Sabáudia",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 6027,
+      "pop_rural": 0,
+      "pop_urbana": 6027
+     },
+     "SAC": {
+      "n_solucoes": 18,
+      "pop_estimada": 89,
+      "pop_rural": 77,
+      "pop_urbana": 12
+     },
+     "SAI": {
+      "n_solucoes": 24,
+      "pop_estimada": 244,
+      "pop_rural": 57,
+      "pop_urbana": 3
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAC": {
+       "n": 29,
+       "fora": 4
+      },
+      "SAI": {
+       "n": 77,
+       "fora": 25
+      }
+     },
+     "Coliformes totais": {
+      "SAC": {
+       "n": 29,
+       "fora": 18
+      },
+      "SAI": {
+       "n": 77,
+       "fora": 46
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 107,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 30,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 75,
+       "fora": 1
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 107,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 3
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 48,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Arapongas",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 3,
+      "pop_estimada": 101793,
+      "pop_rural": 0,
+      "pop_urbana": 101793
+     },
+     "SAC": {
+      "n_solucoes": 35,
+      "pop_estimada": 1006,
+      "pop_rural": 136,
+      "pop_urbana": 870
+     },
+     "SAI": {
+      "n_solucoes": 27,
+      "pop_estimada": 979,
+      "pop_rural": 295,
+      "pop_urbana": 147
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAC": {
+       "n": 60,
+       "fora": 12
+      },
+      "SAI": {
+       "n": 164,
+       "fora": 39
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAC": {
+       "n": 60,
+       "fora": 31
+      },
+      "SAI": {
+       "n": 164,
+       "fora": 139
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 231,
+       "fora": 4
+      },
+      "SAC": {
+       "n": 74,
+       "fora": 3
+      },
+      "SAI": {
+       "n": 164,
+       "fora": 4
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 230,
+       "fora": 7
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 5
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 97,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Iguaraçu",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 3,
+      "pop_estimada": 4627,
+      "pop_rural": 588,
+      "pop_urbana": 4039
+     },
+     "SAC": {
+      "n_solucoes": 4,
+      "pop_estimada": 408,
+      "pop_rural": 63,
+      "pop_urbana": 345
+     },
+     "SAI": {
+      "n_solucoes": 5,
+      "pop_estimada": 552,
+      "pop_rural": 552,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 89,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 14,
+       "fora": 3
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 89,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 14,
+       "fora": 7
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 114,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 9,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 15,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 114,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 9,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 62,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 4,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 6,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Paranacity",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 8288,
+      "pop_rural": 128,
+      "pop_urbana": 8160
+     },
+     "SAC": {
+      "n_solucoes": 2,
+      "pop_estimada": 57,
+      "pop_rural": 57,
+      "pop_urbana": 0
+     },
+     "SAI": {
+      "n_solucoes": 7,
+      "pop_estimada": 287,
+      "pop_rural": 281,
+      "pop_urbana": 3
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 41,
+       "fora": 0
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAI": {
+       "n": 46,
+       "fora": 4
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 41,
+       "fora": 1
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAI": {
+       "n": 46,
+       "fora": 23
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 41,
+       "fora": 0
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAI": {
+       "n": 46,
+       "fora": 1
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 40,
+       "fora": 8
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 27,
+       "fora": 0
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAI": {
+       "n": 31,
+       "fora": 0
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4111902",
   "nome": "Jaguapitã",

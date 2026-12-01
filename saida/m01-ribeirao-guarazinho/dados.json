@@ -537,6 +537,116 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [],
+  "n_captacoes_superficiais": 0,
+  "n_pocos_saa": 0,
+  "mananciais_captados": [],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 1,
+    "pop_estimada": 13144,
+    "pop_rural": 0
+   },
+   "SAI": {
+    "n_solucoes": 4,
+    "pop_estimada": 118,
+    "pop_rural": 3
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 120,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 120,
+     "fora": 3,
+     "pct_fora": 2.5
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 140,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 130,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 120,
+     "fora": 1,
+     "pct_fora": 0.83
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Bela Vista do Paraíso",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 13144,
+      "pop_rural": 0,
+      "pop_urbana": 13144
+     },
+     "SAI": {
+      "n_solucoes": 4,
+      "pop_estimada": 118,
+      "pop_rural": 3,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 120,
+       "fora": 0
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 120,
+       "fora": 3
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 140,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 130,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 120,
+       "fora": 1
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4102802",
   "nome": "Bela Vista do Paraíso",

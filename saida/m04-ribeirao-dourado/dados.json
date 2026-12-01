@@ -932,6 +932,598 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": "Ribeirao Caitu",
+    "tipo_captacao": "Superficial",
+    "sistema": "MANDAGUARI UT0191",
+    "operador": "SANEPAR",
+    "municipio": "Mandaguari",
+    "outorga": "Sim",
+    "vazao_captada": 41.61,
+    "pop_abastecida_sistema": 37380.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.53,
+    "lon": -51.64
+   },
+   {
+    "manancial": "Ribeirao Benjoim",
+    "tipo_captacao": "Superficial",
+    "sistema": "MANDAGUARI UT0191",
+    "operador": "SANEPAR",
+    "municipio": "Mandaguari",
+    "outorga": "Sim",
+    "vazao_captada": 24.46,
+    "pop_abastecida_sistema": 37380.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.52,
+    "lon": -51.62
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "MANDAGUARI UT0191",
+    "operador": "SANEPAR",
+    "municipio": "Mandaguari",
+    "outorga": "Sim",
+    "vazao_captada": 39.0,
+    "pop_abastecida_sistema": 37380.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.52,
+    "lon": -51.63
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "JANDAIA DO SUL UT1381",
+    "operador": "SANEPAR",
+    "municipio": "Jandaia Do Sul",
+    "outorga": "Sim",
+    "vazao_captada": 35.5,
+    "pop_abastecida_sistema": 17771.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.56,
+    "lon": -51.62
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "MANDAGUARI UT0191",
+    "operador": "SANEPAR",
+    "municipio": "Mandaguari",
+    "outorga": "Sim",
+    "vazao_captada": 15.26,
+    "pop_abastecida_sistema": 37380.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.53,
+    "lon": -51.64
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "MANDAGUARI UT0191",
+    "operador": "SANEPAR",
+    "municipio": "Mandaguari",
+    "outorga": "Sim",
+    "vazao_captada": 11.53,
+    "pop_abastecida_sistema": 37380.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.53,
+    "lon": -51.64
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "MENDESLANDIA SAA",
+    "operador": null,
+    "municipio": "Nossa Senhora Das Gracas",
+    "outorga": "Não",
+    "vazao_captada": 10.0,
+    "pop_abastecida_sistema": 247.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.53,
+    "lon": -51.67
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "JANDAIA DO SUL UT1381",
+    "operador": "SANEPAR",
+    "municipio": "Jandaia Do Sul",
+    "outorga": "Sim",
+    "vazao_captada": 9.0,
+    "pop_abastecida_sistema": 17771.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.59,
+    "lon": -51.64
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CAMBIRA UT 0631",
+    "operador": "SANEPAR",
+    "municipio": "Cambira",
+    "outorga": "Sim",
+    "vazao_captada": 6.1,
+    "pop_abastecida_sistema": 7533.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.58,
+    "lon": -51.59
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CAMBIRA UT 0631",
+    "operador": "SANEPAR",
+    "municipio": "Cambira",
+    "outorga": "Sim",
+    "vazao_captada": 5.0,
+    "pop_abastecida_sistema": 7533.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.58,
+    "lon": -51.6
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "JANDAIA DO SUL UT1381",
+    "operador": "SANEPAR",
+    "municipio": "Jandaia Do Sul",
+    "outorga": "Sim",
+    "vazao_captada": 4.0,
+    "pop_abastecida_sistema": 17771.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.58,
+    "lon": -51.61
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CAMBIRA UT 0631",
+    "operador": "SANEPAR",
+    "municipio": "Cambira",
+    "outorga": "Sim",
+    "vazao_captada": 3.3,
+    "pop_abastecida_sistema": 7533.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.59,
+    "lon": -51.58
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CAMBIRA UT 0631",
+    "operador": "SANEPAR",
+    "municipio": "Cambira",
+    "outorga": "Sim",
+    "vazao_captada": 1.5,
+    "pop_abastecida_sistema": 7533.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.59,
+    "lon": -51.58
+   }
+  ],
+  "n_captacoes_superficiais": 2,
+  "n_pocos_saa": 11,
+  "mananciais_captados": [
+   "Ribeirao Benjoim",
+   "Ribeirao Caitu"
+  ],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 5,
+    "pop_estimada": 146567,
+    "pop_rural": 0
+   },
+   "SAC": {
+    "n_solucoes": 55,
+    "pop_estimada": 330,
+    "pop_rural": 288
+   },
+   "SAI": {
+    "n_solucoes": 39,
+    "pop_estimada": 1757,
+    "pop_rural": 79
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 134,
+     "fora": 2,
+     "pct_fora": 1.49
+    },
+    "SAC": {
+     "n": 202,
+     "fora": 60,
+     "pct_fora": 29.7
+    },
+    "SAI": {
+     "n": 251,
+     "fora": 144,
+     "pct_fora": 57.37
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 134,
+     "fora": 32,
+     "pct_fora": 23.88
+    },
+    "SAC": {
+     "n": 202,
+     "fora": 112,
+     "pct_fora": 55.45
+    },
+    "SAI": {
+     "n": 251,
+     "fora": 220,
+     "pct_fora": 87.65
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 639,
+     "fora": 1,
+     "pct_fora": 0.16
+    },
+    "SAC": {
+     "n": 175,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 247,
+     "fora": 8,
+     "pct_fora": 3.24
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 672,
+     "fora": 23,
+     "pct_fora": 3.42
+    },
+    "SAC": {
+     "n": 181,
+     "fora": 158,
+     "pct_fora": 87.29
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 260,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 4,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Mandaguari",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 37380,
+      "pop_rural": 0,
+      "pop_urbana": 37380
+     },
+     "SAC": {
+      "n_solucoes": 13,
+      "pop_estimada": 39,
+      "pop_rural": 15,
+      "pop_urbana": 24
+     },
+     "SAI": {
+      "n_solucoes": 8,
+      "pop_estimada": 705,
+      "pop_rural": 0,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 133,
+       "fora": 2
+      },
+      "SAC": {
+       "n": 4,
+       "fora": 0
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 133,
+       "fora": 32
+      },
+      "SAC": {
+       "n": 4,
+       "fora": 0
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 171,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 4,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 201,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 3,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 86,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 4,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Cambira",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 7533,
+      "pop_rural": 0,
+      "pop_urbana": 7533
+     },
+     "SAC": {
+      "n_solucoes": 14,
+      "pop_estimada": 42,
+      "pop_rural": 30,
+      "pop_urbana": 12
+     },
+     "SAI": {
+      "n_solucoes": 11,
+      "pop_estimada": 617,
+      "pop_rural": 0,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAC": {
+       "n": 13,
+       "fora": 4
+      },
+      "SAI": {
+       "n": 88,
+       "fora": 48
+      }
+     },
+     "Coliformes totais": {
+      "SAC": {
+       "n": 13,
+       "fora": 7
+      },
+      "SAI": {
+       "n": 88,
+       "fora": 76
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 99,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 13,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 88,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 99,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 50,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Jandaia do Sul",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 18377,
+      "pop_rural": 0,
+      "pop_urbana": 18377
+     },
+     "SAC": {
+      "n_solucoes": 6,
+      "pop_estimada": 248,
+      "pop_rural": 242,
+      "pop_urbana": 6
+     },
+     "SAI": {
+      "n_solucoes": 17,
+      "pop_estimada": 382,
+      "pop_rural": 79,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAC": {
+       "n": 6,
+       "fora": 1
+      },
+      "SAI": {
+       "n": 106,
+       "fora": 57
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAC": {
+       "n": 6,
+       "fora": 4
+      },
+      "SAI": {
+       "n": 106,
+       "fora": 89
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 137,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 6,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 106,
+       "fora": 8
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 136,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 50,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Apucarana",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 83277,
+      "pop_rural": 0,
+      "pop_urbana": 83277
+     },
+     "SAC": {
+      "n_solucoes": 22,
+      "pop_estimada": 1,
+      "pop_rural": 1,
+      "pop_urbana": 0
+     },
+     "SAI": {
+      "n_solucoes": 3,
+      "pop_estimada": 53,
+      "pop_rural": 0,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAC": {
+       "n": 179,
+       "fora": 55
+      },
+      "SAI": {
+       "n": 57,
+       "fora": 39
+      }
+     },
+     "Coliformes totais": {
+      "SAC": {
+       "n": 179,
+       "fora": 101
+      },
+      "SAI": {
+       "n": 57,
+       "fora": 55
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 232,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 152,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 53,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 236,
+       "fora": 23
+      },
+      "SAC": {
+       "n": 178,
+       "fora": 158
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 74,
+       "fora": 0
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4114203",
   "nome": "Mandaguari",

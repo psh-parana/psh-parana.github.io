@@ -709,6 +709,279 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [],
+  "n_captacoes_superficiais": 0,
+  "n_pocos_saa": 0,
+  "mananciais_captados": [],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 8,
+    "pop_estimada": 123140,
+    "pop_rural": 31
+   },
+   "SAC": {
+    "n_solucoes": 105,
+    "pop_estimada": 386,
+    "pop_rural": 122
+   },
+   "SAI": {
+    "n_solucoes": 28,
+    "pop_estimada": 261,
+    "pop_rural": 28
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 302,
+     "fora": 1,
+     "pct_fora": 0.33
+    },
+    "SAC": {
+     "n": 56,
+     "fora": 1,
+     "pct_fora": 1.79
+    },
+    "SAI": {
+     "n": 14,
+     "fora": 3,
+     "pct_fora": 21.43
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 301,
+     "fora": 15,
+     "pct_fora": 4.98
+    },
+    "SAC": {
+     "n": 56,
+     "fora": 5,
+     "pct_fora": 8.93
+    },
+    "SAI": {
+     "n": 14,
+     "fora": 9,
+     "pct_fora": 64.29
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 306,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 56,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 14,
+     "fora": 1,
+     "pct_fora": 7.14
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 314,
+     "fora": 24,
+     "pct_fora": 7.64
+    },
+    "SAC": {
+     "n": 44,
+     "fora": 8,
+     "pct_fora": 18.18
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 197,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 40,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 13,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Maria Helena",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 5215,
+      "pop_rural": 0,
+      "pop_urbana": 5215
+     },
+     "SAC": {
+      "n_solucoes": 2,
+      "pop_estimada": 77,
+      "pop_rural": 77,
+      "pop_urbana": 0
+     },
+     "SAI": {
+      "n_solucoes": 17,
+      "pop_estimada": 191,
+      "pop_rural": 9,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 89,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 14,
+       "fora": 3
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 89,
+       "fora": 7
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 1
+      },
+      "SAI": {
+       "n": 14,
+       "fora": 9
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 93,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 14,
+       "fora": 1
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 101,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 54,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 13,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Umuarama",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 6,
+      "pop_estimada": 117925,
+      "pop_rural": 31,
+      "pop_urbana": 117894
+     },
+     "SAC": {
+      "n_solucoes": 103,
+      "pop_estimada": 309,
+      "pop_rural": 45,
+      "pop_urbana": 264
+     },
+     "SAI": {
+      "n_solucoes": 11,
+      "pop_estimada": 70,
+      "pop_rural": 19,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 213,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 51,
+       "fora": 1
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 212,
+       "fora": 8
+      },
+      "SAC": {
+       "n": 51,
+       "fora": 4
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 213,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 51,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 213,
+       "fora": 24
+      },
+      "SAC": {
+       "n": 44,
+       "fora": 8
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 143,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 35,
+       "fora": 0
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4114708",
   "nome": "Maria Helena",

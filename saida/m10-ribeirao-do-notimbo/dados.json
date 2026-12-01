@@ -680,6 +680,225 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": "Rio Noitimbo",
+    "tipo_captacao": "Superficial",
+    "sistema": "ASTORGA UT0111",
+    "operador": "SANEPAR",
+    "municipio": "Astorga",
+    "outorga": "Sim",
+    "vazao_captada": 20.75,
+    "pop_abastecida_sistema": 22961.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.24,
+    "lon": -51.62
+   }
+  ],
+  "n_captacoes_superficiais": 1,
+  "n_pocos_saa": 0,
+  "mananciais_captados": [
+   "Rio Noitimbo"
+  ],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 4,
+    "pop_estimada": 25991,
+    "pop_rural": 0
+   },
+   "SAC": {
+    "n_solucoes": 5,
+    "pop_estimada": 15,
+    "pop_rural": 12
+   },
+   "SAI": {
+    "n_solucoes": 8,
+    "pop_estimada": 154,
+    "pop_rural": 154
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 114,
+     "fora": 1,
+     "pct_fora": 0.88
+    },
+    "SAC": {
+     "n": 9,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 10,
+     "fora": 3,
+     "pct_fora": 30.0
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 114,
+     "fora": 2,
+     "pct_fora": 1.75
+    },
+    "SAC": {
+     "n": 9,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 10,
+     "fora": 8,
+     "pct_fora": 80.0
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 126,
+     "fora": 1,
+     "pct_fora": 0.79
+    },
+    "SAC": {
+     "n": 9,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 10,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 126,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 8,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 77,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 5,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 6,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Astorga",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 4,
+      "pop_estimada": 25991,
+      "pop_rural": 0,
+      "pop_urbana": 25991
+     },
+     "SAC": {
+      "n_solucoes": 5,
+      "pop_estimada": 15,
+      "pop_rural": 12,
+      "pop_urbana": 3
+     },
+     "SAI": {
+      "n_solucoes": 8,
+      "pop_estimada": 154,
+      "pop_rural": 154,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 114,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 9,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 10,
+       "fora": 3
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 114,
+       "fora": 2
+      },
+      "SAC": {
+       "n": 9,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 10,
+       "fora": 8
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 126,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 9,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 10,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 126,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 8,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 77,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 6,
+       "fora": 0
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4102109",
   "nome": "Astorga",

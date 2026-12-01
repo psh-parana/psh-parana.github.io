@@ -742,6 +742,300 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": "Rio Agua Grande",
+    "tipo_captacao": "Superficial",
+    "sistema": "UBIRATA UT0291",
+    "operador": "SANEPAR",
+    "municipio": "Ubirata",
+    "outorga": "Sim",
+    "vazao_captada": 76.0,
+    "pop_abastecida_sistema": 15193.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -24.5,
+    "lon": -53.0
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "RIO VERDE UT7901",
+    "operador": "SANEPAR",
+    "municipio": "Juranda",
+    "outorga": "Sim",
+    "vazao_captada": 3.52,
+    "pop_abastecida_sistema": 3.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -24.47,
+    "lon": -52.88
+   }
+  ],
+  "n_captacoes_superficiais": 1,
+  "n_pocos_saa": 1,
+  "mananciais_captados": [
+   "Rio Agua Grande"
+  ],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 5,
+    "pop_estimada": 22264,
+    "pop_rural": 0
+   },
+   "SAC": {
+    "n_solucoes": 17,
+    "pop_estimada": 1613,
+    "pop_rural": 136
+   },
+   "SAI": {
+    "n_solucoes": 320,
+    "pop_estimada": 1012,
+    "pop_rural": 155
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 149,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 12,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 39,
+     "fora": 12,
+     "pct_fora": 30.77
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 149,
+     "fora": 9,
+     "pct_fora": 6.04
+    },
+    "SAC": {
+     "n": 12,
+     "fora": 1,
+     "pct_fora": 8.33
+    },
+    "SAI": {
+     "n": 39,
+     "fora": 33,
+     "pct_fora": 84.62
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 185,
+     "fora": 2,
+     "pct_fora": 1.08
+    },
+    "SAC": {
+     "n": 16,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 39,
+     "fora": 1,
+     "pct_fora": 2.56
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 200,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 13,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 78,
+     "fora": 1,
+     "pct_fora": 1.28
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Ubiratã",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 16174,
+      "pop_rural": 0,
+      "pop_urbana": 16174
+     },
+     "SAC": {
+      "n_solucoes": 14,
+      "pop_estimada": 1604,
+      "pop_rural": 130,
+      "pop_urbana": 1474
+     },
+     "SAI": {
+      "n_solucoes": 310,
+      "pop_estimada": 978,
+      "pop_rural": 149,
+      "pop_urbana": 17
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 62,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 9,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 34,
+       "fora": 12
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 62,
+       "fora": 4
+      },
+      "SAC": {
+       "n": 9,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 34,
+       "fora": 28
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 89,
+       "fora": 2
+      },
+      "SAC": {
+       "n": 13,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 34,
+       "fora": 1
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 104,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 13,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 36,
+       "fora": 1
+      }
+     }
+    }
+   },
+   {
+    "nome": "Juranda",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 3,
+      "pop_estimada": 6090,
+      "pop_rural": 0,
+      "pop_urbana": 6090
+     },
+     "SAC": {
+      "n_solucoes": 3,
+      "pop_estimada": 9,
+      "pop_rural": 6,
+      "pop_urbana": 3
+     },
+     "SAI": {
+      "n_solucoes": 10,
+      "pop_estimada": 34,
+      "pop_rural": 6,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 87,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 3,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 5,
+       "fora": 0
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 87,
+       "fora": 5
+      },
+      "SAC": {
+       "n": 3,
+       "fora": 1
+      },
+      "SAI": {
+       "n": 5,
+       "fora": 5
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 96,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 3,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 5,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 96,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 42,
+       "fora": 0
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4128005",
   "nome": "Ubiratã",

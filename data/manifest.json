@@ -362,5 +362,14 @@
   "fonte": "Calculado só pelo relevo (MDE ALOS 12,5 m reamostrado a 30 m); não considera bueiros, terraços nem drenagem de estrada. É um modelo, não um laudo.",
   "escopo": "bacias",
   "bytes_gz": 1161022
+ },
+ "sisagua_captacoes": {
+  "files": [
+   "sisagua_captacoes.geojson_part-001.gz"
+  ],
+  "n": 996,
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná. Só captações de sistemas públicos (SAA).",
+  "escopo": "todas",
+  "bytes_gz": 32175
  }
 }

@@ -725,6 +725,367 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": "Ribeirao Paracatu",
+    "tipo_captacao": "Superficial",
+    "sistema": "NOVA ESPERANCA UT0301",
+    "operador": "SANEPAR",
+    "municipio": "Nova Esperanca",
+    "outorga": "Sim",
+    "vazao_captada": 46.65,
+    "pop_abastecida_sistema": 21280.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.19,
+    "lon": -52.15
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "NOVA ESPERANCA UT0301",
+    "operador": "SANEPAR",
+    "municipio": "Nova Esperanca",
+    "outorga": "Sim",
+    "vazao_captada": 14.76,
+    "pop_abastecida_sistema": 21280.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.18,
+    "lon": -52.18
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "NOVA ESPERANCA UT0301",
+    "operador": "SANEPAR",
+    "municipio": "Nova Esperanca",
+    "outorga": "Sim",
+    "vazao_captada": 14.02,
+    "pop_abastecida_sistema": 21280.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.19,
+    "lon": -52.19
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "NOVA ESPERANCA UT0301",
+    "operador": "SANEPAR",
+    "municipio": "Nova Esperanca",
+    "outorga": "Sim",
+    "vazao_captada": 12.93,
+    "pop_abastecida_sistema": 21280.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.19,
+    "lon": -52.2
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "NOVA ESPERANCA UT0301",
+    "operador": "SANEPAR",
+    "municipio": "Nova Esperanca",
+    "outorga": "Sim",
+    "vazao_captada": 8.07,
+    "pop_abastecida_sistema": 21280.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.19,
+    "lon": -52.18
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "NOVA ESPERANCA UT0301",
+    "operador": "SANEPAR",
+    "municipio": "Nova Esperanca",
+    "outorga": "Sim",
+    "vazao_captada": 5.81,
+    "pop_abastecida_sistema": 21280.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.18,
+    "lon": -52.18
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "NOVA ESPERANCA UT0301",
+    "operador": "SANEPAR",
+    "municipio": "Nova Esperanca",
+    "outorga": "Sim",
+    "vazao_captada": 4.49,
+    "pop_abastecida_sistema": 21280.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.19,
+    "lon": -52.2
+   }
+  ],
+  "n_captacoes_superficiais": 1,
+  "n_pocos_saa": 6,
+  "mananciais_captados": [
+   "Ribeirao Paracatu"
+  ],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 3,
+    "pop_estimada": 23579,
+    "pop_rural": 0
+   },
+   "SAC": {
+    "n_solucoes": 30,
+    "pop_estimada": 3898,
+    "pop_rural": 2736
+   },
+   "SAI": {
+    "n_solucoes": 5,
+    "pop_estimada": 2564,
+    "pop_rural": 2234
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 161,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 15,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 40,
+     "fora": 1,
+     "pct_fora": 2.5
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 161,
+     "fora": 5,
+     "pct_fora": 3.11
+    },
+    "SAC": {
+     "n": 15,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 40,
+     "fora": 12,
+     "pct_fora": 30.0
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 154,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 15,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 41,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 120,
+     "fora": 1,
+     "pct_fora": 0.83
+    },
+    "SAC": {
+     "n": null,
+     "faixa": "<3"
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 114,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 11,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 25,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Nova Esperança",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 21280,
+      "pop_rural": 0,
+      "pop_urbana": 21280
+     },
+     "SAC": {
+      "n_solucoes": 28,
+      "pop_estimada": 3509,
+      "pop_rural": 2347,
+      "pop_urbana": 1162
+     },
+     "SAI": {
+      "n_solucoes": 5,
+      "pop_estimada": 2564,
+      "pop_rural": 2234,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 97,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 7,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 40,
+       "fora": 1
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 97,
+       "fora": 4
+      },
+      "SAC": {
+       "n": 7,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 40,
+       "fora": 12
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 106,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 9,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 41,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 120,
+       "fora": 1
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 66,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 25,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Presidente Castelo Branco",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 2299,
+      "pop_rural": 0,
+      "pop_urbana": 2299
+     },
+     "SAC": {
+      "n_solucoes": 2,
+      "pop_estimada": 389,
+      "pop_rural": 389,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 64,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 8,
+       "fora": 0
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 64,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 8,
+       "fora": 0
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 48,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 6,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 48,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 6,
+       "fora": 0
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4116901",
   "nome": "Nova Esperança",

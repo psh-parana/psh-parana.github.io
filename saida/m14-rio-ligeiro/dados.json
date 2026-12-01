@@ -959,6 +959,432 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAO LOURENCO UT5781",
+    "operador": "SANEPAR",
+    "municipio": "Cianorte",
+    "outorga": "Sim",
+    "vazao_captada": 14.89,
+    "pop_abastecida_sistema": 1883.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.88,
+    "lon": -52.61
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ARARUNA UT0451",
+    "operador": "SANEPAR",
+    "municipio": "Araruna",
+    "outorga": "Sim",
+    "vazao_captada": 12.2,
+    "pop_abastecida_sistema": 12770.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.94,
+    "lon": -52.49
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAO LOURENCO UT5781",
+    "operador": "SANEPAR",
+    "municipio": "Cianorte",
+    "outorga": "Sim",
+    "vazao_captada": 6.65,
+    "pop_abastecida_sistema": 1883.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.88,
+    "lon": -52.61
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAO LOURENCO UT5781",
+    "operador": "SANEPAR",
+    "municipio": "Cianorte",
+    "outorga": "Sim",
+    "vazao_captada": 6.16,
+    "pop_abastecida_sistema": 1883.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.88,
+    "lon": -52.61
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ARARUNA UT0451",
+    "operador": "SANEPAR",
+    "municipio": "Araruna",
+    "outorga": "Sim",
+    "vazao_captada": 5.0,
+    "pop_abastecida_sistema": 12770.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.93,
+    "lon": -52.5
+   }
+  ],
+  "n_captacoes_superficiais": 0,
+  "n_pocos_saa": 5,
+  "mananciais_captados": [],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 9,
+    "pop_estimada": 91705,
+    "pop_rural": 453
+   },
+   "SAC": {
+    "n_solucoes": 129,
+    "pop_estimada": 2201,
+    "pop_rural": 325
+   },
+   "SAI": {
+    "n_solucoes": 80,
+    "pop_estimada": 686,
+    "pop_rural": 74
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 250,
+     "fora": 4,
+     "pct_fora": 1.6
+    },
+    "SAC": {
+     "n": 125,
+     "fora": 11,
+     "pct_fora": 8.8
+    },
+    "SAI": {
+     "n": 70,
+     "fora": 13,
+     "pct_fora": 18.57
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 250,
+     "fora": 14,
+     "pct_fora": 5.6
+    },
+    "SAC": {
+     "n": 125,
+     "fora": 32,
+     "pct_fora": 25.6
+    },
+    "SAI": {
+     "n": 70,
+     "fora": 44,
+     "pct_fora": 62.86
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 348,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 124,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 63,
+     "fora": 1,
+     "pct_fora": 1.59
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 364,
+     "fora": 23,
+     "pct_fora": 6.32
+    },
+    "SAC": {
+     "n": 89,
+     "fora": 1,
+     "pct_fora": 1.12
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 147,
+     "fora": 2,
+     "pct_fora": 1.36
+    },
+    "SAC": {
+     "n": 3,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Araruna",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 3,
+      "pop_estimada": 13944,
+      "pop_rural": 453,
+      "pop_urbana": 13491
+     },
+     "SAC": {
+      "n_solucoes": 2,
+      "pop_estimada": 100,
+      "pop_rural": 50,
+      "pop_urbana": 50
+     },
+     "SAI": {
+      "n_solucoes": 5,
+      "pop_estimada": 15,
+      "pop_rural": 12,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 89,
+       "fora": 2
+      },
+      "SAC": {
+       "n": 10,
+       "fora": 2
+      },
+      "SAI": {
+       "n": 7,
+       "fora": 1
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 89,
+       "fora": 4
+      },
+      "SAC": {
+       "n": 10,
+       "fora": 7
+      },
+      "SAI": {
+       "n": 7,
+       "fora": 4
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 99,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 9,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 6,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 99,
+       "fora": 2
+      },
+      "SAC": {
+       "n": 4,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 37,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 3,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Cianorte",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 4,
+      "pop_estimada": 64937,
+      "pop_rural": 0,
+      "pop_urbana": 64937
+     },
+     "SAC": {
+      "n_solucoes": 103,
+      "pop_estimada": 1859,
+      "pop_rural": 44,
+      "pop_urbana": 1815
+     },
+     "SAI": {
+      "n_solucoes": 39,
+      "pop_estimada": 540,
+      "pop_rural": 0,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 105,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 91,
+       "fora": 1
+      },
+      "SAI": {
+       "n": 34,
+       "fora": 0
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 105,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 91,
+       "fora": 8
+      },
+      "SAI": {
+       "n": 34,
+       "fora": 14
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 107,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 91,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 34,
+       "fora": 1
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 145,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 85,
+       "fora": 1
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 77,
+       "fora": 1
+      }
+     }
+    }
+   },
+   {
+    "nome": "Peabiru",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 12824,
+      "pop_rural": 0,
+      "pop_urbana": 12824
+     },
+     "SAC": {
+      "n_solucoes": 24,
+      "pop_estimada": 242,
+      "pop_rural": 231,
+      "pop_urbana": 11
+     },
+     "SAI": {
+      "n_solucoes": 36,
+      "pop_estimada": 131,
+      "pop_rural": 62,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 56,
+       "fora": 2
+      },
+      "SAC": {
+       "n": 24,
+       "fora": 8
+      },
+      "SAI": {
+       "n": 29,
+       "fora": 12
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 56,
+       "fora": 9
+      },
+      "SAC": {
+       "n": 24,
+       "fora": 17
+      },
+      "SAI": {
+       "n": 29,
+       "fora": 26
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 142,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 24,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 23,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 120,
+       "fora": 21
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 33,
+       "fora": 1
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4101705",
   "nome": "Araruna",

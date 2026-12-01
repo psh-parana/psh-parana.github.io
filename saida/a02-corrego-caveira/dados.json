@@ -835,6 +835,273 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "QUERENCIA DO NORTE UT2171",
+    "operador": "SANEPAR",
+    "municipio": "Querencia Do Norte",
+    "outorga": "Sim",
+    "vazao_captada": 9.34,
+    "pop_abastecida_sistema": 0.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.09,
+    "lon": -53.47
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "QUERENCIA DO NORTE UT2171",
+    "operador": "SANEPAR",
+    "municipio": "Querencia Do Norte",
+    "outorga": "Sim",
+    "vazao_captada": 9.28,
+    "pop_abastecida_sistema": 0.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.08,
+    "lon": -53.49
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ICATU UT6141",
+    "operador": "SANEPAR",
+    "municipio": "Querencia Do Norte",
+    "outorga": "Sim",
+    "vazao_captada": 3.05,
+    "pop_abastecida_sistema": 218.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -22.98,
+    "lon": -53.39
+   }
+  ],
+  "n_captacoes_superficiais": 0,
+  "n_pocos_saa": 3,
+  "mananciais_captados": [],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 3,
+    "pop_estimada": 1963,
+    "pop_rural": 0
+   },
+   "SAC": {
+    "n_solucoes": 50,
+    "pop_estimada": 2025,
+    "pop_rural": 1191
+   },
+   "SAI": {
+    "n_solucoes": 133,
+    "pop_estimada": 500,
+    "pop_rural": 351
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAC": {
+     "n": 92,
+     "fora": 20,
+     "pct_fora": 21.74
+    },
+    "SAI": {
+     "n": 34,
+     "fora": 11,
+     "pct_fora": 32.35
+    },
+    "SAA": {
+     "n": null,
+     "faixa": "<3"
+    }
+   },
+   "Coliformes totais": {
+    "SAC": {
+     "n": 92,
+     "fora": 64,
+     "pct_fora": 69.57
+    },
+    "SAI": {
+     "n": 34,
+     "fora": 29,
+     "pct_fora": 85.29
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 63,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": null,
+     "faixa": "<3"
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 66,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 94,
+     "fora": 7,
+     "pct_fora": 7.45
+    },
+    "SAI": {
+     "n": 32,
+     "fora": 1,
+     "pct_fora": 3.12
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 97,
+     "fora": 3,
+     "pct_fora": 3.09
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Querência do Norte",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 218,
+      "pop_rural": 0,
+      "pop_urbana": 218
+     },
+     "SAC": {
+      "n_solucoes": 6,
+      "pop_estimada": 544,
+      "pop_rural": 218,
+      "pop_urbana": 326
+     },
+     "SAI": {
+      "n_solucoes": 77,
+      "pop_estimada": 302,
+      "pop_rural": 179,
+      "pop_urbana": 9
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAC": {
+       "n": 8,
+       "fora": 1
+      },
+      "SAI": {
+       "n": 7,
+       "fora": 1
+      }
+     },
+     "Coliformes totais": {
+      "SAC": {
+       "n": 8,
+       "fora": 7
+      },
+      "SAI": {
+       "n": 7,
+       "fora": 6
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": null,
+       "faixa": "<3"
+      }
+     }
+    }
+   },
+   {
+    "nome": "Santa Cruz de Monte Castelo",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 1745,
+      "pop_rural": 0,
+      "pop_urbana": 1745
+     },
+     "SAC": {
+      "n_solucoes": 44,
+      "pop_estimada": 1481,
+      "pop_rural": 973,
+      "pop_urbana": 508
+     },
+     "SAI": {
+      "n_solucoes": 56,
+      "pop_estimada": 198,
+      "pop_rural": 172,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAC": {
+       "n": 84,
+       "fora": 19
+      },
+      "SAI": {
+       "n": 27,
+       "fora": 10
+      }
+     },
+     "Coliformes totais": {
+      "SAC": {
+       "n": 84,
+       "fora": 57
+      },
+      "SAI": {
+       "n": 27,
+       "fora": 23
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 66,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 94,
+       "fora": 7
+      },
+      "SAI": {
+       "n": 32,
+       "fora": 1
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 97,
+       "fora": 3
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 62,
+       "fora": 0
+      },
+      "SAI": {
+       "n": null,
+       "faixa": "<3"
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4121000",
   "nome": "Querência do Norte",

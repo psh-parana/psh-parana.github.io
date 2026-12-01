@@ -1107,6 +1107,933 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": "Rio Xambre",
+    "tipo_captacao": "Superficial",
+    "sistema": "IPORA UT1241",
+    "operador": "SANEPAR",
+    "municipio": "Ipora",
+    "outorga": "Sim",
+    "vazao_captada": 32.5,
+    "pop_abastecida_sistema": 14528.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.97,
+    "lon": -53.75
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "UMUARAMA UT2821",
+    "operador": "SANEPAR",
+    "municipio": "Umuarama",
+    "outorga": "Sim",
+    "vazao_captada": 14.04,
+    "pop_abastecida_sistema": 113560.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.79,
+    "lon": -53.32
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PEROBAL UT3911",
+    "operador": "SANEPAR",
+    "municipio": "Perobal",
+    "outorga": "Sim",
+    "vazao_captada": 10.12,
+    "pop_abastecida_sistema": 6422.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.9,
+    "lon": -53.42
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PEROLA UT1991",
+    "operador": "SANEPAR",
+    "municipio": "Perola",
+    "outorga": "Sim",
+    "vazao_captada": 9.63,
+    "pop_abastecida_sistema": 10530.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.8,
+    "lon": -53.7
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "XAMBRE UT2891",
+    "operador": "SANEPAR",
+    "municipio": "Xambre",
+    "outorga": "Sim",
+    "vazao_captada": 9.08,
+    "pop_abastecida_sistema": 2104.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.76,
+    "lon": -53.47
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CAFEZAL DO SUL UT3331",
+    "operador": "SANEPAR",
+    "municipio": "Cafezal Do Sul",
+    "outorga": "Sim",
+    "vazao_captada": 6.11,
+    "pop_abastecida_sistema": 2580.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.9,
+    "lon": -53.51
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PEROBAL UT3911",
+    "operador": "SANEPAR",
+    "municipio": "Perobal",
+    "outorga": "Sim",
+    "vazao_captada": 5.83,
+    "pop_abastecida_sistema": 6422.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.9,
+    "lon": -53.42
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PEROLA UT1991",
+    "operador": "SANEPAR",
+    "municipio": "Perola",
+    "outorga": "Sim",
+    "vazao_captada": 5.25,
+    "pop_abastecida_sistema": 10530.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.79,
+    "lon": -53.69
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "IPORA UT1241",
+    "operador": "SANEPAR",
+    "municipio": "Ipora",
+    "outorga": "Sim",
+    "vazao_captada": 4.76,
+    "pop_abastecida_sistema": 14528.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.99,
+    "lon": -53.69
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SAO JOAO UT5691",
+    "operador": "SANEPAR",
+    "municipio": "Altonia",
+    "outorga": "Sim",
+    "vazao_captada": 4.53,
+    "pop_abastecida_sistema": 1059.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.83,
+    "lon": -53.8
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CASA BRANCA UT7071",
+    "operador": "SANEPAR",
+    "municipio": "Xambre",
+    "outorga": "Sim",
+    "vazao_captada": 4.08,
+    "pop_abastecida_sistema": 1028.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.72,
+    "lon": -53.6
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "XAMBRE UT2891",
+    "operador": "SANEPAR",
+    "municipio": "Xambre",
+    "outorga": "Sim",
+    "vazao_captada": 3.56,
+    "pop_abastecida_sistema": 2104.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.74,
+    "lon": -53.49
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ELISA UT7091",
+    "operador": "SANEPAR",
+    "municipio": "Xambre",
+    "outorga": "Sim",
+    "vazao_captada": 3.5,
+    "pop_abastecida_sistema": 1018.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.76,
+    "lon": -53.64
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "GUAIPORA UT8661",
+    "operador": "SANEPAR",
+    "municipio": "Cafezal Do Sul",
+    "outorga": "Sim",
+    "vazao_captada": 3.12,
+    "pop_abastecida_sistema": 908.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.95,
+    "lon": -53.59
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CAFEZAL DO SUL UT3331",
+    "operador": "SANEPAR",
+    "municipio": "Cafezal Do Sul",
+    "outorga": "Sim",
+    "vazao_captada": 3.06,
+    "pop_abastecida_sistema": 2580.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.9,
+    "lon": -53.51
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "PEROBAL UT3911",
+    "operador": "SANEPAR",
+    "municipio": "Perobal",
+    "outorga": "Sim",
+    "vazao_captada": 2.85,
+    "pop_abastecida_sistema": 6422.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.9,
+    "lon": -53.41
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CAFEZAL DO SUL UT3331",
+    "operador": "SANEPAR",
+    "municipio": "Cafezal Do Sul",
+    "outorga": "Sim",
+    "vazao_captada": 2.6,
+    "pop_abastecida_sistema": 2580.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -23.9,
+    "lon": -53.52
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CEDRO UT5491",
+    "operador": "SANEPAR",
+    "municipio": "Perobal",
+    "outorga": "Sim",
+    "vazao_captada": 1.4,
+    "pop_abastecida_sistema": 449.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.89,
+    "lon": -53.48
+   }
+  ],
+  "n_captacoes_superficiais": 1,
+  "n_pocos_saa": 17,
+  "mananciais_captados": [
+   "Rio Xambre"
+  ],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 23,
+    "pop_estimada": 174709,
+    "pop_rural": 480
+   },
+   "SAC": {
+    "n_solucoes": 167,
+    "pop_estimada": 5770,
+    "pop_rural": 5448
+   },
+   "SAI": {
+    "n_solucoes": 106,
+    "pop_estimada": 1033,
+    "pop_rural": 613
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 604,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 161,
+     "fora": 10,
+     "pct_fora": 6.21
+    },
+    "SAI": {
+     "n": 150,
+     "fora": 11,
+     "pct_fora": 7.33
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 600,
+     "fora": 16,
+     "pct_fora": 2.67
+    },
+    "SAC": {
+     "n": 160,
+     "fora": 41,
+     "pct_fora": 25.62
+    },
+    "SAI": {
+     "n": 150,
+     "fora": 71,
+     "pct_fora": 47.33
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 947,
+     "fora": 11,
+     "pct_fora": 1.16
+    },
+    "SAC": {
+     "n": 181,
+     "fora": 9,
+     "pct_fora": 4.97
+    },
+    "SAI": {
+     "n": 148,
+     "fora": 16,
+     "pct_fora": 10.81
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 955,
+     "fora": 47,
+     "pct_fora": 4.92
+    },
+    "SAC": {
+     "n": 47,
+     "fora": 11,
+     "pct_fora": 23.4
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 436,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 110,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 100,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Umuarama",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 6,
+      "pop_estimada": 117925,
+      "pop_rural": 31,
+      "pop_urbana": 117894
+     },
+     "SAC": {
+      "n_solucoes": 103,
+      "pop_estimada": 309,
+      "pop_rural": 45,
+      "pop_urbana": 264
+     },
+     "SAI": {
+      "n_solucoes": 11,
+      "pop_estimada": 70,
+      "pop_rural": 19,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 213,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 51,
+       "fora": 1
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 212,
+       "fora": 8
+      },
+      "SAC": {
+       "n": 51,
+       "fora": 4
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 213,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 51,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 213,
+       "fora": 24
+      },
+      "SAC": {
+       "n": 44,
+       "fora": 8
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 143,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 35,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Xambrê",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 4,
+      "pop_estimada": 4245,
+      "pop_rural": 0,
+      "pop_urbana": 4245
+     },
+     "SAC": {
+      "n_solucoes": 11,
+      "pop_estimada": 1078,
+      "pop_rural": 1073,
+      "pop_urbana": 5
+     },
+     "SAI": {
+      "n_solucoes": 23,
+      "pop_estimada": 209,
+      "pop_rural": 40,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAC": {
+       "n": 37,
+       "fora": 6
+      },
+      "SAI": {
+       "n": 71,
+       "fora": 9
+      }
+     },
+     "Coliformes totais": {
+      "SAC": {
+       "n": 37,
+       "fora": 19
+      },
+      "SAI": {
+       "n": 71,
+       "fora": 36
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 108,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 37,
+       "fora": 5
+      },
+      "SAI": {
+       "n": 71,
+       "fora": 15
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 108,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAC": {
+       "n": 27,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 49,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Pérola",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 1,
+      "pop_estimada": 10530,
+      "pop_rural": 0,
+      "pop_urbana": 10530
+     },
+     "SAC": {
+      "n_solucoes": 15,
+      "pop_estimada": 1377,
+      "pop_rural": 1377,
+      "pop_urbana": 0
+     },
+     "SAI": {
+      "n_solucoes": 30,
+      "pop_estimada": 154,
+      "pop_rural": 48,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 77,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 18,
+       "fora": 2
+      },
+      "SAI": {
+       "n": 25,
+       "fora": 1
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 77,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 17,
+       "fora": 5
+      },
+      "SAI": {
+       "n": 25,
+       "fora": 4
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 78,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 17,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 25,
+       "fora": 1
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 121,
+       "fora": 2
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 77,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 7,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 15,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Cafezal do Sul",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 3,
+      "pop_estimada": 3839,
+      "pop_rural": 0,
+      "pop_urbana": 3839
+     },
+     "SAC": {
+      "n_solucoes": 7,
+      "pop_estimada": 144,
+      "pop_rural": 135,
+      "pop_urbana": 9
+     },
+     "SAI": {
+      "n_solucoes": 13,
+      "pop_estimada": 194,
+      "pop_rural": 185,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 15,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 6,
+       "fora": 1
+      },
+      "SAI": {
+       "n": 51,
+       "fora": 1
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 15,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 6,
+       "fora": 4
+      },
+      "SAI": {
+       "n": 51,
+       "fora": 30
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 86,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 6,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 46,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 85,
+       "fora": 2
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 10,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 4,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 34,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Iporã",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 3,
+      "pop_estimada": 15679,
+      "pop_rural": 0,
+      "pop_urbana": 15679
+     },
+     "SAC": {
+      "n_solucoes": 1,
+      "pop_estimada": 397,
+      "pop_rural": 397,
+      "pop_urbana": 0
+     },
+     "SAI": {
+      "n_solucoes": 4,
+      "pop_estimada": 30,
+      "pop_rural": 3,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 91,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 20,
+       "fora": 0
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 88,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 20,
+       "fora": 4
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 90,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 21,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 52,
+       "fora": 6
+      },
+      "SAC": {
+       "n": 3,
+       "fora": 3
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 60,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 15,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Perobal",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 6871,
+      "pop_rural": 449,
+      "pop_urbana": 6422
+     },
+     "SAC": {
+      "n_solucoes": 3,
+      "pop_estimada": 400,
+      "pop_rural": 400,
+      "pop_urbana": 0
+     },
+     "SAI": {
+      "n_solucoes": 5,
+      "pop_estimada": 58,
+      "pop_rural": 0,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 100,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 3,
+       "fora": 0
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 100,
+       "fora": 2
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 3,
+       "fora": 1
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 163,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 5,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 4,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 163,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 74,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 3,
+       "fora": 0
+      },
+      "SAI": {
+       "n": null,
+       "faixa": "<3"
+      }
+     }
+    }
+   },
+   {
+    "nome": "Altônia",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 4,
+      "pop_estimada": 15620,
+      "pop_rural": 0,
+      "pop_urbana": 15620
+     },
+     "SAC": {
+      "n_solucoes": 27,
+      "pop_estimada": 2065,
+      "pop_rural": 2021,
+      "pop_urbana": 44
+     },
+     "SAI": {
+      "n_solucoes": 20,
+      "pop_estimada": 318,
+      "pop_rural": 318,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 108,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 24,
+       "fora": 0
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 108,
+       "fora": 3
+      },
+      "SAC": {
+       "n": 24,
+       "fora": 5
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 209,
+       "fora": 11
+      },
+      "SAC": {
+       "n": 44,
+       "fora": 4
+      },
+      "SAI": {
+       "n": null,
+       "faixa": "<3"
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 213,
+       "fora": 13
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 72,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 19,
+       "fora": 0
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4128104",
   "nome": "Umuarama",

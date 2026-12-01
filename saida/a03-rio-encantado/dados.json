@@ -941,6 +941,533 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ASSIS CHATEAUBRIAND UT0471",
+    "operador": "SANEPAR",
+    "municipio": "Assis Chateaubriand",
+    "outorga": "Sim",
+    "vazao_captada": 33.89,
+    "pop_abastecida_sistema": 31680.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -24.4,
+    "lon": -53.57
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ASSIS CHATEAUBRIAND UT0471",
+    "operador": "SANEPAR",
+    "municipio": "Assis Chateaubriand",
+    "outorga": "Sim",
+    "vazao_captada": 33.89,
+    "pop_abastecida_sistema": 31680.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -24.4,
+    "lon": -53.57
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "BIOPARK UT0283",
+    "operador": "SANEPAR",
+    "municipio": "Toledo",
+    "outorga": "Sim",
+    "vazao_captada": 28.7,
+    "pop_abastecida_sistema": 160.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -24.61,
+    "lon": -53.71
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ENCANTADO DO OESTE UT6301",
+    "operador": "SANEPAR",
+    "municipio": "Assis Chateaubriand",
+    "outorga": "Sim",
+    "vazao_captada": 5.3,
+    "pop_abastecida_sistema": 1315.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -24.41,
+    "lon": -53.65
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "BRAGANTINA UT4841",
+    "operador": "SANEPAR",
+    "municipio": "Assis Chateaubriand",
+    "outorga": "Sim",
+    "vazao_captada": 3.7,
+    "pop_abastecida_sistema": 1745.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -24.61,
+    "lon": -53.62
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "SILVEIROPOLIS UT8801",
+    "operador": "SANEPAR",
+    "municipio": "Assis Chateaubriand",
+    "outorga": "Sim",
+    "vazao_captada": 3.16,
+    "pop_abastecida_sistema": 496.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": true,
+    "lat": -24.29,
+    "lon": -53.57
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "ENGENHEIRO AZAURY UT8781",
+    "operador": "SANEPAR",
+    "municipio": "Assis Chateaubriand",
+    "outorga": "Sim",
+    "vazao_captada": 1.9,
+    "pop_abastecida_sistema": 430.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -24.49,
+    "lon": -53.57
+   }
+  ],
+  "n_captacoes_superficiais": 0,
+  "n_pocos_saa": 7,
+  "mananciais_captados": [],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 23,
+    "pop_estimada": 223474,
+    "pop_rural": 426
+   },
+   "SAC": {
+    "n_solucoes": 105,
+    "pop_estimada": 9487,
+    "pop_rural": 6273
+   },
+   "SAI": {
+    "n_solucoes": 92,
+    "pop_estimada": 1847,
+    "pop_rural": 929
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 372,
+     "fora": 1,
+     "pct_fora": 0.27
+    },
+    "SAC": {
+     "n": 271,
+     "fora": 24,
+     "pct_fora": 8.86
+    },
+    "SAI": {
+     "n": 106,
+     "fora": 25,
+     "pct_fora": 23.58
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 371,
+     "fora": 16,
+     "pct_fora": 4.31
+    },
+    "SAC": {
+     "n": 270,
+     "fora": 156,
+     "pct_fora": 57.78
+    },
+    "SAI": {
+     "n": 105,
+     "fora": 82,
+     "pct_fora": 78.1
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 540,
+     "fora": 3,
+     "pct_fora": 0.56
+    },
+    "SAC": {
+     "n": 276,
+     "fora": 1,
+     "pct_fora": 0.36
+    },
+    "SAI": {
+     "n": 105,
+     "fora": 2,
+     "pct_fora": 1.9
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 742,
+     "fora": 7,
+     "pct_fora": 0.94
+    },
+    "SAC": {
+     "n": 4,
+     "fora": 1,
+     "pct_fora": 25.0
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 247,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 4,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": null,
+     "faixa": "<3"
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Assis Chateaubriand",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 7,
+      "pop_estimada": 36783,
+      "pop_rural": 0,
+      "pop_urbana": 36783
+     },
+     "SAC": {
+      "n_solucoes": 12,
+      "pop_estimada": 86,
+      "pop_rural": 80,
+      "pop_urbana": 6
+     },
+     "SAI": {
+      "n_solucoes": 37,
+      "pop_estimada": 557,
+      "pop_rural": 360,
+      "pop_urbana": 11
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 113,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 13,
+       "fora": 1
+      },
+      "SAI": {
+       "n": 27,
+       "fora": 6
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 113,
+       "fora": 8
+      },
+      "SAC": {
+       "n": 13,
+       "fora": 7
+      },
+      "SAI": {
+       "n": 27,
+       "fora": 22
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 148,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 12,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 27,
+       "fora": 2
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 145,
+       "fora": 4
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 44,
+       "fora": 0
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      }
+     }
+    }
+   },
+   {
+    "nome": "Toledo",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 11,
+      "pop_estimada": 153791,
+      "pop_rural": 426,
+      "pop_urbana": 153365
+     },
+     "SAC": {
+      "n_solucoes": 52,
+      "pop_estimada": 6046,
+      "pop_rural": 2938,
+      "pop_urbana": 3108
+     },
+     "SAI": {
+      "n_solucoes": 45,
+      "pop_estimada": 1048,
+      "pop_rural": 388,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 152,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 100,
+       "fora": 9
+      },
+      "SAI": {
+       "n": 60,
+       "fora": 18
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 152,
+       "fora": 4
+      },
+      "SAC": {
+       "n": 100,
+       "fora": 61
+      },
+      "SAI": {
+       "n": 60,
+       "fora": 49
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 153,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 100,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 59,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 332,
+       "fora": 3
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 90,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 3,
+       "fora": 0
+      },
+      "SAI": {
+       "n": null,
+       "faixa": "<3"
+      }
+     }
+    }
+   },
+   {
+    "nome": "Palotina",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 2,
+      "pop_estimada": 27575,
+      "pop_rural": 0,
+      "pop_urbana": 27575
+     },
+     "SAC": {
+      "n_solucoes": 25,
+      "pop_estimada": 1857,
+      "pop_rural": 1757,
+      "pop_urbana": 100
+     },
+     "SAI": {
+      "n_solucoes": 10,
+      "pop_estimada": 242,
+      "pop_rural": 181,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 94,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 54,
+       "fora": 5
+      },
+      "SAI": {
+       "n": 19,
+       "fora": 1
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 93,
+       "fora": 4
+      },
+      "SAC": {
+       "n": 53,
+       "fora": 25
+      },
+      "SAI": {
+       "n": 18,
+       "fora": 11
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 158,
+       "fora": 3
+      },
+      "SAC": {
+       "n": 54,
+       "fora": 1
+      },
+      "SAI": {
+       "n": 19,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 157,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 3,
+       "fora": 1
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 61,
+       "fora": 0
+      }
+     }
+    }
+   },
+   {
+    "nome": "Maripá",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 3,
+      "pop_estimada": 5325,
+      "pop_rural": 0,
+      "pop_urbana": 5325
+     },
+     "SAC": {
+      "n_solucoes": 16,
+      "pop_estimada": 1498,
+      "pop_rural": 1498,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 13,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 104,
+       "fora": 9
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 13,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 104,
+       "fora": 63
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 81,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 110,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 108,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 52,
+       "fora": 0
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4102000",
   "nome": "Assis Chateaubriand",

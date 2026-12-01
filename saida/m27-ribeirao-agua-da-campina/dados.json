@@ -695,6 +695,232 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": "Ribeirao Agua Da Campina",
+    "tipo_captacao": "Superficial",
+    "sistema": "CAMPINA DA LAGOA UT0641",
+    "operador": "SANEPAR",
+    "municipio": "Campina Da Lagoa",
+    "outorga": "Sim",
+    "vazao_captada": 21.3,
+    "pop_abastecida_sistema": 13588.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -24.6,
+    "lon": -52.79
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CAMPINA DA LAGOA UT0641",
+    "operador": "SANEPAR",
+    "municipio": "Campina Da Lagoa",
+    "outorga": "Sim",
+    "vazao_captada": 13.9,
+    "pop_abastecida_sistema": 13588.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -24.59,
+    "lon": -52.79
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CAMPINA DA LAGOA UT0641",
+    "operador": "SANEPAR",
+    "municipio": "Campina Da Lagoa",
+    "outorga": "Sim",
+    "vazao_captada": 5.0,
+    "pop_abastecida_sistema": 13588.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -24.6,
+    "lon": -52.8
+   }
+  ],
+  "n_captacoes_superficiais": 1,
+  "n_pocos_saa": 2,
+  "mananciais_captados": [
+   "Ribeirao Agua Da Campina"
+  ],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 4,
+    "pop_estimada": 15738,
+    "pop_rural": 0
+   },
+   "SAC": {
+    "n_solucoes": 12,
+    "pop_estimada": 48,
+    "pop_rural": 29
+   },
+   "SAI": {
+    "n_solucoes": 75,
+    "pop_estimada": 245,
+    "pop_rural": 15
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 47,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": null,
+     "faixa": "<3"
+    },
+    "SAI": {
+     "n": 9,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 47,
+     "fora": 3,
+     "pct_fora": 6.38
+    },
+    "SAC": {
+     "n": null,
+     "faixa": "<3"
+    },
+    "SAI": {
+     "n": 9,
+     "fora": 2,
+     "pct_fora": 22.22
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 99,
+     "fora": 1,
+     "pct_fora": 1.01
+    },
+    "SAC": {
+     "n": 3,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 9,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 108,
+     "fora": 2,
+     "pct_fora": 1.85
+    },
+    "SAC": {
+     "n": null,
+     "faixa": "<3"
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 27,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Campina da Lagoa",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 4,
+      "pop_estimada": 15738,
+      "pop_rural": 0,
+      "pop_urbana": 15738
+     },
+     "SAC": {
+      "n_solucoes": 12,
+      "pop_estimada": 48,
+      "pop_rural": 29,
+      "pop_urbana": 19
+     },
+     "SAI": {
+      "n_solucoes": 75,
+      "pop_estimada": 245,
+      "pop_rural": 15,
+      "pop_urbana": 6
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 47,
+       "fora": 0
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAI": {
+       "n": 9,
+       "fora": 0
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 47,
+       "fora": 3
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      },
+      "SAI": {
+       "n": 9,
+       "fora": 2
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 99,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 3,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 9,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 108,
+       "fora": 2
+      },
+      "SAC": {
+       "n": null,
+       "faixa": "<3"
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 27,
+       "fora": 0
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4103909",
   "nome": "Campina da Lagoa",

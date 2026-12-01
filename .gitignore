@@ -10,3 +10,4 @@ scripts/__pycache__/
 .env
 perimetros/
 data/car.geojson_part-*
+.cache/

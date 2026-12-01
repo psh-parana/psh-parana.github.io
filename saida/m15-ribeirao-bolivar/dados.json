@@ -710,6 +710,305 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": "Rio Bolivar",
+    "tipo_captacao": "Superficial",
+    "sistema": "CIANORTE UT 0761",
+    "operador": "SANEPAR",
+    "municipio": "Cianorte",
+    "outorga": "Sim",
+    "vazao_captada": 135.0,
+    "pop_abastecida_sistema": 45730.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.65,
+    "lon": -52.66
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CIANORTE UT0762",
+    "operador": "SANEPAR",
+    "municipio": "Cianorte",
+    "outorga": "Sim",
+    "vazao_captada": 10.3,
+    "pop_abastecida_sistema": 15871.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.67,
+    "lon": -52.64
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CIANORTE UT0762",
+    "operador": "SANEPAR",
+    "municipio": "Cianorte",
+    "outorga": "Sim",
+    "vazao_captada": 8.79,
+    "pop_abastecida_sistema": 15871.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.68,
+    "lon": -52.63
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CIANORTE UT0762",
+    "operador": "SANEPAR",
+    "municipio": "Cianorte",
+    "outorga": "Sim",
+    "vazao_captada": 7.69,
+    "pop_abastecida_sistema": 15871.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.68,
+    "lon": -52.63
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CIANORTE UT0762",
+    "operador": "SANEPAR",
+    "municipio": "Cianorte",
+    "outorga": "Sim",
+    "vazao_captada": 6.86,
+    "pop_abastecida_sistema": 15871.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.67,
+    "lon": -52.64
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CIANORTE UT0762",
+    "operador": "SANEPAR",
+    "municipio": "Cianorte",
+    "outorga": "Sim",
+    "vazao_captada": 6.51,
+    "pop_abastecida_sistema": 15871.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.68,
+    "lon": -52.64
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CIANORTE UT0762",
+    "operador": "SANEPAR",
+    "municipio": "Cianorte",
+    "outorga": "Sim",
+    "vazao_captada": 6.31,
+    "pop_abastecida_sistema": 15871.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.67,
+    "lon": -52.63
+   },
+   {
+    "manancial": null,
+    "tipo_captacao": "Subterraneo",
+    "sistema": "CIANORTE UT0762",
+    "operador": "SANEPAR",
+    "municipio": "Cianorte",
+    "outorga": "Sim",
+    "vazao_captada": 4.81,
+    "pop_abastecida_sistema": 15871.0,
+    "filtracao": "SEM FILTRAÇÃO",
+    "dentro": false,
+    "lat": -23.68,
+    "lon": -52.64
+   }
+  ],
+  "n_captacoes_superficiais": 1,
+  "n_pocos_saa": 7,
+  "mananciais_captados": [
+   "Rio Bolivar"
+  ],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 4,
+    "pop_estimada": 64937,
+    "pop_rural": 0
+   },
+   "SAC": {
+    "n_solucoes": 103,
+    "pop_estimada": 1859,
+    "pop_rural": 44
+   },
+   "SAI": {
+    "n_solucoes": 39,
+    "pop_estimada": 540,
+    "pop_rural": 0
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 105,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 91,
+     "fora": 1,
+     "pct_fora": 1.1
+    },
+    "SAI": {
+     "n": 34,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 105,
+     "fora": 1,
+     "pct_fora": 0.95
+    },
+    "SAC": {
+     "n": 91,
+     "fora": 8,
+     "pct_fora": 8.79
+    },
+    "SAI": {
+     "n": 34,
+     "fora": 14,
+     "pct_fora": 41.18
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 107,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 91,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 34,
+     "fora": 1,
+     "pct_fora": 2.94
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 145,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 85,
+     "fora": 1,
+     "pct_fora": 1.18
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 77,
+     "fora": 1,
+     "pct_fora": 1.3
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Cianorte",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 4,
+      "pop_estimada": 64937,
+      "pop_rural": 0,
+      "pop_urbana": 64937
+     },
+     "SAC": {
+      "n_solucoes": 103,
+      "pop_estimada": 1859,
+      "pop_rural": 44,
+      "pop_urbana": 1815
+     },
+     "SAI": {
+      "n_solucoes": 39,
+      "pop_estimada": 540,
+      "pop_rural": 0,
+      "pop_urbana": 0
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 105,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 91,
+       "fora": 1
+      },
+      "SAI": {
+       "n": 34,
+       "fora": 0
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 105,
+       "fora": 1
+      },
+      "SAC": {
+       "n": 91,
+       "fora": 8
+      },
+      "SAI": {
+       "n": 34,
+       "fora": 14
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 107,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 91,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 34,
+       "fora": 1
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 145,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 85,
+       "fora": 1
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 77,
+       "fora": 1
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4105508",
   "nome": "Cianorte",

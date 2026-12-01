@@ -662,6 +662,222 @@
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
  },
+ "sisagua": {
+  "captacoes": [
+   {
+    "manancial": "Ribeirao Arara",
+    "tipo_captacao": "Superficial",
+    "sistema": "PARANAVAI UT1941",
+    "operador": "SANEPAR",
+    "municipio": "Paranavai",
+    "outorga": "Sim",
+    "vazao_captada": 113.0,
+    "pop_abastecida_sistema": 53400.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": false,
+    "lat": -23.06,
+    "lon": -52.51
+   },
+   {
+    "manancial": "Ribeirao Floresta",
+    "tipo_captacao": "Superficial",
+    "sistema": "PARANAVAI UT1941",
+    "operador": "SANEPAR",
+    "municipio": "Paranavai",
+    "outorga": "Sim",
+    "vazao_captada": 92.2,
+    "pop_abastecida_sistema": 53400.0,
+    "filtracao": "FILTRAÇÃO RÁPIDA",
+    "dentro": true,
+    "lat": -23.06,
+    "lon": -52.53
+   }
+  ],
+  "n_captacoes_superficiais": 2,
+  "n_pocos_saa": 0,
+  "mananciais_captados": [
+   "Ribeirao Arara",
+   "Ribeirao Floresta"
+  ],
+  "abastecimento_municipios": {
+   "SAA": {
+    "n_solucoes": 7,
+    "pop_estimada": 71433,
+    "pop_rural": 5095
+   },
+   "SAC": {
+    "n_solucoes": 67,
+    "pop_estimada": 1141,
+    "pop_rural": 1117
+   },
+   "SAI": {
+    "n_solucoes": 14,
+    "pop_estimada": 509,
+    "pop_rural": 430
+   }
+  },
+  "vigilancia_municipios": {
+   "Escherichia coli": {
+    "SAA": {
+     "n": 143,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAC": {
+     "n": 83,
+     "fora": 2,
+     "pct_fora": 2.41
+    },
+    "SAI": {
+     "n": 16,
+     "fora": 2,
+     "pct_fora": 12.5
+    }
+   },
+   "Coliformes totais": {
+    "SAA": {
+     "n": 142,
+     "fora": 7,
+     "pct_fora": 4.93
+    },
+    "SAC": {
+     "n": 83,
+     "fora": 30,
+     "pct_fora": 36.14
+    },
+    "SAI": {
+     "n": 16,
+     "fora": 11,
+     "pct_fora": 68.75
+    }
+   },
+   "Turbidez (uT)": {
+    "SAA": {
+     "n": 338,
+     "fora": 4,
+     "pct_fora": 1.18
+    },
+    "SAC": {
+     "n": 104,
+     "fora": 0,
+     "pct_fora": 0.0
+    },
+    "SAI": {
+     "n": 16,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   },
+   "Cloro residual livre (mg/L)": {
+    "SAA": {
+     "n": 339,
+     "fora": 2,
+     "pct_fora": 0.59
+    },
+    "SAC": {
+     "n": 73,
+     "fora": 0,
+     "pct_fora": 0.0
+    }
+   },
+   "Fluoreto (mg/L)": {
+    "SAA": {
+     "n": 91,
+     "fora": 2,
+     "pct_fora": 2.2
+    }
+   }
+  },
+  "por_municipio": [
+   {
+    "nome": "Paranavaí",
+    "abastecimento": {
+     "SAA": {
+      "n_solucoes": 7,
+      "pop_estimada": 71433,
+      "pop_rural": 5095,
+      "pop_urbana": 66338
+     },
+     "SAC": {
+      "n_solucoes": 67,
+      "pop_estimada": 1141,
+      "pop_rural": 1117,
+      "pop_urbana": 24
+     },
+     "SAI": {
+      "n_solucoes": 14,
+      "pop_estimada": 509,
+      "pop_rural": 430,
+      "pop_urbana": 59
+     }
+    },
+    "vigilancia": {
+     "Escherichia coli": {
+      "SAA": {
+       "n": 143,
+       "fora": 0
+      },
+      "SAC": {
+       "n": 83,
+       "fora": 2
+      },
+      "SAI": {
+       "n": 16,
+       "fora": 2
+      }
+     },
+     "Coliformes totais": {
+      "SAA": {
+       "n": 142,
+       "fora": 7
+      },
+      "SAC": {
+       "n": 83,
+       "fora": 30
+      },
+      "SAI": {
+       "n": 16,
+       "fora": 11
+      }
+     },
+     "Turbidez (uT)": {
+      "SAA": {
+       "n": 338,
+       "fora": 4
+      },
+      "SAC": {
+       "n": 104,
+       "fora": 0
+      },
+      "SAI": {
+       "n": 16,
+       "fora": 0
+      }
+     },
+     "Cloro residual livre (mg/L)": {
+      "SAA": {
+       "n": 339,
+       "fora": 2
+      },
+      "SAC": {
+       "n": 73,
+       "fora": 0
+      }
+     },
+     "Fluoreto (mg/L)": {
+      "SAA": {
+       "n": 91,
+       "fora": 2
+      }
+     }
+    }
+   }
+  ],
+  "ano_vigilancia": 2025,
+  "ano_cadastro": "2026",
+  "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
+  "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
  "municipio": {
   "cod_ibge": "4118402",
   "nome": "Paranavaí",
