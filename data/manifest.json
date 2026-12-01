@@ -3,10 +3,10 @@
   "files": [
    "terras_indigenas.geojson_part-001.gz"
   ],
-  "n": 11,
+  "n": 14,
   "fonte": "FUNAI; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 15284
+  "bytes_gz": 16128
  },
  "conectividade_torres": {
   "files": [
@@ -15,35 +15,36 @@
   "n": 1431,
   "fonte": "Anatel, estações rádio base; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 14591
+  "bytes_gz": 15077
  },
  "gd_solar": {
   "files": [
-   "gd_solar.geojson_part-001.gz"
+   "gd_solar.geojson_part-001.gz",
+   "gd_solar.geojson_part-002.gz"
   ],
   "n": 144847,
   "fonte": "ANEEL · Relação de empreendimentos de GD (ref. 10/2026) · posição e data de conexão: SIGEL/ANEEL; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 950891
+  "bytes_gz": 994088
  },
  "estradas": {
   "files": [
    "estradas.geojson_part-001.gz",
    "estradas.geojson_part-002.gz"
   ],
-  "n": 150873,
+  "n": 152755,
   "fonte": "© colaboradores do OpenStreetMap (ODbL), extrato Geofabrik Sul; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 4653229
+  "bytes_gz": 4698086
  },
  "municipios": {
   "files": [
    "municipios.geojson_part-001.gz"
   ],
-  "n": 518,
+  "n": 1105,
   "fonte": "IBGE, malha municipal 2022; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 743182
+  "bytes_gz": 1048433
  },
  "quilombolas": {
   "files": [
@@ -52,16 +53,16 @@
   "n": 1,
   "fonte": "INCRA; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 253
+  "bytes_gz": 260
  },
  "assentamentos": {
   "files": [
    "assentamentos.geojson_part-001.gz"
   ],
-  "n": 136,
+  "n": 155,
   "fonte": "INCRA; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 94873
+  "bytes_gz": 97471
  },
  "faxinais_territorios": {
   "files": [
@@ -70,7 +71,7 @@
   "n": 11,
   "fonte": "IAT; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 7401
+  "bytes_gz": 7403
  },
  "faxinais": {
   "files": [
@@ -79,16 +80,16 @@
   "n": 44,
   "fonte": "IAT, inventário 2010; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 1455
+  "bytes_gz": 1462
  },
  "ucs_federais": {
   "files": [
    "ucs_federais.geojson_part-001.gz"
   ],
-  "n": 10,
+  "n": 22,
   "fonte": "MMA/CNUC; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 38848
+  "bytes_gz": 40985
  },
  "ucs_estaduais": {
   "files": [
@@ -97,25 +98,25 @@
   "n": 7,
   "fonte": "IAT/CNUC; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 17143
+  "bytes_gz": 18513
  },
  "regionais_idr": {
   "files": [
    "regionais_idr.geojson_part-001.gz"
   ],
-  "n": 181,
+  "n": 799,
   "fonte": "IDR-Paraná; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 789878
+  "bytes_gz": 1120414
  },
  "associacoes_municipios": {
   "files": [
    "associacoes_municipios.geojson_part-001.gz"
   ],
-  "n": 172,
+  "n": 843,
   "fonte": "Associações de municípios; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 875326
+  "bytes_gz": 1247108
  },
  "equipamentos_suas": {
   "files": [
@@ -124,34 +125,34 @@
   "n": 360,
   "fonte": "MDS/SUAS; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 17171
+  "bytes_gz": 17385
  },
  "ferrovias": {
   "files": [
    "ferrovias.geojson_part-001.gz"
   ],
-  "n": 302,
+  "n": 339,
   "fonte": "OpenStreetMap; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 20663
+  "bytes_gz": 21434
  },
  "rodovias": {
   "files": [
    "rodovias.geojson_part-001.gz"
   ],
-  "n": 6496,
+  "n": 6791,
   "fonte": "DNIT/DER-PR; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 280730
+  "bytes_gz": 288457
  },
  "linhas_transmissao": {
   "files": [
    "linhas_transmissao.geojson_part-001.gz"
   ],
-  "n": 156,
+  "n": 266,
   "fonte": "EPE; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 25864
+  "bytes_gz": 28362
  },
  "subestacoes": {
   "files": [
@@ -160,7 +161,7 @@
   "n": 11,
   "fonte": "EPE/ANEEL; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 524
+  "bytes_gz": 562
  },
  "usinas": {
   "files": [
@@ -169,7 +170,7 @@
   "n": 183,
   "fonte": "ANEEL/SIGEL; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 4519
+  "bytes_gz": 4599
  },
  "armazens": {
   "files": [
@@ -178,7 +179,7 @@
   "n": 1062,
   "fonte": "CONAB, versão pública; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 25056
+  "bytes_gz": 25456
  },
  "ceasas": {
   "files": [
@@ -187,7 +188,7 @@
   "n": 1,
   "fonte": "CEASA-PR; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 225
+  "bytes_gz": 232
  },
  "rotas_turisticas": {
   "files": [
@@ -196,7 +197,7 @@
   "n": 17,
   "fonte": "Turismo PR; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 2489
+  "bytes_gz": 2521
  },
  "adapar_unidades": {
   "files": [
@@ -205,7 +206,7 @@
   "n": 59,
   "fonte": "ADAPAR; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 5943
+  "bytes_gz": 6029
  },
  "distribuicao": {
   "files": [
@@ -213,47 +214,47 @@
    "distribuicao.geojson_part-002.gz",
    "distribuicao.geojson_part-003.gz"
   ],
-  "n": 285648,
+  "n": 287392,
   "fonte": "ANEEL · BDGD COPEL-DIS 2022-12-31 V11 (SSDMT, média tensão); tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 3047430
+  "bytes_gz": 3089885
  },
  "car": {
   "files": [
    "car.geojson_part-001.gz"
   ],
-  "n": 25951,
-  "fonte": "SICAR/SFB · CAR, imóveis ativos (WFS sicar_imoveis_pr); tratamento IDR-Paraná",
+  "n": 26743,
+  "fonte": "SICAR/Serviço Florestal Brasileiro, Cadastro Ambiental Rural, imóveis ativos (WFS sicar_imoveis_pr, baixado em 14/10/2026); dado público declaratório, sem CPF ou nome; tratamento IDR-Paraná",
   "escopo": "bacias",
-  "bytes_gz": 861443
+  "bytes_gz": 3671676
  },
  "solos": {
   "files": [
    "solos.geojson_part-001.gz"
   ],
-  "n": 357,
+  "n": 2309,
   "fonte": "IAT/GeoPR, Levantamento de solos do Paraná (EMBRAPA/IAPAR 2008, 1:250.000)",
   "escopo": "todas",
-  "bytes_gz": 3175496
+  "bytes_gz": 4135629
  },
  "uso_solo": {
   "files": [
    "uso_solo.geojson_part-001.gz",
    "uso_solo.geojson_part-002.gz"
   ],
-  "n": 18516,
+  "n": 19852,
   "fonte": "IAT/GeoPR, Mapeamento de Uso e Cobertura da Terra do Paraná 2012-2016 (nível II)",
   "escopo": "bacias",
-  "bytes_gz": 7330642
+  "bytes_gz": 7482098
  },
  "hidrografia": {
   "files": [
    "hidrografia.geojson_part-001.gz"
   ],
-  "n": 8768,
+  "n": 9153,
   "fonte": "IAT, rede hidrográfica ottocodificada 2020 (rede_otto_trech_drena_2020_iat)",
   "escopo": "bacias",
-  "bytes_gz": 1126903
+  "bytes_gz": 1139746
  },
  "nascentes": {
   "files": [
@@ -262,43 +263,43 @@
   "n": 4237,
   "fonte": "Derivadas da rede ottocodificada IAT 2020 (início dos trechos de 1ª ordem de Strahler)",
   "escopo": "bacias",
-  "bytes_gz": 57254
+  "bytes_gz": 57814
  },
  "conflito_app": {
   "files": [
    "conflito_app.geojson_part-001.gz"
   ],
-  "n": 6114,
+  "n": 6327,
   "fonte": "Cruzamento uso IAT 2012-2016 x APP mínima (30 m dos cursos d'água, 50 m das nascentes)",
   "escopo": "bacias",
-  "bytes_gz": 2042625
+  "bytes_gz": 2058793
  },
  "pivos": {
   "files": [
    "pivos.geojson_part-001.gz"
   ],
-  "n": 356,
+  "n": 368,
   "fonte": "ANA/Embrapa, pivôs centrais; tratamento IDR-Paraná (sem titular da outorga)",
   "escopo": "todas",
-  "bytes_gz": 195366
+  "bytes_gz": 196103
  },
  "conectividade_sem_cobertura": {
   "files": [
    "conectividade_sem_cobertura.geojson_part-001.gz"
   ],
-  "n": 574,
+  "n": 1579,
   "fonte": "Anatel; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 258830
+  "bytes_gz": 848950
  },
  "ottobacias_idr": {
   "files": [
    "ottobacias_idr.geojson_part-001.gz"
   ],
-  "n": 3490,
+  "n": 6730,
   "fonte": "IDR-Paraná/ANA; tratamento IDR-Paraná",
   "escopo": "todas",
-  "bytes_gz": 1020522
+  "bytes_gz": 1758807
  },
  "declividade": {
   "files": [
@@ -310,29 +311,29 @@
    "declividade.geojson_part-006.gz",
    "declividade.geojson_part-007.gz"
   ],
-  "n": 103944,
+  "n": 105486,
   "fonte": "MDE ALOS PALSAR RTC 12,5 m (ASF/JAXA), mosaico IDR-Paraná (MDE_PR_12_5m.tif); declividade em %, classes ZEE-PR/Embrapa",
   "escopo": "bacias",
-  "bytes_gz": 29396427
+  "bytes_gz": 29690240
  },
  "altimetria": {
   "files": [
    "altimetria.geojson_part-001.gz"
   ],
-  "n": 780,
+  "n": 933,
   "fonte": "MDE ALOS PALSAR RTC 12,5 m (ASF/JAXA), mosaico IDR-Paraná (MDE_PR_12_5m.tif); faixas de 100 m",
   "escopo": "bacias",
-  "bytes_gz": 2067806
+  "bytes_gz": 2137270
  },
  "curvas": {
   "files": [
    "curvas.geojson_part-001.gz",
    "curvas.geojson_part-002.gz"
   ],
-  "n": 2435,
+  "n": 2737,
   "fonte": "MDE ALOS PALSAR RTC 12,5 m (ASF/JAXA), mosaico IDR-Paraná (MDE_PR_12_5m.tif); curvas de 20 m (MDE 25 m suavizado)",
   "escopo": "bacias",
-  "bytes_gz": 6303692
+  "bytes_gz": 6329302
  },
  "escoamento__fluxo": {
   "files": [
@@ -340,10 +341,10 @@
    "escoamento__fluxo.geojson_part-002.gz",
    "escoamento__fluxo.geojson_part-003.gz"
   ],
-  "n": 149313,
+  "n": 150534,
   "fonte": "Calculado só pelo relevo (MDE ALOS 12,5 m reamostrado a 30 m); não considera bueiros, terraços nem drenagem de estrada. É um modelo, não um laudo.",
   "escopo": "bacias",
-  "bytes_gz": 4233079
+  "bytes_gz": 4293461
  },
  "escoamento__cruzamentos_estrada": {
   "files": [
@@ -352,16 +353,16 @@
   "n": 11268,
   "fonte": "Calculado só pelo relevo (MDE ALOS 12,5 m reamostrado a 30 m); não considera bueiros, terraços nem drenagem de estrada. É um modelo, não um laudo. Estradas: OpenStreetMap.",
   "escopo": "bacias",
-  "bytes_gz": 156415
+  "bytes_gz": 158429
  },
  "escoamento__depressoes": {
   "files": [
    "escoamento__depressoes.geojson_part-001.gz"
   ],
-  "n": 15670,
+  "n": 15902,
   "fonte": "Calculado só pelo relevo (MDE ALOS 12,5 m reamostrado a 30 m); não considera bueiros, terraços nem drenagem de estrada. É um modelo, não um laudo.",
   "escopo": "bacias",
-  "bytes_gz": 1161022
+  "bytes_gz": 1181396
  },
  "sisagua_captacoes": {
   "files": [
@@ -370,6 +371,24 @@
   "n": 996,
   "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná. Só captações de sistemas públicos (SAA).",
   "escopo": "todas",
-  "bytes_gz": 32175
+  "bytes_gz": 32592
+ },
+ "outorgas_sigarh": {
+  "files": [
+   "outorgas_sigarh.geojson_part-001.gz"
+  ],
+  "n": 4417,
+  "fonte": "IAT, SIGARH (GeoPR, serviço outorgas_sigarh); tratamento IDR-Paraná. Sem requerente nem empreendimento.",
+  "escopo": "bacias",
+  "bytes_gz": 151482
+ },
+ "licencas_ambientais": {
+  "files": [
+   "licencas_ambientais.geojson_part-001.gz"
+  ],
+  "n": 16652,
+  "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR); tratamento IDR-Paraná. Sem razão social nem protocolo.",
+  "escopo": "bacias",
+  "bytes_gz": 400200
  }
 }

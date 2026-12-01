@@ -24,8 +24,8 @@
     const fmt = (v, d = 0) => v == null ? '–' : Number(v).toLocaleString('pt-BR', { maximumFractionDigits: d });
     const esc = s => `${s ?? ''}`.replace(/[&<>"]/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[x]));
     const T = R.totais;
-    const outros = ['r-noroeste-116', 'r-noroeste-136', 'r-grandes-bacias'].filter(s => s !== slug);
-    c.innerHTML = `<p class="muted"><a href="index.html">Áreas prioritárias</a> › recorte regional · ver também ${outros.map(s => `<a href="regional.html?area=${s}">${s.replace('r-', '').replace('-', ' ')}</a>`).join(' · ')}</p>
+    const outros = ['r-municipios-manancial', 'r-municipios-alta-demanda', 'r-noroeste-116', 'r-noroeste-136', 'r-grandes-bacias'].filter(s => s !== slug);
+    c.innerHTML = `<p class="muted"><a href="index.html">Áreas prioritárias</a> › recorte regional · ver também ${outros.map(s => `<a href="regional.html?area=${s}">${({'r-municipios-manancial': 'municípios das bacias de manancial', 'r-municipios-alta-demanda': 'municípios das bacias de alta demanda', 'r-noroeste-116': 'Noroeste 116', 'r-noroeste-136': 'Noroeste 136', 'r-grandes-bacias': 'Grandes Bacias'})[s]}</a>`).join(' · ')}</p>
       <h1>${esc(R.nome)}</h1>
       <p class="lead">${fmt(R.area_ha)} ha (${fmt(R.area_ha / 100)} km²) tocando ${R.n_municipios} municípios. ${esc(R.nota)}</p>
       <p><a class="btn" href="map.html?area=${slug}">Ver no mapa</a></p>

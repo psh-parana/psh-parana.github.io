@@ -49,6 +49,15 @@ def montar():
     n136 = ler("Noroeste Expandido_136municipios_ProposicaoSergio/NoroesteExpandido_ProposicaoSergio.shp")
     rows.append({"slug": "r-noroeste-136", "tipo": "regional", "codigo": None, "nome": "Noroeste Expandido (proposta de 136 municípios)",
                  "grande_bacia": None, "sub_bacia": None, "comite": None, "prns": None, "geometry": n136.geometry.union_all()})
+    # painéis regionais com os municípios inteiros que têm área (mais de 1 ha) nas bacias de manancial e nas de alta demanda
+    mun = gpd.read_file(GH / "datageo-command" / "public" / "data" / "municipios-pr.geojson").to_crs(CRS_GEO)
+    for tp, sl, nm in [("manancial", "r-municipios-manancial", "Municípios das bacias de manancial"),
+                       ("alta_demanda", "r-municipios-alta-demanda", "Municípios das bacias de alta demanda hídrica")]:
+        u = gpd.GeoSeries([r["geometry"] for r in rows if r["tipo"] == tp], crs=CRS_GEO).make_valid().union_all()
+        mu = mun.to_crs(CRS_UTM); uu = gpd.GeoSeries([u], crs=CRS_GEO).to_crs(CRS_UTM).iloc[0]
+        sel = mun[mu.intersection(uu).area.values / 1e4 > 1]
+        rows.append({"slug": sl, "tipo": "regional", "codigo": None, "nome": nm, "grande_bacia": None, "sub_bacia": None,
+                     "comite": None, "prns": None, "geometry": sel.geometry.make_valid().union_all()})
     g = gpd.GeoDataFrame(rows, crs=CRS_GEO)
     g["geometry"] = g.geometry.make_valid()
     assert g["slug"].is_unique, g["slug"][g["slug"].duplicated()].tolist()
@@ -102,6 +111,10 @@ def main():
     regs = {"noroeste_116": ler("Noroeste Expandido_116municipios/NoroesteExpandido.shp").assign(areas="r-noroeste-116"),
             "noroeste_136": ler("Noroeste Expandido_136municipios_ProposicaoSergio/NoroesteExpandido_ProposicaoSergio.shp").assign(areas="r-noroeste-136"),
             "grandes_bacias": ler("Bacias Hidrográficas/BaciasHidrograficas.shp").assign(areas="r-grandes-bacias")}
+    for k, s in [("municipios_manancial", "r-municipios-manancial"), ("municipios_alta_demanda", "r-municipios-alta-demanda")]:
+        cods = {m["cod"] for m in g.loc[g.slug == s, "municipios"].iloc[0]}
+        mun = gpd.read_file(GH / "datageo-command" / "public" / "data" / "municipios-pr.geojson").to_crs(CRS_GEO)
+        regs[k] = mun[mun["CD_MUN"].astype(str).isin(cods)].rename(columns={"NM_MUN": "nome", "CD_MUN": "codibge"}).assign(areas=s)
     for k, r in regs.items():
         r = r[[c for c in ["nome", "Nome", "codibge", "area_km2", "areas", "geometry"] if c in r.columns]].copy()
         r["geometry"] = r.geometry.simplify(0.0005, preserve_topology=True)  # só para o mapa (~50 m)

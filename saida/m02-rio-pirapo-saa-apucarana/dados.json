@@ -53,15 +53,15 @@
    "pct": 20.77
   },
   "Agricultura Anual": {
-   "ha": 957.9,
+   "ha": 957.98,
    "pct": 20.37
   },
   "Floresta Nativa": {
-   "ha": 842.07,
+   "ha": 842.1,
    "pct": 17.9
   },
   "Área Urbanizada": {
-   "ha": 560.14,
+   "ha": 560.16,
    "pct": 11.91
   },
   "Plantios Florestais": {
@@ -132,33 +132,33 @@
  "solos": {
   "classes": {
    "NITOSSOLOS": {
-    "ha": 2687.07,
-    "pct": 57.13
+    "ha": 2687.35,
+    "pct": 57.14
    },
    "LATOSSOLOS": {
-    "ha": 1124.78,
-    "pct": 23.91
+    "ha": 1125.96,
+    "pct": 23.94
    },
    "NEOSSOLOS REGOLÍTICOS": {
-    "ha": 763.38,
+    "ha": 763.42,
     "pct": 16.23
    },
    "ÁREAS URBANAS": {
-    "ha": 126.27,
-    "pct": 2.68
+    "ha": 126.62,
+    "pct": 2.69
    }
   },
   "unidades_sbcs": {
    "NVef3": {
-    "ha": 2687.07,
-    "pct": 57.13
+    "ha": 2687.35,
+    "pct": 57.14
    },
    "LVef1": {
-    "ha": 1124.78,
-    "pct": 23.91
+    "ha": 1125.96,
+    "pct": 23.94
    },
    "RRe12": {
-    "ha": 763.38,
+    "ha": 763.42,
     "pct": 16.23
    }
   }
@@ -208,17 +208,18 @@
   "area_ha": 0
  },
  "car": {
-  "n_poligonos": 339,
-  "area_dentro_bacia_ha": 3167.52,
-  "pct_bacia_coberta": 67.35,
+  "n_imoveis": 338,
+  "area_declarada_ha": 5850.51,
+  "area_dentro_bacia_ha": 3189.75,
+  "pct_bacia_coberta": 67.82,
   "por_modulos_fiscais": {
    "0-4": {
-    "n": 331,
-    "ha_na_bacia": 2556.43
+    "n": 330,
+    "ha_na_bacia": 2574.58
    },
    "4-10": {
     "n": 5,
-    "ha_na_bacia": 314.07
+    "ha_na_bacia": 314.8
    },
    "10-20": {
     "n": 0,
@@ -226,14 +227,3746 @@
    },
    "20-50": {
     "n": 2,
-    "ha_na_bacia": 309.47
+    "ha_na_bacia": 312.5
    },
    ">50": {
     "n": 1,
-    "ha_na_bacia": 1.0
+    "ha_na_bacia": 0.97
    }
   },
-  "nota": "Contagem de polígonos do CAR (SICAR/SFB) recortados por célula de 0,25° no tratamento IDR-Paraná; imóveis que cruzam a borda das células de 0,25° aparecem partidos."
+  "por_condicao": {
+   "Aguardando análise": 243,
+   "Analisado, em conformidade com a Lei nº 12.651/2012": 79,
+   "Analisado, aguardando atendimento a notificação": 6,
+   "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)": 5,
+   "Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais": 4,
+   "Aguardando análise, após revisão ou atendimento da notificação": 1
+  },
+  "por_tipo": {
+   "IRU": 338
+  },
+  "imoveis": [
+   {
+    "cod_imovel": "PR-4101408-4E119D38A18C4BC8A0362FC141982935",
+    "municipio": "Apucarana",
+    "area_ha": 361.64,
+    "m_fiscal": 25.89,
+    "clas_mod": "20-50",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2022-06-27",
+    "ha_bacia": 191.64
+   },
+   {
+    "cod_imovel": "PR-4101408-C60C2F0AA74C44AFBEF5ED04FBA3C16B",
+    "municipio": "Apucarana",
+    "area_ha": 622.09,
+    "m_fiscal": 44.44,
+    "clas_mod": "20-50",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2020-11-29",
+    "ha_bacia": 120.86
+   },
+   {
+    "cod_imovel": "PR-4101408-BDB33FCE13DC43C896A361CD1EF6379A",
+    "municipio": "Apucarana",
+    "area_ha": 77.71,
+    "m_fiscal": 5.55,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2016-05-05",
+    "ha_bacia": 77.71
+   },
+   {
+    "cod_imovel": "PR-4101408-320BE25E0A344FAA9051D80217D55A62",
+    "municipio": "Apucarana",
+    "area_ha": 70.24,
+    "m_fiscal": 5.02,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-09-05",
+    "ha_bacia": 70.24
+   },
+   {
+    "cod_imovel": "PR-4101408-4407C10953614EC89A716138AF89D463",
+    "municipio": "Apucarana",
+    "area_ha": 63.14,
+    "m_fiscal": 4.51,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2024-09-06",
+    "ha_bacia": 63.14
+   },
+   {
+    "cod_imovel": "PR-4101408-B84251C4FD1343D9A8FBB458CF75DE97",
+    "municipio": "Apucarana",
+    "area_ha": 60.9,
+    "m_fiscal": 4.35,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2015-08-10",
+    "ha_bacia": 60.9
+   },
+   {
+    "cod_imovel": "PR-4101408-326E625138E84176A73FC8D0DE2017B6",
+    "municipio": "Apucarana",
+    "area_ha": 53.69,
+    "m_fiscal": 3.83,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-05-03",
+    "ha_bacia": 53.69
+   },
+   {
+    "cod_imovel": "PR-4101408-6B9D165669294FDD83DA1ECAA26687AA",
+    "municipio": "Apucarana",
+    "area_ha": 48.39,
+    "m_fiscal": 3.46,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-11-28",
+    "ha_bacia": 48.4
+   },
+   {
+    "cod_imovel": "PR-4101408-B19F734984EB47F0A6D54E318F44071A",
+    "municipio": "Apucarana",
+    "area_ha": 71.23,
+    "m_fiscal": 5.09,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-08-04",
+    "ha_bacia": 42.82
+   },
+   {
+    "cod_imovel": "PR-4101408-1C95329E99B144238C55AA98B2E1CAC3",
+    "municipio": "Apucarana",
+    "area_ha": 43.13,
+    "m_fiscal": 3.08,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2018-12-19",
+    "ha_bacia": 41.68
+   },
+   {
+    "cod_imovel": "PR-4101408-50EC91F43DB741409173C4DB23626C51",
+    "municipio": "Apucarana",
+    "area_ha": 41.49,
+    "m_fiscal": 2.96,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-07-24",
+    "ha_bacia": 41.49
+   },
+   {
+    "cod_imovel": "PR-4101408-08E49157A3484D8193C497C0161142EA",
+    "municipio": "Apucarana",
+    "area_ha": 39.78,
+    "m_fiscal": 2.84,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-03-11",
+    "ha_bacia": 39.78
+   },
+   {
+    "cod_imovel": "PR-4101408-ACA3665CC1F841DAA1D1AC2D807AD52E",
+    "municipio": "Apucarana",
+    "area_ha": 35.97,
+    "m_fiscal": 2.57,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-02-02",
+    "ha_bacia": 35.97
+   },
+   {
+    "cod_imovel": "PR-4101408-DA9F64DD7C064910A698E26E8A5336A7",
+    "municipio": "Apucarana",
+    "area_ha": 35.09,
+    "m_fiscal": 2.51,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-12",
+    "ha_bacia": 35.1
+   },
+   {
+    "cod_imovel": "PR-4101408-0DA31B06172B43D89B45253847AE4EBA",
+    "municipio": "Apucarana",
+    "area_ha": 40.73,
+    "m_fiscal": 2.91,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-08-21",
+    "ha_bacia": 34.48
+   },
+   {
+    "cod_imovel": "PR-4101408-26B31C2A0AF841538314C883B3990BB6",
+    "municipio": "Apucarana",
+    "area_ha": 32.71,
+    "m_fiscal": 2.34,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-24",
+    "ha_bacia": 32.7
+   },
+   {
+    "cod_imovel": "PR-4101408-57A8AC232F9D4106A64EBED9ACA85BC5",
+    "municipio": "Apucarana",
+    "area_ha": 32.56,
+    "m_fiscal": 2.33,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-09-15",
+    "ha_bacia": 32.56
+   },
+   {
+    "cod_imovel": "PR-4101408-4FC808440A4D4D6D9D5E309813816859",
+    "municipio": "Apucarana",
+    "area_ha": 31.86,
+    "m_fiscal": 2.28,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-11-26",
+    "ha_bacia": 31.85
+   },
+   {
+    "cod_imovel": "PR-4101408-E5B60D1DE62D4CA3846A84E38E33B917",
+    "municipio": "Apucarana",
+    "area_ha": 31.46,
+    "m_fiscal": 2.25,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-11-29",
+    "ha_bacia": 31.46
+   },
+   {
+    "cod_imovel": "PR-4101408-FB28E7780E7F4A9E97609427F389E532",
+    "municipio": "Apucarana",
+    "area_ha": 30.25,
+    "m_fiscal": 2.16,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-10-10",
+    "ha_bacia": 30.26
+   },
+   {
+    "cod_imovel": "PR-4101408-E277D0749A4A4DC29D6868AD875CCE04",
+    "municipio": "Apucarana",
+    "area_ha": 30.24,
+    "m_fiscal": 2.16,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-09-03",
+    "ha_bacia": 30.24
+   },
+   {
+    "cod_imovel": "PR-4101408-41CC24AE280D4F2D94C654CFABCB9E1A",
+    "municipio": "Apucarana",
+    "area_ha": 30.14,
+    "m_fiscal": 2.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-10",
+    "ha_bacia": 30.14
+   },
+   {
+    "cod_imovel": "PR-4101408-02F00829738B436A8FE02864434C62BD",
+    "municipio": "Apucarana",
+    "area_ha": 27.54,
+    "m_fiscal": 1.97,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-16",
+    "ha_bacia": 27.54
+   },
+   {
+    "cod_imovel": "PR-4101408-107D3A94100D446397484AC13778F953",
+    "municipio": "Apucarana",
+    "area_ha": 27.2,
+    "m_fiscal": 1.94,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-06-02",
+    "ha_bacia": 27.2
+   },
+   {
+    "cod_imovel": "PR-4101408-43FEC22A8672411F8C2179CB3EEBB5CF",
+    "municipio": "Apucarana",
+    "area_ha": 26.36,
+    "m_fiscal": 1.88,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-07-22",
+    "ha_bacia": 26.36
+   },
+   {
+    "cod_imovel": "PR-4101408-6CCF7105DF3E444EBD1E1968EC6F4E5B",
+    "municipio": "Apucarana",
+    "area_ha": 24.79,
+    "m_fiscal": 1.77,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+    "dat_criacao": "2026-06-02",
+    "ha_bacia": 24.78
+   },
+   {
+    "cod_imovel": "PR-4101408-01BED75A3DFD4B728134E4B18748F045",
+    "municipio": "Apucarana",
+    "area_ha": 24.64,
+    "m_fiscal": 1.76,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+    "dat_criacao": "2026-05-24",
+    "ha_bacia": 24.64
+   },
+   {
+    "cod_imovel": "PR-4101408-AED32F8B7F7F46F2B266AC029BC4656E",
+    "municipio": "Apucarana",
+    "area_ha": 24.21,
+    "m_fiscal": 1.73,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-03-19",
+    "ha_bacia": 24.21
+   },
+   {
+    "cod_imovel": "PR-4101408-80437CCE9D42449D935DB24FFDBAF49C",
+    "municipio": "Apucarana",
+    "area_ha": 24.2,
+    "m_fiscal": 1.73,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-03-19",
+    "ha_bacia": 24.2
+   },
+   {
+    "cod_imovel": "PR-4101408-F1580452AA1C40DBA5DFC5109A05DADE",
+    "municipio": "Apucarana",
+    "area_ha": 24.21,
+    "m_fiscal": 1.73,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-07-12",
+    "ha_bacia": 24.2
+   },
+   {
+    "cod_imovel": "PR-4101408-DD7F72DB9FC74F11A84BCB772B07C8A6",
+    "municipio": "Apucarana",
+    "area_ha": 24.2,
+    "m_fiscal": 1.73,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-08",
+    "ha_bacia": 24.2
+   },
+   {
+    "cod_imovel": "PR-4101408-0C042DCFB53A4AA8A6697C76DDEE59BC",
+    "municipio": "Apucarana",
+    "area_ha": 24.21,
+    "m_fiscal": 1.73,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-26",
+    "ha_bacia": 24.15
+   },
+   {
+    "cod_imovel": "PR-4101408-53F070A474424B0DB3A23CDDBF5C8894",
+    "municipio": "Apucarana",
+    "area_ha": 23.96,
+    "m_fiscal": 1.71,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-05-22",
+    "ha_bacia": 23.96
+   },
+   {
+    "cod_imovel": "PR-4101408-D70A21FA85FA48139854FE546F63C556",
+    "municipio": "Apucarana",
+    "area_ha": 24.21,
+    "m_fiscal": 1.73,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-03-22",
+    "ha_bacia": 23.91
+   },
+   {
+    "cod_imovel": "PR-4101408-1A9603A3D61143C58A1FE0E8B80BF386",
+    "municipio": "Apucarana",
+    "area_ha": 23.95,
+    "m_fiscal": 1.71,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-01-27",
+    "ha_bacia": 23.49
+   },
+   {
+    "cod_imovel": "PR-4101408-07BBC9C4965F49AE96C0C7A18B52BA6D",
+    "municipio": "Apucarana",
+    "area_ha": 23.07,
+    "m_fiscal": 1.65,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-10-13",
+    "ha_bacia": 23.07
+   },
+   {
+    "cod_imovel": "PR-4101408-0DB0D6CE0AA74ACC8228CBF1C63E6A85",
+    "municipio": "Apucarana",
+    "area_ha": 33.03,
+    "m_fiscal": 2.36,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-02-07",
+    "ha_bacia": 22.95
+   },
+   {
+    "cod_imovel": "PR-4101408-D8E39ECC2B344734B34B5C80106A88B2",
+    "municipio": "Apucarana",
+    "area_ha": 22.4,
+    "m_fiscal": 1.6,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-05-27",
+    "ha_bacia": 22.4
+   },
+   {
+    "cod_imovel": "PR-4101408-ADD6EB5F713F4D57B26601D19A2BA8FE",
+    "municipio": "Apucarana",
+    "area_ha": 22.5,
+    "m_fiscal": 1.61,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-23",
+    "ha_bacia": 22.33
+   },
+   {
+    "cod_imovel": "PR-4101408-27F1C5A7B3A0412582517A09418CF9BB",
+    "municipio": "Apucarana",
+    "area_ha": 21.86,
+    "m_fiscal": 1.56,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-04",
+    "ha_bacia": 21.86
+   },
+   {
+    "cod_imovel": "PR-4101408-C8FD9CF6064246879869CC6F11825E2C",
+    "municipio": "Apucarana",
+    "area_ha": 21.7,
+    "m_fiscal": 1.55,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-04",
+    "ha_bacia": 21.7
+   },
+   {
+    "cod_imovel": "PR-4101408-4EA5700DA38844128327914C38C3F5E2",
+    "municipio": "Apucarana",
+    "area_ha": 21.41,
+    "m_fiscal": 1.53,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-29",
+    "ha_bacia": 21.41
+   },
+   {
+    "cod_imovel": "PR-4101408-FDF7518C58EE41D9AFB985EDC08DE499",
+    "municipio": "Apucarana",
+    "area_ha": 20.79,
+    "m_fiscal": 1.48,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-16",
+    "ha_bacia": 20.79
+   },
+   {
+    "cod_imovel": "PR-4101408-893AE3A78B0E4DA2B4FA1B0735342208",
+    "municipio": "Apucarana",
+    "area_ha": 19.96,
+    "m_fiscal": 1.43,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-29",
+    "ha_bacia": 19.96
+   },
+   {
+    "cod_imovel": "PR-4101408-990B29A97BFB4AAAAD24E7E181DD4969",
+    "municipio": "Apucarana",
+    "area_ha": 19.77,
+    "m_fiscal": 1.41,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-11-08",
+    "ha_bacia": 19.76
+   },
+   {
+    "cod_imovel": "PR-4101408-09042C2C7A4B4C3A807F6DE10BE761FA",
+    "municipio": "Apucarana",
+    "area_ha": 19.41,
+    "m_fiscal": 1.39,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-06-02",
+    "ha_bacia": 19.41
+   },
+   {
+    "cod_imovel": "PR-4101408-8E7A041A9895446887B84BF698A2A9AB",
+    "municipio": "Apucarana",
+    "area_ha": 19.37,
+    "m_fiscal": 1.38,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-11-06",
+    "ha_bacia": 19.37
+   },
+   {
+    "cod_imovel": "PR-4101408-8F672C7393B947569AAA08CA95F4AC71",
+    "municipio": "Apucarana",
+    "area_ha": 19.37,
+    "m_fiscal": 1.38,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-30",
+    "ha_bacia": 19.37
+   },
+   {
+    "cod_imovel": "PR-4101408-F510612D9A5A42199B2AE4879CEC29F2",
+    "municipio": "Apucarana",
+    "area_ha": 19.36,
+    "m_fiscal": 1.38,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2023-08-25",
+    "ha_bacia": 19.36
+   },
+   {
+    "cod_imovel": "PR-4101408-1365D4E512B240F7860CCC86D9F0EAC7",
+    "municipio": "Apucarana",
+    "area_ha": 19.25,
+    "m_fiscal": 1.38,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-02",
+    "ha_bacia": 19.25
+   },
+   {
+    "cod_imovel": "PR-4101408-A9E6BEAD158A400F8E7FBEB15BF5204D",
+    "municipio": "Apucarana",
+    "area_ha": 19.19,
+    "m_fiscal": 1.37,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-03-29",
+    "ha_bacia": 19.2
+   },
+   {
+    "cod_imovel": "PR-4101408-72C325F6B4CE4306898001DB979F17AC",
+    "municipio": "Apucarana",
+    "area_ha": 19.13,
+    "m_fiscal": 1.37,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-11",
+    "ha_bacia": 19.13
+   },
+   {
+    "cod_imovel": "PR-4101408-F64B1A16A77E4FF59989C3D93BE9F8B8",
+    "municipio": "Apucarana",
+    "area_ha": 19.07,
+    "m_fiscal": 1.36,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-02-22",
+    "ha_bacia": 19.07
+   },
+   {
+    "cod_imovel": "PR-4101408-A6C84D02BB894117996BF482EBA7D5B8",
+    "municipio": "Apucarana",
+    "area_ha": 19.03,
+    "m_fiscal": 1.36,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-03-27",
+    "ha_bacia": 19.03
+   },
+   {
+    "cod_imovel": "PR-4101408-B3273A4FB1D84488958BCA3F81D2BA2D",
+    "municipio": "Apucarana",
+    "area_ha": 21.32,
+    "m_fiscal": 1.52,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-11-06",
+    "ha_bacia": 18.85
+   },
+   {
+    "cod_imovel": "PR-4101408-730A15CC5EC243DEA6B86396F95443ED",
+    "municipio": "Apucarana",
+    "area_ha": 18.83,
+    "m_fiscal": 1.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-03-29",
+    "ha_bacia": 18.83
+   },
+   {
+    "cod_imovel": "PR-4101408-1F0A29B585174182AE9EADB8A8DE7466",
+    "municipio": "Apucarana",
+    "area_ha": 37.07,
+    "m_fiscal": 2.65,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-30",
+    "ha_bacia": 18.28
+   },
+   {
+    "cod_imovel": "PR-4101408-BFC833C0D5864E01AC94FAC072B17C9C",
+    "municipio": "Apucarana",
+    "area_ha": 17.19,
+    "m_fiscal": 1.23,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2018-03-14",
+    "ha_bacia": 17.19
+   },
+   {
+    "cod_imovel": "PR-4101408-AB5F19B0109D4E0693F08C9066AADD77",
+    "municipio": "Apucarana",
+    "area_ha": 16.93,
+    "m_fiscal": 1.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2018-05-30",
+    "ha_bacia": 16.93
+   },
+   {
+    "cod_imovel": "PR-4101408-CE8DFC32E9394DA4A275C6AC7269E702",
+    "municipio": "Apucarana",
+    "area_ha": 16.66,
+    "m_fiscal": 1.19,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-09-19",
+    "ha_bacia": 16.65
+   },
+   {
+    "cod_imovel": "PR-4101408-EEB0BDA303FB47F6A40C6417A09B7816",
+    "municipio": "Apucarana",
+    "area_ha": 16.52,
+    "m_fiscal": 1.18,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-12-16",
+    "ha_bacia": 16.52
+   },
+   {
+    "cod_imovel": "PR-4101408-D8F5408D322A48E3AD8F2D846165F6A2",
+    "municipio": "Apucarana",
+    "area_ha": 16.48,
+    "m_fiscal": 1.18,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-06-28",
+    "ha_bacia": 16.48
+   },
+   {
+    "cod_imovel": "PR-4101408-4FEEDD175B0C4780B817FE362BB98928",
+    "municipio": "Apucarana",
+    "area_ha": 16.24,
+    "m_fiscal": 1.16,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-25",
+    "ha_bacia": 16.24
+   },
+   {
+    "cod_imovel": "PR-4101408-DCA211F1A5F04822959B05B20B61DFBC",
+    "municipio": "Apucarana",
+    "area_ha": 16.15,
+    "m_fiscal": 1.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-10-28",
+    "ha_bacia": 16.15
+   },
+   {
+    "cod_imovel": "PR-4101408-50B83C272DD14ED1A66D4128ACF0638F",
+    "municipio": "Apucarana",
+    "area_ha": 15.95,
+    "m_fiscal": 1.14,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-26",
+    "ha_bacia": 15.95
+   },
+   {
+    "cod_imovel": "PR-4101408-51B9830E811D4D99A03F205F02E20BAB",
+    "municipio": "Apucarana",
+    "area_ha": 34.62,
+    "m_fiscal": 2.47,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-08-26",
+    "ha_bacia": 15.72
+   },
+   {
+    "cod_imovel": "PR-4101408-AF9726895E2A4F8FBCACA930FB88E932",
+    "municipio": "Apucarana",
+    "area_ha": 15.59,
+    "m_fiscal": 1.11,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-07-22",
+    "ha_bacia": 15.58
+   },
+   {
+    "cod_imovel": "PR-4101408-4E37BE10DFBE462F9EA7F62CF14DB497",
+    "municipio": "Apucarana",
+    "area_ha": 15.27,
+    "m_fiscal": 1.09,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-08-07",
+    "ha_bacia": 15.27
+   },
+   {
+    "cod_imovel": "PR-4101408-3D5FEFE4E5624D50B581CA98BA0DEC0E",
+    "municipio": "Apucarana",
+    "area_ha": 15.16,
+    "m_fiscal": 1.08,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-09-24",
+    "ha_bacia": 15.16
+   },
+   {
+    "cod_imovel": "PR-4101408-44FD3A382EEF4354BAEAA2379A2E2B56",
+    "municipio": "Apucarana",
+    "area_ha": 15.07,
+    "m_fiscal": 1.08,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-04-25",
+    "ha_bacia": 15.07
+   },
+   {
+    "cod_imovel": "PR-4101408-0C0818C731754770A7359DD28F269148",
+    "municipio": "Apucarana",
+    "area_ha": 15.0,
+    "m_fiscal": 1.07,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",
+    "dat_criacao": "2016-04-15",
+    "ha_bacia": 15.0
+   },
+   {
+    "cod_imovel": "PR-4101408-D06DD5EE57284A0091D4087E22F5EB6F",
+    "municipio": "Apucarana",
+    "area_ha": 15.0,
+    "m_fiscal": 1.07,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-26",
+    "ha_bacia": 15.0
+   },
+   {
+    "cod_imovel": "PR-4101408-17379E8404724B6EB7C8CC61FD52FA48",
+    "municipio": "Apucarana",
+    "area_ha": 14.76,
+    "m_fiscal": 1.05,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-12-29",
+    "ha_bacia": 14.76
+   },
+   {
+    "cod_imovel": "PR-4101408-2D76626C0B4D442BB5BE6B083BF45E43",
+    "municipio": "Apucarana",
+    "area_ha": 14.67,
+    "m_fiscal": 1.05,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-02",
+    "ha_bacia": 14.67
+   },
+   {
+    "cod_imovel": "PR-4101408-9A97CBDC23E0463BB79E44390CD89998",
+    "municipio": "Apucarana",
+    "area_ha": 14.52,
+    "m_fiscal": 1.04,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-05",
+    "ha_bacia": 14.52
+   },
+   {
+    "cod_imovel": "PR-4101408-970724A021F14F99AAF150CB14E31D58",
+    "municipio": "Apucarana",
+    "area_ha": 14.31,
+    "m_fiscal": 1.02,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+    "dat_criacao": "2026-06-02",
+    "ha_bacia": 14.31
+   },
+   {
+    "cod_imovel": "PR-4101408-A6D34A347BF24687B21EBF6AD5E048B8",
+    "municipio": "Apucarana",
+    "area_ha": 13.85,
+    "m_fiscal": 0.99,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-25",
+    "ha_bacia": 13.85
+   },
+   {
+    "cod_imovel": "PR-4101408-81F09B3D7F78495681404EE953A33BA9",
+    "municipio": "Apucarana",
+    "area_ha": 13.31,
+    "m_fiscal": 0.95,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-07-31",
+    "ha_bacia": 13.32
+   },
+   {
+    "cod_imovel": "PR-4101408-C87866A3543E43499EDDFFD68F7A186C",
+    "municipio": "Apucarana",
+    "area_ha": 13.31,
+    "m_fiscal": 0.95,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-09-02",
+    "ha_bacia": 13.31
+   },
+   {
+    "cod_imovel": "PR-4101408-B53BBA47139E4CCF91A4CF75B68C78F0",
+    "municipio": "Apucarana",
+    "area_ha": 13.14,
+    "m_fiscal": 0.94,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-11-06",
+    "ha_bacia": 13.13
+   },
+   {
+    "cod_imovel": "PR-4101408-919E1764B1D0465190C77FFAAE66B920",
+    "municipio": "Apucarana",
+    "area_ha": 14.53,
+    "m_fiscal": 1.04,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2019-08-28",
+    "ha_bacia": 12.86
+   },
+   {
+    "cod_imovel": "PR-4101408-469D1D00A37945C093ACAEE7F01D4B49",
+    "municipio": "Apucarana",
+    "area_ha": 16.82,
+    "m_fiscal": 1.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-09-06",
+    "ha_bacia": 12.76
+   },
+   {
+    "cod_imovel": "PR-4101408-EAD4F989CA384193B6F72FD922DBB8F9",
+    "municipio": "Apucarana",
+    "area_ha": 12.63,
+    "m_fiscal": 0.9,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2014-09-24",
+    "ha_bacia": 12.63
+   },
+   {
+    "cod_imovel": "PR-4101408-BFBDBD30EA534D218AA776FCE7A36770",
+    "municipio": "Apucarana",
+    "area_ha": 12.56,
+    "m_fiscal": 0.9,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2020-07-16",
+    "ha_bacia": 12.56
+   },
+   {
+    "cod_imovel": "PR-4101408-A5E6CA78A5534E4F9BF3A7C66458713F",
+    "municipio": "Apucarana",
+    "area_ha": 12.54,
+    "m_fiscal": 0.9,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2020-07-16",
+    "ha_bacia": 12.54
+   },
+   {
+    "cod_imovel": "PR-4101408-57F999212F404125AA043F1B5138E629",
+    "municipio": "Apucarana",
+    "area_ha": 14.99,
+    "m_fiscal": 1.07,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-29",
+    "ha_bacia": 12.4
+   },
+   {
+    "cod_imovel": "PR-4101408-CBC288A5217F4DE69665F7BA256CCBC2",
+    "municipio": "Apucarana",
+    "area_ha": 12.39,
+    "m_fiscal": 0.89,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-07-19",
+    "ha_bacia": 12.39
+   },
+   {
+    "cod_imovel": "PR-4101408-510530A20524427CBF5CCC635240CA94",
+    "municipio": "Apucarana",
+    "area_ha": 12.16,
+    "m_fiscal": 0.87,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-07",
+    "ha_bacia": 12.16
+   },
+   {
+    "cod_imovel": "PR-4101408-2824F42FEF004679946ABA6E8451E3CC",
+    "municipio": "Apucarana",
+    "area_ha": 12.17,
+    "m_fiscal": 0.87,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-03-30",
+    "ha_bacia": 12.16
+   },
+   {
+    "cod_imovel": "PR-4101408-7B62292C4458408F9A45D7D811BE849B",
+    "municipio": "Apucarana",
+    "area_ha": 12.14,
+    "m_fiscal": 0.87,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-26",
+    "ha_bacia": 12.13
+   },
+   {
+    "cod_imovel": "PR-4101408-87F75918684340DE95588151BF89E402",
+    "municipio": "Apucarana",
+    "area_ha": 12.13,
+    "m_fiscal": 0.87,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-26",
+    "ha_bacia": 12.13
+   },
+   {
+    "cod_imovel": "PR-4101408-BF7DBA42DEC3486B9FA322AF09FBF6DB",
+    "municipio": "Apucarana",
+    "area_ha": 12.12,
+    "m_fiscal": 0.87,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-20",
+    "ha_bacia": 12.12
+   },
+   {
+    "cod_imovel": "PR-4101408-0FE0F1C9FBBD41FD965E2B2ED555C469",
+    "municipio": "Apucarana",
+    "area_ha": 12.11,
+    "m_fiscal": 0.87,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-26",
+    "ha_bacia": 12.11
+   },
+   {
+    "cod_imovel": "PR-4101408-5E0B4371D58540E6B12EB8ED8A8342AE",
+    "municipio": "Apucarana",
+    "area_ha": 12.09,
+    "m_fiscal": 0.86,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-07-15",
+    "ha_bacia": 12.1
+   },
+   {
+    "cod_imovel": "PR-4101408-872444664A764BF3AC90A846E6906335",
+    "municipio": "Apucarana",
+    "area_ha": 12.0,
+    "m_fiscal": 0.86,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-03",
+    "ha_bacia": 12.0
+   },
+   {
+    "cod_imovel": "PR-4101408-8AC0154155604F02A1B51120C835675F",
+    "municipio": "Apucarana",
+    "area_ha": 12.12,
+    "m_fiscal": 0.87,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-08",
+    "ha_bacia": 11.88
+   },
+   {
+    "cod_imovel": "PR-4101408-1F846A00FC71401B8DAED1D02E3E7F75",
+    "municipio": "Apucarana",
+    "area_ha": 11.86,
+    "m_fiscal": 0.85,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-30",
+    "ha_bacia": 11.86
+   },
+   {
+    "cod_imovel": "PR-4101408-23EB9AF76B394BA59C2DBFBA4B9BAD8B",
+    "municipio": "Apucarana",
+    "area_ha": 11.79,
+    "m_fiscal": 0.84,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2018-04-30",
+    "ha_bacia": 11.79
+   },
+   {
+    "cod_imovel": "PR-4101408-C7DCC6C66E99419DB8EB9AE223EC0812",
+    "municipio": "Apucarana",
+    "area_ha": 12.25,
+    "m_fiscal": 0.88,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-06-02",
+    "ha_bacia": 11.67
+   },
+   {
+    "cod_imovel": "PR-4101408-15461D0E22584FD59AFE9A76FC904DA3",
+    "municipio": "Apucarana",
+    "area_ha": 11.18,
+    "m_fiscal": 0.8,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-01-29",
+    "ha_bacia": 11.18
+   },
+   {
+    "cod_imovel": "PR-4101408-3FD8EFC0216F4AF884DDF0088526F09A",
+    "municipio": "Apucarana",
+    "area_ha": 11.18,
+    "m_fiscal": 0.8,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-02-22",
+    "ha_bacia": 11.18
+   },
+   {
+    "cod_imovel": "PR-4101408-E9A5B11977514A579F852FDBC40AC405",
+    "municipio": "Apucarana",
+    "area_ha": 10.98,
+    "m_fiscal": 0.78,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2017-11-28",
+    "ha_bacia": 10.99
+   },
+   {
+    "cod_imovel": "PR-4101408-A1FBE248C8F143978A3E4D708A958314",
+    "municipio": "Apucarana",
+    "area_ha": 10.95,
+    "m_fiscal": 0.78,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2018-04-12",
+    "ha_bacia": 10.95
+   },
+   {
+    "cod_imovel": "PR-4101408-E8DF4BAFF45C4C87A4E35A2863EA44B7",
+    "municipio": "Apucarana",
+    "area_ha": 10.9,
+    "m_fiscal": 0.78,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-12",
+    "ha_bacia": 10.9
+   },
+   {
+    "cod_imovel": "PR-4101408-7155AB6D42024AAFAB717630E361DF05",
+    "municipio": "Apucarana",
+    "area_ha": 10.9,
+    "m_fiscal": 0.78,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-03",
+    "ha_bacia": 10.89
+   },
+   {
+    "cod_imovel": "PR-4101408-BA50884B89C246ADA11BC805B30215EA",
+    "municipio": "Apucarana",
+    "area_ha": 10.89,
+    "m_fiscal": 0.78,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-01-02",
+    "ha_bacia": 10.89
+   },
+   {
+    "cod_imovel": "PR-4101408-0139DE6742114FC19CC9B923EBFBC796",
+    "municipio": "Apucarana",
+    "area_ha": 10.81,
+    "m_fiscal": 0.77,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-07-21",
+    "ha_bacia": 10.81
+   },
+   {
+    "cod_imovel": "PR-4101408-154237D4C10544328E43F2040684B3B6",
+    "municipio": "Apucarana",
+    "area_ha": 10.74,
+    "m_fiscal": 0.77,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-04-20",
+    "ha_bacia": 10.74
+   },
+   {
+    "cod_imovel": "PR-4101408-97820A20049043E0B3C7CF39830C92EF",
+    "municipio": "Apucarana",
+    "area_ha": 10.53,
+    "m_fiscal": 0.75,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-20",
+    "ha_bacia": 10.53
+   },
+   {
+    "cod_imovel": "PR-4101408-B781728443FF42D2BE08A3A9354D9705",
+    "municipio": "Apucarana",
+    "area_ha": 10.47,
+    "m_fiscal": 0.75,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-10-18",
+    "ha_bacia": 10.46
+   },
+   {
+    "cod_imovel": "PR-4101408-DA03ECA56ECC4C6AA86A8E06E016A6E1",
+    "municipio": "Apucarana",
+    "area_ha": 10.31,
+    "m_fiscal": 0.74,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-28",
+    "ha_bacia": 10.3
+   },
+   {
+    "cod_imovel": "PR-4101408-E93AA47F216F4276BE3214891F260A5E",
+    "municipio": "Apucarana",
+    "area_ha": 10.04,
+    "m_fiscal": 0.72,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-07-27",
+    "ha_bacia": 10.04
+   },
+   {
+    "cod_imovel": "PR-4101408-B1B4819CF6FE47AFB3923D420B197236",
+    "municipio": "Apucarana",
+    "area_ha": 9.91,
+    "m_fiscal": 0.71,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-12",
+    "ha_bacia": 9.91
+   },
+   {
+    "cod_imovel": "PR-4101408-2FFC114D65FA4AF08EB75ACAC64B9A58",
+    "municipio": "Apucarana",
+    "area_ha": 9.69,
+    "m_fiscal": 0.69,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-17",
+    "ha_bacia": 9.69
+   },
+   {
+    "cod_imovel": "PR-4101408-2D3A2E0761B54564A9DC49B93D5EDE33",
+    "municipio": "Apucarana",
+    "area_ha": 9.69,
+    "m_fiscal": 0.69,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-08-27",
+    "ha_bacia": 9.69
+   },
+   {
+    "cod_imovel": "PR-4101408-A3BAD5E8318D43AB8B963899F27073A5",
+    "municipio": "Apucarana",
+    "area_ha": 9.68,
+    "m_fiscal": 0.69,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-08-28",
+    "ha_bacia": 9.68
+   },
+   {
+    "cod_imovel": "PR-4101408-3CE5EFCACFD9444B9B44575EAE9F69E9",
+    "municipio": "Apucarana",
+    "area_ha": 9.68,
+    "m_fiscal": 0.69,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-23",
+    "ha_bacia": 9.68
+   },
+   {
+    "cod_imovel": "PR-4101408-E8085CFAB11B4DAA86953B567CDE0A76",
+    "municipio": "Apucarana",
+    "area_ha": 9.68,
+    "m_fiscal": 0.69,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-06-10",
+    "ha_bacia": 9.68
+   },
+   {
+    "cod_imovel": "PR-4101408-0ECD25DCE8C042C1BFB898772748068F",
+    "municipio": "Apucarana",
+    "area_ha": 9.68,
+    "m_fiscal": 0.69,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-11-30",
+    "ha_bacia": 9.68
+   },
+   {
+    "cod_imovel": "PR-4101408-3211E3FA190F4D91A480820155EF784D",
+    "municipio": "Apucarana",
+    "area_ha": 9.68,
+    "m_fiscal": 0.69,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-02-19",
+    "ha_bacia": 9.67
+   },
+   {
+    "cod_imovel": "PR-4101408-D99671C24C42495BBF3A572582A4581F",
+    "municipio": "Apucarana",
+    "area_ha": 9.6,
+    "m_fiscal": 0.69,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-03-24",
+    "ha_bacia": 9.6
+   },
+   {
+    "cod_imovel": "PR-4101408-0A25975C3F7F48E3A11FE7C166250D0A",
+    "municipio": "Apucarana",
+    "area_ha": 9.5,
+    "m_fiscal": 0.68,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-07-18",
+    "ha_bacia": 9.5
+   },
+   {
+    "cod_imovel": "PR-4101408-E399F2177BC74DAE993BB47CF28C5909",
+    "municipio": "Apucarana",
+    "area_ha": 9.51,
+    "m_fiscal": 0.68,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-11-05",
+    "ha_bacia": 9.5
+   },
+   {
+    "cod_imovel": "PR-4101408-E6413F13EE65467BB1807B06D7F5536D",
+    "municipio": "Apucarana",
+    "area_ha": 9.41,
+    "m_fiscal": 0.67,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-08-10",
+    "ha_bacia": 9.41
+   },
+   {
+    "cod_imovel": "PR-4101408-9E734F8505CA439FA48B3904C3752C27",
+    "municipio": "Apucarana",
+    "area_ha": 9.2,
+    "m_fiscal": 0.66,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-04",
+    "ha_bacia": 9.2
+   },
+   {
+    "cod_imovel": "PR-4101408-79B67FAD60D842CEB42CF572F49A23BB",
+    "municipio": "Apucarana",
+    "area_ha": 9.76,
+    "m_fiscal": 0.7,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-25",
+    "ha_bacia": 9.02
+   },
+   {
+    "cod_imovel": "PR-4101408-09F1A33511B947738AE96996D2F29984",
+    "municipio": "Apucarana",
+    "area_ha": 8.92,
+    "m_fiscal": 0.64,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-07-21",
+    "ha_bacia": 8.92
+   },
+   {
+    "cod_imovel": "PR-4101408-BCD88C2DEAB0475BB61D3F33DDC730C5",
+    "municipio": "Apucarana",
+    "area_ha": 8.78,
+    "m_fiscal": 0.63,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-09-21",
+    "ha_bacia": 8.78
+   },
+   {
+    "cod_imovel": "PR-4101408-ABEE2FD4968F4119BD4099C0227CDD26",
+    "municipio": "Apucarana",
+    "area_ha": 8.66,
+    "m_fiscal": 0.62,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-02-13",
+    "ha_bacia": 8.66
+   },
+   {
+    "cod_imovel": "PR-4101408-064E8C6ED9D449B39E930E2DE24C68D8",
+    "municipio": "Apucarana",
+    "area_ha": 8.48,
+    "m_fiscal": 0.61,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-10-14",
+    "ha_bacia": 8.48
+   },
+   {
+    "cod_imovel": "PR-4101408-D74D7FB513DD44DB88C6555C9315EFD4",
+    "municipio": "Apucarana",
+    "area_ha": 8.47,
+    "m_fiscal": 0.61,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-08-21",
+    "ha_bacia": 8.47
+   },
+   {
+    "cod_imovel": "PR-4101408-5F46C0C9DEF64E3BA4EE977AA2E2FCB5",
+    "municipio": "Apucarana",
+    "area_ha": 8.47,
+    "m_fiscal": 0.6,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-08-25",
+    "ha_bacia": 8.47
+   },
+   {
+    "cod_imovel": "PR-4101408-802AE82F38A545EBB842D0AF9257C939",
+    "municipio": "Apucarana",
+    "area_ha": 8.45,
+    "m_fiscal": 0.6,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-21",
+    "ha_bacia": 8.45
+   },
+   {
+    "cod_imovel": "PR-4101408-A76CE028ADCE4DEABC08DBD1329E59C2",
+    "municipio": "Apucarana",
+    "area_ha": 8.42,
+    "m_fiscal": 0.6,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-10-17",
+    "ha_bacia": 8.42
+   },
+   {
+    "cod_imovel": "PR-4101408-19C5825820F64C648E4396B05288C5D4",
+    "municipio": "Apucarana",
+    "area_ha": 8.42,
+    "m_fiscal": 0.6,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-06-02",
+    "ha_bacia": 8.42
+   },
+   {
+    "cod_imovel": "PR-4101408-17D6F3704BC148DCA6EC94F7A6A83E7B",
+    "municipio": "Apucarana",
+    "area_ha": 8.38,
+    "m_fiscal": 0.6,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2018-10-05",
+    "ha_bacia": 8.38
+   },
+   {
+    "cod_imovel": "PR-4101408-70D63B6C03C340458C6AE50797205594",
+    "municipio": "Apucarana",
+    "area_ha": 8.35,
+    "m_fiscal": 0.6,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-29",
+    "ha_bacia": 8.35
+   },
+   {
+    "cod_imovel": "PR-4101408-75D512562C604C568D07685000723BE7",
+    "municipio": "Apucarana",
+    "area_ha": 8.48,
+    "m_fiscal": 0.61,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-06-02",
+    "ha_bacia": 8.23
+   },
+   {
+    "cod_imovel": "PR-4101408-2F02A0AB36F44300AEF5E35B772BB765",
+    "municipio": "Apucarana",
+    "area_ha": 8.07,
+    "m_fiscal": 0.58,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+    "dat_criacao": "2016-04-12",
+    "ha_bacia": 8.07
+   },
+   {
+    "cod_imovel": "PR-4101408-9DD598EED8A647EEA0E5A7495185F9C1",
+    "municipio": "Apucarana",
+    "area_ha": 8.04,
+    "m_fiscal": 0.57,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-27",
+    "ha_bacia": 8.04
+   },
+   {
+    "cod_imovel": "PR-4101408-A8C1C91ADD6E47ED809F7F95BF03182B",
+    "municipio": "Apucarana",
+    "area_ha": 7.98,
+    "m_fiscal": 0.57,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-08-14",
+    "ha_bacia": 7.98
+   },
+   {
+    "cod_imovel": "PR-4101408-EA23469D9AA74C6290B284380E2DFF4E",
+    "municipio": "Apucarana",
+    "area_ha": 7.97,
+    "m_fiscal": 0.57,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2025-10-30",
+    "ha_bacia": 7.97
+   },
+   {
+    "cod_imovel": "PR-4101408-B403E4CD98CE4B4B92A3651D3E75284E",
+    "municipio": "Apucarana",
+    "area_ha": 7.86,
+    "m_fiscal": 0.56,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-06-02",
+    "ha_bacia": 7.86
+   },
+   {
+    "cod_imovel": "PR-4101408-A20B7B7709BA4A479C1A01A434259C58",
+    "municipio": "Apucarana",
+    "area_ha": 7.61,
+    "m_fiscal": 0.54,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",
+    "dat_criacao": "2015-05-12",
+    "ha_bacia": 7.61
+   },
+   {
+    "cod_imovel": "PR-4101408-6BB6B6EE5C564FAA86A6E2D6D6AEB742",
+    "municipio": "Apucarana",
+    "area_ha": 7.52,
+    "m_fiscal": 0.54,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-10-11",
+    "ha_bacia": 7.52
+   },
+   {
+    "cod_imovel": "PR-4101408-950282F7693744E1925614C02CFA8064",
+    "municipio": "Apucarana",
+    "area_ha": 7.47,
+    "m_fiscal": 0.53,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-05",
+    "ha_bacia": 7.47
+   },
+   {
+    "cod_imovel": "PR-4101408-4381A9AE551D47A29D9FA268CB19B3C6",
+    "municipio": "Apucarana",
+    "area_ha": 7.26,
+    "m_fiscal": 0.52,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-21",
+    "ha_bacia": 7.26
+   },
+   {
+    "cod_imovel": "PR-4101408-86864621364D42C899549FEB93A075D3",
+    "municipio": "Apucarana",
+    "area_ha": 7.26,
+    "m_fiscal": 0.52,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-17",
+    "ha_bacia": 7.26
+   },
+   {
+    "cod_imovel": "PR-4101408-26B1BE7EE811413A80E5C78706FEDB3F",
+    "municipio": "Apucarana",
+    "area_ha": 7.25,
+    "m_fiscal": 0.52,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-04-05",
+    "ha_bacia": 7.26
+   },
+   {
+    "cod_imovel": "PR-4101408-63BBB4D3119840DBA29D4E59B0758116",
+    "municipio": "Apucarana",
+    "area_ha": 7.2,
+    "m_fiscal": 0.51,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",
+    "dat_criacao": "2016-04-15",
+    "ha_bacia": 7.2
+   },
+   {
+    "cod_imovel": "PR-4101408-7B406844277F43B78B59857CB4FAA2DC",
+    "municipio": "Apucarana",
+    "area_ha": 7.13,
+    "m_fiscal": 0.51,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-04",
+    "ha_bacia": 7.13
+   },
+   {
+    "cod_imovel": "PR-4101408-ACC1F0996B444C9FA6BC8DEE72C5BAAA",
+    "municipio": "Apucarana",
+    "area_ha": 6.95,
+    "m_fiscal": 0.5,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-12-16",
+    "ha_bacia": 6.95
+   },
+   {
+    "cod_imovel": "PR-4101408-357A5BAAE39844E6BF1A061E884143A9",
+    "municipio": "Apucarana",
+    "area_ha": 6.95,
+    "m_fiscal": 0.5,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-07-15",
+    "ha_bacia": 6.95
+   },
+   {
+    "cod_imovel": "PR-4101408-581ECC6517474181A714C1155C08868D",
+    "municipio": "Apucarana",
+    "area_ha": 6.85,
+    "m_fiscal": 0.49,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-24",
+    "ha_bacia": 6.85
+   },
+   {
+    "cod_imovel": "PR-4101408-7C0A5773BCAA4C51AECCFFF66CA893FB",
+    "municipio": "Apucarana",
+    "area_ha": 6.67,
+    "m_fiscal": 0.48,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2014-10-23",
+    "ha_bacia": 6.68
+   },
+   {
+    "cod_imovel": "PR-4101408-4312873B11A647938E0DCEED2BECBCC4",
+    "municipio": "Apucarana",
+    "area_ha": 6.64,
+    "m_fiscal": 0.47,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-08-06",
+    "ha_bacia": 6.64
+   },
+   {
+    "cod_imovel": "PR-4101408-3FF7753A24204398B16A7A250C137442",
+    "municipio": "Apucarana",
+    "area_ha": 6.61,
+    "m_fiscal": 0.47,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-17",
+    "ha_bacia": 6.61
+   },
+   {
+    "cod_imovel": "PR-4101408-6F1B798949EF4A1C8CFC13058D64C41C",
+    "municipio": "Apucarana",
+    "area_ha": 6.57,
+    "m_fiscal": 0.47,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-30",
+    "ha_bacia": 6.57
+   },
+   {
+    "cod_imovel": "PR-4101408-2DC69E3409D644B8BF8DD671D9F638B1",
+    "municipio": "Apucarana",
+    "area_ha": 6.57,
+    "m_fiscal": 0.47,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2017-07-06",
+    "ha_bacia": 6.57
+   },
+   {
+    "cod_imovel": "PR-4101408-C7546F0F1EE04093883072186F3B41F5",
+    "municipio": "Apucarana",
+    "area_ha": 6.41,
+    "m_fiscal": 0.46,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-09-04",
+    "ha_bacia": 6.41
+   },
+   {
+    "cod_imovel": "PR-4101408-4015D5FCFEC5436EBFE02CAE34A52C6A",
+    "municipio": "Apucarana",
+    "area_ha": 6.29,
+    "m_fiscal": 0.45,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-23",
+    "ha_bacia": 6.22
+   },
+   {
+    "cod_imovel": "PR-4101408-F5344AFB0CBC409CA01E62229ABA45AA",
+    "municipio": "Apucarana",
+    "area_ha": 6.16,
+    "m_fiscal": 0.44,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-12-12",
+    "ha_bacia": 6.17
+   },
+   {
+    "cod_imovel": "PR-4101408-FF0DA4677BFF4A9D823CE3F412B1A457",
+    "municipio": "Apucarana",
+    "area_ha": 6.12,
+    "m_fiscal": 0.44,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-29",
+    "ha_bacia": 6.12
+   },
+   {
+    "cod_imovel": "PR-4101408-CAC433AD04E14CA0901778E054E9ABA2",
+    "municipio": "Apucarana",
+    "area_ha": 6.11,
+    "m_fiscal": 0.44,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2021-07-12",
+    "ha_bacia": 6.11
+   },
+   {
+    "cod_imovel": "PR-4101408-D110A472F8E24BEA91DB17DA6E69E4A6",
+    "municipio": "Apucarana",
+    "area_ha": 6.05,
+    "m_fiscal": 0.43,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-26",
+    "ha_bacia": 6.06
+   },
+   {
+    "cod_imovel": "PR-4101408-8ED8786A905140FF98D8C10ADAEEBBC0",
+    "municipio": "Apucarana",
+    "area_ha": 6.05,
+    "m_fiscal": 0.43,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-05",
+    "ha_bacia": 6.05
+   },
+   {
+    "cod_imovel": "PR-4101408-28F7AD14C77248928B639320DAA4F1AE",
+    "municipio": "Apucarana",
+    "area_ha": 6.05,
+    "m_fiscal": 0.43,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-17",
+    "ha_bacia": 6.05
+   },
+   {
+    "cod_imovel": "PR-4101408-9337375DD47E48B682A144A03CFAE1ED",
+    "municipio": "Apucarana",
+    "area_ha": 6.05,
+    "m_fiscal": 0.43,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-29",
+    "ha_bacia": 6.05
+   },
+   {
+    "cod_imovel": "PR-4101408-00DAF58BD9524701BC617953FA90113F",
+    "municipio": "Apucarana",
+    "area_ha": 6.05,
+    "m_fiscal": 0.43,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-05-05",
+    "ha_bacia": 6.05
+   },
+   {
+    "cod_imovel": "PR-4101408-F152709B25684EB884673EA469BBEBC8",
+    "municipio": "Apucarana",
+    "area_ha": 6.05,
+    "m_fiscal": 0.43,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-07-10",
+    "ha_bacia": 6.03
+   },
+   {
+    "cod_imovel": "PR-4101408-D42D5BDA7A3A4B678BF138D8C9721A74",
+    "municipio": "Apucarana",
+    "area_ha": 6.03,
+    "m_fiscal": 0.43,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-11-11",
+    "ha_bacia": 6.03
+   },
+   {
+    "cod_imovel": "PR-4101408-66E99710717C4B5C8B5D2FB7AF5B6B6B",
+    "municipio": "Apucarana",
+    "area_ha": 6.02,
+    "m_fiscal": 0.43,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2019-08-16",
+    "ha_bacia": 6.03
+   },
+   {
+    "cod_imovel": "PR-4101408-3EF0984114D24559B538AF4C976629A0",
+    "municipio": "Apucarana",
+    "area_ha": 5.99,
+    "m_fiscal": 0.43,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-03",
+    "ha_bacia": 5.99
+   },
+   {
+    "cod_imovel": "PR-4101408-33432A003CA44572B373E3342C100486",
+    "municipio": "Apucarana",
+    "area_ha": 5.93,
+    "m_fiscal": 0.42,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-08-25",
+    "ha_bacia": 5.93
+   },
+   {
+    "cod_imovel": "PR-4101408-F0E56A7444D04B9CAA31A8A6673EEBE0",
+    "municipio": "Apucarana",
+    "area_ha": 5.89,
+    "m_fiscal": 0.42,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-06-18",
+    "ha_bacia": 5.89
+   },
+   {
+    "cod_imovel": "PR-4101408-656DA1FF97F945DE9AF6FF729898116A",
+    "municipio": "Apucarana",
+    "area_ha": 5.85,
+    "m_fiscal": 0.42,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-02-19",
+    "ha_bacia": 5.86
+   },
+   {
+    "cod_imovel": "PR-4101408-B97582AA945B49FDABF868DE7B002EA5",
+    "municipio": "Apucarana",
+    "area_ha": 5.7,
+    "m_fiscal": 0.41,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-29",
+    "ha_bacia": 5.7
+   },
+   {
+    "cod_imovel": "PR-4101408-37C60A7748044A17AD2FEE92DBE793B5",
+    "municipio": "Apucarana",
+    "area_ha": 5.4,
+    "m_fiscal": 0.39,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-05-04",
+    "ha_bacia": 5.4
+   },
+   {
+    "cod_imovel": "PR-4101408-51DAB33865CD4AA3917BAF18A85D3442",
+    "municipio": "Apucarana",
+    "area_ha": 5.32,
+    "m_fiscal": 0.38,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-03-17",
+    "ha_bacia": 5.32
+   },
+   {
+    "cod_imovel": "PR-4101408-A1750AE1D7174125AD08D439F0FEC4BC",
+    "municipio": "Apucarana",
+    "area_ha": 4.93,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-30",
+    "ha_bacia": 4.93
+   },
+   {
+    "cod_imovel": "PR-4101408-456720F0EEFD4DED8F646DA9EBED13DD",
+    "municipio": "Apucarana",
+    "area_ha": 4.92,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-02-12",
+    "ha_bacia": 4.92
+   },
+   {
+    "cod_imovel": "PR-4101408-D47132C36A1C4163896E444D3E0B9A75",
+    "municipio": "Apucarana",
+    "area_ha": 5.04,
+    "m_fiscal": 0.36,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-05",
+    "ha_bacia": 4.86
+   },
+   {
+    "cod_imovel": "PR-4101408-13E29404ED054A7A962C4476A0AE20F9",
+    "municipio": "Apucarana",
+    "area_ha": 6.11,
+    "m_fiscal": 0.44,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2020-03-31",
+    "ha_bacia": 4.86
+   },
+   {
+    "cod_imovel": "PR-4101408-8B2CC16CE8BF43F9B0C7723F8E79D73C",
+    "municipio": "Apucarana",
+    "area_ha": 4.85,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-05-08",
+    "ha_bacia": 4.85
+   },
+   {
+    "cod_imovel": "PR-4101408-7BF6BDE4F27D460EAA38EB1B39C6CF3B",
+    "municipio": "Apucarana",
+    "area_ha": 4.85,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-17",
+    "ha_bacia": 4.85
+   },
+   {
+    "cod_imovel": "PR-4101408-A2C3A25298AF41B8A555EB20A965B541",
+    "municipio": "Apucarana",
+    "area_ha": 4.85,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-03-20",
+    "ha_bacia": 4.85
+   },
+   {
+    "cod_imovel": "PR-4101408-7D33F357C0DE4694B5757A801F062DA1",
+    "municipio": "Apucarana",
+    "area_ha": 4.84,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-09-22",
+    "ha_bacia": 4.84
+   },
+   {
+    "cod_imovel": "PR-4101408-3AC565A731CB474481A93BF49AED9BA9",
+    "municipio": "Apucarana",
+    "area_ha": 4.84,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2018-02-27",
+    "ha_bacia": 4.84
+   },
+   {
+    "cod_imovel": "PR-4101408-F7E6488BD2B24380A6DD85DF466FBB62",
+    "municipio": "Apucarana",
+    "area_ha": 4.84,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-02",
+    "ha_bacia": 4.84
+   },
+   {
+    "cod_imovel": "PR-4101408-FBEB4D27A7DA47CFB1DA0FA65BAC5B0F",
+    "municipio": "Apucarana",
+    "area_ha": 4.84,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-02-24",
+    "ha_bacia": 4.84
+   },
+   {
+    "cod_imovel": "PR-4101408-BA83DB3E6FCB40C2B9D879B9D67BE5DD",
+    "municipio": "Apucarana",
+    "area_ha": 4.84,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-08",
+    "ha_bacia": 4.84
+   },
+   {
+    "cod_imovel": "PR-4101408-390DB43EAB004A6DBDC13B8B6176375C",
+    "municipio": "Apucarana",
+    "area_ha": 4.84,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-07-14",
+    "ha_bacia": 4.84
+   },
+   {
+    "cod_imovel": "PR-4101408-28AC29BA975A40EF8A856764D581563E",
+    "municipio": "Apucarana",
+    "area_ha": 4.84,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012, com ativos ambientais",
+    "dat_criacao": "2016-05-03",
+    "ha_bacia": 4.84
+   },
+   {
+    "cod_imovel": "PR-4101408-72FCBFE7E58A4E0B9D701C267252BB07",
+    "municipio": "Apucarana",
+    "area_ha": 4.84,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-09-21",
+    "ha_bacia": 4.84
+   },
+   {
+    "cod_imovel": "PR-4101408-A4E70FF787214678B6F33CE1325B9AEE",
+    "municipio": "Apucarana",
+    "area_ha": 4.83,
+    "m_fiscal": 0.34,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-06-21",
+    "ha_bacia": 4.83
+   },
+   {
+    "cod_imovel": "PR-4101408-696709A942A64B8698F6EB6FBF30BBA2",
+    "municipio": "Apucarana",
+    "area_ha": 4.83,
+    "m_fiscal": 0.34,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-01-09",
+    "ha_bacia": 4.83
+   },
+   {
+    "cod_imovel": "PR-4101408-27E5DD78200642E3AC44A487A878729F",
+    "municipio": "Apucarana",
+    "area_ha": 4.81,
+    "m_fiscal": 0.34,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-03",
+    "ha_bacia": 4.81
+   },
+   {
+    "cod_imovel": "PR-4101408-1FDFFF37D5D245109C6298289AE78E84",
+    "municipio": "Apucarana",
+    "area_ha": 4.68,
+    "m_fiscal": 0.33,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-06-03",
+    "ha_bacia": 4.68
+   },
+   {
+    "cod_imovel": "PR-4101408-69106FEEEA13416292062B91342865FF",
+    "municipio": "Apucarana",
+    "area_ha": 4.64,
+    "m_fiscal": 0.33,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-04",
+    "ha_bacia": 4.64
+   },
+   {
+    "cod_imovel": "PR-4101408-52ED9FB893C046A094551CC3B35AD989",
+    "municipio": "Apucarana",
+    "area_ha": 4.61,
+    "m_fiscal": 0.33,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-06-21",
+    "ha_bacia": 4.61
+   },
+   {
+    "cod_imovel": "PR-4101408-17D0ED5C55D8450FAF3BC43087D8E890",
+    "municipio": "Apucarana",
+    "area_ha": 4.54,
+    "m_fiscal": 0.32,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-04",
+    "ha_bacia": 4.54
+   },
+   {
+    "cod_imovel": "PR-4101408-9695B153668C4D7A9F2EBD67A38165DC",
+    "municipio": "Apucarana",
+    "area_ha": 4.45,
+    "m_fiscal": 0.32,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-18",
+    "ha_bacia": 4.45
+   },
+   {
+    "cod_imovel": "PR-4101408-DE27FBA5C69F4BCC962DB8D584706D1A",
+    "municipio": "Apucarana",
+    "area_ha": 4.84,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-23",
+    "ha_bacia": 4.31
+   },
+   {
+    "cod_imovel": "PR-4101408-31F9B184C663499C99979FA73E758980",
+    "municipio": "Apucarana",
+    "area_ha": 4.26,
+    "m_fiscal": 0.3,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-09-20",
+    "ha_bacia": 4.26
+   },
+   {
+    "cod_imovel": "PR-4101408-A29A88C6A4984CE28C3CC15033652223",
+    "municipio": "Apucarana",
+    "area_ha": 4.25,
+    "m_fiscal": 0.3,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-10-26",
+    "ha_bacia": 4.25
+   },
+   {
+    "cod_imovel": "PR-4101408-84DAF960AEF845B993AAC0C65F27D850",
+    "municipio": "Apucarana",
+    "area_ha": 4.25,
+    "m_fiscal": 0.3,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-12-29",
+    "ha_bacia": 4.25
+   },
+   {
+    "cod_imovel": "PR-4101408-14A17A56BBEA4E59AA3365567ED0879E",
+    "municipio": "Apucarana",
+    "area_ha": 4.24,
+    "m_fiscal": 0.3,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-11-10",
+    "ha_bacia": 4.24
+   },
+   {
+    "cod_imovel": "PR-4101408-9D04B4E2EA7C48948BB27A6B31C037CC",
+    "municipio": "Apucarana",
+    "area_ha": 4.15,
+    "m_fiscal": 0.3,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-10-10",
+    "ha_bacia": 4.15
+   },
+   {
+    "cod_imovel": "PR-4101408-896110E9C90B44EF873905F151F70545",
+    "municipio": "Apucarana",
+    "area_ha": 4.11,
+    "m_fiscal": 0.29,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-09-03",
+    "ha_bacia": 4.11
+   },
+   {
+    "cod_imovel": "PR-4101408-BB39CD33A9344FDDB83665D28D992210",
+    "municipio": "Apucarana",
+    "area_ha": 4.1,
+    "m_fiscal": 0.29,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-12-02",
+    "ha_bacia": 4.1
+   },
+   {
+    "cod_imovel": "PR-4101408-E0C154A90FD1413485E53CDD4C63F3CB",
+    "municipio": "Apucarana",
+    "area_ha": 4.05,
+    "m_fiscal": 0.29,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-19",
+    "ha_bacia": 4.04
+   },
+   {
+    "cod_imovel": "PR-4101408-18E9CB2E13964DCC943286DBCFB396D8",
+    "municipio": "Apucarana",
+    "area_ha": 4.04,
+    "m_fiscal": 0.29,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-03-07",
+    "ha_bacia": 4.04
+   },
+   {
+    "cod_imovel": "PR-4101408-E460C4C8AE3644F984F7605762A0B6C6",
+    "municipio": "Apucarana",
+    "area_ha": 4.03,
+    "m_fiscal": 0.29,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-02-10",
+    "ha_bacia": 4.03
+   },
+   {
+    "cod_imovel": "PR-4101408-7CF409C9DCCE4B189F3FCDDF15250970",
+    "municipio": "Apucarana",
+    "area_ha": 4.17,
+    "m_fiscal": 0.3,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-05",
+    "ha_bacia": 4.02
+   },
+   {
+    "cod_imovel": "PR-4101408-7700C64753A14959A78B917550990227",
+    "municipio": "Apucarana",
+    "area_ha": 4.01,
+    "m_fiscal": 0.29,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2014-10-23",
+    "ha_bacia": 4.01
+   },
+   {
+    "cod_imovel": "PR-4101408-D41A73790ECF4ECBB74AD73E187769FA",
+    "municipio": "Apucarana",
+    "area_ha": 4.0,
+    "m_fiscal": 0.29,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-08-27",
+    "ha_bacia": 4.0
+   },
+   {
+    "cod_imovel": "PR-4101408-92C9D81A149F4B1BBA86446D13CD5A40",
+    "municipio": "Apucarana",
+    "area_ha": 3.97,
+    "m_fiscal": 0.28,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-01-29",
+    "ha_bacia": 3.97
+   },
+   {
+    "cod_imovel": "PR-4101408-40D05638B9E1409AAA024780029CA05F",
+    "municipio": "Apucarana",
+    "area_ha": 3.97,
+    "m_fiscal": 0.28,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-04-29",
+    "ha_bacia": 3.97
+   },
+   {
+    "cod_imovel": "PR-4101408-31B702D8A35842C69716E0143324DD36",
+    "municipio": "Apucarana",
+    "area_ha": 15.45,
+    "m_fiscal": 1.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2018-11-29",
+    "ha_bacia": 3.95
+   },
+   {
+    "cod_imovel": "PR-4101408-498F051ED93D49BEB71CFD7E47AF00E6",
+    "municipio": "Apucarana",
+    "area_ha": 3.95,
+    "m_fiscal": 0.28,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2022-09-03",
+    "ha_bacia": 3.95
+   },
+   {
+    "cod_imovel": "PR-4101408-487A03FAEF1E4BFFACFDF9A129004F7C",
+    "municipio": "Apucarana",
+    "area_ha": 14.57,
+    "m_fiscal": 1.04,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-16",
+    "ha_bacia": 3.92
+   },
+   {
+    "cod_imovel": "PR-4101408-60596DF0BF8D489283A6FDDADEDD83C0",
+    "municipio": "Apucarana",
+    "area_ha": 3.91,
+    "m_fiscal": 0.28,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-07-18",
+    "ha_bacia": 3.91
+   },
+   {
+    "cod_imovel": "PR-4101408-07FA08A0556A43B28D03924C0BAAF69D",
+    "municipio": "Apucarana",
+    "area_ha": 3.87,
+    "m_fiscal": 0.28,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-05-03",
+    "ha_bacia": 3.87
+   },
+   {
+    "cod_imovel": "PR-4101408-E0E75A1C288D411FB4B4120C092A750D",
+    "municipio": "Apucarana",
+    "area_ha": 3.85,
+    "m_fiscal": 0.28,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-08-08",
+    "ha_bacia": 3.85
+   },
+   {
+    "cod_imovel": "PR-4101408-A5F9AF91AA384CC2BA0ABC4B5A1F60F8",
+    "municipio": "Apucarana",
+    "area_ha": 3.83,
+    "m_fiscal": 0.27,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-06-30",
+    "ha_bacia": 3.83
+   },
+   {
+    "cod_imovel": "PR-4101408-9960AC8922F84F2881EBA36A957B5BC1",
+    "municipio": "Apucarana",
+    "area_ha": 3.79,
+    "m_fiscal": 0.27,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-05",
+    "ha_bacia": 3.79
+   },
+   {
+    "cod_imovel": "PR-4101408-AF9EF1A0D7F1448594E986AB47520043",
+    "municipio": "Apucarana",
+    "area_ha": 3.76,
+    "m_fiscal": 0.27,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-05-19",
+    "ha_bacia": 3.76
+   },
+   {
+    "cod_imovel": "PR-4101408-64B259F16C4D45389C66D1DBBA07BE8F",
+    "municipio": "Apucarana",
+    "area_ha": 3.75,
+    "m_fiscal": 0.27,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-10-04",
+    "ha_bacia": 3.75
+   },
+   {
+    "cod_imovel": "PR-4101408-5DE2A139AC024519AB1C2A5398439128",
+    "municipio": "Apucarana",
+    "area_ha": 3.72,
+    "m_fiscal": 0.27,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-10-26",
+    "ha_bacia": 3.73
+   },
+   {
+    "cod_imovel": "PR-4101408-BDFF3F9A91DA48BBA862DE4D3951675D",
+    "municipio": "Apucarana",
+    "area_ha": 3.72,
+    "m_fiscal": 0.27,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-01-09",
+    "ha_bacia": 3.72
+   },
+   {
+    "cod_imovel": "PR-4101408-8F34B603180F479C93D11B027E18EB8C",
+    "municipio": "Apucarana",
+    "area_ha": 3.71,
+    "m_fiscal": 0.26,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-13",
+    "ha_bacia": 3.71
+   },
+   {
+    "cod_imovel": "PR-4101408-1A520450ACEF4B2395E5E2864314D206",
+    "municipio": "Apucarana",
+    "area_ha": 3.64,
+    "m_fiscal": 0.26,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-06-09",
+    "ha_bacia": 3.64
+   },
+   {
+    "cod_imovel": "PR-4101408-B641D24849614CF1ACA30238BAB20400",
+    "municipio": "Apucarana",
+    "area_ha": 3.64,
+    "m_fiscal": 0.26,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2020-05-06",
+    "ha_bacia": 3.64
+   },
+   {
+    "cod_imovel": "PR-4101408-7763F2AF597B44A7A17DB58CC66AEA42",
+    "municipio": "Apucarana",
+    "area_ha": 3.62,
+    "m_fiscal": 0.26,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2020-08-28",
+    "ha_bacia": 3.62
+   },
+   {
+    "cod_imovel": "PR-4101408-B8A624C552F34276B4910CB355E4D728",
+    "municipio": "Apucarana",
+    "area_ha": 3.55,
+    "m_fiscal": 0.25,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-02",
+    "ha_bacia": 3.55
+   },
+   {
+    "cod_imovel": "PR-4101408-1EAECF476E9042F8B3FDFB1A64F608FF",
+    "municipio": "Apucarana",
+    "area_ha": 3.55,
+    "m_fiscal": 0.25,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-10-03",
+    "ha_bacia": 3.55
+   },
+   {
+    "cod_imovel": "PR-4101408-7A935FF3F272446A81C5F9D859FF3C9F",
+    "municipio": "Apucarana",
+    "area_ha": 3.55,
+    "m_fiscal": 0.25,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-10-01",
+    "ha_bacia": 3.55
+   },
+   {
+    "cod_imovel": "PR-4101408-8980AE89ED7747A2BBC5ED7217FE5C13",
+    "municipio": "Apucarana",
+    "area_ha": 3.55,
+    "m_fiscal": 0.25,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-10-03",
+    "ha_bacia": 3.55
+   },
+   {
+    "cod_imovel": "PR-4101408-643F7B4234AA42F8A295AE3EE030EE50",
+    "municipio": "Apucarana",
+    "area_ha": 3.51,
+    "m_fiscal": 0.25,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-09-27",
+    "ha_bacia": 3.51
+   },
+   {
+    "cod_imovel": "PR-4101408-AA8043DD76FB4E8088B9433A7FC6AC22",
+    "municipio": "Apucarana",
+    "area_ha": 3.5,
+    "m_fiscal": 0.25,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-27",
+    "ha_bacia": 3.5
+   },
+   {
+    "cod_imovel": "PR-4101408-6BD9302C45B44C92BE8C456797A1C347",
+    "municipio": "Apucarana",
+    "area_ha": 3.39,
+    "m_fiscal": 0.24,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-02-22",
+    "ha_bacia": 3.4
+   },
+   {
+    "cod_imovel": "PR-4101408-2CA0F7436633480883F4DA70BD5987DC",
+    "municipio": "Apucarana",
+    "area_ha": 3.38,
+    "m_fiscal": 0.24,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-07-23",
+    "ha_bacia": 3.38
+   },
+   {
+    "cod_imovel": "PR-4101408-941AD33AA35D45F69A71DE05831105B7",
+    "municipio": "Apucarana",
+    "area_ha": 3.36,
+    "m_fiscal": 0.24,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2018-05-29",
+    "ha_bacia": 3.36
+   },
+   {
+    "cod_imovel": "PR-4101408-D8E9ED4B5D2C47AFA00E3738C762D732",
+    "municipio": "Apucarana",
+    "area_ha": 3.31,
+    "m_fiscal": 0.24,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-05",
+    "ha_bacia": 3.31
+   },
+   {
+    "cod_imovel": "PR-4101408-53E8D833A4EF429C8819C5DCAA28D08B",
+    "municipio": "Apucarana",
+    "area_ha": 3.28,
+    "m_fiscal": 0.23,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-03-21",
+    "ha_bacia": 3.28
+   },
+   {
+    "cod_imovel": "PR-4101408-BFC4E104F00C4699AAE656A7EB7A3F20",
+    "municipio": "Apucarana",
+    "area_ha": 3.16,
+    "m_fiscal": 0.23,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-20",
+    "ha_bacia": 3.16
+   },
+   {
+    "cod_imovel": "PR-4101408-80A50903651E4C3E89292F6F56F181B9",
+    "municipio": "Apucarana",
+    "area_ha": 3.15,
+    "m_fiscal": 0.23,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-10-28",
+    "ha_bacia": 3.15
+   },
+   {
+    "cod_imovel": "PR-4101408-62083F3AA0984DE48EE062EE6BA797B2",
+    "municipio": "Apucarana",
+    "area_ha": 3.15,
+    "m_fiscal": 0.23,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-08-03",
+    "ha_bacia": 3.15
+   },
+   {
+    "cod_imovel": "PR-4101408-0A69DB6A50B04BFB9C70F8E23A546E6F",
+    "municipio": "Apucarana",
+    "area_ha": 3.09,
+    "m_fiscal": 0.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-02-22",
+    "ha_bacia": 3.09
+   },
+   {
+    "cod_imovel": "PR-4101408-96C13E703E38439FBFE3E0443CB4A9BC",
+    "municipio": "Apucarana",
+    "area_ha": 15.16,
+    "m_fiscal": 1.08,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-07-19",
+    "ha_bacia": 3.09
+   },
+   {
+    "cod_imovel": "PR-4101408-078D2F1B05E04AE3A750632768EAE355",
+    "municipio": "Apucarana",
+    "area_ha": 3.08,
+    "m_fiscal": 0.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-26",
+    "ha_bacia": 3.08
+   },
+   {
+    "cod_imovel": "PR-4101408-5A222A7414494EABAFF112C6A89DFE1D",
+    "municipio": "Apucarana",
+    "area_ha": 3.08,
+    "m_fiscal": 0.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-06",
+    "ha_bacia": 3.08
+   },
+   {
+    "cod_imovel": "PR-4101408-81428639004F4CD4AADC66F54787F773",
+    "municipio": "Apucarana",
+    "area_ha": 3.06,
+    "m_fiscal": 0.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-09-06",
+    "ha_bacia": 3.07
+   },
+   {
+    "cod_imovel": "PR-4101408-B56DF3B4F1724BDB80FCCC584A177D2A",
+    "municipio": "Apucarana",
+    "area_ha": 39.3,
+    "m_fiscal": 2.81,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-07",
+    "ha_bacia": 3.05
+   },
+   {
+    "cod_imovel": "PR-4101408-45EE9ACDF8D546E5A329766670BD72CE",
+    "municipio": "Apucarana",
+    "area_ha": 3.04,
+    "m_fiscal": 0.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-12",
+    "ha_bacia": 3.04
+   },
+   {
+    "cod_imovel": "PR-4101408-D707101E9E1A4E8CAC6DEB2967B7F801",
+    "municipio": "Apucarana",
+    "area_ha": 3.04,
+    "m_fiscal": 0.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-12",
+    "ha_bacia": 3.04
+   },
+   {
+    "cod_imovel": "PR-4101408-A00F6929C86C46978BBE05979701BEB9",
+    "municipio": "Apucarana",
+    "area_ha": 3.02,
+    "m_fiscal": 0.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-11-17",
+    "ha_bacia": 3.02
+   },
+   {
+    "cod_imovel": "PR-4101408-E48B177130FA453CBDCB2AE600928F55",
+    "municipio": "Apucarana",
+    "area_ha": 3.02,
+    "m_fiscal": 0.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-03",
+    "ha_bacia": 3.02
+   },
+   {
+    "cod_imovel": "PR-4101408-23FA7D7811074E558DD2F6D9DF4C375E",
+    "municipio": "Apucarana",
+    "area_ha": 3.41,
+    "m_fiscal": 0.24,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-29",
+    "ha_bacia": 3.02
+   },
+   {
+    "cod_imovel": "PR-4101408-5FA2038F071E4D4D856A88A516A64C5E",
+    "municipio": "Apucarana",
+    "area_ha": 3.01,
+    "m_fiscal": 0.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-04",
+    "ha_bacia": 3.01
+   },
+   {
+    "cod_imovel": "PR-4101408-60BEF26FC0BD40C38571E0158670EB09",
+    "municipio": "Apucarana",
+    "area_ha": 2.98,
+    "m_fiscal": 0.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-03-31",
+    "ha_bacia": 2.99
+   },
+   {
+    "cod_imovel": "PR-4101408-92EFE81405AE47529484CB144697F39D",
+    "municipio": "Apucarana",
+    "area_ha": 2.9,
+    "m_fiscal": 0.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-04-07",
+    "ha_bacia": 2.9
+   },
+   {
+    "cod_imovel": "PR-4101408-FD7C21C687B348F38AB1B040E4AED7C7",
+    "municipio": "Apucarana",
+    "area_ha": 2.88,
+    "m_fiscal": 0.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-21",
+    "ha_bacia": 2.88
+   },
+   {
+    "cod_imovel": "PR-4101408-0D87A41E63A64BD4A2DBDC3458C8D72F",
+    "municipio": "Apucarana",
+    "area_ha": 2.88,
+    "m_fiscal": 0.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-07-23",
+    "ha_bacia": 2.88
+   },
+   {
+    "cod_imovel": "PR-4101408-7BA0D69462694EDFACA691FBE500DAA1",
+    "municipio": "Apucarana",
+    "area_ha": 10.15,
+    "m_fiscal": 0.73,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-08-15",
+    "ha_bacia": 2.87
+   },
+   {
+    "cod_imovel": "PR-4101408-A8EB507158084A178542ABE336CE3838",
+    "municipio": "Apucarana",
+    "area_ha": 2.84,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2023-01-26",
+    "ha_bacia": 2.84
+   },
+   {
+    "cod_imovel": "PR-4101408-6186FA04AD594BE6BB63568EA8046994",
+    "municipio": "Apucarana",
+    "area_ha": 2.82,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-07-11",
+    "ha_bacia": 2.82
+   },
+   {
+    "cod_imovel": "PR-4101408-437101C8C76641CF9D486E532FF92DEA",
+    "municipio": "Apucarana",
+    "area_ha": 2.8,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-04-23",
+    "ha_bacia": 2.8
+   },
+   {
+    "cod_imovel": "PR-4101408-F709187784F04FDA8F2C10EEFEBA1F59",
+    "municipio": "Apucarana",
+    "area_ha": 2.76,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2014-12-19",
+    "ha_bacia": 2.77
+   },
+   {
+    "cod_imovel": "PR-4101408-5192CA5D6B3C4A6CAB2819EEBB58566E",
+    "municipio": "Apucarana",
+    "area_ha": 2.75,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-01-06",
+    "ha_bacia": 2.75
+   },
+   {
+    "cod_imovel": "PR-4101408-7964D39333314AB88E399D5DF23E4CEB",
+    "municipio": "Apucarana",
+    "area_ha": 2.73,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-05-04",
+    "ha_bacia": 2.73
+   },
+   {
+    "cod_imovel": "PR-4101408-1D2369D170434CBC9FA1BD5A6E80F320",
+    "municipio": "Apucarana",
+    "area_ha": 2.72,
+    "m_fiscal": 0.19,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-05-07",
+    "ha_bacia": 2.72
+   },
+   {
+    "cod_imovel": "PR-4101408-28539E6FDB24481A969648171BBD56F8",
+    "municipio": "Apucarana",
+    "area_ha": 4.04,
+    "m_fiscal": 0.29,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2018-07-20",
+    "ha_bacia": 2.67
+   },
+   {
+    "cod_imovel": "PR-4101408-2D9134430A8146808A0F3A25108A44BF",
+    "municipio": "Apucarana",
+    "area_ha": 2.65,
+    "m_fiscal": 0.19,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-29",
+    "ha_bacia": 2.65
+   },
+   {
+    "cod_imovel": "PR-4101408-5175FCC748C9488181301FAA5DED493B",
+    "municipio": "Apucarana",
+    "area_ha": 2.63,
+    "m_fiscal": 0.19,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-11-25",
+    "ha_bacia": 2.63
+   },
+   {
+    "cod_imovel": "PR-4101408-86D511B8D75B442BAE316BA1FEB76796",
+    "municipio": "Apucarana",
+    "area_ha": 2.6,
+    "m_fiscal": 0.19,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-11-05",
+    "ha_bacia": 2.6
+   },
+   {
+    "cod_imovel": "PR-4101408-FF0746D61C0A4B3CB9EF39A85A3E4B2A",
+    "municipio": "Apucarana",
+    "area_ha": 2.54,
+    "m_fiscal": 0.18,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2021-02-25",
+    "ha_bacia": 2.54
+   },
+   {
+    "cod_imovel": "PR-4101408-205F70A4475F49698EB41C84DAD8085C",
+    "municipio": "Apucarana",
+    "area_ha": 2.98,
+    "m_fiscal": 0.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-09-04",
+    "ha_bacia": 2.54
+   },
+   {
+    "cod_imovel": "PR-4101408-DCF2BA9A1C4A4625BE65B93B333CD353",
+    "municipio": "Apucarana",
+    "area_ha": 2.5,
+    "m_fiscal": 0.18,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-09-30",
+    "ha_bacia": 2.5
+   },
+   {
+    "cod_imovel": "PR-4101408-082A581CF3DF410FAC893945D6045025",
+    "municipio": "Apucarana",
+    "area_ha": 2.45,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-04",
+    "ha_bacia": 2.45
+   },
+   {
+    "cod_imovel": "PR-4101408-44D0489E95644BA8B04212C6FCB95C37",
+    "municipio": "Apucarana",
+    "area_ha": 2.44,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-26",
+    "ha_bacia": 2.44
+   },
+   {
+    "cod_imovel": "PR-4101408-CD38EEA24AB44299B10A3E202C439188",
+    "municipio": "Apucarana",
+    "area_ha": 2.43,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-08-07",
+    "ha_bacia": 2.43
+   },
+   {
+    "cod_imovel": "PR-4101408-76172CC3EEDE4FF38DB4B9825B737B50",
+    "municipio": "Apucarana",
+    "area_ha": 2.43,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-06-21",
+    "ha_bacia": 2.43
+   },
+   {
+    "cod_imovel": "PR-4101408-8304B7F965B64A89AFE77F0353F1EAC6",
+    "municipio": "Apucarana",
+    "area_ha": 2.42,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-05-02",
+    "ha_bacia": 2.42
+   },
+   {
+    "cod_imovel": "PR-4101408-4720C08E59C34005A11C531A42EE9C0E",
+    "municipio": "Apucarana",
+    "area_ha": 2.43,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-05-08",
+    "ha_bacia": 2.42
+   },
+   {
+    "cod_imovel": "PR-4101408-6C3D3169C7EE421893DB111C15147C64",
+    "municipio": "Apucarana",
+    "area_ha": 2.42,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-03-29",
+    "ha_bacia": 2.42
+   },
+   {
+    "cod_imovel": "PR-4101408-F059C05E7B4D4D68B889D7E54F5430BA",
+    "municipio": "Apucarana",
+    "area_ha": 2.41,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-19",
+    "ha_bacia": 2.41
+   },
+   {
+    "cod_imovel": "PR-4101408-0846BCF7975044E48A34C7DB72874FB0",
+    "municipio": "Apucarana",
+    "area_ha": 2.41,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-15",
+    "ha_bacia": 2.41
+   },
+   {
+    "cod_imovel": "PR-4101408-1426002AE18F41459348EA3BDF69D67C",
+    "municipio": "Apucarana",
+    "area_ha": 2.4,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-05-24",
+    "ha_bacia": 2.4
+   },
+   {
+    "cod_imovel": "PR-4101408-A2004758E5044979B62826F2A4E8B84E",
+    "municipio": "Apucarana",
+    "area_ha": 2.4,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-02",
+    "ha_bacia": 2.4
+   },
+   {
+    "cod_imovel": "PR-4101408-2D0F0455C40F41238904F41BCBA9B376",
+    "municipio": "Apucarana",
+    "area_ha": 2.38,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2021-11-04",
+    "ha_bacia": 2.38
+   },
+   {
+    "cod_imovel": "PR-4101408-B1E579368831414486349789AF5D7B95",
+    "municipio": "Apucarana",
+    "area_ha": 2.33,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2022-03-15",
+    "ha_bacia": 2.33
+   },
+   {
+    "cod_imovel": "PR-4101408-AF60661C555D4CF6A612E56A8003A607",
+    "municipio": "Apucarana",
+    "area_ha": 10.24,
+    "m_fiscal": 0.73,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-10-01",
+    "ha_bacia": 2.32
+   },
+   {
+    "cod_imovel": "PR-4101408-4B5752CF9FDC4F03A0625127E5077315",
+    "municipio": "Apucarana",
+    "area_ha": 2.3,
+    "m_fiscal": 0.16,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-09-30",
+    "ha_bacia": 2.3
+   },
+   {
+    "cod_imovel": "PR-4101408-8EACBA30F5744423B6A9CD9375F10CFB",
+    "municipio": "Apucarana",
+    "area_ha": 2.27,
+    "m_fiscal": 0.16,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2022-07-18",
+    "ha_bacia": 2.27
+   },
+   {
+    "cod_imovel": "PR-4101408-4F4FE14E532E4876A14DC1536E8E6C21",
+    "municipio": "Apucarana",
+    "area_ha": 2.25,
+    "m_fiscal": 0.16,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-02-20",
+    "ha_bacia": 2.25
+   },
+   {
+    "cod_imovel": "PR-4101408-D598BF52039E4F048EC87E80FE25F97A",
+    "municipio": "Apucarana",
+    "area_ha": 2.25,
+    "m_fiscal": 0.16,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-01-22",
+    "ha_bacia": 2.25
+   },
+   {
+    "cod_imovel": "PR-4101408-944755AD57C8467A854FE49F143C081B",
+    "municipio": "Apucarana",
+    "area_ha": 2.23,
+    "m_fiscal": 0.16,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-03-17",
+    "ha_bacia": 2.23
+   },
+   {
+    "cod_imovel": "PR-4101408-AA5987614EBF44CB8139E98F5A42F718",
+    "municipio": "Apucarana",
+    "area_ha": 2.07,
+    "m_fiscal": 0.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-08-28",
+    "ha_bacia": 2.08
+   },
+   {
+    "cod_imovel": "PR-4101408-F9012CAA55594CAF956F55EDB69FF833",
+    "municipio": "Apucarana",
+    "area_ha": 2.04,
+    "m_fiscal": 0.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-09-23",
+    "ha_bacia": 2.04
+   },
+   {
+    "cod_imovel": "PR-4101408-A0346A3E9FAA452BAE7E2A4A334AB1FF",
+    "municipio": "Apucarana",
+    "area_ha": 2.0,
+    "m_fiscal": 0.14,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-04-26",
+    "ha_bacia": 2.0
+   },
+   {
+    "cod_imovel": "PR-4101408-CBC951CDCB774E0DAE7413692548CB06",
+    "municipio": "Apucarana",
+    "area_ha": 2.0,
+    "m_fiscal": 0.14,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-11-11",
+    "ha_bacia": 2.0
+   },
+   {
+    "cod_imovel": "PR-4101408-083799576E404822A604B3931785A7B7",
+    "municipio": "Apucarana",
+    "area_ha": 1.86,
+    "m_fiscal": 0.13,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-11-01",
+    "ha_bacia": 1.86
+   },
+   {
+    "cod_imovel": "PR-4101408-2BCCF3AB82DE47BB82A88A989AF126BE",
+    "municipio": "Apucarana",
+    "area_ha": 1.85,
+    "m_fiscal": 0.13,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-20",
+    "ha_bacia": 1.85
+   },
+   {
+    "cod_imovel": "PR-4101408-BE67076CC2884B22AEB35D7C6A260454",
+    "municipio": "Apucarana",
+    "area_ha": 1.85,
+    "m_fiscal": 0.13,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-27",
+    "ha_bacia": 1.85
+   },
+   {
+    "cod_imovel": "PR-4101408-497A0C0265E24876A203C78C98867D10",
+    "municipio": "Apucarana",
+    "area_ha": 48.27,
+    "m_fiscal": 3.45,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-06-28",
+    "ha_bacia": 1.59
+   },
+   {
+    "cod_imovel": "PR-4101408-DAF7196C2A434DC992F764CAD0E3001A",
+    "municipio": "Apucarana",
+    "area_ha": 6.99,
+    "m_fiscal": 0.5,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-11-05",
+    "ha_bacia": 1.52
+   },
+   {
+    "cod_imovel": "PR-4101408-8BB32998581244BBA11C6399700A18CC",
+    "municipio": "Apucarana",
+    "area_ha": 1.4,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-05-18",
+    "ha_bacia": 1.4
+   },
+   {
+    "cod_imovel": "PR-4101408-5AD5A14BD7344B09992A2B0C0717240C",
+    "municipio": "Apucarana",
+    "area_ha": 31.99,
+    "m_fiscal": 2.29,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-06-02",
+    "ha_bacia": 1.3
+   },
+   {
+    "cod_imovel": "PR-4101408-32C2F79A112B44A7B19A6A945B027742",
+    "municipio": "Apucarana",
+    "area_ha": 1.17,
+    "m_fiscal": 0.08,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-07-10",
+    "ha_bacia": 1.17
+   },
+   {
+    "cod_imovel": "PR-4101408-6F058B8E3C404BD9AF8D64162F1CD312",
+    "municipio": "Apucarana",
+    "area_ha": 10.13,
+    "m_fiscal": 0.72,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2024-08-10",
+    "ha_bacia": 1.11
+   },
+   {
+    "cod_imovel": "PR-4101408-5DC7FC1EBC8D4BB68AE1F6B9638D72DF",
+    "municipio": "Apucarana",
+    "area_ha": 16.94,
+    "m_fiscal": 1.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2017-12-19",
+    "ha_bacia": 1.08
+   },
+   {
+    "cod_imovel": "PR-4101408-83538993289C4908850FA82AA9EC2617",
+    "municipio": "Apucarana",
+    "area_ha": 9.69,
+    "m_fiscal": 0.69,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-11",
+    "ha_bacia": 1.02
+   },
+   {
+    "cod_imovel": "PR-4101408-A04B4D7E4B9349B4A6B7E7374D057A57",
+    "municipio": "Apucarana",
+    "area_ha": 1.0,
+    "m_fiscal": 0.07,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-06-30",
+    "ha_bacia": 1.0
+   },
+   {
+    "cod_imovel": "PR-4101408-C5E3DAAA6CBC414DBACCAE9D908ECF59",
+    "municipio": "Apucarana",
+    "area_ha": 1.0,
+    "m_fiscal": 0.07,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-06-30",
+    "ha_bacia": 1.0
+   },
+   {
+    "cod_imovel": "PR-4101408-B0147A03736F47738D0409E0D1D62AFE",
+    "municipio": "Apucarana",
+    "area_ha": 964.85,
+    "m_fiscal": 68.92,
+    "clas_mod": ">50",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2015-05-06",
+    "ha_bacia": 0.97
+   },
+   {
+    "cod_imovel": "PR-4101408-A4F49D30EFEC4A3D9726412DF41EE2FC",
+    "municipio": "Apucarana",
+    "area_ha": 12.1,
+    "m_fiscal": 0.86,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-06-03",
+    "ha_bacia": 0.94
+   },
+   {
+    "cod_imovel": "PR-4101408-DAF8A5C247CF48ABB3ACA73D9503F993",
+    "municipio": "Apucarana",
+    "area_ha": 42.94,
+    "m_fiscal": 3.07,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-04-12",
+    "ha_bacia": 0.74
+   },
+   {
+    "cod_imovel": "PR-4101408-89A686BD53A24F3D92BAB3EE18F840D1",
+    "municipio": "Apucarana",
+    "area_ha": 5.45,
+    "m_fiscal": 0.39,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-28",
+    "ha_bacia": 0.69
+   },
+   {
+    "cod_imovel": "PR-4101408-38E0137403E94410994C8C7B0F5A2D14",
+    "municipio": "Apucarana",
+    "area_ha": 5.12,
+    "m_fiscal": 0.37,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-09-20",
+    "ha_bacia": 0.66
+   },
+   {
+    "cod_imovel": "PR-4101408-65B8E4759FB840FE8ED41C780235BDD7",
+    "municipio": "Apucarana",
+    "area_ha": 2.23,
+    "m_fiscal": 0.16,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-11-30",
+    "ha_bacia": 0.6
+   },
+   {
+    "cod_imovel": "PR-4101408-747435481FAA4A3E92536AAD46D1A416",
+    "municipio": "Apucarana",
+    "area_ha": 44.53,
+    "m_fiscal": 3.18,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-10-13",
+    "ha_bacia": 0.57
+   },
+   {
+    "cod_imovel": "PR-4101408-9CF9952D86C74DCF9FBF01D3C9F1DEF3",
+    "municipio": "Apucarana",
+    "area_ha": 5.88,
+    "m_fiscal": 0.42,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-04-29",
+    "ha_bacia": 0.55
+   },
+   {
+    "cod_imovel": "PR-4101408-F4493AA36AAB4270A7876AA207178065",
+    "municipio": "Apucarana",
+    "area_ha": 29.9,
+    "m_fiscal": 2.14,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-28",
+    "ha_bacia": 0.52
+   },
+   {
+    "cod_imovel": "PR-4101408-C4ED6D68E0984379960C9653B63206B7",
+    "municipio": "Apucarana",
+    "area_ha": 21.3,
+    "m_fiscal": 1.52,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-25",
+    "ha_bacia": 0.34
+   },
+   {
+    "cod_imovel": "PR-4101408-1BFC59E7C65D44A481F2FC4651F6222A",
+    "municipio": "Apucarana",
+    "area_ha": 10.07,
+    "m_fiscal": 0.72,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+    "dat_criacao": "2026-05-29",
+    "ha_bacia": 0.33
+   },
+   {
+    "cod_imovel": "PR-4101408-72E60EE37E3547FA8B67B3B9ED5E2C00",
+    "municipio": "Apucarana",
+    "area_ha": 23.18,
+    "m_fiscal": 1.73,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-28",
+    "ha_bacia": 0.32
+   },
+   {
+    "cod_imovel": "PR-4101408-7430CFB1052046B6A7029077F8189B38",
+    "municipio": "Apucarana",
+    "area_ha": 0.3,
+    "m_fiscal": 0.02,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-10-17",
+    "ha_bacia": 0.3
+   },
+   {
+    "cod_imovel": "PR-4101408-843192C800F646789E25E8C2CD2EC07E",
+    "municipio": "Apucarana",
+    "area_ha": 0.28,
+    "m_fiscal": 0.02,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2023-09-21",
+    "ha_bacia": 0.28
+   },
+   {
+    "cod_imovel": "PR-4101408-71726DF35B664C809550ECADE6794B0E",
+    "municipio": "Apucarana",
+    "area_ha": 0.26,
+    "m_fiscal": 0.02,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-09-21",
+    "ha_bacia": 0.26
+   },
+   {
+    "cod_imovel": "PR-4101408-87A0C0791BA04AF099DAE8C73F013FFE",
+    "municipio": "Apucarana",
+    "area_ha": 12.11,
+    "m_fiscal": 0.87,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-27",
+    "ha_bacia": 0.24
+   },
+   {
+    "cod_imovel": "PR-4101408-205AD70CEBEF45A18F5E39FC8B4BB5D0",
+    "municipio": "Apucarana",
+    "area_ha": 1.21,
+    "m_fiscal": 0.09,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-12-14",
+    "ha_bacia": 0.22
+   },
+   {
+    "cod_imovel": "PR-4101408-03878FA3CB5442F0A7DC91CCD90FE4D5",
+    "municipio": "Apucarana",
+    "area_ha": 38.48,
+    "m_fiscal": 2.75,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-05-12",
+    "ha_bacia": 0.07
+   },
+   {
+    "cod_imovel": "PR-4101408-5C79A52B80EC4A0AA4F309D779A7E27B",
+    "municipio": "Apucarana",
+    "area_ha": 0.73,
+    "m_fiscal": 0.05,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2017-01-11",
+    "ha_bacia": 0.05
+   },
+   {
+    "cod_imovel": "PR-4101408-56679B7CD36B4DB685833C040AC6D1CA",
+    "municipio": "Apucarana",
+    "area_ha": 8.08,
+    "m_fiscal": 0.58,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-02-02",
+    "ha_bacia": 0.05
+   },
+   {
+    "cod_imovel": "PR-4101408-7DB15CE0C8294635A9FB48E8A11C4E9E",
+    "municipio": "Apucarana",
+    "area_ha": 5.43,
+    "m_fiscal": 0.39,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-04-28",
+    "ha_bacia": 0.05
+   },
+   {
+    "cod_imovel": "PR-4101408-2DADCC1B7D3640B1A820FADD980189E4",
+    "municipio": "Apucarana",
+    "area_ha": 6.28,
+    "m_fiscal": 0.45,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-09-12",
+    "ha_bacia": 0.05
+   },
+   {
+    "cod_imovel": "PR-4101408-FE22BE91FABE4B6FB78F79CDF40EDAB5",
+    "municipio": "Apucarana",
+    "area_ha": 15.02,
+    "m_fiscal": 1.08,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-11-04",
+    "ha_bacia": 0.04
+   }
+  ],
+  "fonte": "SICAR/Serviço Florestal Brasileiro, Cadastro Ambiental Rural, imóveis ativos (WFS sicar_imoveis_pr, baixado em 14/10/2026); dado público declaratório, sem CPF ou nome; tratamento IDR-Paraná",
+  "nota": "CAR é autodeclaratório (não é cadastro fundiário). Imóveis ativos no SICAR; área declarada é a do imóvel inteiro, 'na bacia' é a parte dentro do perímetro. Sobreposições entre imóveis são contadas uma vez na área coberta."
  },
  "hidrografia": {
   "km": 91.67,
@@ -266,7 +3999,7 @@
   "km": 163.36,
   "densidade_km_km2": 3.47,
   "por_classe": {
-   "rurais": 71.78,
+   "rurais": 71.77,
    "urbanas": 91.58
   },
   "rodovias_km": 16.82,
@@ -420,8 +4153,8 @@
     "lon": -51.46
    }
   ],
-  "depressoes_n": 121,
-  "depressoes_ha": 118.8,
+  "depressoes_n": 122,
+  "depressoes_ha": 119.59,
   "checagens": {
    "pct_linhas_orientadas": 100.0,
    "rede_principal_km": 89.0,
@@ -517,7 +4250,133 @@
    "vlr_vazao_capt_lanc_mai",
    "vlr_vazao_diluicao_mai",
    "qtd_hora_dia_jun"
-  ]
+  ],
+  "por_tipo_detalhe": [
+   {
+    "tipo": "Captação subterrânea (Poço tubular)",
+    "n": 58,
+    "deferidas": 32,
+    "vazao_total_m3h": 132.93,
+    "finalidades": {
+     "Sanitário (consumo humano + limpeza)": 47,
+     "Limpeza": 23,
+     "Processo fabril": 12,
+     "Lavagem de veículos": 7,
+     "Combate a incêndio": 6,
+     "Criação animal": 3,
+     "Outras (categorias com menos de 3)": 5
+    }
+   },
+   {
+    "tipo": "Captação superficial",
+    "n": 25,
+    "deferidas": 11,
+    "vazao_total_m3h": 425.7,
+    "finalidades": {
+     "Irrigação": 15,
+     "Irrigação de jardins": 5,
+     "Sanitário (consumo humano + limpeza)": 4,
+     "Criação animal": 3,
+     "Outras (categorias com menos de 3)": 5
+    }
+   },
+   {
+    "tipo": "Travessia",
+    "n": 7,
+    "deferidas": 6,
+    "vazao_total_m3h": 0.0,
+    "finalidades": {
+     "Sistema viário": 5
+    }
+   },
+   {
+    "tipo": "Outros tipos (menos de 3 cada)",
+    "n": 2,
+    "deferidas": 2,
+    "vazao_total_m3h": 33.09,
+    "finalidades": {}
+   }
+  ],
+  "por_atividade": [
+   {
+    "atividade": "Sanitário (consumo humano + limpeza)",
+    "n": 51,
+    "deferidas": 26,
+    "vazao_total_m3h": 86.73
+   },
+   {
+    "atividade": "Limpeza",
+    "n": 23,
+    "deferidas": 13,
+    "vazao_total_m3h": 55.31
+   },
+   {
+    "atividade": "Irrigação",
+    "n": 15,
+    "deferidas": 8,
+    "vazao_total_m3h": 8.98
+   },
+   {
+    "atividade": "Processo fabril",
+    "n": 12,
+    "deferidas": 8,
+    "vazao_total_m3h": 39.9
+   },
+   {
+    "atividade": "Lavagem de veículos",
+    "n": 7,
+    "deferidas": 4,
+    "vazao_total_m3h": 11.25
+   },
+   {
+    "atividade": "Combate a incêndio",
+    "n": 6,
+    "deferidas": 4,
+    "vazao_total_m3h": 29.0
+   },
+   {
+    "atividade": "Criação animal",
+    "n": 6,
+    "deferidas": 2,
+    "vazao_total_m3h": 7.67
+   },
+   {
+    "atividade": "Irrigação de jardins",
+    "n": 6,
+    "deferidas": 1,
+    "vazao_total_m3h": 3.5
+   },
+   {
+    "atividade": "Sistema viário",
+    "n": 5,
+    "deferidas": 5,
+    "vazao_total_m3h": 0.0
+   }
+  ],
+  "por_cnae": {
+   "Fabricação de farinha de milho e derivados, exceto óleos de milho": 6,
+   "Concessionárias de rodovias, pontes, túneis e serviços relacionados": 6,
+   "Frigorífico - abate de bovinos": 4,
+   "Captação, tratamento e distribuição de água": 4,
+   "Comércio varejista de combustíveis para veículos automotores": 4,
+   "Gestão e administração da propriedade imobiliária": 4,
+   "Fabricação de adubos e fertilizantes, exceto organo-minerais": 4,
+   "Administração pública em geral": 3,
+   "Outras (categorias com menos de 3)": 8
+  },
+  "por_situacao": {
+   "DEFERIDA": 51,
+   "EXTINTA": 28,
+   "IRREGULAR": 13
+  },
+  "por_corpo_hidrico": {
+   "Mina/Nascente": 19,
+   "Córrego": 7,
+   "Rio": 4,
+   "Ribeirão": 3
+  },
+  "vazao_total_m3h": 558.63,
+  "nota_vazao": "maior vazão mensal declarada em cada outorga DEFERIDA, em m³/h (unidade do SIGARH). O total geral soma só as captações (superficiais e subterrâneas); lançamentos de efluentes ficam na linha do próprio tipo. Por atividade, uma outorga com várias finalidades entra em cada uma, então as linhas não devem ser somadas."
  },
  "licencas_ambientais": {
   "n": 980,
@@ -563,6 +4422,314 @@
    "Turismo e lazer": 3,
    "Outras (categorias com menos de 3)": 9
   },
+  "por_grupo_detalhe": [
+   {
+    "grupo": "Destinação final de resíduos sólidos industriais, urbanos ou de serviço de saúde e efluentes",
+    "n": 174,
+    "vigentes": 6,
+    "atividades": {
+     "Destinação final de resíduos com emissão de Autorização Ambiental Automática": 162,
+     "Destinação final de resíduos": 11
+    }
+   },
+   {
+    "grupo": "Industrial",
+    "n": 155,
+    "vigentes": 57,
+    "atividades": {
+     "Ind. têxtil, de vestuário, calçados e artefatos de tecidos": 96,
+     "Alimentos": 12,
+     "Ind. química": 10,
+     "Beneficiamento e armazenamento de produtos agrícolas": 8,
+     "Ind. de produtos de matéria plástica": 6,
+     "Ind. metalúrgica": 5
+    }
+   },
+   {
+    "grupo": "Comércio e Serviço",
+    "n": 127,
+    "vigentes": 49,
+    "atividades": {
+     "Comércio atacadista não especificado anteriormente": 12,
+     "Transportadora de cargas em geral e de resíduos": 11,
+     "Confecção de artigos do vestuário e acessórios": 10,
+     "Comércio, manutenção e reparo de veículos automotores, peças e acessórios": 9,
+     "Armazenadoras de Produtos Agrotóxicos, seus componentes e afins": 9,
+     "Posto de combustíveis para veículos automotores": 8
+    }
+   },
+   {
+    "grupo": "Empreedimentos comerciais e de serviços",
+    "n": 113,
+    "vigentes": 1,
+    "atividades": {
+     "Outros empreendimentos de prestação de serviços": 80,
+     "Posto de abastecimento de combustíveis e lavagem de veículos": 12,
+     "Postos de revenda de combustíveis": 11,
+     "Supermercados": 3,
+     "Outras (categorias com menos de 3)": 4
+    }
+   },
+   {
+    "grupo": "Indústria têxtil, de vestuário, calçados e artefatos de tecidos",
+    "n": 87,
+    "vigentes": 0,
+    "atividades": {
+     "Outros acabamentos em peças do vestuário e artigos diversos de tecidos": 63,
+     "Fabricação e acabamento de fios e tecidos": 17,
+     "Tingimento e estamparia": 6
+    }
+   },
+   {
+    "grupo": "Empreendimentos imobiliários",
+    "n": 51,
+    "vigentes": 0,
+    "atividades": {
+     "Parcelamento do solo urbano para fins residenciais": 33,
+     "Condomínios": 11,
+     "Conjuntos habitacionais": 4,
+     "Outras (categorias com menos de 3)": 3
+    }
+   },
+   {
+    "grupo": "Saneamento básico e drenagem",
+    "n": 33,
+    "vigentes": 3,
+    "atividades": {
+     "Estação de tratamento de esgoto sanitário - ETE": 10,
+     "Interceptores, emissário, estação elevatória e tratamento de esgoto sanitário": 9,
+     "Terraplenagem": 8,
+     "Estação de tratamento de água - ETA": 4
+    }
+   },
+   {
+    "grupo": "Agropecuária",
+    "n": 30,
+    "vigentes": 3,
+    "atividades": {
+     "Avicultura": 23,
+     "Piscicultura": 6
+    }
+   },
+   {
+    "grupo": "Indústria de produtos alimentares e bebidas",
+    "n": 29,
+    "vigentes": 0,
+    "atividades": {
+     "Fabricação de rações balanceadas e de alimentos preparados para animais": 14,
+     "Indústrialização e comércio de produtos alimentícios": 6,
+     "Matadouros, abatedouros, frigoríficos, charqueadas e derivados de origem animal": 6,
+     "Outras (categorias com menos de 3)": 3
+    }
+   },
+   {
+    "grupo": "Disposição de resíduos sólidos industriais, urbanos e de serviços de saúde",
+    "n": 24,
+    "vigentes": 0,
+    "atividades": {
+     "Empreendimento de tratamento e disposição final de resíduos": 5,
+     "Tratamento do resíduo": 3,
+     "Co processamento do resíduo": 3,
+     "Disposição final do resíduo": 3,
+     "Outras (categorias com menos de 3)": 4
+    }
+   },
+   {
+    "grupo": "Imobiliário",
+    "n": 20,
+    "vigentes": 5,
+    "atividades": {
+     "Parcelamento de solo": 11,
+     "Edificações": 9
+    }
+   },
+   {
+    "grupo": "Linhas de transmissão",
+    "n": 18,
+    "vigentes": 1,
+    "atividades": {
+     "Subestação": 7,
+     "Eletrificação rural": 7,
+     "Linhas de distribuição": 4
+    }
+   },
+   {
+    "grupo": "Indústria de madeira",
+    "n": 12,
+    "vigentes": 0,
+    "atividades": {
+     "Fabricação de estruturas de madeira e de móveis": 9,
+     "Serraria e desdobramento de madeira": 3
+    }
+   },
+   {
+    "grupo": "Indústria de produtos de matéria plástica",
+    "n": 12,
+    "vigentes": 0,
+    "atividades": {
+     "Fabricação de laminados plásticos": 6,
+     "Fabricação de artefatos de material plástico": 4
+    }
+   },
+   {
+    "grupo": "Não informado",
+    "n": 12,
+    "vigentes": 1,
+    "atividades": {
+     "Implantação de sistemas de melhorias": 7,
+     "Terraplanagem": 5
+    }
+   },
+   {
+    "grupo": "Obras viárias",
+    "n": 12,
+    "vigentes": 0,
+    "atividades": {
+     "Rodovias": 6,
+     "Restauração de obras viárias": 4
+    }
+   },
+   {
+    "grupo": "Agrotóxicos",
+    "n": 11,
+    "vigentes": 0,
+    "atividades": {
+     "Depósito e comércio de agrotóxicos": 11
+    }
+   },
+   {
+    "grupo": "Indústria de material elétrico, eletrônico e de comunicações",
+    "n": 11,
+    "vigentes": 0,
+    "atividades": {
+     "Fabricação de pilhas, baterias e outros acumuladores": 6,
+     "Fabricação de aparelhos elétricos e eletrodomésticos": 5
+    }
+   },
+   {
+    "grupo": "Indústria química",
+    "n": 10,
+    "vigentes": 0,
+    "atividades": {
+     "Produção de substâncias e fabricação de produtos químicos": 5,
+     "Fabricação de tintas, esmaltes, lacas, vernizes e impermeabilizantes": 3
+    }
+   },
+   {
+    "grupo": "Indústria metalúrgica",
+    "n": 8,
+    "vigentes": 0,
+    "atividades": {
+     "Artefatos de ferro/aço e de metais não-ferrosos sem tratamento de superfície": 3,
+     "Artefatos de ferro/aço e de metais não-ferrosos com tratamento de superfície": 3
+    }
+   },
+   {
+    "grupo": "Indústria mecânica",
+    "n": 7,
+    "vigentes": 0,
+    "atividades": {
+     "Fab. máquinas, peças, utensílios e acessórios com trat. térmico e de superfície": 4,
+     "Outras (categorias com menos de 3)": 3
+    }
+   },
+   {
+    "grupo": "Indústrias diversas",
+    "n": 6,
+    "vigentes": 0,
+    "atividades": {
+     "Fabricação de artefatos de fibra de vidro": 4
+    }
+   },
+   {
+    "grupo": "Gerenciamento de resíduos sólidos e/ou efluentes",
+    "n": 3,
+    "vigentes": 0,
+    "atividades": {
+     "Outras (categorias com menos de 3)": 3
+    }
+   },
+   {
+    "grupo": "Transporte, terminais e depósitos",
+    "n": 3,
+    "vigentes": 0,
+    "atividades": {
+     "Outras (categorias com menos de 3)": 3
+    }
+   },
+   {
+    "grupo": "Turismo e lazer",
+    "n": 3,
+    "vigentes": 0,
+    "atividades": {
+     "Parques turísticos e de lazer": 3
+    }
+   },
+   {
+    "grupo": "Outros grupos (menos de 3 cada)",
+    "n": 9,
+    "vigentes": 1,
+    "atividades": {}
+   }
+  ],
+  "por_modalidade_detalhe": [
+   {
+    "modalidade": "Autorização Ambiental",
+    "n": 236,
+    "vigentes": 7
+   },
+   {
+    "modalidade": "Dispensa de Licenciamento Ambiental Estadual",
+    "n": 203,
+    "vigentes": 95
+   },
+   {
+    "modalidade": "Licença Prévia",
+    "n": 146,
+    "vigentes": 0
+   },
+   {
+    "modalidade": "Renovação de Licença de Operação",
+    "n": 114,
+    "vigentes": 8
+   },
+   {
+    "modalidade": "Licença de Operação",
+    "n": 113,
+    "vigentes": 7
+   },
+   {
+    "modalidade": "Licença de Instalação",
+    "n": 71,
+    "vigentes": 2
+   },
+   {
+    "modalidade": "Declaração de Inexigibilidade de Licenciamento Ambiental",
+    "n": 38,
+    "vigentes": 0
+   },
+   {
+    "modalidade": "Licença Ambiental Simplificada",
+    "n": 28,
+    "vigentes": 7
+   },
+   {
+    "modalidade": "Licença de Operação de Regularização",
+    "n": 17,
+    "vigentes": 0
+   },
+   {
+    "modalidade": "Renovação de Licença de Instalação",
+    "n": 10,
+    "vigentes": 0
+   },
+   {
+    "modalidade": "Renovação de Licença Ambiental Simplificada",
+    "n": 3,
+    "vigentes": 1
+   }
+  ],
+  "nota_vigencia": "vigente = data de validade igual ou posterior à data do levantamento; dispensas e declarações em geral não têm validade.",
   "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
  },
  "estacoes_qualidade_agua": {
@@ -889,6 +5056,121 @@
   },
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
+ "infohidro": {
+  "sia": "SIA-10",
+  "area_km2": 47.1,
+  "erosao_pct": {
+   "erodibilidade": {
+    "Baixa": 69,
+    "Muito baixa": 20.1,
+    "Área Urbana": 10.9
+   },
+   "vulnerabilidade": {
+    "Alta": 41.8,
+    "Baixa": 10.4,
+    "Moderada": 24,
+    "Muito alta": 6.2,
+    "Muito baixa": 4,
+    "Área Urbana e Corpos Hídricos": 13.6
+   },
+   "susceptibilidade": {
+    "Alta": 13,
+    "Baixa": 17.9,
+    "Moderada": 54.9,
+    "Muito alta": 0.2,
+    "Muito baixa": 2.7,
+    "Área Urbana e Corpos Hídricos": 11.3
+   }
+  },
+  "agrotoxico": {
+   "total_t_ano": 15.2,
+   "t_km2_ano": 0.32,
+   "lavoura_temporaria_t": 15.05,
+   "lavoura_perene_t": 0.02,
+   "pastagem_t": 0.13,
+   "silvicultura_t": 0.0
+  },
+  "cargas_kg_dia": {
+   "N_total": 95.61,
+   "P_total": 9.36,
+   "DBO": 255.87,
+   "DBO_difusa": 93.39
+  },
+  "uso_mapbiomas": {
+   "ano_ini": 1985,
+   "ano_fim": 2022,
+   "por_classe": {
+    "Soja": {
+     "ha_ini": 36.9,
+     "ha_fim": 1612.62,
+     "var_ha": 1575.72
+    },
+    "Mosaico de Agricultura e Pastagem": {
+     "ha_ini": 1918.44,
+     "ha_fim": 1151.1,
+     "var_ha": -767.34
+    },
+    "Formação Florestal": {
+     "ha_ini": 1062.45,
+     "ha_fim": 740.34,
+     "var_ha": -322.11
+    },
+    "Área Urbanizada": {
+     "ha_ini": 297.45,
+     "ha_fim": 653.04,
+     "var_ha": 355.59
+    },
+    "Outras Lavouras Temporárias": {
+     "ha_ini": 446.31,
+     "ha_fim": 335.52,
+     "var_ha": -110.79
+    },
+    "Café (beta)": {
+     "ha_ini": 378.99,
+     "ha_fim": 322.92,
+     "var_ha": -56.07
+    },
+    "Pastagem": {
+     "ha_ini": 979.47,
+     "ha_fim": 253.53,
+     "var_ha": -725.94
+    },
+    "Silvicultura": {
+     "ha_ini": 0.0,
+     "ha_fim": 59.49,
+     "var_ha": 59.49
+    },
+    "Outras Áreas não Vegetadas": {
+     "ha_ini": 39.78,
+     "ha_fim": 27.81,
+     "var_ha": -11.97
+    },
+    "Rio, Lago e Oceano": {
+     "ha_ini": 4.5,
+     "ha_fim": 7.38,
+     "var_ha": 2.88
+    },
+    "Outras Lavouras Perenes": {
+     "ha_ini": 0.0,
+     "ha_fim": 0.54,
+     "var_ha": 0.54
+    }
+   }
+  },
+  "fontes_indicadores": {
+   "erosão": {
+    "fonte": "Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA)",
+    "data_dado": "30/11/2020"
+   },
+   "agrotóxico": {
+    "fonte": "Agência de Defesa  Agropecuária do Paraná (ADAPAR)",
+    "data_dado": "01/05/2020"
+   }
+  },
+  "coletado_em": "2026-12-01",
+  "fonte": "InfoHidro (SIMEPAR/Sanepar/IAT), infohidro.simepar.br, área de contribuição do manancial (SIA); coleta única em 2026-12-01; tratamento IDR-Paraná",
+  "nota": "Valores calculados pelo InfoHidro para a área de contribuição do manancial, que pode diferir do perímetro do PSH. Uso do solo nas classes MapBiomas da série publicada no InfoHidro. O indicador de rebanho bovino do InfoHidro foi omitido por inconsistência nos campos."
  },
  "sisagua": {
   "captacoes": [
@@ -2407,6 +6689,14 @@
    "arquivo": "figuras/07_pressoes.png",
    "legenda": "Uso antrópico dentro da APP mínima (30 m dos cursos d'água e 50 m das nascentes; uso IAT 2012-2016 x rede IAT 2020), pontos de outorga/cadastro de uso de água (SIGARH/IAT, GeoPR) e pontos onde caminhos de enxurrada com mais de 5 ha a montante cruzam estradas (modelo D8 sobre MDE ALOS; conferir em campo)."
   },
+  "08_outorgas": {
+   "arquivo": "figuras/08_outorgas.png",
+   "legenda": "Outorgas e cadastros de uso de recursos hídricos por tipo de interferência; símbolo cheio para situação deferida e vazado para as demais (IAT, SIGARH/GeoPR; tratamento IDR-Paraná)."
+  },
+  "08b_licencas": {
+   "arquivo": "figuras/08b_licencas.png",
+   "legenda": "Licenças ambientais emitidas pelo IAT (SIA/SGA) por grupo de atividade; símbolo cheio para licença vigente e vazado para vencida ou sem data de validade (IAT, GeoPR; tratamento IDR-Paraná)."
+  },
   "08_infraestrutura": {
    "arquivo": "figuras/08_infraestrutura.png",
    "legenda": "Malha viária (OpenStreetMap; rodovias DNIT/DER-PR), rede de distribuição de média tensão (ANEEL BDGD COPEL-DIS) e linhas de transmissão (EPE); tratamento IDR-Paraná."
@@ -2414,6 +6704,10 @@
   "09_escoamento": {
    "arquivo": "figuras/09_escoamento.png",
    "legenda": "Caminhos de escoamento superficial calculados pelo relevo (D8, WhiteboxTools) sobre o MDE ALOS PALSAR 12,5 m reamostrado a 30 m; espessura proporcional à área drenada a montante. Modelo, não laudo: não considera bueiros, terraços nem drenagem de estrada."
+  },
+  "g20_mapbiomas_infohidro": {
+   "arquivo": "figuras/g20_mapbiomas_infohidro.png",
+   "legenda": "Área por classe MapBiomas na área de contribuição do manancial em 1985 e 2022, conforme a série publicada no InfoHidro (SIMEPAR); tratamento IDR-Paraná."
   },
   "g01_uso_solo": {
    "arquivo": "figuras/g01_uso_solo.png",
@@ -2430,6 +6724,14 @@
   "g04_altimetria": {
    "arquivo": "figuras/g04_altimetria.png",
    "legenda": "Área por faixa de 100 m (MDE ALOS PALSAR 12,5 m)."
+  },
+  "g21_licencas": {
+   "arquivo": "figuras/g21_licencas.png",
+   "legenda": "Licenças ambientais do IAT com ponto dentro do perímetro, por grupo de atividade (IAT, SIA/SGA, GeoPR; tratamento IDR-Paraná)."
+  },
+  "g19_outorgas": {
+   "arquivo": "figuras/g19_outorgas.png",
+   "legenda": "Registros de outorga ou cadastro de uso de água por finalidade declarada; uma outorga pode ter mais de uma (IAT, SIGARH/GeoPR; tratamento IDR-Paraná)."
   },
   "g05_app": {
    "arquivo": "figuras/g05_app.png",

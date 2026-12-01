@@ -138,5 +138,9 @@
  "sisagua": {
   "cit": "MS/Vigiagua, SISAGUA",
   "ref": "BRASIL. Ministério da Saúde. Programa Nacional de Vigilância da Qualidade da Água para Consumo Humano (Vigiagua): SISAGUA, cadastros de pontos de captação, população abastecida e tratamento, e vigilância de parâmetros básicos. Dados abertos, Portal de Dados Abertos do SUS, acesso em 1 dez. 2026; tratamento IDR-Paraná."
+ },
+ "infohidro": {
+  "cit": "SIMEPAR, InfoHidro",
+  "ref": "SISTEMA DE TECNOLOGIA E MONITORAMENTO AMBIENTAL DO PARANÁ (SIMEPAR). InfoHidro: indicadores por manancial de abastecimento (cargas potenciais, agrotóxico estimado, erosão EMBRAPA, uso e cobertura MapBiomas). Disponível em infohidro.simepar.br, coleta em 1 dez. 2026; tratamento IDR-Paraná."
  }
 }

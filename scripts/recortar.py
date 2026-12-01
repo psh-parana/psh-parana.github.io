@@ -196,6 +196,29 @@ def por_bacia(arq, layer=None, escopo="bacias", cols=None):
     return gpd.GeoDataFrame(g, geometry="geometry", crs=info["crs"]).to_crs(CRS_GEO)
 
 
+CAR_DIR = GH / "datageo-command-dados-locais" / "car-pr"  # um GeoJSON por município, baixado do WFS público do SICAR
+CAR_DATA = "baixado em 14/10/2026"
+CAR_CLASSES = [("0-4", 4), ("4-10", 10), ("10-20", 20), ("20-50", 50), (">50", float("inf"))]  # módulos fiscais, teto inclusivo
+
+
+def car_sicar():
+    """Imóveis ativos do CAR (base federal) que tocam as bacias, com a geometria e os atributos públicos do SICAR."""
+    mun = gpd.read_file(DGC / "municipios-pr.geojson").to_crs(CRS_GEO)
+    cods = mun[mun.intersects(U["bacias"])]["CD_MUN"].astype(str)
+    arqs = [CAR_DIR / f"{c}.geojson" for c in cods if (CAR_DIR / f"{c}.geojson").exists()]
+    if not arqs:
+        raise FileNotFoundError(f"acervo do CAR não encontrado em {CAR_DIR} (um GeoJSON por município, do WFS público do SICAR)")
+    g = pd.concat([gpd.read_file(a) for a in arqs], ignore_index=True)
+    g = gpd.GeoDataFrame(g, geometry="geometry", crs=CRS_GEO)
+    g = g[g["status_imovel"] == "AT"]
+    g = g[g.intersects(U["bacias"])].drop_duplicates("cod_imovel")
+    g["geometry"] = g.geometry.make_valid()
+    mf = pd.to_numeric(g["m_fiscal"], errors="coerce")
+    g["clas_mod"] = mf.map(lambda v: next((k for k, t in CAR_CLASSES if v <= t), None) if pd.notna(v) else None)
+    g["dat_criacao"] = pd.to_datetime(g["dat_criacao"], errors="coerce").dt.strftime("%Y-%m-%d")  # ausente vira null, não "NaT"
+    return g.rename(columns={"area": "area_ha"})[["cod_imovel", "municipio", "area_ha", "m_fiscal", "clas_mod", "tipo_imovel", "condicao", "dat_criacao", "geometry"]]
+
+
 def dedup(g, chave):
     return g.drop_duplicates(subset=chave).reset_index(drop=True)
 
@@ -268,7 +291,8 @@ def camadas():
         ("gd_solar", lambda: (lambda g, f: (g, f + "; " + D))(*gd_solar()), "todas"),
         ("estradas", lambda: (lambda g, f: (g, f + "; " + D))(*dgc_grid("estradas", "todas")), "todas"),
         ("distribuicao", lambda: (lambda g, f: (g, f + "; " + D))(*dgc_grid("distribuicao", "todas")), "todas"),
-        ("car", lambda: (lambda g, f: (g.rename(columns={"grupo": "clas_mod"}), f + "; " + D))(*dgc_grid("car", "bacias", poligono=True)), "bacias"),
+        ("car", lambda: (car_sicar(), "SICAR/Serviço Florestal Brasileiro, Cadastro Ambiental Rural, imóveis ativos (WFS sicar_imoveis_pr, "
+                         + CAR_DATA + "); dado público declaratório, sem CPF ou nome; " + D), "bacias"),
         ("solos", lambda: (gpd.read_file(SOLOS_SHP), "IAT/GeoPR, Levantamento de solos do Paraná (EMBRAPA/IAPAR 2008, 1:250.000)"), "todas"),
     ]
     return L

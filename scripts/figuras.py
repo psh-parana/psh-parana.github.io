@@ -144,6 +144,43 @@ def figuras(D, L, per, out):
         per3857.boundary.plot(ax=ax, color="k", linewidth=2); ax.legend(handles=h, loc="lower left", fontsize=7, framealpha=.9)
         salvar(fig, "07_pressoes", "Uso antrópico dentro da APP mínima (30 m dos cursos d'água e 50 m das nascentes; uso IAT 2012-2016 x rede IAT 2020), pontos de outorga/cadastro de uso de água (SIGARH/IAT, GeoPR) e pontos onde caminhos de enxurrada com mais de 5 ha a montante cruzam estradas (modelo D8 sobre MDE ALOS; conferir em campo).")
     except Exception as e: print("  [fig] pressoes", e)
+    try:  # 8 outorgas por tipo de interferência (cheio = deferida; vazado = outras situações)
+        from matplotlib.lines import Line2D
+        s = dentro("sigarh")
+        if s is not None and "nm_tipo_interferencia" in s:
+            fig, ax = plt.subplots(figsize=(8, 7)); base(ax, f"Outorgas SIGARH por tipo de interferência: {nome}", sat=False); h = []
+            hh = clip("hidrografia")
+            if hh is not None: hh.plot(ax=ax, color="#9ecae1", linewidth=.6)
+            s = s.assign(tipo=s["nm_tipo_interferencia"].fillna("Não informado"))
+            dfr = s["st_portaria"].eq("DEFERIDA") if "st_portaria" in s else s["tipo"].notna()
+            for i, t in enumerate(s["tipo"].value_counts().index[:8]):
+                m = s["tipo"] == t; c = plt.cm.tab10(i)
+                if (m & dfr).any(): s[m & dfr].plot(ax=ax, color=c, markersize=26, edgecolor="k", linewidth=.3)
+                if (m & ~dfr).any(): s[m & ~dfr].plot(ax=ax, facecolor="none", edgecolor=c, markersize=26, linewidth=1)
+                h.append(Line2D([], [], marker="o", ls="", color=c, markeredgecolor="k", label=f"{t} ({int(m.sum())})"))
+            h += [Line2D([], [], marker="o", ls="", color="grey", label="cheio: deferida"), Line2D([], [], marker="o", ls="", mfc="none", color="grey", label="vazado: irregular, extinta etc.")]
+            per3857.boundary.plot(ax=ax, color="k", linewidth=2); ax.legend(handles=h, loc="lower left", fontsize=6.5, framealpha=.9)
+            salvar(fig, "08_outorgas", "Outorgas e cadastros de uso de recursos hídricos por tipo de interferência; símbolo cheio para situação deferida e vazado para as demais (IAT, SIGARH/GeoPR; tratamento IDR-Paraná).")
+    except Exception as e: print("  [fig] outorgas", e)
+    try:  # 8b licenças ambientais por grupo de atividade (cheio = vigente)
+        import pandas as pd
+        from matplotlib.lines import Line2D
+        s = dentro("licencas")
+        if s is not None and "desc_grupo_atividade" in s:
+            fig, ax = plt.subplots(figsize=(8, 7)); base(ax, f"Licenças ambientais (IAT) por grupo de atividade: {nome}", sat=False); h = []
+            hh = clip("hidrografia")
+            if hh is not None: hh.plot(ax=ax, color="#9ecae1", linewidth=.6)
+            s = s.assign(grupo=s["desc_grupo_atividade"].fillna("Não informado"))
+            vg = pd.to_datetime(pd.to_numeric(s["dt_validade"], errors="coerce"), unit="ms", errors="coerce") >= pd.Timestamp.now() if "dt_validade" in s else s["grupo"].isna()
+            for i, t in enumerate(s["grupo"].value_counts().index[:8]):
+                m = s["grupo"] == t; c = plt.cm.Set1(i)
+                if (m & vg).any(): s[m & vg].plot(ax=ax, color=c, markersize=22, edgecolor="k", linewidth=.3)
+                if (m & ~vg).any(): s[m & ~vg].plot(ax=ax, facecolor="none", edgecolor=c, markersize=22, linewidth=1)
+                h.append(Line2D([], [], marker="o", ls="", color=c, markeredgecolor="k", label=f"{t} ({int(m.sum())})"))
+            h += [Line2D([], [], marker="o", ls="", color="grey", label="cheio: vigente"), Line2D([], [], marker="o", ls="", mfc="none", color="grey", label="vazado: vencida ou sem validade")]
+            per3857.boundary.plot(ax=ax, color="k", linewidth=2); ax.legend(handles=h, loc="lower left", fontsize=6.5, framealpha=.9)
+            salvar(fig, "08b_licencas", "Licenças ambientais emitidas pelo IAT (SIA/SGA) por grupo de atividade; símbolo cheio para licença vigente e vazado para vencida ou sem data de validade (IAT, GeoPR; tratamento IDR-Paraná).")
+    except Exception as e: print("  [fig] licencas", e)
     try:  # 8 infraestrutura
         fig, ax = plt.subplots(figsize=(8, 7)); base(ax, f"Infraestrutura: estradas e rede elétrica: {nome}", sat=False); h = []
         d = clip("distribuicao")
@@ -178,10 +215,26 @@ def figuras(D, L, per, out):
             ax.text(v, i, f" {v:,.0f}".replace(",", ".") + (f" ({pct:.1f}%)".replace(".", ",") if pct is not None else ""), va="center", fontsize=8)
         ax.set_title(titulo); ax.set_xlabel(xlabel); ax.spines[["top", "right"]].set_visible(False); ax.set_xlim(0, max(vs) * 1.3 or 1)
         salvar(fig, name, legenda)
+    U = (D.get("infohidro") or {}).get("uso_mapbiomas") or {}
+    import numpy as np
+    if U.get("por_classe"):  # mudança de uso no manancial: barras pareadas (cinza = ano inicial, cor = ano final)
+        ks = [k for k, v in U["por_classe"].items() if max(v["ha_ini"], v["ha_fim"]) >= 1][:12]
+        fig, ax = plt.subplots(figsize=(7.5, .5 * len(ks) + 1.4)); y = np.arange(len(ks))[::-1]
+        ax.barh(y + .2, [U["por_classe"][k]["ha_ini"] for k in ks], .4, color="#bdbdbd", label=str(U["ano_ini"]))
+        ax.barh(y - .2, [U["por_classe"][k]["ha_fim"] for k in ks], .4, color="#2a9d8f", label=str(U["ano_fim"]))
+        ax.set_yticks(y, ks); ax.set_xlabel("hectares"); ax.legend(fontsize=8, frameon=False); ax.spines[["top", "right"]].set_visible(False)
+        ax.set_title(f"Uso da terra no manancial, {U['ano_ini']} e {U['ano_fim']} (MapBiomas)")
+        salvar(fig, "g20_mapbiomas_infohidro", f"Área por classe MapBiomas na área de contribuição do manancial em {U['ano_ini']} e {U['ano_fim']}, conforme a série publicada no InfoHidro (SIMEPAR); tratamento IDR-Paraná.")
     barras("g01_uso_solo", D.get("uso_solo"), "Uso e cobertura da terra (ha e %)", "Área por classe de uso e cobertura (IAT/GeoPR, 2012-2016) dentro do perímetro; cálculo em SIRGAS 2000 / UTM 22S.")
     barras("g02_declividade", D.get("declividade"), "Classes de declividade (ha e %)", "Área por classe de declividade (MDE ALOS PALSAR 12,5 m).", cor="#41ae76", labels=DECL)
     barras("g03_solos", D.get("solos", {}).get("unidades_sbcs"), "Unidades de mapeamento de solos (ha e %)", "Área por unidade de mapeamento (IAT/GeoPR, 1:250.000).", cor="#bc7434")
     barras("g04_altimetria", D.get("altimetria"), "Faixas altimétricas (ha e %)", "Área por faixa de 100 m (MDE ALOS PALSAR 12,5 m).", cor="#3b90b7")
+    if (D.get("licencas_ambientais") or {}).get("por_grupo_detalhe"):
+        barras("g21_licencas", {g["grupo"]: {"ha": g["n"]} for g in D["licencas_ambientais"]["por_grupo_detalhe"]}, "Licenças ambientais por grupo de atividade (nº)",
+               "Licenças ambientais do IAT com ponto dentro do perímetro, por grupo de atividade (IAT, SIA/SGA, GeoPR; tratamento IDR-Paraná).", cor="#e76f51", xlabel="licenças")
+    if D.get("outorgas_sigarh", {}).get("por_atividade"):
+        barras("g19_outorgas", {a["atividade"]: {"ha": a["n"]} for a in D["outorgas_sigarh"]["por_atividade"]}, "Outorgas SIGARH por atividade (nº de registros)",
+               "Registros de outorga ou cadastro de uso de água por finalidade declarada; uma outorga pode ter mais de uma (IAT, SIGARH/GeoPR; tratamento IDR-Paraná).", cor="#3a0ca3", xlabel="registros")
     if D.get("conflito_app", {}).get("por_classe"):
         barras("g05_app", D["conflito_app"]["por_classe"], "Uso antrópico dentro da APP (ha)", "Área de uso não natural dentro da APP mínima, por classe de uso (IAT 2012-2016 x rede IAT 2020).", cor="#ff006e")
     if D.get("car", {}).get("por_modulos_fiscais"):

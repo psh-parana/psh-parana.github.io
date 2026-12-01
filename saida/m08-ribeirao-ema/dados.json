@@ -53,8 +53,8 @@
  },
  "uso_solo": {
   "Agricultura Anual": {
-   "ha": 1432.35,
-   "pct": 60.86
+   "ha": 1432.66,
+   "pct": 60.88
   },
   "Pastagem/Campo": {
    "ha": 295.2,
@@ -62,10 +62,10 @@
   },
   "Agricultura Perene": {
    "ha": 269.58,
-   "pct": 11.45
+   "pct": 11.46
   },
   "Floresta Nativa": {
-   "ha": 248.8,
+   "ha": 248.81,
    "pct": 10.57
   },
   "Plantios Florestais": {
@@ -77,7 +77,7 @@
    "pct": 1.36
   },
   "Área Urbanizada": {
-   "ha": 17.18,
+   "ha": 17.2,
    "pct": 0.73
   },
   "Várzea": {
@@ -87,7 +87,7 @@
  },
  "declividade": {
   "003a008": {
-   "ha": 972.46,
+   "ha": 972.45,
    "pct": 41.32
   },
   "008a015": {
@@ -109,7 +109,7 @@
  },
  "altimetria": {
   "600 a 700 m": {
-   "ha": 523.43,
+   "ha": 523.42,
    "pct": 22.24
   },
   "700 a 800 m": {
@@ -124,21 +124,21 @@
  "solos": {
   "classes": {
    "LATOSSOLOS": {
-    "ha": 1699.17,
-    "pct": 72.2
+    "ha": 1700.48,
+    "pct": 72.26
    },
    "NITOSSOLOS": {
-    "ha": 653.26,
+    "ha": 653.41,
     "pct": 27.76
    }
   },
   "unidades_sbcs": {
    "LVef1": {
-    "ha": 1699.17,
-    "pct": 72.2
+    "ha": 1700.48,
+    "pct": 72.26
    },
    "NVef3": {
-    "ha": 653.26,
+    "ha": 653.41,
     "pct": 27.76
    }
   }
@@ -176,21 +176,22 @@
   "area_ha": 0
  },
  "car": {
-  "n_poligonos": 194,
-  "area_dentro_bacia_ha": 1989.92,
-  "pct_bacia_coberta": 84.55,
+  "n_imoveis": 176,
+  "area_declarada_ha": 3248.45,
+  "area_dentro_bacia_ha": 1997.15,
+  "pct_bacia_coberta": 84.86,
   "por_modulos_fiscais": {
    "0-4": {
-    "n": 178,
-    "ha_na_bacia": 1614.16
+    "n": 162,
+    "ha_na_bacia": 1621.31
    },
    "4-10": {
-    "n": 14,
-    "ha_na_bacia": 364.5
+    "n": 13,
+    "ha_na_bacia": 364.98
    },
    "10-20": {
-    "n": 2,
-    "ha_na_bacia": 20.19
+    "n": 1,
+    "ha_na_bacia": 20.17
    },
    "20-50": {
     "n": 0,
@@ -201,7 +202,1957 @@
     "ha_na_bacia": 0.0
    }
   },
-  "nota": "Contagem de polígonos do CAR (SICAR/SFB) recortados por célula de 0,25° no tratamento IDR-Paraná; imóveis que cruzam a borda das células de 0,25° aparecem partidos."
+  "por_condicao": {
+   "Aguardando análise": 92,
+   "Analisado, em conformidade com a Lei nº 12.651/2012": 70,
+   "Em análise": 5,
+   "Analisado, aguardando atendimento a notificação": 4,
+   "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)": 3,
+   "Aguardando análise, após revisão ou atendimento da notificação": 2
+  },
+  "por_tipo": {
+   "IRU": 176
+  },
+  "imoveis": [
+   {
+    "cod_imovel": "PR-4122404-CE4EB84DF5284685822B74D1ACDBC60B",
+    "municipio": "Rolândia",
+    "area_ha": 72.85,
+    "m_fiscal": 6.07,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-09-10",
+    "ha_bacia": 71.9
+   },
+   {
+    "cod_imovel": "PR-4122404-57723C68C5704A85A0AC87EFB579CA0E",
+    "municipio": "Rolândia",
+    "area_ha": 64.42,
+    "m_fiscal": 5.37,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Em análise",
+    "dat_criacao": "2024-04-19",
+    "ha_bacia": 63.0
+   },
+   {
+    "cod_imovel": "PR-4122404-F4DFB285FC7A424F9AA3AA47F3DF909E",
+    "municipio": "Rolândia",
+    "area_ha": 48.4,
+    "m_fiscal": 4.03,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2018-07-04",
+    "ha_bacia": 47.61
+   },
+   {
+    "cod_imovel": "PR-4122404-65FB05DEDC484E50A26BB246DC4B51C3",
+    "municipio": "Rolândia",
+    "area_ha": 46.15,
+    "m_fiscal": 3.85,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+    "dat_criacao": "2026-05-26",
+    "ha_bacia": 45.11
+   },
+   {
+    "cod_imovel": "PR-4122404-A0F2D1E2E4744C12A1AEEA38A7EDE30F",
+    "municipio": "Rolândia",
+    "area_ha": 47.59,
+    "m_fiscal": 3.97,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-06-25",
+    "ha_bacia": 44.02
+   },
+   {
+    "cod_imovel": "PR-4122404-14556550C7A241A0914119AFF762E97B",
+    "municipio": "Rolândia",
+    "area_ha": 43.89,
+    "m_fiscal": 3.66,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-27",
+    "ha_bacia": 43.89
+   },
+   {
+    "cod_imovel": "PR-4122404-0F9EF6809A6A46D08D8E1CEFA360D0F6",
+    "municipio": "Rolândia",
+    "area_ha": 95.92,
+    "m_fiscal": 7.99,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Em análise",
+    "dat_criacao": "2025-02-26",
+    "ha_bacia": 39.46
+   },
+   {
+    "cod_imovel": "PR-4122404-1C93ACE99C2B4FDC87800FB655B090F8",
+    "municipio": "Rolândia",
+    "area_ha": 38.69,
+    "m_fiscal": 3.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-05",
+    "ha_bacia": 38.06
+   },
+   {
+    "cod_imovel": "PR-4122404-5DAD0BA8D72C4051835193007850BEC4",
+    "municipio": "Rolândia",
+    "area_ha": 49.27,
+    "m_fiscal": 4.11,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Em análise",
+    "dat_criacao": "2024-06-19",
+    "ha_bacia": 38.05
+   },
+   {
+    "cod_imovel": "PR-4122404-B8066E9B58384D1F831A7A73CFCC9889",
+    "municipio": "Rolândia",
+    "area_ha": 38.76,
+    "m_fiscal": 3.23,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-05-12",
+    "ha_bacia": 37.7
+   },
+   {
+    "cod_imovel": "PR-4122404-89BB875C3CA0470F91FB095F769F587D",
+    "municipio": "Rolândia",
+    "area_ha": 36.43,
+    "m_fiscal": 3.04,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-12-11",
+    "ha_bacia": 36.43
+   },
+   {
+    "cod_imovel": "PR-4122404-9594D1017C6F46EEBDBA39AF5CFE65FA",
+    "municipio": "Rolândia",
+    "area_ha": 36.25,
+    "m_fiscal": 3.02,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-22",
+    "ha_bacia": 36.25
+   },
+   {
+    "cod_imovel": "PR-4122404-3CD275487A4B41E9853CD666204F2D02",
+    "municipio": "Rolândia",
+    "area_ha": 36.22,
+    "m_fiscal": 3.02,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-03-30",
+    "ha_bacia": 36.21
+   },
+   {
+    "cod_imovel": "PR-4122404-1F971F1CFE424D858F2DECA0018D26ED",
+    "municipio": "Rolândia",
+    "area_ha": 36.05,
+    "m_fiscal": 3.0,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-01-17",
+    "ha_bacia": 36.04
+   },
+   {
+    "cod_imovel": "PR-4122404-222596E502CB42AA9A1E91071BC31CF0",
+    "municipio": "Rolândia",
+    "area_ha": 62.94,
+    "m_fiscal": 5.25,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Em análise",
+    "dat_criacao": "2025-07-31",
+    "ha_bacia": 35.52
+   },
+   {
+    "cod_imovel": "PR-4122404-54CE447EAE7A4F6E9BBD22F120BDA778",
+    "municipio": "Rolândia",
+    "area_ha": 35.39,
+    "m_fiscal": 2.95,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-11-23",
+    "ha_bacia": 31.32
+   },
+   {
+    "cod_imovel": "PR-4122404-328E755644064CA2905564AE7E0B563F",
+    "municipio": "Rolândia",
+    "area_ha": 32.66,
+    "m_fiscal": 2.72,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-01",
+    "ha_bacia": 27.15
+   },
+   {
+    "cod_imovel": "PR-4122404-0F188F9799E54AF39FFB2B6F8E77D56C",
+    "municipio": "Rolândia",
+    "area_ha": 26.62,
+    "m_fiscal": 2.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-04",
+    "ha_bacia": 26.6
+   },
+   {
+    "cod_imovel": "PR-4122404-EB4E5DB09E274804B6DFAD2A75C941B2",
+    "municipio": "Rolândia",
+    "area_ha": 26.3,
+    "m_fiscal": 2.19,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-01-30",
+    "ha_bacia": 26.29
+   },
+   {
+    "cod_imovel": "PR-4122404-87A2C181B5DF4BD7A3FEDA1E155623CA",
+    "municipio": "Rolândia",
+    "area_ha": 26.01,
+    "m_fiscal": 2.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-02-12",
+    "ha_bacia": 26.0
+   },
+   {
+    "cod_imovel": "PR-4122404-507C07D7E1E64EAA8550B7AD897ECE34",
+    "municipio": "Rolândia",
+    "area_ha": 24.72,
+    "m_fiscal": 2.06,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-04-05",
+    "ha_bacia": 24.72
+   },
+   {
+    "cod_imovel": "PR-4122404-3417731C3FDF49888E55DE244F5282A5",
+    "municipio": "Rolândia",
+    "area_ha": 24.48,
+    "m_fiscal": 2.04,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-27",
+    "ha_bacia": 24.38
+   },
+   {
+    "cod_imovel": "PR-4122404-7FA7F728F83C44D0BA3A2B1E0718B534",
+    "municipio": "Rolândia",
+    "area_ha": 24.21,
+    "m_fiscal": 2.02,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-22",
+    "ha_bacia": 24.21
+   },
+   {
+    "cod_imovel": "PR-4122404-E8BB39130A544E09ACF2833C7287DD0A",
+    "municipio": "Rolândia",
+    "area_ha": 24.17,
+    "m_fiscal": 2.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2018-01-31",
+    "ha_bacia": 24.17
+   },
+   {
+    "cod_imovel": "PR-4122404-58D5BFDC84BF46A39763784326D02C0E",
+    "municipio": "Rolândia",
+    "area_ha": 24.16,
+    "m_fiscal": 2.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-03-10",
+    "ha_bacia": 24.15
+   },
+   {
+    "cod_imovel": "PR-4122404-7E9802904DED4CE5886AABE01211F912",
+    "municipio": "Rolândia",
+    "area_ha": 24.12,
+    "m_fiscal": 2.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-06-06",
+    "ha_bacia": 24.12
+   },
+   {
+    "cod_imovel": "PR-4122404-17C1C3E16BC74103914BB19A013D4C5F",
+    "municipio": "Rolândia",
+    "area_ha": 24.11,
+    "m_fiscal": 2.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-02-06",
+    "ha_bacia": 24.12
+   },
+   {
+    "cod_imovel": "PR-4122404-8BDDBF9FB1FD4E88AAAB07CF28115B6C",
+    "municipio": "Rolândia",
+    "area_ha": 23.95,
+    "m_fiscal": 2.0,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2022-11-16",
+    "ha_bacia": 23.95
+   },
+   {
+    "cod_imovel": "PR-4122404-4CEC0057C43F4BAC8B0970267A834198",
+    "municipio": "Rolândia",
+    "area_ha": 24.04,
+    "m_fiscal": 2.0,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-05-12",
+    "ha_bacia": 22.82
+   },
+   {
+    "cod_imovel": "PR-4122404-F0A35186970546938A04C4739B67586A",
+    "municipio": "Rolândia",
+    "area_ha": 24.2,
+    "m_fiscal": 2.02,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-06-02",
+    "ha_bacia": 22.76
+   },
+   {
+    "cod_imovel": "PR-4122404-FA3E70EE9A53499A90A5E6B67631FA13",
+    "municipio": "Rolândia",
+    "area_ha": 24.15,
+    "m_fiscal": 2.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-02-25",
+    "ha_bacia": 21.82
+   },
+   {
+    "cod_imovel": "PR-4122404-839004EAA752458EA967D6C27627343E",
+    "municipio": "Rolândia",
+    "area_ha": 30.29,
+    "m_fiscal": 2.52,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-03-11",
+    "ha_bacia": 21.71
+   },
+   {
+    "cod_imovel": "PR-4122404-40CFD837FA7E4346BE3E75CE1813534A",
+    "municipio": "Rolândia",
+    "area_ha": 24.15,
+    "m_fiscal": 2.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-05-23",
+    "ha_bacia": 20.73
+   },
+   {
+    "cod_imovel": "PR-4122404-3AA4DD0D08314ED780CA7048D42356A1",
+    "municipio": "Rolândia",
+    "area_ha": 180.46,
+    "m_fiscal": 15.04,
+    "clas_mod": "10-20",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2022-10-10",
+    "ha_bacia": 20.17
+   },
+   {
+    "cod_imovel": "PR-4122404-4DF8223081F6441A96050374B6BBFB03",
+    "municipio": "Rolândia",
+    "area_ha": 19.36,
+    "m_fiscal": 1.61,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-05-12",
+    "ha_bacia": 18.77
+   },
+   {
+    "cod_imovel": "PR-4122404-81BC74B1C1DC4B7AB00A18454FF6F327",
+    "municipio": "Rolândia",
+    "area_ha": 18.27,
+    "m_fiscal": 1.52,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-02-12",
+    "ha_bacia": 18.12
+   },
+   {
+    "cod_imovel": "PR-4122404-BE5BE876FAB14EBCAD3D2D141AEAF626",
+    "municipio": "Rolândia",
+    "area_ha": 19.39,
+    "m_fiscal": 1.62,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-07-08",
+    "ha_bacia": 18.08
+   },
+   {
+    "cod_imovel": "PR-4122404-18F7373C802D408CBDAA60F9C7E31E7F",
+    "municipio": "Rolândia",
+    "area_ha": 19.3,
+    "m_fiscal": 1.61,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-09-06",
+    "ha_bacia": 17.91
+   },
+   {
+    "cod_imovel": "PR-4122404-4EBE2544A12441C09F9A08287CB80E24",
+    "municipio": "Rolândia",
+    "area_ha": 17.83,
+    "m_fiscal": 1.49,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-29",
+    "ha_bacia": 17.83
+   },
+   {
+    "cod_imovel": "PR-4122404-1E446784F18E40A4B86E3F391E3E8D18",
+    "municipio": "Rolândia",
+    "area_ha": 17.58,
+    "m_fiscal": 1.46,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-10-08",
+    "ha_bacia": 17.29
+   },
+   {
+    "cod_imovel": "PR-4122404-A4BD19A83E8F4448944708684960302F",
+    "municipio": "Rolândia",
+    "area_ha": 16.97,
+    "m_fiscal": 1.41,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2023-05-31",
+    "ha_bacia": 16.97
+   },
+   {
+    "cod_imovel": "PR-4122404-0A5DEA75BADE4461B4A5E61824D982DC",
+    "municipio": "Rolândia",
+    "area_ha": 16.93,
+    "m_fiscal": 1.41,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-22",
+    "ha_bacia": 16.93
+   },
+   {
+    "cod_imovel": "PR-4122404-4F548248919E4D2389F62BD1D6C0A1A3",
+    "municipio": "Rolândia",
+    "area_ha": 16.55,
+    "m_fiscal": 1.38,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-06-03",
+    "ha_bacia": 16.55
+   },
+   {
+    "cod_imovel": "PR-4122404-B8FC068E7B294A71B84CF2B21B8D4118",
+    "municipio": "Rolândia",
+    "area_ha": 77.0,
+    "m_fiscal": 6.42,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-03-26",
+    "ha_bacia": 16.38
+   },
+   {
+    "cod_imovel": "PR-4122404-C55FC8656FC048F2B0FB0F5FF642CDF5",
+    "municipio": "Rolândia",
+    "area_ha": 15.83,
+    "m_fiscal": 1.32,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-05-06",
+    "ha_bacia": 15.83
+   },
+   {
+    "cod_imovel": "PR-4122404-047AC4A7A96642B982BF911E800DD025",
+    "municipio": "Rolândia",
+    "area_ha": 15.72,
+    "m_fiscal": 1.31,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-25",
+    "ha_bacia": 15.72
+   },
+   {
+    "cod_imovel": "PR-4101507-C6D4D4E6E42B430BA797CE28F2C3014D",
+    "municipio": "Arapongas",
+    "area_ha": 15.71,
+    "m_fiscal": 1.31,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-04-09",
+    "ha_bacia": 15.71
+   },
+   {
+    "cod_imovel": "PR-4122404-5C369F3B38BA49DFB72046A496641EDE",
+    "municipio": "Rolândia",
+    "area_ha": 15.27,
+    "m_fiscal": 1.27,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-06-10",
+    "ha_bacia": 15.27
+   },
+   {
+    "cod_imovel": "PR-4122404-F4EA89679F2141D7B289BA35472F893F",
+    "municipio": "Rolândia",
+    "area_ha": 52.76,
+    "m_fiscal": 4.4,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2019-06-03",
+    "ha_bacia": 14.62
+   },
+   {
+    "cod_imovel": "PR-4122404-6FC3900DC04E41F786B14A7B3CDA7835",
+    "municipio": "Rolândia",
+    "area_ha": 14.52,
+    "m_fiscal": 1.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-03-08",
+    "ha_bacia": 14.52
+   },
+   {
+    "cod_imovel": "PR-4122404-54C149A7F8B14D06AB7135693BB3E3A7",
+    "municipio": "Rolândia",
+    "area_ha": 14.54,
+    "m_fiscal": 1.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-12-31",
+    "ha_bacia": 14.11
+   },
+   {
+    "cod_imovel": "PR-4101507-C3DC12ED493D4887BBC6750A393C11D2",
+    "municipio": "Arapongas",
+    "area_ha": 14.39,
+    "m_fiscal": 1.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-10-27",
+    "ha_bacia": 13.69
+   },
+   {
+    "cod_imovel": "PR-4122404-B2A4C89C731D4F81A03547875B1988BD",
+    "municipio": "Rolândia",
+    "area_ha": 13.31,
+    "m_fiscal": 1.11,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-02-12",
+    "ha_bacia": 13.31
+   },
+   {
+    "cod_imovel": "PR-4122404-2752140B74924112B6B339118F84F6AE",
+    "municipio": "Rolândia",
+    "area_ha": 12.82,
+    "m_fiscal": 1.07,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-08-23",
+    "ha_bacia": 12.82
+   },
+   {
+    "cod_imovel": "PR-4122404-39A5C622E6F844A7B5BCC4FFD3901893",
+    "municipio": "Rolândia",
+    "area_ha": 36.76,
+    "m_fiscal": 3.07,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-25",
+    "ha_bacia": 12.75
+   },
+   {
+    "cod_imovel": "PR-4101507-D382B7FE85634626AF93AF2BEE7D3667",
+    "municipio": "Arapongas",
+    "area_ha": 23.54,
+    "m_fiscal": 1.96,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-28",
+    "ha_bacia": 12.65
+   },
+   {
+    "cod_imovel": "PR-4122404-EF21A43CF95841C0B2A77078B69280AA",
+    "municipio": "Rolândia",
+    "area_ha": 12.27,
+    "m_fiscal": 1.02,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-03-19",
+    "ha_bacia": 12.27
+   },
+   {
+    "cod_imovel": "PR-4122404-DD5400F3CA804DAA95A1C911013765AE",
+    "municipio": "Rolândia",
+    "area_ha": 60.5,
+    "m_fiscal": 5.04,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Em análise",
+    "dat_criacao": "2024-09-10",
+    "ha_bacia": 12.18
+   },
+   {
+    "cod_imovel": "PR-4122404-1DEC003B45E94EB49B11DC94897C0800",
+    "municipio": "Rolândia",
+    "area_ha": 12.14,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-05",
+    "ha_bacia": 12.14
+   },
+   {
+    "cod_imovel": "PR-4122404-B9EBA6106C8244EE8C1C8F3ADFCCE9E9",
+    "municipio": "Rolândia",
+    "area_ha": 12.13,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-05-12",
+    "ha_bacia": 12.13
+   },
+   {
+    "cod_imovel": "PR-4122404-71CA3AFAE6CD47F681E782209457EFD8",
+    "municipio": "Rolândia",
+    "area_ha": 12.12,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-20",
+    "ha_bacia": 12.12
+   },
+   {
+    "cod_imovel": "PR-4122404-A8DAFD85028C4703A84F34B62043C3D8",
+    "municipio": "Rolândia",
+    "area_ha": 12.12,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2025-04-17",
+    "ha_bacia": 12.11
+   },
+   {
+    "cod_imovel": "PR-4122404-A94F36AB18CC487E8F9E21AC2D6965D7",
+    "municipio": "Rolândia",
+    "area_ha": 12.11,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-22",
+    "ha_bacia": 12.11
+   },
+   {
+    "cod_imovel": "PR-4122404-82E3E82BB80A4C718A265F5FE71A83E0",
+    "municipio": "Rolândia",
+    "area_ha": 12.1,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-06",
+    "ha_bacia": 12.11
+   },
+   {
+    "cod_imovel": "PR-4122404-EBF6BF2F942D4C469DF5C49E50F772EE",
+    "municipio": "Rolândia",
+    "area_ha": 12.1,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-02-29",
+    "ha_bacia": 12.1
+   },
+   {
+    "cod_imovel": "PR-4122404-7799016F37FF4AABA65BC74BF269D0E9",
+    "municipio": "Rolândia",
+    "area_ha": 12.1,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2017-12-12",
+    "ha_bacia": 12.1
+   },
+   {
+    "cod_imovel": "PR-4122404-B9ECE2F751134B3B98990DD77A692D0D",
+    "municipio": "Rolândia",
+    "area_ha": 12.11,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-26",
+    "ha_bacia": 12.1
+   },
+   {
+    "cod_imovel": "PR-4122404-81F49CBAFFFC42F6979F278607FF6435",
+    "municipio": "Rolândia",
+    "area_ha": 12.11,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-06-02",
+    "ha_bacia": 12.1
+   },
+   {
+    "cod_imovel": "PR-4122404-FD74B23BAFEF48DB8D551092E72807F1",
+    "municipio": "Rolândia",
+    "area_ha": 12.1,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2021-01-13",
+    "ha_bacia": 12.1
+   },
+   {
+    "cod_imovel": "PR-4122404-9DBEF7AB69EA46269C409EF315B68C3B",
+    "municipio": "Rolândia",
+    "area_ha": 12.1,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2021-03-02",
+    "ha_bacia": 12.09
+   },
+   {
+    "cod_imovel": "PR-4122404-C3DAAE61D6324D448672C73367D3F78B",
+    "municipio": "Rolândia",
+    "area_ha": 12.09,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-04-23",
+    "ha_bacia": 12.09
+   },
+   {
+    "cod_imovel": "PR-4122404-D5762D6A0E8A4DA78F597C2172F7560E",
+    "municipio": "Rolândia",
+    "area_ha": 12.09,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2024-01-30",
+    "ha_bacia": 12.09
+   },
+   {
+    "cod_imovel": "PR-4122404-9DF0E449EA4144AD8427FC2E393380E1",
+    "municipio": "Rolândia",
+    "area_ha": 12.09,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-03-10",
+    "ha_bacia": 12.09
+   },
+   {
+    "cod_imovel": "PR-4122404-931EB35B80AE4EF2A1EEDF016C60A506",
+    "municipio": "Rolândia",
+    "area_ha": 12.09,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2023-09-27",
+    "ha_bacia": 12.08
+   },
+   {
+    "cod_imovel": "PR-4122404-33D099AAB99940E09E7AD651AC3A8C8D",
+    "municipio": "Rolândia",
+    "area_ha": 12.06,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-25",
+    "ha_bacia": 12.06
+   },
+   {
+    "cod_imovel": "PR-4122404-6E4E2AD65DC6491C984DCAFDF64D94F4",
+    "municipio": "Rolândia",
+    "area_ha": 12.04,
+    "m_fiscal": 1.0,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2018-01-31",
+    "ha_bacia": 12.04
+   },
+   {
+    "cod_imovel": "PR-4122404-335345FEEB994E43AE4FCCC8A5294DDD",
+    "municipio": "Rolândia",
+    "area_ha": 12.11,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-03-11",
+    "ha_bacia": 12.02
+   },
+   {
+    "cod_imovel": "PR-4122404-58C9013895514F4197B763FC3A70B96C",
+    "municipio": "Rolândia",
+    "area_ha": 12.03,
+    "m_fiscal": 1.0,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-04-18",
+    "ha_bacia": 12.0
+   },
+   {
+    "cod_imovel": "PR-4122404-EF60D5266B8E4B3FB22CF538B9778B21",
+    "municipio": "Rolândia",
+    "area_ha": 11.87,
+    "m_fiscal": 0.99,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-22",
+    "ha_bacia": 11.87
+   },
+   {
+    "cod_imovel": "PR-4122404-2D4A24D15F2540FFAD0D742E8D92A38D",
+    "municipio": "Rolândia",
+    "area_ha": 11.84,
+    "m_fiscal": 0.99,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-21",
+    "ha_bacia": 11.84
+   },
+   {
+    "cod_imovel": "PR-4122404-F49A13F7CE274DD3BCA9E0A749759D85",
+    "municipio": "Rolândia",
+    "area_ha": 11.84,
+    "m_fiscal": 0.99,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-03-19",
+    "ha_bacia": 11.84
+   },
+   {
+    "cod_imovel": "PR-4101507-5771564A064C406FB509BC4142906808",
+    "municipio": "Arapongas",
+    "area_ha": 61.61,
+    "m_fiscal": 5.13,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-02-27",
+    "ha_bacia": 11.77
+   },
+   {
+    "cod_imovel": "PR-4122404-21971456B61549A4A5F541567332F12B",
+    "municipio": "Rolândia",
+    "area_ha": 11.76,
+    "m_fiscal": 0.98,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-12",
+    "ha_bacia": 11.76
+   },
+   {
+    "cod_imovel": "PR-4122404-D244B2530A3F4C0186FD5F18830F6878",
+    "municipio": "Rolândia",
+    "area_ha": 10.81,
+    "m_fiscal": 0.9,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-24",
+    "ha_bacia": 10.82
+   },
+   {
+    "cod_imovel": "PR-4122404-0763DA7895B943D785B32E42D6D9B839",
+    "municipio": "Rolândia",
+    "area_ha": 10.53,
+    "m_fiscal": 0.88,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-11-12",
+    "ha_bacia": 10.36
+   },
+   {
+    "cod_imovel": "PR-4122404-3C79F6430D7F4935B52A97F1B89CABF5",
+    "municipio": "Rolândia",
+    "area_ha": 9.68,
+    "m_fiscal": 0.81,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-12-20",
+    "ha_bacia": 9.68
+   },
+   {
+    "cod_imovel": "PR-4122404-671274DBC5DF44F6BA13653A29A25B9B",
+    "municipio": "Rolândia",
+    "area_ha": 9.68,
+    "m_fiscal": 0.81,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-22",
+    "ha_bacia": 9.68
+   },
+   {
+    "cod_imovel": "PR-4122404-243C3C6B70544DBCACB3700D0E9D83C1",
+    "municipio": "Rolândia",
+    "area_ha": 9.68,
+    "m_fiscal": 0.81,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-05-06",
+    "ha_bacia": 8.61
+   },
+   {
+    "cod_imovel": "PR-4122404-2200AF9DA08F4F20B217F4823A2DDB92",
+    "municipio": "Rolândia",
+    "area_ha": 8.47,
+    "m_fiscal": 0.71,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-27",
+    "ha_bacia": 8.47
+   },
+   {
+    "cod_imovel": "PR-4122404-4E7D1660ABC647259A71ED433620A36F",
+    "municipio": "Rolândia",
+    "area_ha": 56.6,
+    "m_fiscal": 4.72,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-05-25",
+    "ha_bacia": 7.6
+   },
+   {
+    "cod_imovel": "PR-4122404-109A24819A1C45858777145B8DE16443",
+    "municipio": "Rolândia",
+    "area_ha": 7.27,
+    "m_fiscal": 0.61,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-04-17",
+    "ha_bacia": 7.27
+   },
+   {
+    "cod_imovel": "PR-4122404-871A650865C4453792293BEDC5497856",
+    "municipio": "Rolândia",
+    "area_ha": 7.24,
+    "m_fiscal": 0.6,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2014-08-20",
+    "ha_bacia": 7.24
+   },
+   {
+    "cod_imovel": "PR-4122404-C335C1BD095D432E8C7071950B196F64",
+    "municipio": "Rolândia",
+    "area_ha": 7.15,
+    "m_fiscal": 0.6,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-11-03",
+    "ha_bacia": 7.13
+   },
+   {
+    "cod_imovel": "PR-4122404-75F74DC780424DBBA0525BF144A8C91A",
+    "municipio": "Rolândia",
+    "area_ha": 7.18,
+    "m_fiscal": 0.6,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-08",
+    "ha_bacia": 7.11
+   },
+   {
+    "cod_imovel": "PR-4122404-66ABBD30EEF3457E9114351E638C62C9",
+    "municipio": "Rolândia",
+    "area_ha": 7.07,
+    "m_fiscal": 0.59,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2021-08-23",
+    "ha_bacia": 7.03
+   },
+   {
+    "cod_imovel": "PR-4122404-14253E0499964518A1789273C37440D9",
+    "municipio": "Rolândia",
+    "area_ha": 7.07,
+    "m_fiscal": 0.59,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-19",
+    "ha_bacia": 7.01
+   },
+   {
+    "cod_imovel": "PR-4122404-224FB304CD45445488D84D4CE727A9B2",
+    "municipio": "Rolândia",
+    "area_ha": 7.05,
+    "m_fiscal": 0.59,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-04-24",
+    "ha_bacia": 7.0
+   },
+   {
+    "cod_imovel": "PR-4122404-7A5683D6C54A42669063B31046F9A003",
+    "municipio": "Rolândia",
+    "area_ha": 7.14,
+    "m_fiscal": 0.6,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-05-01",
+    "ha_bacia": 6.98
+   },
+   {
+    "cod_imovel": "PR-4122404-1F88D730990C446BBD37257333B92800",
+    "municipio": "Rolândia",
+    "area_ha": 7.0,
+    "m_fiscal": 0.58,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-07",
+    "ha_bacia": 6.94
+   },
+   {
+    "cod_imovel": "PR-4122404-5B26054C69574A5C91029C0D380D592A",
+    "municipio": "Rolândia",
+    "area_ha": 6.93,
+    "m_fiscal": 0.58,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-26",
+    "ha_bacia": 6.91
+   },
+   {
+    "cod_imovel": "PR-4122404-33DE6EB1A30549C8BEF9C58F6A9FF058",
+    "municipio": "Rolândia",
+    "area_ha": 60.43,
+    "m_fiscal": 5.04,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2026-01-17",
+    "ha_bacia": 6.68
+   },
+   {
+    "cod_imovel": "PR-4122404-45D9E8C16A764575BC40465E744083D9",
+    "municipio": "Rolândia",
+    "area_ha": 6.42,
+    "m_fiscal": 0.53,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-11-17",
+    "ha_bacia": 6.42
+   },
+   {
+    "cod_imovel": "PR-4122404-7D6DA85551EC4294B9D4D347D6BDCBB0",
+    "municipio": "Rolândia",
+    "area_ha": 6.12,
+    "m_fiscal": 0.51,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-22",
+    "ha_bacia": 6.12
+   },
+   {
+    "cod_imovel": "PR-4122404-34B8A6F16FB64565AE48DE94CD1F4CD2",
+    "municipio": "Rolândia",
+    "area_ha": 6.1,
+    "m_fiscal": 0.51,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-05",
+    "ha_bacia": 6.1
+   },
+   {
+    "cod_imovel": "PR-4122404-EDC3D99497DE485A8B29DF837BFA835D",
+    "municipio": "Rolândia",
+    "area_ha": 6.06,
+    "m_fiscal": 0.51,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-02-01",
+    "ha_bacia": 6.06
+   },
+   {
+    "cod_imovel": "PR-4122404-B735A43F1FE64BA1BF28759775398E59",
+    "municipio": "Rolândia",
+    "area_ha": 6.06,
+    "m_fiscal": 0.5,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2021-03-16",
+    "ha_bacia": 6.06
+   },
+   {
+    "cod_imovel": "PR-4122404-C39E1B1D3AAD4C58B3590A81EA7D4CCB",
+    "municipio": "Rolândia",
+    "area_ha": 6.05,
+    "m_fiscal": 0.5,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-02-01",
+    "ha_bacia": 6.06
+   },
+   {
+    "cod_imovel": "PR-4122404-CEEBA6DF52A546DAAF46534122609CEC",
+    "municipio": "Rolândia",
+    "area_ha": 6.05,
+    "m_fiscal": 0.5,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-05-05",
+    "ha_bacia": 6.05
+   },
+   {
+    "cod_imovel": "PR-4101507-D909318F23484BDD8EA8828932A17046",
+    "municipio": "Arapongas",
+    "area_ha": 6.03,
+    "m_fiscal": 0.5,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-08-21",
+    "ha_bacia": 6.03
+   },
+   {
+    "cod_imovel": "PR-4122404-B7B8F19A57E645CAA9D73C544A9D6960",
+    "municipio": "Rolândia",
+    "area_ha": 6.01,
+    "m_fiscal": 0.5,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-03-27",
+    "ha_bacia": 6.01
+   },
+   {
+    "cod_imovel": "PR-4101507-ED8DE27ACE4A4CD5B7FB7A6278F64418",
+    "municipio": "Arapongas",
+    "area_ha": 21.74,
+    "m_fiscal": 1.81,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-04-08",
+    "ha_bacia": 5.91
+   },
+   {
+    "cod_imovel": "PR-4122404-FF8EA25268CC44338CD07A0AA1A57681",
+    "municipio": "Rolândia",
+    "area_ha": 5.91,
+    "m_fiscal": 0.49,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-01-15",
+    "ha_bacia": 5.9
+   },
+   {
+    "cod_imovel": "PR-4122404-04F2390D17E0486EB2A061F5E65A93CF",
+    "municipio": "Rolândia",
+    "area_ha": 24.22,
+    "m_fiscal": 2.02,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-24",
+    "ha_bacia": 5.69
+   },
+   {
+    "cod_imovel": "PR-4122404-FC4F4786D0264CBDB63E48BDEAFFDC30",
+    "municipio": "Rolândia",
+    "area_ha": 12.04,
+    "m_fiscal": 1.0,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-09",
+    "ha_bacia": 5.65
+   },
+   {
+    "cod_imovel": "PR-4122404-62B97BF76B864F35A153215EEA857B0A",
+    "municipio": "Rolândia",
+    "area_ha": 4.85,
+    "m_fiscal": 0.4,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2019-06-14",
+    "ha_bacia": 4.85
+   },
+   {
+    "cod_imovel": "PR-4122404-1101F9A45F4B440A897DF868344D13F3",
+    "municipio": "Rolândia",
+    "area_ha": 4.84,
+    "m_fiscal": 0.4,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-06-01",
+    "ha_bacia": 4.84
+   },
+   {
+    "cod_imovel": "PR-4122404-88D0F2B140964D5AABEB56C971223F52",
+    "municipio": "Rolândia",
+    "area_ha": 4.84,
+    "m_fiscal": 0.4,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2014-09-26",
+    "ha_bacia": 4.84
+   },
+   {
+    "cod_imovel": "PR-4122404-312C11151E9C4DA1B4877991A625074E",
+    "municipio": "Rolândia",
+    "area_ha": 4.81,
+    "m_fiscal": 0.4,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-06-13",
+    "ha_bacia": 4.81
+   },
+   {
+    "cod_imovel": "PR-4122404-54EE5E6391204F70B989B6433B503F1A",
+    "municipio": "Rolândia",
+    "area_ha": 4.81,
+    "m_fiscal": 0.4,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-05-11",
+    "ha_bacia": 4.81
+   },
+   {
+    "cod_imovel": "PR-4122404-E8C3B07E52D541AA9CB153B762EE188A",
+    "municipio": "Rolândia",
+    "area_ha": 4.8,
+    "m_fiscal": 0.4,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2015-04-21",
+    "ha_bacia": 4.8
+   },
+   {
+    "cod_imovel": "PR-4122404-9582093966764B119464EF4E2B835A60",
+    "municipio": "Rolândia",
+    "area_ha": 19.33,
+    "m_fiscal": 1.61,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-04-27",
+    "ha_bacia": 4.75
+   },
+   {
+    "cod_imovel": "PR-4101507-E31E8D669F6E4B5EBD691700E4F75C9D",
+    "municipio": "Arapongas",
+    "area_ha": 4.7,
+    "m_fiscal": 0.39,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-06-25",
+    "ha_bacia": 4.7
+   },
+   {
+    "cod_imovel": "PR-4101507-5C15E03BE72F41EEBFCB8563368DE130",
+    "municipio": "Arapongas",
+    "area_ha": 6.44,
+    "m_fiscal": 0.54,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-10-01",
+    "ha_bacia": 4.38
+   },
+   {
+    "cod_imovel": "PR-4122404-870960212B8F450AA60A408468D07FDF",
+    "municipio": "Rolândia",
+    "area_ha": 4.16,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-08-24",
+    "ha_bacia": 4.16
+   },
+   {
+    "cod_imovel": "PR-4122404-EDBFCCAD5421488993058D086D7F41A2",
+    "municipio": "Rolândia",
+    "area_ha": 4.06,
+    "m_fiscal": 0.34,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-29",
+    "ha_bacia": 4.06
+   },
+   {
+    "cod_imovel": "PR-4122404-229FA55D15294FF6B380FE04E4035E5B",
+    "municipio": "Rolândia",
+    "area_ha": 14.53,
+    "m_fiscal": 1.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-26",
+    "ha_bacia": 4.06
+   },
+   {
+    "cod_imovel": "PR-4122404-D98506F84827460C9FA5E5AD27C3B04B",
+    "municipio": "Rolândia",
+    "area_ha": 25.72,
+    "m_fiscal": 2.14,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-01-14",
+    "ha_bacia": 3.82
+   },
+   {
+    "cod_imovel": "PR-4122404-A4A39EAD608C415A95454B9E42EF722E",
+    "municipio": "Rolândia",
+    "area_ha": 3.65,
+    "m_fiscal": 0.3,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-10-27",
+    "ha_bacia": 3.65
+   },
+   {
+    "cod_imovel": "PR-4122404-5A08B5C2329D49D69CE4F51A44B76566",
+    "municipio": "Rolândia",
+    "area_ha": 3.26,
+    "m_fiscal": 0.27,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2017-03-16",
+    "ha_bacia": 3.26
+   },
+   {
+    "cod_imovel": "PR-4122404-683633E7DBFA4AD8BE248228557F5AEE",
+    "municipio": "Rolândia",
+    "area_ha": 14.54,
+    "m_fiscal": 1.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-03-10",
+    "ha_bacia": 3.22
+   },
+   {
+    "cod_imovel": "PR-4122404-C8B0993E854D4E899B023BC03588FED2",
+    "municipio": "Rolândia",
+    "area_ha": 3.05,
+    "m_fiscal": 0.25,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-01-08",
+    "ha_bacia": 3.05
+   },
+   {
+    "cod_imovel": "PR-4122404-9FDE0A8A5448460986E39B34321E45F8",
+    "municipio": "Rolândia",
+    "area_ha": 3.04,
+    "m_fiscal": 0.25,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2024-06-22",
+    "ha_bacia": 3.04
+   },
+   {
+    "cod_imovel": "PR-4122404-182A87D2AF3F4CF08E96C226151CCDA3",
+    "municipio": "Rolândia",
+    "area_ha": 3.03,
+    "m_fiscal": 0.25,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-05-07",
+    "ha_bacia": 3.03
+   },
+   {
+    "cod_imovel": "PR-4122404-840647695F0F43F48CEE309A58314883",
+    "municipio": "Rolândia",
+    "area_ha": 3.02,
+    "m_fiscal": 0.25,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2021-05-07",
+    "ha_bacia": 3.02
+   },
+   {
+    "cod_imovel": "PR-4122404-48540FFFA16E41FB90EC2D2E816173AB",
+    "municipio": "Rolândia",
+    "area_ha": 2.84,
+    "m_fiscal": 0.24,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-29",
+    "ha_bacia": 2.85
+   },
+   {
+    "cod_imovel": "PR-4122404-8B3D370E0A2F4A6A9F8ED4A27D530562",
+    "municipio": "Rolândia",
+    "area_ha": 2.82,
+    "m_fiscal": 0.23,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-02-15",
+    "ha_bacia": 2.82
+   },
+   {
+    "cod_imovel": "PR-4122404-06BFF2A3509647628680070CF480D0EF",
+    "municipio": "Rolândia",
+    "area_ha": 2.81,
+    "m_fiscal": 0.23,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-05-02",
+    "ha_bacia": 2.81
+   },
+   {
+    "cod_imovel": "PR-4122404-8B0BF4B34A884B5084E6083A814545D0",
+    "municipio": "Rolândia",
+    "area_ha": 47.99,
+    "m_fiscal": 4.0,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-05-20",
+    "ha_bacia": 2.77
+   },
+   {
+    "cod_imovel": "PR-4122404-2302FFCEE27D4BEE964C75D664337840",
+    "municipio": "Rolândia",
+    "area_ha": 2.64,
+    "m_fiscal": 0.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-26",
+    "ha_bacia": 2.63
+   },
+   {
+    "cod_imovel": "PR-4122404-255113786126447CABBDF5EEABFEEC82",
+    "municipio": "Rolândia",
+    "area_ha": 2.62,
+    "m_fiscal": 0.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-04-17",
+    "ha_bacia": 2.62
+   },
+   {
+    "cod_imovel": "PR-4122404-A80C12BB343C47B5A8D8B331DFF24DB3",
+    "municipio": "Rolândia",
+    "area_ha": 2.45,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-04-14",
+    "ha_bacia": 2.45
+   },
+   {
+    "cod_imovel": "PR-4122404-0A7DBB5132AF4C85B6C2986A331DCA4E",
+    "municipio": "Rolândia",
+    "area_ha": 2.43,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-05-11",
+    "ha_bacia": 2.43
+   },
+   {
+    "cod_imovel": "PR-4122404-33896A56AE994771A8CDAB04ADDD2CE2",
+    "municipio": "Rolândia",
+    "area_ha": 2.43,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-07",
+    "ha_bacia": 2.43
+   },
+   {
+    "cod_imovel": "PR-4122404-68335D2C066941FA9D5B2FBBA0115BF2",
+    "municipio": "Rolândia",
+    "area_ha": 2.43,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-02-14",
+    "ha_bacia": 2.43
+   },
+   {
+    "cod_imovel": "PR-4122404-202E9B7E2C664837BE75FB21D4E0355B",
+    "municipio": "Rolândia",
+    "area_ha": 2.43,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-12",
+    "ha_bacia": 2.43
+   },
+   {
+    "cod_imovel": "PR-4122404-264EA36E2DFB45B089374CFA65E43C10",
+    "municipio": "Rolândia",
+    "area_ha": 2.42,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2018-06-18",
+    "ha_bacia": 2.42
+   },
+   {
+    "cod_imovel": "PR-4101507-E879E7E7BF4A4FF5AC572A816766ED81",
+    "municipio": "Arapongas",
+    "area_ha": 2.42,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2021-07-01",
+    "ha_bacia": 2.42
+   },
+   {
+    "cod_imovel": "PR-4122404-E96E890A07C24209839DF967CD353B5B",
+    "municipio": "Rolândia",
+    "area_ha": 2.42,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-03-13",
+    "ha_bacia": 2.42
+   },
+   {
+    "cod_imovel": "PR-4122404-BB0D101AD833457D91C02ABF12517AAF",
+    "municipio": "Rolândia",
+    "area_ha": 2.41,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2025-04-15",
+    "ha_bacia": 2.41
+   },
+   {
+    "cod_imovel": "PR-4122404-77FB228291BB451BAF165787AACC2B30",
+    "municipio": "Rolândia",
+    "area_ha": 2.35,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-05-04",
+    "ha_bacia": 2.35
+   },
+   {
+    "cod_imovel": "PR-4122404-9215DC60EF1842DD9FAF1D6D0ECC513A",
+    "municipio": "Rolândia",
+    "area_ha": 2.3,
+    "m_fiscal": 0.19,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-12-26",
+    "ha_bacia": 2.3
+   },
+   {
+    "cod_imovel": "PR-4101507-09F4455EFAE24002B94BDF2FB418EB53",
+    "municipio": "Arapongas",
+    "area_ha": 6.98,
+    "m_fiscal": 0.58,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2019-11-19",
+    "ha_bacia": 2.24
+   },
+   {
+    "cod_imovel": "PR-4122404-45176A043349431FAF4CE430DBC7B9DC",
+    "municipio": "Rolândia",
+    "area_ha": 2.22,
+    "m_fiscal": 0.19,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2024-09-25",
+    "ha_bacia": 2.22
+   },
+   {
+    "cod_imovel": "PR-4122404-E10DF84775E941D38468875B1C027706",
+    "municipio": "Rolândia",
+    "area_ha": 2.1,
+    "m_fiscal": 0.18,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-04-09",
+    "ha_bacia": 2.1
+   },
+   {
+    "cod_imovel": "PR-4122404-4CF8A0E5B10545BE8D74D76B81287718",
+    "municipio": "Rolândia",
+    "area_ha": 2.09,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-03-07",
+    "ha_bacia": 2.09
+   },
+   {
+    "cod_imovel": "PR-4122404-75337A840E9B4F9A9685F306C34B6ED2",
+    "municipio": "Rolândia",
+    "area_ha": 2.04,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-04-03",
+    "ha_bacia": 2.04
+   },
+   {
+    "cod_imovel": "PR-4101507-5A12726CB8384679B2F8A6323508F539",
+    "municipio": "Arapongas",
+    "area_ha": 13.82,
+    "m_fiscal": 1.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-08-27",
+    "ha_bacia": 2.01
+   },
+   {
+    "cod_imovel": "PR-4122404-6B92158EDB0D4C9494D1C8A8BC4DC5CB",
+    "municipio": "Rolândia",
+    "area_ha": 2.0,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-05-11",
+    "ha_bacia": 2.0
+   },
+   {
+    "cod_imovel": "PR-4122404-AED4F31CDF354951964893AC0E234559",
+    "municipio": "Rolândia",
+    "area_ha": 32.88,
+    "m_fiscal": 2.74,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+    "dat_criacao": "2026-06-02",
+    "ha_bacia": 1.93
+   },
+   {
+    "cod_imovel": "PR-4122404-3B88AF8000A84BB8BC15826E999392F0",
+    "municipio": "Rolândia",
+    "area_ha": 2.09,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-11-18",
+    "ha_bacia": 1.85
+   },
+   {
+    "cod_imovel": "PR-4122404-7C4FEEC0EBE04F62ACFA3E8B870351C0",
+    "municipio": "Rolândia",
+    "area_ha": 19.55,
+    "m_fiscal": 1.63,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2019-09-18",
+    "ha_bacia": 1.51
+   },
+   {
+    "cod_imovel": "PR-4122404-447640F2A11347B69A9B9F3497DCA11E",
+    "municipio": "Rolândia",
+    "area_ha": 45.63,
+    "m_fiscal": 3.8,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-01-09",
+    "ha_bacia": 1.4
+   },
+   {
+    "cod_imovel": "PR-4122404-ECCC76EC7A404626B7CDBFDD27D13F08",
+    "municipio": "Rolândia",
+    "area_ha": 46.04,
+    "m_fiscal": 3.84,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+    "dat_criacao": "2026-05-27",
+    "ha_bacia": 1.27
+   },
+   {
+    "cod_imovel": "PR-4122404-322B6DCD1A6B4D8AAF81EE778BE85AAB",
+    "municipio": "Rolândia",
+    "area_ha": 23.85,
+    "m_fiscal": 1.99,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-05-26",
+    "ha_bacia": 1.16
+   },
+   {
+    "cod_imovel": "PR-4122404-A460CE81DFB64DFA9981FB948F8393BB",
+    "municipio": "Rolândia",
+    "area_ha": 4.62,
+    "m_fiscal": 0.39,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-02-25",
+    "ha_bacia": 0.97
+   },
+   {
+    "cod_imovel": "PR-4101507-18C6177CD77B447FB504A7745B8719D7",
+    "municipio": "Arapongas",
+    "area_ha": 5.55,
+    "m_fiscal": 0.46,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2014-07-08",
+    "ha_bacia": 0.86
+   },
+   {
+    "cod_imovel": "PR-4122404-83EF701E2A7947A1B11D9277A9DCF1BD",
+    "municipio": "Rolândia",
+    "area_ha": 24.59,
+    "m_fiscal": 2.05,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-15",
+    "ha_bacia": 0.86
+   },
+   {
+    "cod_imovel": "PR-4122404-5840D80601DF42698C85761B7965110A",
+    "municipio": "Rolândia",
+    "area_ha": 12.57,
+    "m_fiscal": 1.05,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-26",
+    "ha_bacia": 0.81
+   },
+   {
+    "cod_imovel": "PR-4101507-B4CE1D5FAB004D6FB2BBA4E301163B4B",
+    "municipio": "Arapongas",
+    "area_ha": 2.21,
+    "m_fiscal": 0.18,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-09-15",
+    "ha_bacia": 0.73
+   },
+   {
+    "cod_imovel": "PR-4122404-AADCDAD4B6F341218131F090E2739864",
+    "municipio": "Rolândia",
+    "area_ha": 6.3,
+    "m_fiscal": 0.52,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-02-26",
+    "ha_bacia": 0.69
+   },
+   {
+    "cod_imovel": "PR-4101507-F94FD73FA08B4D26BF4CE7AA4A0612AC",
+    "municipio": "Arapongas",
+    "area_ha": 16.31,
+    "m_fiscal": 1.36,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-23",
+    "ha_bacia": 0.55
+   },
+   {
+    "cod_imovel": "PR-4101507-AF3BF20F56104DC4AEB6F9F24D1C4755",
+    "municipio": "Arapongas",
+    "area_ha": 2.18,
+    "m_fiscal": 0.18,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-02-28",
+    "ha_bacia": 0.35
+   },
+   {
+    "cod_imovel": "PR-4122404-A716D97A840B4D239094CC780AE65638",
+    "municipio": "Rolândia",
+    "area_ha": 48.96,
+    "m_fiscal": 4.08,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2016-01-28",
+    "ha_bacia": 0.21
+   },
+   {
+    "cod_imovel": "PR-4122404-EDD31ABA5979405DB047B5C8AA77D7A5",
+    "municipio": "Rolândia",
+    "area_ha": 9.65,
+    "m_fiscal": 0.8,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-04-13",
+    "ha_bacia": 0.19
+   },
+   {
+    "cod_imovel": "PR-4122404-00A8E01A41CE4589811BCC5563A8CF5D",
+    "municipio": "Rolândia",
+    "area_ha": 6.47,
+    "m_fiscal": 0.54,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-08-07",
+    "ha_bacia": 0.13
+   },
+   {
+    "cod_imovel": "PR-4101507-75A17335BB2E433FA9A578A0FBCAFD1D",
+    "municipio": "Arapongas",
+    "area_ha": 2.26,
+    "m_fiscal": 0.19,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-25",
+    "ha_bacia": 0.1
+   }
+  ],
+  "fonte": "SICAR/Serviço Florestal Brasileiro, Cadastro Ambiental Rural, imóveis ativos (WFS sicar_imoveis_pr, baixado em 14/10/2026); dado público declaratório, sem CPF ou nome; tratamento IDR-Paraná",
+  "nota": "CAR é autodeclaratório (não é cadastro fundiário). Imóveis ativos no SICAR; área declarada é a do imóvel inteiro, 'na bacia' é a parte dentro do perímetro. Sobreposições entre imóveis são contadas uma vez na área coberta."
  },
  "hidrografia": {
   "km": 15.21,
@@ -437,7 +2388,84 @@
    "vlr_vazao_capt_lanc_mai",
    "vlr_vazao_diluicao_mai",
    "qtd_hora_dia_jun"
-  ]
+  ],
+  "por_tipo_detalhe": [
+   {
+    "tipo": "Captação subterrânea (Poço tubular)",
+    "n": 17,
+    "deferidas": 10,
+    "vazao_total_m3h": 56.56,
+    "finalidades": {
+     "Sanitário (consumo humano + limpeza)": 12,
+     "Limpeza": 7,
+     "Resfriamento": 3,
+     "Outras (categorias com menos de 3)": 7
+    }
+   },
+   {
+    "tipo": "Captação superficial",
+    "n": 7,
+    "deferidas": 3,
+    "vazao_total_m3h": 226.02,
+    "finalidades": {
+     "Irrigação": 3,
+     "Outras (categorias com menos de 3)": 6
+    }
+   }
+  ],
+  "por_atividade": [
+   {
+    "atividade": "Sanitário (consumo humano + limpeza)",
+    "n": 13,
+    "deferidas": 7,
+    "vazao_total_m3h": 24.28
+   },
+   {
+    "atividade": "Limpeza",
+    "n": 8,
+    "deferidas": 3,
+    "vazao_total_m3h": 9.04
+   },
+   {
+    "atividade": "Criação animal",
+    "n": 4,
+    "deferidas": 2,
+    "vazao_total_m3h": 9.42
+   },
+   {
+    "atividade": "Abastecimento público",
+    "n": 3,
+    "deferidas": 1,
+    "vazao_total_m3h": 225.0
+   },
+   {
+    "atividade": "Irrigação",
+    "n": 3,
+    "deferidas": 2,
+    "vazao_total_m3h": 1.02
+   },
+   {
+    "atividade": "Resfriamento",
+    "n": 3,
+    "deferidas": 1,
+    "vazao_total_m3h": 4.0
+   }
+  ],
+  "por_cnae": {
+   "Captação, tratamento e distribuição de água": 3,
+   "Outras (categorias com menos de 3)": 10
+  },
+  "por_situacao": {
+   "DEFERIDA": 13,
+   "IRREGULAR": 5,
+   "EXTINTA": 4
+  },
+  "por_corpo_hidrico": {
+   "Mina/Nascente": 3,
+   "Ribeirão": 3
+  },
+  "vazao_total_m3h": 282.58,
+  "nota_vazao": "maior vazão mensal declarada em cada outorga DEFERIDA, em m³/h (unidade do SIGARH). O total geral soma só as captações (superficiais e subterrâneas); lançamentos de efluentes ficam na linha do próprio tipo. Por atividade, uma outorga com várias finalidades entra em cada uma, então as linhas não devem ser somadas."
  },
  "licencas_ambientais": {
   "n": 79,
@@ -462,6 +2490,113 @@
    "Indústria de borracha": 3,
    "Outras (categorias com menos de 3)": 9
   },
+  "por_grupo_detalhe": [
+   {
+    "grupo": "Comércio e Serviço",
+    "n": 22,
+    "vigentes": 7,
+    "atividades": {
+     "Comércio atacadista não especificado anteriormente": 12,
+     "Comércio varejista de produtos novos não especificados anteriormente e de produtos usados": 5,
+     "Outras (categorias com menos de 3)": 5
+    }
+   },
+   {
+    "grupo": "Industrial",
+    "n": 12,
+    "vigentes": 3,
+    "atividades": {
+     "Ind. de produtos de matéria plástica": 3,
+     "Ind. da borracha": 3,
+     "Outras (categorias com menos de 3)": 6
+    }
+   },
+   {
+    "grupo": "Agropecuária",
+    "n": 11,
+    "vigentes": 3,
+    "atividades": {
+     "Avicultura": 7,
+     "Outras (categorias com menos de 3)": 4
+    }
+   },
+   {
+    "grupo": "Empreedimentos comerciais e de serviços",
+    "n": 9,
+    "vigentes": 0,
+    "atividades": {
+     "Outros empreendimentos de prestação de serviços": 8
+    }
+   },
+   {
+    "grupo": "Indústria de madeira",
+    "n": 7,
+    "vigentes": 0,
+    "atividades": {
+     "Fabricação de estruturas de madeira e de móveis": 6
+    }
+   },
+   {
+    "grupo": "Linhas de transmissão",
+    "n": 6,
+    "vigentes": 0,
+    "atividades": {
+     "Eletrificação rural": 6
+    }
+   },
+   {
+    "grupo": "Indústria de borracha",
+    "n": 3,
+    "vigentes": 0,
+    "atividades": {
+     "Outras (categorias com menos de 3)": 3
+    }
+   },
+   {
+    "grupo": "Outros grupos (menos de 3 cada)",
+    "n": 9,
+    "vigentes": 2,
+    "atividades": {}
+   }
+  ],
+  "por_modalidade_detalhe": [
+   {
+    "modalidade": "Dispensa de Licenciamento Ambiental Estadual",
+    "n": 32,
+    "vigentes": 11
+   },
+   {
+    "modalidade": "Licença Prévia",
+    "n": 14,
+    "vigentes": 0
+   },
+   {
+    "modalidade": "Renovação de Licença de Operação",
+    "n": 8,
+    "vigentes": 2
+   },
+   {
+    "modalidade": "Licença de Operação",
+    "n": 7,
+    "vigentes": 0
+   },
+   {
+    "modalidade": "Declaração de Inexigibilidade de Licenciamento Ambiental",
+    "n": 5,
+    "vigentes": 0
+   },
+   {
+    "modalidade": "Licença de Instalação",
+    "n": 5,
+    "vigentes": 1
+   },
+   {
+    "modalidade": "Autorização Ambiental",
+    "n": 4,
+    "vigentes": 0
+   }
+  ],
+  "nota_vigencia": "vigente = data de validade igual ou posterior à data do levantamento; dispensas e declarações em geral não têm validade.",
   "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
  },
  "estacoes_qualidade_agua": {
@@ -729,6 +2864,116 @@
   },
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
+ "infohidro": {
+  "sia": "SIA-210",
+  "area_km2": 23.56,
+  "erosao_pct": {
+   "erodibilidade": {
+    "Baixa": 59.9,
+    "Média": 18.8,
+    "Muito baixa": 21.2
+   },
+   "vulnerabilidade": {
+    "Alta": 39.9,
+    "Baixa": 7.4,
+    "Moderada": 39.8,
+    "Muito alta": 7.6,
+    "Muito baixa": 2.6,
+    "Área Urbana e Corpos Hídricos": 2.8
+   },
+   "susceptibilidade": {
+    "Alta": 10.2,
+    "Baixa": 32.3,
+    "Moderada": 47.6,
+    "Muito alta": 0.3,
+    "Muito baixa": 8,
+    "Área Urbana e Corpos Hídricos": 1.6
+   }
+  },
+  "agrotoxico": {
+   "total_t_ano": 11.58,
+   "t_km2_ano": 0.49,
+   "lavoura_temporaria_t": 11.42,
+   "lavoura_perene_t": 0.07,
+   "pastagem_t": 0.09,
+   "silvicultura_t": 0.0
+  },
+  "cargas_kg_dia": {
+   "N_total": 60.48,
+   "P_total": 6.68,
+   "DBO": 151.87,
+   "DBO_difusa": 55.43
+  },
+  "uso_mapbiomas": {
+   "ano_ini": 1985,
+   "ano_fim": 2022,
+   "por_classe": {
+    "Soja": {
+     "ha_ini": 274.23,
+     "ha_fim": 1601.28,
+     "var_ha": 1327.05
+    },
+    "Mosaico de Agricultura e Pastagem": {
+     "ha_ini": 736.92,
+     "ha_fim": 318.69,
+     "var_ha": -418.23
+    },
+    "Formação Florestal": {
+     "ha_ini": 262.35,
+     "ha_fim": 225.27,
+     "var_ha": -37.08
+    },
+    "Outras Lavouras Temporárias": {
+     "ha_ini": 801.9,
+     "ha_fim": 188.01,
+     "var_ha": -613.89
+    },
+    "Pastagem": {
+     "ha_ini": 333.0,
+     "ha_fim": 122.4,
+     "var_ha": -210.6
+    },
+    "Área Urbanizada": {
+     "ha_ini": 0.0,
+     "ha_fim": 49.59,
+     "var_ha": 49.59
+    },
+    "Café (beta)": {
+     "ha_ini": 166.23,
+     "ha_fim": 36.63,
+     "var_ha": -129.6
+    },
+    "Silvicultura": {
+     "ha_ini": 0.0,
+     "ha_fim": 32.85,
+     "var_ha": 32.85
+    },
+    "Outras Áreas não Vegetadas": {
+     "ha_ini": 1.62,
+     "ha_fim": 3.78,
+     "var_ha": 2.16
+    },
+    "Rio, Lago e Oceano": {
+     "ha_ini": 2.25,
+     "ha_fim": 0.0,
+     "var_ha": -2.25
+    }
+   }
+  },
+  "fontes_indicadores": {
+   "erosão": {
+    "fonte": "Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA)",
+    "data_dado": "30/11/2020"
+   },
+   "agrotóxico": {
+    "fonte": "Agência de Defesa  Agropecuária do Paraná (ADAPAR)",
+    "data_dado": "01/05/2020"
+   }
+  },
+  "coletado_em": "2026-12-01",
+  "fonte": "InfoHidro (SIMEPAR/Sanepar/IAT), infohidro.simepar.br, área de contribuição do manancial (SIA); coleta única em 2026-12-01; tratamento IDR-Paraná",
+  "nota": "Valores calculados pelo InfoHidro para a área de contribuição do manancial, que pode diferir do perímetro do PSH. Uso do solo nas classes MapBiomas da série publicada no InfoHidro. O indicador de rebanho bovino do InfoHidro foi omitido por inconsistência nos campos."
  },
  "sisagua": {
   "captacoes": [
@@ -2379,6 +4624,14 @@
    "arquivo": "figuras/07_pressoes.png",
    "legenda": "Uso antrópico dentro da APP mínima (30 m dos cursos d'água e 50 m das nascentes; uso IAT 2012-2016 x rede IAT 2020), pontos de outorga/cadastro de uso de água (SIGARH/IAT, GeoPR) e pontos onde caminhos de enxurrada com mais de 5 ha a montante cruzam estradas (modelo D8 sobre MDE ALOS; conferir em campo)."
   },
+  "08_outorgas": {
+   "arquivo": "figuras/08_outorgas.png",
+   "legenda": "Outorgas e cadastros de uso de recursos hídricos por tipo de interferência; símbolo cheio para situação deferida e vazado para as demais (IAT, SIGARH/GeoPR; tratamento IDR-Paraná)."
+  },
+  "08b_licencas": {
+   "arquivo": "figuras/08b_licencas.png",
+   "legenda": "Licenças ambientais emitidas pelo IAT (SIA/SGA) por grupo de atividade; símbolo cheio para licença vigente e vazado para vencida ou sem data de validade (IAT, GeoPR; tratamento IDR-Paraná)."
+  },
   "08_infraestrutura": {
    "arquivo": "figuras/08_infraestrutura.png",
    "legenda": "Malha viária (OpenStreetMap; rodovias DNIT/DER-PR), rede de distribuição de média tensão (ANEEL BDGD COPEL-DIS) e linhas de transmissão (EPE); tratamento IDR-Paraná."
@@ -2386,6 +4639,10 @@
   "09_escoamento": {
    "arquivo": "figuras/09_escoamento.png",
    "legenda": "Caminhos de escoamento superficial calculados pelo relevo (D8, WhiteboxTools) sobre o MDE ALOS PALSAR 12,5 m reamostrado a 30 m; espessura proporcional à área drenada a montante. Modelo, não laudo: não considera bueiros, terraços nem drenagem de estrada."
+  },
+  "g20_mapbiomas_infohidro": {
+   "arquivo": "figuras/g20_mapbiomas_infohidro.png",
+   "legenda": "Área por classe MapBiomas na área de contribuição do manancial em 1985 e 2022, conforme a série publicada no InfoHidro (SIMEPAR); tratamento IDR-Paraná."
   },
   "g01_uso_solo": {
    "arquivo": "figuras/g01_uso_solo.png",
@@ -2402,6 +4659,14 @@
   "g04_altimetria": {
    "arquivo": "figuras/g04_altimetria.png",
    "legenda": "Área por faixa de 100 m (MDE ALOS PALSAR 12,5 m)."
+  },
+  "g21_licencas": {
+   "arquivo": "figuras/g21_licencas.png",
+   "legenda": "Licenças ambientais do IAT com ponto dentro do perímetro, por grupo de atividade (IAT, SIA/SGA, GeoPR; tratamento IDR-Paraná)."
+  },
+  "g19_outorgas": {
+   "arquivo": "figuras/g19_outorgas.png",
+   "legenda": "Registros de outorga ou cadastro de uso de água por finalidade declarada; uma outorga pode ter mais de uma (IAT, SIGARH/GeoPR; tratamento IDR-Paraná)."
   },
   "g05_app": {
    "arquivo": "figuras/g05_app.png",

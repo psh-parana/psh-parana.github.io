@@ -55,7 +55,7 @@
    "pct": 58.32
   },
   "Pastagem/Campo": {
-   "ha": 420.85,
+   "ha": 420.87,
    "pct": 17.63
   },
   "Floresta Nativa": {
@@ -118,22 +118,22 @@
  "solos": {
   "classes": {
    "LATOSSOLOS": {
-    "ha": 1790.36,
-    "pct": 74.98
+    "ha": 1791.36,
+    "pct": 75.03
    },
    "ARGISSOLOS": {
-    "ha": 595.29,
-    "pct": 24.93
+    "ha": 595.59,
+    "pct": 24.94
    }
   },
   "unidades_sbcs": {
    "LVef1": {
-    "ha": 1790.36,
-    "pct": 74.98
+    "ha": 1791.36,
+    "pct": 75.03
    },
    "PVd2": {
-    "ha": 595.29,
-    "pct": 24.93
+    "ha": 595.59,
+    "pct": 24.94
    }
   }
  },
@@ -170,32 +170,738 @@
   "area_ha": 0
  },
  "car": {
-  "n_poligonos": 64,
-  "area_dentro_bacia_ha": 2206.52,
-  "pct_bacia_coberta": 92.41,
+  "n_imoveis": 63,
+  "area_declarada_ha": 3669.12,
+  "area_dentro_bacia_ha": 2210.2,
+  "pct_bacia_coberta": 92.57,
   "por_modulos_fiscais": {
    "0-4": {
-    "n": 48,
-    "ha_na_bacia": 251.87
+    "n": 47,
+    "ha_na_bacia": 252.19
    },
    "4-10": {
     "n": 11,
-    "ha_na_bacia": 1049.78
+    "ha_na_bacia": 1050.01
    },
    "10-20": {
     "n": 4,
-    "ha_na_bacia": 314.94
+    "ha_na_bacia": 315.56
    },
    "20-50": {
     "n": 1,
-    "ha_na_bacia": 594.15
+    "ha_na_bacia": 595.63
    },
    ">50": {
     "n": 0,
     "ha_na_bacia": 0.0
    }
   },
-  "nota": "Contagem de polígonos do CAR (SICAR/SFB) recortados por célula de 0,25° no tratamento IDR-Paraná; imóveis que cruzam a borda das células de 0,25° aparecem partidos."
+  "por_condicao": {
+   "Aguardando análise": 31,
+   "Analisado, em conformidade com a Lei nº 12.651/2012": 25,
+   "Analisado, aguardando atendimento a notificação": 4,
+   "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)": 3
+  },
+  "por_tipo": {
+   "IRU": 63
+  },
+  "imoveis": [
+   {
+    "cod_imovel": "PR-4116901-48825A995CC74BD591A7B7E1B29614BB",
+    "municipio": "Nova Esperança",
+    "area_ha": 598.36,
+    "m_fiscal": 29.92,
+    "clas_mod": "20-50",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-05-12",
+    "ha_bacia": 595.63
+   },
+   {
+    "cod_imovel": "PR-4116901-8040B8D5321747B7BD2E3CBA7D2F21F6",
+    "municipio": "Nova Esperança",
+    "area_ha": 241.79,
+    "m_fiscal": 12.09,
+    "clas_mod": "10-20",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-05-06",
+    "ha_bacia": 230.71
+   },
+   {
+    "cod_imovel": "PR-4116901-CF27123CAE09415FBE9F501DCB76969E",
+    "municipio": "Nova Esperança",
+    "area_ha": 198.65,
+    "m_fiscal": 9.93,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-03-08",
+    "ha_bacia": 197.03
+   },
+   {
+    "cod_imovel": "PR-4116901-2A236711D15246DD979670133320CBCD",
+    "municipio": "Nova Esperança",
+    "area_ha": 181.28,
+    "m_fiscal": 9.06,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-05-29",
+    "ha_bacia": 181.28
+   },
+   {
+    "cod_imovel": "PR-4116901-C4DAF05A2E8343E2ACE7DC52C59CDCF0",
+    "municipio": "Nova Esperança",
+    "area_ha": 120.35,
+    "m_fiscal": 6.02,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-11-26",
+    "ha_bacia": 115.35
+   },
+   {
+    "cod_imovel": "PR-4116901-576F8BA6F1564D259AF53DC27963B633",
+    "municipio": "Nova Esperança",
+    "area_ha": 108.56,
+    "m_fiscal": 5.43,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+    "dat_criacao": "2020-11-24",
+    "ha_bacia": 108.55
+   },
+   {
+    "cod_imovel": "PR-4116901-F9C262B876294044BE1487D0E729A6A8",
+    "municipio": "Nova Esperança",
+    "area_ha": 106.83,
+    "m_fiscal": 5.34,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-01-12",
+    "ha_bacia": 97.22
+   },
+   {
+    "cod_imovel": "PR-4116901-CF627F660D534AED92EED0944436AB76",
+    "municipio": "Nova Esperança",
+    "area_ha": 96.76,
+    "m_fiscal": 4.84,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-12-04",
+    "ha_bacia": 96.51
+   },
+   {
+    "cod_imovel": "PR-4116901-7C83ED3673FD4672BBB969CB02F2DBE9",
+    "municipio": "Nova Esperança",
+    "area_ha": 96.8,
+    "m_fiscal": 4.84,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-12-15",
+    "ha_bacia": 94.32
+   },
+   {
+    "cod_imovel": "PR-4116901-63B5FFE7E564444C85853649B99A809D",
+    "municipio": "Nova Esperança",
+    "area_ha": 119.86,
+    "m_fiscal": 5.99,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+    "dat_criacao": "2023-05-08",
+    "ha_bacia": 86.93
+   },
+   {
+    "cod_imovel": "PR-4116901-F929C276CB5043348E2DE835ECFF0106",
+    "municipio": "Nova Esperança",
+    "area_ha": 241.85,
+    "m_fiscal": 12.09,
+    "clas_mod": "10-20",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2023-07-06",
+    "ha_bacia": 79.32
+   },
+   {
+    "cod_imovel": "PR-4116901-63B2483E67A746E89258F87C7D62DC23",
+    "municipio": "Nova Esperança",
+    "area_ha": 72.66,
+    "m_fiscal": 3.63,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-25",
+    "ha_bacia": 72.65
+   },
+   {
+    "cod_imovel": "PR-4116901-C311A921604944D9B9C496CDDB621DD9",
+    "municipio": "Nova Esperança",
+    "area_ha": 169.22,
+    "m_fiscal": 8.46,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2016-04-29",
+    "ha_bacia": 58.27
+   },
+   {
+    "cod_imovel": "PR-4116901-A8E77DF9204D448993A9427326B0AD98",
+    "municipio": "Nova Esperança",
+    "area_ha": 21.88,
+    "m_fiscal": 1.09,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-10-28",
+    "ha_bacia": 21.8
+   },
+   {
+    "cod_imovel": "PR-4116901-02C68E50C3594B4EBCB8C0466C4CEA5D",
+    "municipio": "Nova Esperança",
+    "area_ha": 21.78,
+    "m_fiscal": 1.09,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-02",
+    "ha_bacia": 21.78
+   },
+   {
+    "cod_imovel": "PR-4116901-29A885340E5F47E1B651799E3613D99E",
+    "municipio": "Nova Esperança",
+    "area_ha": 21.1,
+    "m_fiscal": 1.05,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-10-28",
+    "ha_bacia": 21.1
+   },
+   {
+    "cod_imovel": "PR-4120408-15C8F382AD234A2CAEB726EFC266EFF7",
+    "municipio": "Presidente Castelo Branco",
+    "area_ha": 124.93,
+    "m_fiscal": 6.25,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-29",
+    "ha_bacia": 15.07
+   },
+   {
+    "cod_imovel": "PR-4116901-BE262D02E9B942518498D6D041DE9E2E",
+    "municipio": "Nova Esperança",
+    "area_ha": 12.17,
+    "m_fiscal": 0.61,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-03-29",
+    "ha_bacia": 12.16
+   },
+   {
+    "cod_imovel": "PR-4116901-045362FD71F949FC9C35BB43CDF84B31",
+    "municipio": "Nova Esperança",
+    "area_ha": 13.33,
+    "m_fiscal": 0.67,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2024-08-06",
+    "ha_bacia": 12.04
+   },
+   {
+    "cod_imovel": "PR-4116901-1C56095EB98B495C88B0D32D566DD2E8",
+    "municipio": "Nova Esperança",
+    "area_ha": 11.64,
+    "m_fiscal": 0.58,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-13",
+    "ha_bacia": 11.64
+   },
+   {
+    "cod_imovel": "PR-4116901-47B90E22CA6B4B20AA8422BEA47C2260",
+    "municipio": "Nova Esperança",
+    "area_ha": 24.22,
+    "m_fiscal": 1.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2024-10-10",
+    "ha_bacia": 9.31
+   },
+   {
+    "cod_imovel": "PR-4116901-AC9CB03777154DE18A1618F07E3723D8",
+    "municipio": "Nova Esperança",
+    "area_ha": 26.06,
+    "m_fiscal": 1.3,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-12-06",
+    "ha_bacia": 8.59
+   },
+   {
+    "cod_imovel": "PR-4116901-23880A0FB11641BDBF7376256DCCC285",
+    "municipio": "Nova Esperança",
+    "area_ha": 7.8,
+    "m_fiscal": 0.39,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-12-09",
+    "ha_bacia": 7.8
+   },
+   {
+    "cod_imovel": "PR-4116901-DD8F6C81AEC84F02828EB8E0E8CDFD2C",
+    "municipio": "Nova Esperança",
+    "area_ha": 48.53,
+    "m_fiscal": 2.43,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2024-10-10",
+    "ha_bacia": 7.7
+   },
+   {
+    "cod_imovel": "PR-4116901-F9D95A14AB1A481E82CC53B069D82713",
+    "municipio": "Nova Esperança",
+    "area_ha": 6.62,
+    "m_fiscal": 0.33,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-03-02",
+    "ha_bacia": 6.63
+   },
+   {
+    "cod_imovel": "PR-4116901-9C3F9139A50D436DA6D69C6B581EB9D9",
+    "municipio": "Nova Esperança",
+    "area_ha": 13.82,
+    "m_fiscal": 0.69,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-17",
+    "ha_bacia": 6.18
+   },
+   {
+    "cod_imovel": "PR-4116901-18E345959B3B436A80BA7B1E6324A04D",
+    "municipio": "Nova Esperança",
+    "area_ha": 5.3,
+    "m_fiscal": 0.27,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-28",
+    "ha_bacia": 5.3
+   },
+   {
+    "cod_imovel": "PR-4116901-5B338E50B5CD4C89AC9D2B7E8C99667C",
+    "municipio": "Nova Esperança",
+    "area_ha": 5.65,
+    "m_fiscal": 0.28,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-15",
+    "ha_bacia": 4.91
+   },
+   {
+    "cod_imovel": "PR-4116901-485D857284F34507863129BD888D188B",
+    "municipio": "Nova Esperança",
+    "area_ha": 24.39,
+    "m_fiscal": 1.22,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-05-02",
+    "ha_bacia": 4.46
+   },
+   {
+    "cod_imovel": "PR-4120408-FCFC72FF1182415A96D35DCB785C7EBC",
+    "municipio": "Presidente Castelo Branco",
+    "area_ha": 48.4,
+    "m_fiscal": 2.42,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-07",
+    "ha_bacia": 4.43
+   },
+   {
+    "cod_imovel": "PR-4116901-06158E2CE6E04F779885E0529C25FB99",
+    "municipio": "Nova Esperança",
+    "area_ha": 3.2,
+    "m_fiscal": 0.16,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-04",
+    "ha_bacia": 3.2
+   },
+   {
+    "cod_imovel": "PR-4116901-A2F87F7037594B4F976E696E407B2174",
+    "municipio": "Nova Esperança",
+    "area_ha": 229.88,
+    "m_fiscal": 12.06,
+    "clas_mod": "10-20",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2014-08-06",
+    "ha_bacia": 3.17
+   },
+   {
+    "cod_imovel": "PR-4116901-AD5552285AFC4113896B8C4F6B3AF230",
+    "municipio": "Nova Esperança",
+    "area_ha": 3.11,
+    "m_fiscal": 0.16,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-09-21",
+    "ha_bacia": 3.11
+   },
+   {
+    "cod_imovel": "PR-4116901-D6B0142F87C8474996CBA239DBF25A2A",
+    "municipio": "Nova Esperança",
+    "area_ha": 3.0,
+    "m_fiscal": 0.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2018-12-29",
+    "ha_bacia": 3.0
+   },
+   {
+    "cod_imovel": "PR-4116901-46C1400F333C47B789723331709229EB",
+    "municipio": "Nova Esperança",
+    "area_ha": 3.0,
+    "m_fiscal": 0.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-09-21",
+    "ha_bacia": 2.99
+   },
+   {
+    "cod_imovel": "PR-4120408-52739B9EAE58463996E20ACE31478291",
+    "municipio": "Presidente Castelo Branco",
+    "area_ha": 243.24,
+    "m_fiscal": 12.16,
+    "clas_mod": "10-20",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-01-03",
+    "ha_bacia": 2.9
+   },
+   {
+    "cod_imovel": "PR-4116901-87C4BE7E1D36401083DD1E129E88B7AA",
+    "municipio": "Nova Esperança",
+    "area_ha": 9.71,
+    "m_fiscal": 0.49,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-05-12",
+    "ha_bacia": 2.8
+   },
+   {
+    "cod_imovel": "PR-4116901-7D9CF5DB2ACB40BCA3C3F5EF744349CA",
+    "municipio": "Nova Esperança",
+    "area_ha": 3.46,
+    "m_fiscal": 0.17,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-05-17",
+    "ha_bacia": 2.69
+   },
+   {
+    "cod_imovel": "PR-4116901-37369DBDA1AD4EA7A309A37632B3D526",
+    "municipio": "Nova Esperança",
+    "area_ha": 3.0,
+    "m_fiscal": 0.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-05-03",
+    "ha_bacia": 2.69
+   },
+   {
+    "cod_imovel": "PR-4116901-583E9053370946839BD4EBC242FD7DF2",
+    "municipio": "Nova Esperança",
+    "area_ha": 2.43,
+    "m_fiscal": 0.12,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-04-03",
+    "ha_bacia": 2.43
+   },
+   {
+    "cod_imovel": "PR-4116901-5A53187ABB1249D980D5D16D32CE105E",
+    "municipio": "Nova Esperança",
+    "area_ha": 12.14,
+    "m_fiscal": 0.61,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-23",
+    "ha_bacia": 2.42
+   },
+   {
+    "cod_imovel": "PR-4116901-6BC5B6F120954A2A815DCCC6A4517190",
+    "municipio": "Nova Esperança",
+    "area_ha": 2.41,
+    "m_fiscal": 0.12,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2021-05-28",
+    "ha_bacia": 2.35
+   },
+   {
+    "cod_imovel": "PR-4116901-B7FDC3652FD54D90BCDE952AB9CCB5B4",
+    "municipio": "Nova Esperança",
+    "area_ha": 2.15,
+    "m_fiscal": 0.11,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-05-12",
+    "ha_bacia": 2.15
+   },
+   {
+    "cod_imovel": "PR-4116901-B792F9D3F8D64BDAA50DD758B4A20225",
+    "municipio": "Nova Esperança",
+    "area_ha": 2.0,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-03-25",
+    "ha_bacia": 2.0
+   },
+   {
+    "cod_imovel": "PR-4116901-94ED8B1617EE4EBFA382CA0A7DF80AC4",
+    "municipio": "Nova Esperança",
+    "area_ha": 4.63,
+    "m_fiscal": 0.23,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-05",
+    "ha_bacia": 1.65
+   },
+   {
+    "cod_imovel": "PR-4116901-7B1282CC8B9A466DBB6196E794D32B67",
+    "municipio": "Nova Esperança",
+    "area_ha": 15.16,
+    "m_fiscal": 0.76,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2023-06-13",
+    "ha_bacia": 1.63
+   },
+   {
+    "cod_imovel": "PR-4116901-39C8692178034C40AC4F47437261349E",
+    "municipio": "Nova Esperança",
+    "area_ha": 8.2,
+    "m_fiscal": 0.41,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-12",
+    "ha_bacia": 1.61
+   },
+   {
+    "cod_imovel": "PR-4120408-7ACA47B8ABD740DE8DC1174521EA231B",
+    "municipio": "Presidente Castelo Branco",
+    "area_ha": 118.78,
+    "m_fiscal": 5.94,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-08-16",
+    "ha_bacia": 1.41
+   },
+   {
+    "cod_imovel": "PR-4120408-03F380109EC047BAB1611369715DCDCD",
+    "municipio": "Presidente Castelo Branco",
+    "area_ha": 48.41,
+    "m_fiscal": 2.42,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-04-17",
+    "ha_bacia": 1.14
+   },
+   {
+    "cod_imovel": "PR-4116901-65D35E4FD3374590BB1F2CA4369B4358",
+    "municipio": "Nova Esperança",
+    "area_ha": 3.0,
+    "m_fiscal": 0.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2020-09-14",
+    "ha_bacia": 0.85
+   },
+   {
+    "cod_imovel": "PR-4116901-CD3EAE8D1D9446479DEB91D748DB789C",
+    "municipio": "Nova Esperança",
+    "area_ha": 3.03,
+    "m_fiscal": 0.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2020-09-14",
+    "ha_bacia": 0.51
+   },
+   {
+    "cod_imovel": "PR-4116901-3E344C631EC94FEEAE48E84FDC8D2012",
+    "municipio": "Nova Esperança",
+    "area_ha": 12.75,
+    "m_fiscal": 0.64,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-29",
+    "ha_bacia": 0.5
+   },
+   {
+    "cod_imovel": "PR-4120408-2EE8479479FD45A081C77A398E54BAAE",
+    "municipio": "Presidente Castelo Branco",
+    "area_ha": 34.84,
+    "m_fiscal": 1.74,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+    "dat_criacao": "2026-05-24",
+    "ha_bacia": 0.39
+   },
+   {
+    "cod_imovel": "PR-4116901-3CF093C63B014F7B99A17D7B02B928E8",
+    "municipio": "Nova Esperança",
+    "area_ha": 0.21,
+    "m_fiscal": 0.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2020-09-14",
+    "ha_bacia": 0.21
+   },
+   {
+    "cod_imovel": "PR-4116901-9E22F06E6E754E14AB2B2B04A7ED495F",
+    "municipio": "Nova Esperança",
+    "area_ha": 6.04,
+    "m_fiscal": 0.3,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2020-05-11",
+    "ha_bacia": 0.16
+   },
+   {
+    "cod_imovel": "PR-4116901-9794470EC1AC4414A2881CAA1CC009F9",
+    "municipio": "Nova Esperança",
+    "area_ha": 3.03,
+    "m_fiscal": 0.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-12-08",
+    "ha_bacia": 0.13
+   },
+   {
+    "cod_imovel": "PR-4116901-867ECCC8827D4D7BA0D083E5A9DE3A8E",
+    "municipio": "Nova Esperança",
+    "area_ha": 8.52,
+    "m_fiscal": 0.43,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2026-07-31",
+    "ha_bacia": 0.12
+   },
+   {
+    "cod_imovel": "PR-4120408-085DE1373B354647A181DF2210EA3298",
+    "municipio": "Presidente Castelo Branco",
+    "area_ha": 38.28,
+    "m_fiscal": 1.92,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-25",
+    "ha_bacia": 0.12
+   },
+   {
+    "cod_imovel": "PR-4116901-AD66A87D9BD544AF8D645131FCCB8D07",
+    "municipio": "Nova Esperança",
+    "area_ha": 3.08,
+    "m_fiscal": 0.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2021-06-30",
+    "ha_bacia": 0.1
+   },
+   {
+    "cod_imovel": "PR-4116901-6FE09384F51E4EEC83F5C8F504695CF9",
+    "municipio": "Nova Esperança",
+    "area_ha": 11.97,
+    "m_fiscal": 0.6,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-07",
+    "ha_bacia": 0.1
+   },
+   {
+    "cod_imovel": "PR-4116901-FE26075109614DE2B03F66906FB7802F",
+    "municipio": "Nova Esperança",
+    "area_ha": 2.03,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-05-08",
+    "ha_bacia": 0.04
+   },
+   {
+    "cod_imovel": "PR-4116901-22E0C23D97B14B7F830036E80A86DE08",
+    "municipio": "Nova Esperança",
+    "area_ha": 9.55,
+    "m_fiscal": 0.48,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-05-17",
+    "ha_bacia": 0.03
+   },
+   {
+    "cod_imovel": "PR-4116901-F382F346518A4DCF974D8C5B1CDE8FB1",
+    "municipio": "Nova Esperança",
+    "area_ha": 24.28,
+    "m_fiscal": 1.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2019-10-29",
+    "ha_bacia": 0.02
+   }
+  ],
+  "fonte": "SICAR/Serviço Florestal Brasileiro, Cadastro Ambiental Rural, imóveis ativos (WFS sicar_imoveis_pr, baixado em 14/10/2026); dado público declaratório, sem CPF ou nome; tratamento IDR-Paraná",
+  "nota": "CAR é autodeclaratório (não é cadastro fundiário). Imóveis ativos no SICAR; área declarada é a do imóvel inteiro, 'na bacia' é a parte dentro do perímetro. Sobreposições entre imóveis são contadas uma vez na área coberta."
  },
  "hidrografia": {
   "km": 14.93,
@@ -247,7 +953,7 @@
  "equipamentos_suas": {},
  "conectividade": {
   "torres_n": 1,
-  "sem_cobertura_ha": 55.26
+  "sem_cobertura_ha": 55.28
  },
  "faxinais_n": 0,
  "escoamento": {
@@ -430,7 +1136,59 @@
    "vlr_vazao_capt_lanc_mai",
    "vlr_vazao_diluicao_mai",
    "qtd_hora_dia_jun"
-  ]
+  ],
+  "por_tipo_detalhe": [
+   {
+    "tipo": "Captação subterrânea (Poço tubular)",
+    "n": 8,
+    "deferidas": 6,
+    "vazao_total_m3h": 27.66,
+    "finalidades": {
+     "Sanitário (consumo humano + limpeza)": 8,
+     "Processo fabril": 4,
+     "Combate a incêndio": 3
+    }
+   },
+   {
+    "tipo": "Outros tipos (menos de 3 cada)",
+    "n": 3,
+    "deferidas": 2,
+    "vazao_total_m3h": 200.0,
+    "finalidades": {}
+   }
+  ],
+  "por_atividade": [
+   {
+    "atividade": "Sanitário (consumo humano + limpeza)",
+    "n": 8,
+    "deferidas": 6,
+    "vazao_total_m3h": 27.66
+   },
+   {
+    "atividade": "Processo fabril",
+    "n": 4,
+    "deferidas": 3,
+    "vazao_total_m3h": 11.76
+   },
+   {
+    "atividade": "Combate a incêndio",
+    "n": 3,
+    "deferidas": 2,
+    "vazao_total_m3h": 6.76
+   }
+  ],
+  "por_cnae": {
+   "Outras (categorias com menos de 3)": 8
+  },
+  "por_situacao": {
+   "DEFERIDA": 8,
+   "Outras (categorias com menos de 3)": 3
+  },
+  "por_corpo_hidrico": {
+   "Outras (categorias com menos de 3)": 3
+  },
+  "vazao_total_m3h": 227.66,
+  "nota_vazao": "maior vazão mensal declarada em cada outorga DEFERIDA, em m³/h (unidade do SIGARH). O total geral soma só as captações (superficiais e subterrâneas); lançamentos de efluentes ficam na linha do próprio tipo. Por atividade, uma outorga com várias finalidades entra em cada uma, então as linhas não devem ser somadas."
  },
  "licencas_ambientais": {
   "n": 149,
@@ -460,6 +1218,153 @@
    "Indústria de produtos alimentares e bebidas": 3,
    "Outras (categorias com menos de 3)": 14
   },
+  "por_grupo_detalhe": [
+   {
+    "grupo": "Industrial",
+    "n": 44,
+    "vigentes": 13,
+    "atividades": {
+     "Alimentos": 14,
+     "Ind. química": 9,
+     "Industrias diversas": 7,
+     "Ind. da madeira": 4,
+     "Beneficiamento de minerais não metálicos": 4
+    }
+   },
+   {
+    "grupo": "Comércio e Serviço",
+    "n": 41,
+    "vigentes": 13,
+    "atividades": {
+     "Manutenção e reparação de veículos automotores de pequeno, médio e grande porte - exceto veículos pesados": 7,
+     "Comércio de peças e acessórios para veículos automotores": 6,
+     "Posto de combustíveis para veículos automotores": 6,
+     "Outros empreendimentos de prestação de serviços": 4,
+     "Comércio atacadista não especificado anteriormente": 4,
+     "Comércio varejista de produtos novos não especificados anteriormente e de produtos usados": 3
+    }
+   },
+   {
+    "grupo": "Empreedimentos comerciais e de serviços",
+    "n": 19,
+    "vigentes": 0,
+    "atividades": {
+     "Outros empreendimentos de prestação de serviços": 15,
+     "Outras (categorias com menos de 3)": 4
+    }
+   },
+   {
+    "grupo": "Empreendimentos imobiliários",
+    "n": 8,
+    "vigentes": 0,
+    "atividades": {
+     "Parcelamento do solo urbano para fins residenciais": 5,
+     "Conjuntos habitacionais": 3
+    }
+   },
+   {
+    "grupo": "Indústrias diversas",
+    "n": 7,
+    "vigentes": 0,
+    "atividades": {
+     "Outras (categorias com menos de 3)": 7
+    }
+   },
+   {
+    "grupo": "Beneficiamento de produtos agrícolas",
+    "n": 4,
+    "vigentes": 0,
+    "atividades": {
+     "Beneficiamento de grãos armazen., torref, depósito, moinho de trigo, sementes": 4
+    }
+   },
+   {
+    "grupo": "Beneficiamento de minerais não metálicos",
+    "n": 3,
+    "vigentes": 0,
+    "atividades": {
+     "Outras (categorias com menos de 3)": 3
+    }
+   },
+   {
+    "grupo": "Indústria de produtos alimentares e bebidas",
+    "n": 3,
+    "vigentes": 0,
+    "atividades": {
+     "Outras (categorias com menos de 3)": 3
+    }
+   },
+   {
+    "grupo": "Indústria química",
+    "n": 3,
+    "vigentes": 0,
+    "atividades": {
+     "Fabricação de tintas, esmaltes, lacas, vernizes e impermeabilizantes": 3
+    }
+   },
+   {
+    "grupo": "Indústria têxtil, de vestuário, calçados e artefatos de tecidos",
+    "n": 3,
+    "vigentes": 0,
+    "atividades": {
+     "Outras (categorias com menos de 3)": 3
+    }
+   },
+   {
+    "grupo": "Outros grupos (menos de 3 cada)",
+    "n": 14,
+    "vigentes": 2,
+    "atividades": {}
+   }
+  ],
+  "por_modalidade_detalhe": [
+   {
+    "modalidade": "Dispensa de Licenciamento Ambiental Estadual",
+    "n": 66,
+    "vigentes": 22
+   },
+   {
+    "modalidade": "Licença Prévia",
+    "n": 24,
+    "vigentes": 0
+   },
+   {
+    "modalidade": "Renovação de Licença de Operação",
+    "n": 13,
+    "vigentes": 2
+   },
+   {
+    "modalidade": "Licença de Operação",
+    "n": 9,
+    "vigentes": 1
+   },
+   {
+    "modalidade": "Autorização Ambiental",
+    "n": 8,
+    "vigentes": 1
+   },
+   {
+    "modalidade": "Declaração de Inexigibilidade de Licenciamento Ambiental",
+    "n": 7,
+    "vigentes": 0
+   },
+   {
+    "modalidade": "Licença de Instalação",
+    "n": 7,
+    "vigentes": 1
+   },
+   {
+    "modalidade": "Licença de Operação de Regularização",
+    "n": 5,
+    "vigentes": 0
+   },
+   {
+    "modalidade": "Licença Ambiental Simplificada",
+    "n": 4,
+    "vigentes": 1
+   }
+  ],
+  "nota_vigencia": "vigente = data de validade igual ou posterior à data do levantamento; dispensas e declarações em geral não têm validade.",
   "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
  },
  "estacoes_qualidade_agua": {
@@ -724,6 +1629,131 @@
   },
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
+ "infohidro": {
+  "sia": "SIA-158",
+  "area_km2": 32.49,
+  "erosao_pct": {
+   "erodibilidade": {
+    "Baixa": 0.9,
+    "Média": 96.9,
+    "Área Urbana": 2.2
+   },
+   "vulnerabilidade": {
+    "Alta": 48.2,
+    "Baixa": 6.6,
+    "Moderada": 23.5,
+    "Muito alta": 15.8,
+    "Muito baixa": 1,
+    "Área Urbana e Corpos Hídricos": 5
+   },
+   "susceptibilidade": {
+    "Alta": 23.4,
+    "Baixa": 12.9,
+    "Moderada": 59.5,
+    "Muito alta": 0.5,
+    "Muito baixa": 0.2,
+    "Área Urbana e Corpos Hídricos": 3.6
+   }
+  },
+  "agrotoxico": {
+   "total_t_ano": 7.67,
+   "t_km2_ano": 0.24,
+   "lavoura_temporaria_t": 7.58,
+   "lavoura_perene_t": 0.01,
+   "pastagem_t": 0.08,
+   "silvicultura_t": 0.0
+  },
+  "cargas_kg_dia": {
+   "N_total": 52.15,
+   "P_total": 5.52,
+   "DBO": 132.15,
+   "DBO_difusa": 48.24
+  },
+  "uso_mapbiomas": {
+   "ano_ini": 1985,
+   "ano_fim": 2022,
+   "por_classe": {
+    "Cana": {
+     "ha_ini": 16.38,
+     "ha_fim": 1187.46,
+     "var_ha": 1171.08
+    },
+    "Mosaico de Agricultura e Pastagem": {
+     "ha_ini": 795.69,
+     "ha_fim": 572.04,
+     "var_ha": -223.65
+    },
+    "Soja": {
+     "ha_ini": 12.06,
+     "ha_fim": 191.7,
+     "var_ha": 179.64
+    },
+    "Formação Florestal": {
+     "ha_ini": 239.04,
+     "ha_fim": 179.37,
+     "var_ha": -59.67
+    },
+    "Área Urbanizada": {
+     "ha_ini": 6.57,
+     "ha_fim": 107.64,
+     "var_ha": 101.07
+    },
+    "Pastagem": {
+     "ha_ini": 1211.4,
+     "ha_fim": 85.23,
+     "var_ha": -1126.17
+    },
+    "Silvicultura": {
+     "ha_ini": 8.55,
+     "ha_fim": 80.91,
+     "var_ha": 72.36
+    },
+    "Outras Lavouras Temporárias": {
+     "ha_ini": 116.37,
+     "ha_fim": 61.56,
+     "var_ha": -54.81
+    },
+    "Café (beta)": {
+     "ha_ini": 81.18,
+     "ha_fim": 26.01,
+     "var_ha": -55.17
+    },
+    "Outras Áreas não Vegetadas": {
+     "ha_ini": 17.55,
+     "ha_fim": 10.89,
+     "var_ha": -6.66
+    },
+    "Campo Alagado e Área Pantanosa": {
+     "ha_ini": 1.71,
+     "ha_fim": 2.79,
+     "var_ha": 1.08
+    },
+    "Outras Lavouras Perenes": {
+     "ha_ini": 0.0,
+     "ha_fim": 1.26,
+     "var_ha": 1.26
+    },
+    "Rio, Lago e Oceano": {
+     "ha_ini": 1.26,
+     "ha_fim": 0.9,
+     "var_ha": -0.36
+    }
+   }
+  },
+  "fontes_indicadores": {
+   "erosão": {
+    "fonte": "Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA)",
+    "data_dado": "30/11/2020"
+   },
+   "agrotóxico": {
+    "fonte": "Agência de Defesa  Agropecuária do Paraná (ADAPAR)",
+    "data_dado": "01/05/2020"
+   }
+  },
+  "coletado_em": "2026-12-01",
+  "fonte": "InfoHidro (SIMEPAR/Sanepar/IAT), infohidro.simepar.br, área de contribuição do manancial (SIA); coleta única em 2026-12-01; tratamento IDR-Paraná",
+  "nota": "Valores calculados pelo InfoHidro para a área de contribuição do manancial, que pode diferir do perímetro do PSH. Uso do solo nas classes MapBiomas da série publicada no InfoHidro. O indicador de rebanho bovino do InfoHidro foi omitido por inconsistência nos campos."
  },
  "sisagua": {
   "captacoes": [
@@ -2446,6 +3476,14 @@
    "arquivo": "figuras/07_pressoes.png",
    "legenda": "Uso antrópico dentro da APP mínima (30 m dos cursos d'água e 50 m das nascentes; uso IAT 2012-2016 x rede IAT 2020), pontos de outorga/cadastro de uso de água (SIGARH/IAT, GeoPR) e pontos onde caminhos de enxurrada com mais de 5 ha a montante cruzam estradas (modelo D8 sobre MDE ALOS; conferir em campo)."
   },
+  "08_outorgas": {
+   "arquivo": "figuras/08_outorgas.png",
+   "legenda": "Outorgas e cadastros de uso de recursos hídricos por tipo de interferência; símbolo cheio para situação deferida e vazado para as demais (IAT, SIGARH/GeoPR; tratamento IDR-Paraná)."
+  },
+  "08b_licencas": {
+   "arquivo": "figuras/08b_licencas.png",
+   "legenda": "Licenças ambientais emitidas pelo IAT (SIA/SGA) por grupo de atividade; símbolo cheio para licença vigente e vazado para vencida ou sem data de validade (IAT, GeoPR; tratamento IDR-Paraná)."
+  },
   "08_infraestrutura": {
    "arquivo": "figuras/08_infraestrutura.png",
    "legenda": "Malha viária (OpenStreetMap; rodovias DNIT/DER-PR), rede de distribuição de média tensão (ANEEL BDGD COPEL-DIS) e linhas de transmissão (EPE); tratamento IDR-Paraná."
@@ -2453,6 +3491,10 @@
   "09_escoamento": {
    "arquivo": "figuras/09_escoamento.png",
    "legenda": "Caminhos de escoamento superficial calculados pelo relevo (D8, WhiteboxTools) sobre o MDE ALOS PALSAR 12,5 m reamostrado a 30 m; espessura proporcional à área drenada a montante. Modelo, não laudo: não considera bueiros, terraços nem drenagem de estrada."
+  },
+  "g20_mapbiomas_infohidro": {
+   "arquivo": "figuras/g20_mapbiomas_infohidro.png",
+   "legenda": "Área por classe MapBiomas na área de contribuição do manancial em 1985 e 2022, conforme a série publicada no InfoHidro (SIMEPAR); tratamento IDR-Paraná."
   },
   "g01_uso_solo": {
    "arquivo": "figuras/g01_uso_solo.png",
@@ -2469,6 +3511,14 @@
   "g04_altimetria": {
    "arquivo": "figuras/g04_altimetria.png",
    "legenda": "Área por faixa de 100 m (MDE ALOS PALSAR 12,5 m)."
+  },
+  "g21_licencas": {
+   "arquivo": "figuras/g21_licencas.png",
+   "legenda": "Licenças ambientais do IAT com ponto dentro do perímetro, por grupo de atividade (IAT, SIA/SGA, GeoPR; tratamento IDR-Paraná)."
+  },
+  "g19_outorgas": {
+   "arquivo": "figuras/g19_outorgas.png",
+   "legenda": "Registros de outorga ou cadastro de uso de água por finalidade declarada; uma outorga pode ter mais de uma (IAT, SIGARH/GeoPR; tratamento IDR-Paraná)."
   },
   "g05_app": {
    "arquivo": "figuras/g05_app.png",

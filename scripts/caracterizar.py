@@ -220,16 +220,25 @@ def coletar_camadas(s, per, per_geom, D, L, total, cache, sem_api):
     piv = clip_polys(lay("pivos"), per)
     piv = piv[piv.geom_type.isin(["Polygon", "MultiPolygon"])] if len(piv) else piv
     D["pivos"] = {"n": int(len(piv)), "area_ha": r2(piv["ha_bacia"].sum()) if len(piv) else 0}
-    # CAR (grid fatiado: polígonos partidos na borda das células de 0,25°; contagem é aproximada)
+    # CAR: imóveis ativos da base federal (SICAR), geometria completa; um imóvel pode vir partido nas divisas das áreas
     car = clip_polys(lay("car"), per)
     if len(car):
         cu = car.to_crs(CRS_UTM)
         uni = lambda g: float(g.geometry.union_all().area / 1e4) if len(g) else 0.0  # imóveis se sobrepõem: união, não soma
-        D["car"] = {"n_poligonos": int(len(car)), "area_dentro_bacia_ha": r2(uni(cu)),
+        im = car.groupby("cod_imovel").agg(municipio=("municipio", "first"), area_ha=("area_ha", "first"), m_fiscal=("m_fiscal", "first"),
+                                           clas_mod=("clas_mod", "first"), tipo_imovel=("tipo_imovel", "first"), condicao=("condicao", "first"),
+                                           dat_criacao=("dat_criacao", "first"), ha_bacia=("ha_bacia", "sum")).reset_index()
+        im = im[im["ha_bacia"] >= 0.01].sort_values("ha_bacia", ascending=False)
+        D["car"] = {"n_imoveis": int(len(im)), "area_declarada_ha": r2(im["area_ha"].sum()), "area_dentro_bacia_ha": r2(uni(cu)),
                     "pct_bacia_coberta": r2(min(100.0, 100 * uni(cu) / total)),
-                    "por_modulos_fiscais": {k: {"n": int((cu.clas_mod == k).sum()), "ha_na_bacia": r2(uni(cu[cu.clas_mod == k]))}
+                    "por_modulos_fiscais": {k: {"n": int((im.clas_mod == k).sum()), "ha_na_bacia": r2(uni(cu[cu.clas_mod == k]))}
                                             for k in ["0-4", "4-10", "10-20", "20-50", ">50"]},
-                    "nota": "Contagem de polígonos do CAR (SICAR/SFB) recortados por célula de 0,25° no tratamento IDR-Paraná; imóveis que cruzam a borda das células de 0,25° aparecem partidos."}
+                    "por_condicao": {str(k): int(v) for k, v in im["condicao"].value_counts().items()},
+                    "por_tipo": {str(k): int(v) for k, v in im["tipo_imovel"].value_counts().items()},
+                    "imoveis": [{k: (r2(v) if isinstance(v, float) else v) for k, v in r.items()} for r in im.to_dict("records")],
+                    "fonte": MAN["car"]["fonte"],
+                    "nota": "CAR é autodeclaratório (não é cadastro fundiário). Imóveis ativos no SICAR; área declarada é a do imóvel inteiro, "
+                            "'na bacia' é a parte dentro do perímetro. Sobreposições entre imóveis são contadas uma vez na área coberta."}
     hid = lin("hidrografia")
     D["hidrografia"] = {"km": r2(km(hid)), "densidade_drenagem_km_km2": r2(km(hid) / (total / 100)),
                         "por_strahler": {str(int(k)): r2(km(v)) for k, v in hid.groupby("nustrahler")} if len(hid) else {},
@@ -294,7 +303,7 @@ def coletar_camadas(s, per, per_geom, D, L, total, cache, sem_api):
             D["outorgas_sigarh"] = {"n": int(len(sg)), "por_tipo": agrupa_pequenas(sg[ct].value_counts().to_dict()) if ct else {},
                                     "por_documento": agrupa_pequenas(sg[cd].value_counts().to_dict()) if cd else {},
                                     "por_uso": agrupa_pequenas(fin[fin != ""].value_counts().to_dict()), "nota_uso": "uma outorga pode ter mais de uma finalidade",
-                                    "campos_fonte": list(sg.columns)[:40]}
+                                    "campos_fonte": list(sg.columns)[:40], **outorgas_detalhe(sg)}
             L["sigarh"] = sg
         geopr_extras(cache, per, per_geom, D, L)
 
@@ -307,6 +316,7 @@ def geopr_extras(cache, per, per_geom, D, L):
         val = pd.to_datetime(pd.to_numeric(lc["dt_validade"], errors="coerce"), unit="ms", errors="coerce") if "dt_validade" in lc.columns else pd.Series(dtype="datetime64[ns]")
         D["licencas_ambientais"] = {"n": int(len(lc)), "vigentes": int((val >= pd.Timestamp(HOJE)).sum()) if len(val) else None,
                                     "por_modalidade": vc("desc_modalidade"), "por_atividade": vc("desc_grupo_atividade"),
+                                    **licencas_detalhe(lc, val >= pd.Timestamp(HOJE) if len(val) else pd.Series(False, index=lc.index)),
                                     "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"}
         L["licencas"] = lc
     else:
@@ -328,6 +338,58 @@ def geopr_extras(cache, per, per_geom, D, L):
                 g[campo] = [f"{h} {n}" if h and h not in ("Não definida", "") else n for h, n in zip(g["hierarquia"], g[campo])]
             D[chave] = {"classes": pct_table(g.groupby(g[campo].fillna("n.d."))["ha_bacia"].sum().to_dict(), D["identificacao"]["area_ha"]), "fonte": fonte}
             L[chave] = g
+
+
+MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+
+
+def sigarh_vazao(sg):
+    """Maior vazão mensal de captação/lançamento declarada (m³/h, unidade do SIGARH)."""
+    cs = [f"vlr_vazao_capt_lanc_{m}" for m in MESES if f"vlr_vazao_capt_lanc_{m}" in sg.columns]
+    return sg[cs].apply(pd.to_numeric, errors="coerce").max(axis=1) if cs else pd.Series(float("nan"), index=sg.index)
+
+
+def licencas_detalhe(lc, vig):
+    """Licenças por grupo de atividade e por modalidade, com vigentes e as atividades específicas mais comuns. Sem razão social nem protocolo."""
+    s = lc.assign(vig=vig.values, grupo=lc.get("desc_grupo_atividade", pd.Series(index=lc.index, dtype=str)).fillna("Não informado"),
+                  mod=lc.get("desc_modalidade", pd.Series(index=lc.index, dtype=str)).fillna("Não informada"))
+    grupos, outros = [], []
+    for k, g in s.groupby("grupo"):
+        (grupos if len(g) >= MIN_AGREG else outros).append({"grupo": k, "n": int(len(g)), "vigentes": int(g["vig"].sum()),
+            "atividades": agrupa_pequenas(g["desc_atividade"].dropna().value_counts().head(6).to_dict()) if "desc_atividade" in g and len(g) >= MIN_AGREG else {}})
+    grupos = sorted(grupos, key=lambda x: -x["n"])
+    if outros: grupos.append({"grupo": "Outros grupos (menos de 3 cada)", "n": sum(x["n"] for x in outros), "vigentes": sum(x["vigentes"] for x in outros), "atividades": {}})
+    mods = sorted([{"modalidade": k, "n": int(len(g)), "vigentes": int(g["vig"].sum())} for k, g in s.groupby("mod") if len(g) >= MIN_AGREG], key=lambda x: -x["n"])
+    return {"por_grupo_detalhe": grupos, "por_modalidade_detalhe": mods,
+            "nota_vigencia": "vigente = data de validade igual ou posterior à data do levantamento; dispensas e declarações em geral não têm validade."}
+
+
+def outorgas_detalhe(sg):
+    """Outorgas SIGARH por tipo de interferência e por atividade (finalidade e CNAE), com situação e vazão. Sem requerente nem empreendimento."""
+    if "nm_tipo_interferencia" not in sg.columns:
+        return {}
+    s = sg.assign(vazao=sigarh_vazao(sg), tipo=sg["nm_tipo_interferencia"].fillna("Não informado"),
+                  vigente=sg.get("st_portaria", pd.Series(index=sg.index, dtype=str)).eq("DEFERIDA"))
+    tipos = []
+    for t, g in s.groupby("tipo"):
+        fin = g["desc_finalidades"].dropna().astype(str).str.split(",").explode().str.strip() if "desc_finalidades" in g else pd.Series(dtype=str)
+        tipos.append({"tipo": t, "n": int(len(g)), "deferidas": int(g["vigente"].sum()), "vazao_total_m3h": r2(g.loc[g["vigente"], "vazao"].sum()),
+                      "finalidades": agrupa_pequenas(fin[fin != ""].value_counts().to_dict()) if len(g) >= MIN_AGREG else {}})
+    tipos = sorted(tipos, key=lambda x: -x["n"])
+    peq = [x for x in tipos if x["n"] < MIN_AGREG]
+    tipos = [x for x in tipos if x["n"] >= MIN_AGREG] + ([{"tipo": "Outros tipos (menos de 3 cada)", "n": sum(x["n"] for x in peq), "deferidas": sum(x["deferidas"] for x in peq),
+                                                           "vazao_total_m3h": r2(sum(x["vazao_total_m3h"] or 0 for x in peq)), "finalidades": {}}] if peq else [])
+    fin = s[s["desc_finalidades"].notna()].assign(f=lambda x: x["desc_finalidades"].astype(str).str.split(",")).explode("f") if "desc_finalidades" in s else s.assign(f="")
+    fin["f"] = fin["f"].str.strip()
+    fin = fin[fin["f"].notna() & (fin["f"] != "") & (fin["f"] != "None")]
+    atv = [{"atividade": k, "n": int(len(g)), "deferidas": int(g["vigente"].sum()), "vazao_total_m3h": r2(g.loc[g["vigente"], "vazao"].sum())} for k, g in fin.groupby("f") if len(g) >= MIN_AGREG]
+    return {"por_tipo_detalhe": tipos,
+            "por_atividade": sorted(atv, key=lambda x: -x["n"]),
+            "por_cnae": agrupa_pequenas(sg["nm_cnae"].dropna().value_counts().head(12).to_dict()) if "nm_cnae" in sg else {},
+            "por_situacao": agrupa_pequenas(sg["st_portaria"].dropna().value_counts().to_dict()) if "st_portaria" in sg else {},
+            "por_corpo_hidrico": agrupa_pequenas(sg["nm_tipo_corpo_hidrico"].dropna().value_counts().to_dict()) if "nm_tipo_corpo_hidrico" in sg else {},
+            "vazao_total_m3h": r2(s.loc[s["vigente"] & s["tipo"].str.startswith("Captação"), "vazao"].sum()),
+            "nota_vazao": "maior vazão mensal declarada em cada outorga DEFERIDA, em m³/h (unidade do SIGARH). O total geral soma só as captações (superficiais e subterrâneas); lançamentos de efluentes ficam na linha do próprio tipo. Por atividade, uma outorga com várias finalidades entra em cada uma, então as linhas não devem ser somadas."}
 
 
 def agrupa_pequenas(d):
@@ -479,6 +541,45 @@ def sisagua(ID, per_geom, D):
                              "SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna).")}
 
 
+IH_F = REPO / "fontes" / "infohidro_psh.json"  # coleta única no InfoHidro (SIMEPAR), 2026-12-01; sem atualização automática
+
+
+def infohidro(ID):
+    """Indicadores do InfoHidro para a área de contribuição do manancial (SIA) correspondente à bacia do PSH."""
+    if not IH_F.exists():
+        return None
+    d = json.loads(IH_F.read_text(encoding="utf-8"))
+    cod = d["sia_por_bacia"].get(ID["slug"].split("-")[0])
+    if not cod:
+        return None
+    sia = f"SIA-{cod}"
+    r2 = lambda x, _r=globals()["r2"]: None if x is None else _r(x)  # campo ausente numa nova coleta não derruba a bacia
+    one = lambda k, campo: next((x.get(campo) for x in d["global"].get(k, []) if x.get("sia") == sia), None)
+    ag, car, ero = one("/indicadoragrotoxico", "indagrotoxico") or {}, one("/indicadorcarga", "indcarga") or {}, next((x for x in d["global"].get("/erosao", []) if x.get("sia") == sia), {})
+    nomes = {c["classid"]: re.sub(r"^[\d.\s]+", "", c["description"]).strip() for c in d["global"].get("landuse_classes", [])}
+    evo = d["por_sia"].get(sia, {}).get("evolution") or []
+    anos = sorted({e["year"] for e in evo})
+    uso = {}
+    if anos:
+        a0, a1 = anos[0], anos[-1]
+        for e in evo:
+            if e["year"] in (a0, a1):
+                uso.setdefault(nomes.get(e["classid"], e["classid"]), {"ha_ini": 0.0, "ha_fim": 0.0})["ha_ini" if e["year"] == a0 else "ha_fim"] += e.get("hectare") or 0.0
+        uso = {k: {"ha_ini": r2(v["ha_ini"]), "ha_fim": r2(v["ha_fim"]), "var_ha": r2(v["ha_fim"] - v["ha_ini"])} for k, v in sorted(uso.items(), key=lambda kv: -kv[1]["ha_fim"])}
+    meta = {x.get("descricao"): x.get("params", {}) for x in d["global"].get("/indicador", [])}
+    return {"sia": sia, "area_km2": r2(ag.get("AREA_km2")),
+            "erosao_pct": {k: ero.get(k) for k in ("erodibilidade", "vulnerabilidade", "susceptibilidade") if ero.get(k)},
+            "agrotoxico": {"total_t_ano": r2(ag.get("TOTAL_ton")), "t_km2_ano": r2(ag.get("TOTAL_ton_km2")), "lavoura_temporaria_t": r2(ag.get("AGRIC_ANUAL_ton")),
+                           "lavoura_perene_t": r2(ag.get("AGRI_PERENE_ton")), "pastagem_t": r2(ag.get("PASTAGEM_ton")), "silvicultura_t": r2(ag.get("SILVICULTURA_ton"))} if ag else {},
+            "cargas_kg_dia": {"N_total": r2(car.get("NT_kg_dia")), "P_total": r2(car.get("PT_kg_dia")), "DBO": r2(car.get("DBO_kg_dia")),
+                              "DBO_difusa": r2(one("/estimativas_cargas_dbo", "dboDifusa"))} if car else {},
+            "uso_mapbiomas": {"ano_ini": anos[0] if anos else None, "ano_fim": anos[-1] if anos else None, "por_classe": uso},
+            "fontes_indicadores": {"erosão": meta.get("ERODIBILIDADE (area em km²)"), "agrotóxico": meta.get("AGROTOXICO (volume comercializado em t/ano)")},
+            "coletado_em": d["coletado_em"][:10],
+            "fonte": "InfoHidro (SIMEPAR/Sanepar/IAT), infohidro.simepar.br, área de contribuição do manancial (SIA); coleta única em " + d["coletado_em"][:10] + "; tratamento IDR-Paraná",
+            "nota": "Valores calculados pelo InfoHidro para a área de contribuição do manancial, que pode diferir do perímetro do PSH. Uso do solo nas classes MapBiomas da série publicada no InfoHidro. O indicador de rebanho bovino do InfoHidro foi omitido por inconsistência nos campos."}
+
+
 def vbp_produtos(ID):
     """VBP por produto (SEAB/DERAL) do último ano, somando os municípios inteiros que tocam a área; top por município."""
     arqs = sorted((GH / "vbp-parana" / "dashboard" / "public" / "data").glob("detailed_municipio_*.json"))
@@ -608,6 +709,7 @@ def coletar(area, out, sem_api):
     coletar_privados(per_geom, D, total)
     D["municipios_area"] = resumo_municipios(ID)
     D["vbp_produtos"] = vbp_produtos(ID)
+    D["infohidro"] = infohidro(ID)
     sisagua(ID, per_geom, D)
     D["municipio"] = contexto_municipal(ID["CodIBGE"], ID["NomeMunicipio"], cache, sem_api)
     D["clima"] = clima(ID, cache) if not sem_api else {}

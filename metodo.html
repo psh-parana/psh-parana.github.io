@@ -18,7 +18,12 @@
     <p>Áreas prioritárias do PSH (shapefiles IDR-Paraná/IAT, out.-nov. 2026): 27 bacias de manancial, 4 bacias de alta demanda hídrica, Noroeste Expandido (116 municípios e proposição de 136 municípios) e Grandes Bacias Prioritárias. As bacias têm pré-diagnóstico completo; os recortes regionais têm painel agregado por município.</p>
     <h2>Recorte das camadas</h2>
     <ul>
-      <li>Bases oficiais tratadas pelo IDR-Paraná (municípios IBGE, UCs, terras indígenas, quilombolas, faxinais, assentamentos, pivôs, rodovias, ferrovias, estradas OSM, rede de distribuição e transmissão, usinas, subestações, armazéns, CEASAs, equipamentos SUAS, ADAPAR, conectividade, GD solar, ottobacias, CAR SICAR/SFB) recortadas pela união das áreas. O CAR entra só agregado por bacia, sem polígono de imóvel.</li>
+      <li>Bases oficiais tratadas pelo IDR-Paraná (municípios IBGE, UCs, terras indígenas, quilombolas, faxinais, assentamentos, pivôs, rodovias, ferrovias, estradas OSM, rede de distribuição e transmissão, usinas, subestações, armazéns, CEASAs, equipamentos SUAS, ADAPAR, conectividade, GD solar, ottobacias) recortadas pela união das áreas.</li>
+      <li>CAR: imóveis ativos da base federal do SICAR (Serviço Florestal Brasileiro, WFS público sicar_imoveis_pr), com divisa e atributos públicos (código do imóvel, área declarada, módulos fiscais, condição da análise, data de inscrição). O SICAR não publica CPF nem nome. O CAR é autodeclaratório e não é cadastro fundiário.</li>
+      <li>Outorgas: SIGARH (IAT, GeoPR) descrito por tipo de interferência, finalidade, situação da portaria e vazão (m³/h, maior vazão mensal declarada; só as deferidas entram na soma). Requerente e empreendimento ficam fora.</li>
+      <li>Licenças ambientais: IAT (SIA/SGA, GeoPR) por grupo de atividade, atividade e modalidade, com vigência pela data de validade. Razão social e protocolo ficam fora.</li>
+      <li>InfoHidro (SIMEPAR): para as 27 bacias de manancial, indicadores da área de contribuição do manancial (cargas potenciais de DBO, N e P; agrotóxico estimado; erosão EMBRAPA; uso e cobertura MapBiomas 1985 e 2022). Coleta única em 01/12/2026, guardada em fontes/infohidro_psh.json, sem atualização automática.</li>
+      <li>Painéis regionais por município: Noroeste 116 e 136, Grandes Bacias, municípios das bacias de manancial (32) e municípios das bacias de alta demanda (26).</li>
       <li>Bases estaduais por bacia: uso e cobertura da terra IAT 2012-2016 (nível II), rede hidrográfica ottocodificada IAT 2020, solos EMBRAPA/IAPAR 1:250.000. Nascentes derivadas do início dos trechos de 1ª ordem; APP mínima de 30 m dos cursos d'água e 50 m das nascentes (Lei 12.651/2012).</li>
       <li>Relevo: MDE ALOS PALSAR 12,5 m. Declividade e faixas de altitude a 25 m (sieve de 0,5 ha), curvas de 20 m, e modelo de escoamento D8 a 30 m (WhiteboxTools): caminhos da enxurrada, estradas cortando a enxurrada (mais de 5 ha a montante) e depressões. É um modelo pelo relevo, não um laudo.</li>
       <li>Água para consumo humano: Vigiagua/SISAGUA (Ministério da Saúde, dados abertos). Captações de sistemas públicos com vazão, operador, outorga e população abastecida; formas de abastecimento (sistema público, solução coletiva e individual) e amostras de vigilância fora do padrão da Portaria GM/MS 888/2021, somadas por município. Soluções individuais e coletivas entram só agregadas.</li>
@@ -29,13 +34,14 @@
     <h2>Pré-diagnóstico</h2>
     <p>Gerado pelo mesmo pipeline usado na caracterização da bacia do Ribeirão Araras (Paranavaí), generalizado para vários municípios: identificação e morfometria, meio físico, clima (estação IDR-Paraná, ERA5-Land, BR-DWGD), uso da terra e APP, escoamento, estrutura fundiária, produção e sociedade, infraestrutura e contexto municipal (IBGE SIDRA, SEAB/DERAL, Novo CAGED, SIPT). O levantamento em fontes abertas (OSINT) registra cada fato com referência e data; lacunas ficam como lacunas, sem preenchimento.</p>
     <h2>LGPD</h2>
-    <p>O IDR-Paraná é controlador dos dados que trata. Bases com dado pessoal (CAF, cadastro pecuário da ADAPAR, fontes protegidas, URs e agroindústrias do IDR, CNPJ do agro, CNES) entram só como contagens e áreas agregadas por perímetro. A GD solar mantém apenas posição arredondada pela ANEEL e potência. Nenhum nome, CPF, CNPJ ou ponto de pessoa é publicado.</p>
+    <p>O IDR-Paraná é controlador dos dados que trata. Bases com dado pessoal (CAF, cadastro pecuário da ADAPAR, fontes protegidas, URs e agroindústrias do IDR, CNPJ do agro, CNES) entram só como contagens e áreas agregadas por perímetro. A GD solar mantém apenas posição arredondada pela ANEEL e potência. O CAR (divisa e código do imóvel) e as outorgas do SIGARH (ponto, tipo, finalidade e situação) já são públicos na fonte e aparecem como publicados por ela, sem nome, CPF ou CNPJ. Fora dessas duas bases públicas, nenhum ponto de pessoa é publicado.</p>
     <h2>Reprodução</h2>
     <pre style="background:#fff;border:1px solid var(--linha);padding:12px;border-radius:8px;overflow:auto">py -3.12 scripts/areas.py
 py -3.12 scripts/recortar.py
 py -3.12 scripts/relevo.py
 py -3.12 scripts/sisagua.py
 py -3.12 scripts/caracterizar.py --todas
+py -3.12 scripts/outorgas.py
 py -3.12 scripts/caracterizar_docx.py --todas
 py -3.12 scripts/publicar.py</pre>
   </main>

@@ -161,12 +161,30 @@ def gerar(pasta):
         P(f"Usos de água cadastrados. O SIGARH registra {sg['n']} outorgas ou cadastros dentro do perímetro"
           + (": " + "; ".join(f"{v} {k.lower()}" for k, v in sg.get("por_tipo", {}).items()) if sg.get("por_tipo") else "")
           + (f". Por finalidade: {'; '.join(f'{k} {v}' for k, v in sg.get('por_uso', {}).items())}" if sg.get("por_uso") else "") + f" {C('sigarh')}. {narr('outorgas')}")
+        if sg.get("por_tipo_detalhe"):
+            P(f"Situação dos registros: {'; '.join(f'{v} {k.lower()}' for k, v in sg.get('por_situacao', {}).items())}. As captações deferidas somam "
+              f"{n(sg.get('vazao_total_m3h'), 1)} m³/h ({n((sg.get('vazao_total_m3h') or 0) / 3.6, 1)} L/s), pela maior vazão mensal declarada em cada uma {C('sigarh')}.")
+            TAB("Outorgas por tipo de interferência (SIGARH)", ["Tipo", "Registros", "Deferidas", "Vazão deferida (m³/h)", "Finalidades (nº)"],
+                [[t["tipo"], n(t["n"]), n(t["deferidas"]), n(t["vazao_total_m3h"], 1), "; ".join(f"{k} {v}" for k, v in (t.get("finalidades") or {}).items())] for t in sg["por_tipo_detalhe"]],
+                "IAT, SIGARH (GeoPR); tratamento IDR-Paraná. Uma outorga pode ter mais de uma finalidade.")
+            if sg.get("por_atividade"):
+                TAB("Outorgas por atividade (finalidade declarada)", ["Atividade", "Registros", "Deferidas", "Vazão deferida (m³/h)"],
+                    [[a["atividade"], n(a["n"]), n(a["deferidas"]), n(a["vazao_total_m3h"], 1)] for a in sg["por_atividade"]],
+                    "IAT, SIGARH (GeoPR); tratamento IDR-Paraná. Finalidades com menos de 3 registros ficam fora.")
+            FIG("08_outorgas", 15); FIG("g19_outorgas", 13)
     lc = D.get("licencas_ambientais") or {}
     if lc.get("n"):
         pa = lc.get("por_atividade") or {}
         P(f"Licenciamento ambiental. O IAT registra {n(lc['n'])} licenças com ponto dentro do perímetro"
           + (f", {n(lc['vigentes'])} vigentes" if lc.get("vigentes") is not None else "")
           + (". Por grupo de atividade: " + "; ".join(f"{k} {v}" for k, v in pa.items()) if pa else "") + f" {C('licencas_iat')}.")
+        if lc.get("por_grupo_detalhe"):
+            TAB("Licenças ambientais por grupo de atividade (IAT)", ["Grupo", "Licenças", "Vigentes", "Atividades mais comuns (nº)"],
+                [[g["grupo"], n(g["n"]), n(g["vigentes"]), "; ".join(f"{k} {v}" for k, v in (g.get("atividades") or {}).items())] for g in lc["por_grupo_detalhe"]],
+                f"{C('licencas_iat')}. {lc.get('nota_vigencia', '')}")
+            TAB("Licenças ambientais por modalidade (IAT)", ["Modalidade", "Licenças", "Vigentes"],
+                [[m["modalidade"], n(m["n"]), n(m["vigentes"])] for m in lc.get("por_modalidade_detalhe", [])], C("licencas_iat"))
+            FIG("08b_licencas", 15); FIG("g21_licencas", 13)
     eq = D.get("estacoes_qualidade_agua") or {}
     if eq:
         if eq.get("n"):
@@ -196,6 +214,17 @@ def gerar(pasta):
             cel = lambda v: "n.d." if not v else ("<3 amostras" if v.get("faixa") else f"{pc(v['pct_fora'])} ({v['fora']}/{v['n']})")
             TAB(f"Qualidade da água para consumo humano: amostras fora do padrão nos municípios da área, Vigiagua {S.get('ano_vigilancia')}", ["Parâmetro", "SAA", "SAC", "SAI"],
                 [[p] + [cel(v.get(t)) for t in ("SAA", "SAC", "SAI")] for p, v in vg.items()], f"{C('sisagua')}. {S.get('nota', '')}")
+    I = D.get("infohidro") or {}
+    if I:
+        ag, cg, er, U = I.get("agrotoxico") or {}, I.get("cargas_kg_dia") or {}, I.get("erosao_pct") or {}, I.get("uso_mapbiomas") or {}
+        P(f"Manancial no InfoHidro. A bacia corresponde ao manancial {I['sia']} do InfoHidro, com {n(I.get('area_km2'), 1)} km² de área de contribuição. "
+          f"Cargas potenciais estimadas: DBO {n(cg.get('DBO'), 1)} kg/dia (difusa {n(cg.get('DBO_difusa'), 1)}), nitrogênio total {n(cg.get('N_total'), 1)} kg/dia e fósforo total {n(cg.get('P_total'), 2)} kg/dia. "
+          f"Agrotóxico estimado: {n(ag.get('total_t_ano'), 2)} t/ano, sendo {n(ag.get('lavoura_temporaria_t'), 2)} t em lavoura temporária"
+          + (f". Vulnerabilidade à erosão (% da área): {'; '.join(f'{k} {v}' for k, v in er['vulnerabilidade'].items())}" if er.get("vulnerabilidade") else "") + f" {C('infohidro')}.")
+        if U.get("por_classe"):
+            TAB(f"Uso e cobertura da terra no manancial, {U['ano_ini']} e {U['ano_fim']} (MapBiomas, série do InfoHidro)", ["Classe", f"{U['ano_ini']} (ha)", f"{U['ano_fim']} (ha)", "Variação (ha)"],
+                [[k, n(v["ha_ini"], 1), n(v["ha_fim"], 1), n(v["var_ha"], 1)] for k, v in U["por_classe"].items()], f"{C('infohidro')}. {I.get('nota', '')}")
+            FIG("g20_mapbiomas_infohidro", 13)
     fatos("governanca"); P(narr("governanca")); fatos("programas")
 
     H("4. Meio físico")
@@ -264,8 +293,12 @@ def gerar(pasta):
 
     H("8. Estrutura fundiária, produção e sociedade")
     if car:
-        P(f"CAR. Os imóveis do CAR cobrem {n(car['area_dentro_bacia_ha'])} ha ({pc(car['pct_bacia_coberta'])} do perímetro); por classe de módulos fiscais, "
-          f"{', '.join(f'{k} MF: {n(v['ha_na_bacia'])} ha' for k, v in car['por_modulos_fiscais'].items())} {C('sicar')}. O módulo fiscal de {mun} é de {g(M,'modulo_fiscal','mf') or 'n.d.'} ha {C('incra_mf')}.")
+        P(f"CAR. {n(car.get('n_imoveis'))} imóveis ativos no SICAR tocam o perímetro e cobrem {n(car['area_dentro_bacia_ha'])} ha ({pc(car['pct_bacia_coberta'])} do perímetro); por classe de módulos fiscais, "
+          f"{', '.join(f'{k} MF: {n(v.get('n'))} imóveis e {n(v['ha_na_bacia'])} ha' for k, v in car['por_modulos_fiscais'].items())} {C('sicar')}. O módulo fiscal de {mun} é de {g(M,'modulo_fiscal','mf') or 'n.d.'} ha {C('incra_mf')}. "
+          + (f"Situação da análise: {'; '.join(f'{k}: {v}' for k, v in car['por_condicao'].items())}. O CAR é autodeclaratório e não substitui o cadastro fundiário." if car.get("por_condicao") else ""))
+        if car.get("imoveis"):
+            TAB(f"Imóveis do CAR com maior área no perímetro (20 de {n(car['n_imoveis'])}; lista completa na ficha on-line)", ["Código do imóvel", "Município", "Área declarada (ha)", "Na área (ha)", "MF", "Condição"],
+                [[r["cod_imovel"], r["municipio"], n(r["area_ha"]), n(r["ha_bacia"]), n(r["m_fiscal"]), r["condicao"]] for r in car["imoveis"][:20]], "SICAR/SFB, imóveis ativos; tratamento IDR-Paraná.")
     caf, ex = D.get("caf", {}), D.get("adapar_exploracoes", {})
     P((f"Agricultura familiar e pecuária. O CAF registra menos de 3 unidades familiares dentro do perímetro (detalhes suprimidos, LGPD) {C('caf')}. " if caf.get("faixa") else f"Agricultura familiar e pecuária. O CAF registra {n(caf.get('n'))} unidades familiares ({n(caf.get('area_ha'))} ha declarados) dentro do perímetro {C('caf')}. ")
       + (f"A ADAPAR cadastra {n(ex.get('n_pontos'))} propriedades com exploração pecuária ({', '.join(f'{k} {v}' for k, v in list(ex.get('por_atividade', {}).items())[:6])}) {C('adapar')}. " if ex else "")

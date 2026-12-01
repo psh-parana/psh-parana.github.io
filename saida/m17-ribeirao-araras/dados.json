@@ -45,15 +45,15 @@
  },
  "uso_solo": {
   "Pastagem/Campo": {
-   "ha": 664.29,
-   "pct": 34.2
+   "ha": 664.37,
+   "pct": 34.21
   },
   "Agricultura Perene": {
    "ha": 444.75,
    "pct": 22.9
   },
   "Agricultura Anual": {
-   "ha": 436.57,
+   "ha": 436.58,
    "pct": 22.48
   },
   "Floresta Nativa": {
@@ -120,22 +120,22 @@
  "solos": {
   "classes": {
    "ARGISSOLOS": {
-    "ha": 1415.19,
-    "pct": 72.86
+    "ha": 1415.43,
+    "pct": 72.87
    },
    "LATOSSOLOS": {
-    "ha": 525.91,
-    "pct": 27.08
+    "ha": 526.9,
+    "pct": 27.13
    }
   },
   "unidades_sbcs": {
    "PVd2": {
-    "ha": 1415.19,
-    "pct": 72.86
+    "ha": 1415.43,
+    "pct": 72.87
    },
    "LVef1": {
-    "ha": 525.91,
-    "pct": 27.08
+    "ha": 526.9,
+    "pct": 27.13
    }
   }
  },
@@ -172,32 +172,970 @@
   "area_ha": 0
  },
  "car": {
-  "n_poligonos": 84,
-  "area_dentro_bacia_ha": 1736.04,
-  "pct_bacia_coberta": 89.38,
+  "n_imoveis": 84,
+  "area_declarada_ha": 3521.74,
+  "area_dentro_bacia_ha": 1745.63,
+  "pct_bacia_coberta": 89.87,
   "por_modulos_fiscais": {
    "0-4": {
     "n": 75,
-    "ha_na_bacia": 673.17
+    "ha_na_bacia": 677.43
    },
    "4-10": {
     "n": 4,
-    "ha_na_bacia": 354.18
+    "ha_na_bacia": 356.92
    },
    "10-20": {
     "n": 3,
-    "ha_na_bacia": 592.24
+    "ha_na_bacia": 593.56
    },
    "20-50": {
     "n": 2,
-    "ha_na_bacia": 128.98
+    "ha_na_bacia": 129.31
    },
    ">50": {
     "n": 0,
     "ha_na_bacia": 0.0
    }
   },
-  "nota": "Contagem de polígonos do CAR (SICAR/SFB) recortados por célula de 0,25° no tratamento IDR-Paraná; imóveis que cruzam a borda das células de 0,25° aparecem partidos."
+  "por_condicao": {
+   "Aguardando análise": 37,
+   "Analisado, em conformidade com a Lei nº 12.651/2012": 24,
+   "Aguardando análise, após revisão ou atendimento da notificação": 13,
+   "Analisado, aguardando atendimento a notificação": 8,
+   "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)": 2
+  },
+  "por_tipo": {
+   "IRU": 84
+  },
+  "imoveis": [
+   {
+    "cod_imovel": "PR-4118402-E9892EFED65F4ED78FF3BEA544BC52FE",
+    "municipio": "Paranavaí",
+    "area_ha": 311.84,
+    "m_fiscal": 15.59,
+    "clas_mod": "10-20",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2018-05-03",
+    "ha_bacia": 299.1
+   },
+   {
+    "cod_imovel": "PR-4118402-3EEF18E3038941E882BD407C7709A0A1",
+    "municipio": "Paranavaí",
+    "area_ha": 249.17,
+    "m_fiscal": 12.46,
+    "clas_mod": "10-20",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-09-19",
+    "ha_bacia": 213.97
+   },
+   {
+    "cod_imovel": "PR-4118402-D53767879D4341E597BA2FC07938D880",
+    "municipio": "Paranavaí",
+    "area_ha": 105.9,
+    "m_fiscal": 5.3,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2024-08-08",
+    "ha_bacia": 105.52
+   },
+   {
+    "cod_imovel": "PR-4118402-89FCEB9E7F9E4F28BABA2E3206D13798",
+    "municipio": "Paranavaí",
+    "area_ha": 649.11,
+    "m_fiscal": 32.46,
+    "clas_mod": "20-50",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2020-01-24",
+    "ha_bacia": 98.61
+   },
+   {
+    "cod_imovel": "PR-4118402-A0DA0A3124FF41D78585289C27632E35",
+    "municipio": "Paranavaí",
+    "area_ha": 94.96,
+    "m_fiscal": 4.75,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-01-26",
+    "ha_bacia": 94.95
+   },
+   {
+    "cod_imovel": "PR-4118402-D4042118F05C47629719F4AC2AB9B6D4",
+    "municipio": "Paranavaí",
+    "area_ha": 136.71,
+    "m_fiscal": 6.84,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2020-05-13",
+    "ha_bacia": 89.85
+   },
+   {
+    "cod_imovel": "PR-4118402-CC387C27ECB5440DBFB160B6CCA84144",
+    "municipio": "Paranavaí",
+    "area_ha": 232.38,
+    "m_fiscal": 11.62,
+    "clas_mod": "10-20",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-01-26",
+    "ha_bacia": 80.49
+   },
+   {
+    "cod_imovel": "PR-4118402-0F237C20DDB44CD39B2D0EE4DAE9093B",
+    "municipio": "Paranavaí",
+    "area_ha": 128.84,
+    "m_fiscal": 6.44,
+    "clas_mod": "4-10",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2024-06-18",
+    "ha_bacia": 66.61
+   },
+   {
+    "cod_imovel": "PR-4118402-8867C58174B948F4ADCBAEA7484878A5",
+    "municipio": "Paranavaí",
+    "area_ha": 62.6,
+    "m_fiscal": 3.13,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-03-10",
+    "ha_bacia": 62.6
+   },
+   {
+    "cod_imovel": "PR-4118402-B0B3FD80DD484FCA924C0CD8EAE6DE9F",
+    "municipio": "Paranavaí",
+    "area_ha": 61.1,
+    "m_fiscal": 3.05,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-03-31",
+    "ha_bacia": 61.1
+   },
+   {
+    "cod_imovel": "PR-4118402-C278D368F4164E21A713A31DFFFF367B",
+    "municipio": "Paranavaí",
+    "area_ha": 42.48,
+    "m_fiscal": 2.12,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2018-01-12",
+    "ha_bacia": 42.48
+   },
+   {
+    "cod_imovel": "PR-4118402-0AF8C0AE2E734678BFA995CB8E7F7B8D",
+    "municipio": "Paranavaí",
+    "area_ha": 41.33,
+    "m_fiscal": 2.07,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-04",
+    "ha_bacia": 41.33
+   },
+   {
+    "cod_imovel": "PR-4118402-3D869A7B5872459899468704EA66F335",
+    "municipio": "Paranavaí",
+    "area_ha": 38.59,
+    "m_fiscal": 1.93,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2026-07-01",
+    "ha_bacia": 38.59
+   },
+   {
+    "cod_imovel": "PR-4118402-5429446F1E224FA7BAF7753B7FF72514",
+    "municipio": "Paranavaí",
+    "area_ha": 37.24,
+    "m_fiscal": 1.86,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2019-08-28",
+    "ha_bacia": 37.24
+   },
+   {
+    "cod_imovel": "PR-4118402-8983736C970248F584708F618F2B68F6",
+    "municipio": "Paranavaí",
+    "area_ha": 36.03,
+    "m_fiscal": 1.8,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-08",
+    "ha_bacia": 36.03
+   },
+   {
+    "cod_imovel": "PR-4118402-2994A27EF3594666B29A354CCCA9DFE5",
+    "municipio": "Paranavaí",
+    "area_ha": 34.03,
+    "m_fiscal": 1.7,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2024-04-17",
+    "ha_bacia": 34.03
+   },
+   {
+    "cod_imovel": "PR-4118402-A3ECC14523414DE99E1B08DDB3CEAB39",
+    "municipio": "Paranavaí",
+    "area_ha": 485.62,
+    "m_fiscal": 24.28,
+    "clas_mod": "20-50",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+    "dat_criacao": "2018-05-23",
+    "ha_bacia": 30.7
+   },
+   {
+    "cod_imovel": "PR-4118402-27CC017FA82D496AA133F6D138FAC761",
+    "municipio": "Paranavaí",
+    "area_ha": 23.57,
+    "m_fiscal": 1.18,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2025-07-08",
+    "ha_bacia": 23.57
+   },
+   {
+    "cod_imovel": "PR-4118402-B9FBED16814345EE8FA9C1DEE75A44BB",
+    "municipio": "Paranavaí",
+    "area_ha": 36.7,
+    "m_fiscal": 1.83,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-06-06",
+    "ha_bacia": 23.19
+   },
+   {
+    "cod_imovel": "PR-4118402-76F8A4518E9B42B6B1032E13DAF8811D",
+    "municipio": "Paranavaí",
+    "area_ha": 20.17,
+    "m_fiscal": 1.01,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2025-07-11",
+    "ha_bacia": 20.17
+   },
+   {
+    "cod_imovel": "PR-4118402-6A16D691348B4226BE2BCEAD6726770B",
+    "municipio": "Paranavaí",
+    "area_ha": 71.57,
+    "m_fiscal": 3.58,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-10-10",
+    "ha_bacia": 18.07
+   },
+   {
+    "cod_imovel": "PR-4118402-1943628BDCD1429EA781BEAD2B74998E",
+    "municipio": "Paranavaí",
+    "area_ha": 24.52,
+    "m_fiscal": 1.23,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-24",
+    "ha_bacia": 14.16
+   },
+   {
+    "cod_imovel": "PR-4118402-F47962F111F64C3292A302B5486318FA",
+    "municipio": "Paranavaí",
+    "area_ha": 12.16,
+    "m_fiscal": 0.61,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-29",
+    "ha_bacia": 12.16
+   },
+   {
+    "cod_imovel": "PR-4118402-80E9FCDB50D54BFBA4512FC3C6C8577E",
+    "municipio": "Paranavaí",
+    "area_ha": 22.95,
+    "m_fiscal": 1.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-03-30",
+    "ha_bacia": 11.8
+   },
+   {
+    "cod_imovel": "PR-4118402-84F64C8A6A5B4944BA30BC43A3675899",
+    "municipio": "Paranavaí",
+    "area_ha": 10.97,
+    "m_fiscal": 0.55,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2018-03-28",
+    "ha_bacia": 10.97
+   },
+   {
+    "cod_imovel": "PR-4118402-8AC34B48AC534FAD9C9191E1DBC006EF",
+    "municipio": "Paranavaí",
+    "area_ha": 55.48,
+    "m_fiscal": 2.77,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2025-10-23",
+    "ha_bacia": 9.2
+   },
+   {
+    "cod_imovel": "PR-4118402-FE19A0D79127474289A631A8D995F02C",
+    "municipio": "Paranavaí",
+    "area_ha": 8.99,
+    "m_fiscal": 0.45,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-03-13",
+    "ha_bacia": 8.98
+   },
+   {
+    "cod_imovel": "PR-4118402-202FD88AE1364A0B9358107FE5E6C485",
+    "municipio": "Paranavaí",
+    "area_ha": 8.76,
+    "m_fiscal": 0.44,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2017-12-15",
+    "ha_bacia": 8.76
+   },
+   {
+    "cod_imovel": "PR-4118402-D1980BC02FC5444CACB38E0CE873E120",
+    "municipio": "Paranavaí",
+    "area_ha": 16.79,
+    "m_fiscal": 0.84,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-24",
+    "ha_bacia": 8.13
+   },
+   {
+    "cod_imovel": "PR-4118402-A1935FD2083E4951A9BE2B53DFAEE0F8",
+    "municipio": "Paranavaí",
+    "area_ha": 7.39,
+    "m_fiscal": 0.37,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-04-22",
+    "ha_bacia": 7.39
+   },
+   {
+    "cod_imovel": "PR-4118402-5E44A64065D84BB785C7A84D0032AEA4",
+    "municipio": "Paranavaí",
+    "area_ha": 31.77,
+    "m_fiscal": 1.59,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2020-12-09",
+    "ha_bacia": 7.31
+   },
+   {
+    "cod_imovel": "PR-4118402-D15E8F181B39447091C41DCF50B560E8",
+    "municipio": "Paranavaí",
+    "area_ha": 7.19,
+    "m_fiscal": 0.36,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2021-06-17",
+    "ha_bacia": 7.19
+   },
+   {
+    "cod_imovel": "PR-4118402-0B83CA206AD04CD1B275C039AE72CDB9",
+    "municipio": "Paranavaí",
+    "area_ha": 48.21,
+    "m_fiscal": 2.41,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-10-08",
+    "ha_bacia": 7.02
+   },
+   {
+    "cod_imovel": "PR-4118402-9B42844126494DFBBFC80FAFCF849CD8",
+    "municipio": "Paranavaí",
+    "area_ha": 6.33,
+    "m_fiscal": 0.32,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2018-05-10",
+    "ha_bacia": 6.33
+   },
+   {
+    "cod_imovel": "PR-4118402-DC85B5CFC72F4BC9BA7227B20EA4D9A9",
+    "municipio": "Paranavaí",
+    "area_ha": 6.31,
+    "m_fiscal": 0.32,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-24",
+    "ha_bacia": 6.31
+   },
+   {
+    "cod_imovel": "PR-4118402-2E31B68AF067437CA12769AB64296A71",
+    "municipio": "Paranavaí",
+    "area_ha": 6.18,
+    "m_fiscal": 0.31,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2023-02-16",
+    "ha_bacia": 6.18
+   },
+   {
+    "cod_imovel": "PR-4118402-24A15FCF6D0C4641A5A18ED66E1A8BC1",
+    "municipio": "Paranavaí",
+    "area_ha": 7.24,
+    "m_fiscal": 0.36,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-09-01",
+    "ha_bacia": 6.08
+   },
+   {
+    "cod_imovel": "PR-4118402-271DEEB0A1DB4631B0FC2CA2C7EB277B",
+    "municipio": "Paranavaí",
+    "area_ha": 6.01,
+    "m_fiscal": 0.3,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-12-11",
+    "ha_bacia": 6.01
+   },
+   {
+    "cod_imovel": "PR-4118402-6BCEF00802F04C7995B0F27A61487476",
+    "municipio": "Paranavaí",
+    "area_ha": 23.77,
+    "m_fiscal": 1.19,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2016-04-30",
+    "ha_bacia": 5.72
+   },
+   {
+    "cod_imovel": "PR-4118402-4B6964A2FB2E497E818F7CD8C9CD5AE5",
+    "municipio": "Paranavaí",
+    "area_ha": 29.23,
+    "m_fiscal": 1.46,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-05-23",
+    "ha_bacia": 5.48
+   },
+   {
+    "cod_imovel": "PR-4118402-9A3BAA6511F24A0CAECC3533DAD19A3F",
+    "municipio": "Paranavaí",
+    "area_ha": 4.72,
+    "m_fiscal": 0.24,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando regularização ambiental (Lei nº 12.651/2012)",
+    "dat_criacao": "2026-05-07",
+    "ha_bacia": 4.72
+   },
+   {
+    "cod_imovel": "PR-4118402-694A497A331149618536EB52A91E608E",
+    "municipio": "Paranavaí",
+    "area_ha": 4.7,
+    "m_fiscal": 0.24,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2015-04-21",
+    "ha_bacia": 4.71
+   },
+   {
+    "cod_imovel": "PR-4118402-22CED641FE814308A2054935CF284A73",
+    "municipio": "Paranavaí",
+    "area_ha": 4.61,
+    "m_fiscal": 0.23,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-08-08",
+    "ha_bacia": 4.61
+   },
+   {
+    "cod_imovel": "PR-4118402-68DDEC01DE9D4DBF8B8968163D4C42E5",
+    "municipio": "Paranavaí",
+    "area_ha": 4.07,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-06-04",
+    "ha_bacia": 4.07
+   },
+   {
+    "cod_imovel": "PR-4118402-C060157C58FE4E3ABC658212860F10AE",
+    "municipio": "Paranavaí",
+    "area_ha": 4.07,
+    "m_fiscal": 0.2,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2016-04-24",
+    "ha_bacia": 4.07
+   },
+   {
+    "cod_imovel": "PR-4118402-BFB550E861A24F3AA9EE7BC7AE188A83",
+    "municipio": "Paranavaí",
+    "area_ha": 3.83,
+    "m_fiscal": 0.19,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2025-07-16",
+    "ha_bacia": 3.83
+   },
+   {
+    "cod_imovel": "PR-4118402-3065904D10E348D78A6EA9C475BBEB7A",
+    "municipio": "Paranavaí",
+    "area_ha": 3.8,
+    "m_fiscal": 0.19,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2020-11-24",
+    "ha_bacia": 3.8
+   },
+   {
+    "cod_imovel": "PR-4118402-2DE549C41DA9405FB202C71D8EC8117C",
+    "municipio": "Paranavaí",
+    "area_ha": 6.9,
+    "m_fiscal": 0.35,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2022-02-22",
+    "ha_bacia": 3.8
+   },
+   {
+    "cod_imovel": "PR-4118402-A26C0CD05D274BA3AB44DBA739865B19",
+    "municipio": "Paranavaí",
+    "area_ha": 20.07,
+    "m_fiscal": 1.0,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-24",
+    "ha_bacia": 3.78
+   },
+   {
+    "cod_imovel": "PR-4118402-B81A3CE1C83C4E5E9E03A2CEBD5C0281",
+    "municipio": "Paranavaí",
+    "area_ha": 14.49,
+    "m_fiscal": 0.72,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-14",
+    "ha_bacia": 3.45
+   },
+   {
+    "cod_imovel": "PR-4118402-AE41934B8D1B4BCF9C8B5D3EB11968BC",
+    "municipio": "Paranavaí",
+    "area_ha": 3.84,
+    "m_fiscal": 0.19,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-05-22",
+    "ha_bacia": 3.39
+   },
+   {
+    "cod_imovel": "PR-4118402-E810AF99A9EB4738B9A28D98C1385391",
+    "municipio": "Paranavaí",
+    "area_ha": 3.08,
+    "m_fiscal": 0.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-04-30",
+    "ha_bacia": 3.08
+   },
+   {
+    "cod_imovel": "PR-4118402-B3E935C9C3804071944C459BBF1B0919",
+    "municipio": "Paranavaí",
+    "area_ha": 3.06,
+    "m_fiscal": 0.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2016-05-05",
+    "ha_bacia": 3.06
+   },
+   {
+    "cod_imovel": "PR-4118402-1E4856C32E4546518B93D09BBCE04485",
+    "municipio": "Paranavaí",
+    "area_ha": 3.02,
+    "m_fiscal": 0.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-04-04",
+    "ha_bacia": 3.02
+   },
+   {
+    "cod_imovel": "PR-4118402-443594E4CA054BDEB3627528D458372D",
+    "municipio": "Paranavaí",
+    "area_ha": 2.46,
+    "m_fiscal": 0.12,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-06-12",
+    "ha_bacia": 2.46
+   },
+   {
+    "cod_imovel": "PR-4118402-7E76D28E042F47D79B42E4F10D325BA9",
+    "municipio": "Paranavaí",
+    "area_ha": 2.28,
+    "m_fiscal": 0.11,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2020-11-24",
+    "ha_bacia": 2.28
+   },
+   {
+    "cod_imovel": "PR-4118402-973ACEB0BF6940E1B07601CDF39591CF",
+    "municipio": "Paranavaí",
+    "area_ha": 2.23,
+    "m_fiscal": 0.11,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2026-10-12",
+    "ha_bacia": 2.23
+   },
+   {
+    "cod_imovel": "PR-4118402-1692820621FE4AE5A1ED19B482A4EE56",
+    "municipio": "Paranavaí",
+    "area_ha": 2.19,
+    "m_fiscal": 0.11,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2025-04-30",
+    "ha_bacia": 2.19
+   },
+   {
+    "cod_imovel": "PR-4118402-F974FE9748E64824A17742F04E70B0CC",
+    "municipio": "Paranavaí",
+    "area_ha": 2.08,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2019-08-28",
+    "ha_bacia": 2.08
+   },
+   {
+    "cod_imovel": "PR-4118402-197F0CCD7A7646FCAF6A36F65309202E",
+    "municipio": "Paranavaí",
+    "area_ha": 2.06,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-06-04",
+    "ha_bacia": 2.06
+   },
+   {
+    "cod_imovel": "PR-4118402-8CD1D098CC4B48A38CEF08C6D13781AD",
+    "municipio": "Paranavaí",
+    "area_ha": 2.05,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-12-02",
+    "ha_bacia": 2.05
+   },
+   {
+    "cod_imovel": "PR-4118402-CA2AA88FDE944A909FD04A0C4771985D",
+    "municipio": "Paranavaí",
+    "area_ha": 2.08,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-02-22",
+    "ha_bacia": 2.01
+   },
+   {
+    "cod_imovel": "PR-4118402-6012678468A54DAB8C45A94A3807AA13",
+    "municipio": "Paranavaí",
+    "area_ha": 2.01,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-08-06",
+    "ha_bacia": 2.01
+   },
+   {
+    "cod_imovel": "PR-4118402-3BE24038F4F648039A2F52D9C305A89D",
+    "municipio": "Paranavaí",
+    "area_ha": 2.01,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-06-12",
+    "ha_bacia": 2.01
+   },
+   {
+    "cod_imovel": "PR-4118402-D6E57FEAEAD841ED8B5EA7478F0EDA58",
+    "municipio": "Paranavaí",
+    "area_ha": 2.01,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-06-25",
+    "ha_bacia": 2.01
+   },
+   {
+    "cod_imovel": "PR-4118402-43C6FDC5A144401C9B3A0B44ABE94660",
+    "municipio": "Paranavaí",
+    "area_ha": 2.0,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, aguardando atendimento a notificação",
+    "dat_criacao": "2016-04-29",
+    "ha_bacia": 2.0
+   },
+   {
+    "cod_imovel": "PR-4118402-B737A8142EDE493B887130EFD0309BF7",
+    "municipio": "Paranavaí",
+    "area_ha": 2.0,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-10-23",
+    "ha_bacia": 2.0
+   },
+   {
+    "cod_imovel": "PR-4118402-AEC0367F14CC4013A54A63AE75957290",
+    "municipio": "Paranavaí",
+    "area_ha": 2.0,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2016-04-29",
+    "ha_bacia": 2.0
+   },
+   {
+    "cod_imovel": "PR-4118402-82D6D15C0F574BC498B4795DDF1147E5",
+    "municipio": "Paranavaí",
+    "area_ha": 2.0,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-10-23",
+    "ha_bacia": 2.0
+   },
+   {
+    "cod_imovel": "PR-4118402-316A0BD3FDAA4535B7BCDA470E23485E",
+    "municipio": "Paranavaí",
+    "area_ha": 2.0,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-03-14",
+    "ha_bacia": 2.0
+   },
+   {
+    "cod_imovel": "PR-4118402-D3D0A2885D2249F48248908FD788806F",
+    "municipio": "Paranavaí",
+    "area_ha": 2.0,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2025-05-28",
+    "ha_bacia": 2.0
+   },
+   {
+    "cod_imovel": "PR-4118402-DE494D67A56E4F5D80C0C0888A23C466",
+    "municipio": "Paranavaí",
+    "area_ha": 2.0,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-06-25",
+    "ha_bacia": 2.0
+   },
+   {
+    "cod_imovel": "PR-4118402-D237363E51424DE2827EBB74BD755ABE",
+    "municipio": "Paranavaí",
+    "area_ha": 1.99,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise, após revisão ou atendimento da notificação",
+    "dat_criacao": "2025-04-30",
+    "ha_bacia": 1.99
+   },
+   {
+    "cod_imovel": "PR-4118402-DD3629864D8A4FC4A0F5F969BA9C5AAF",
+    "municipio": "Paranavaí",
+    "area_ha": 2.0,
+    "m_fiscal": 0.1,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2018-02-28",
+    "ha_bacia": 1.94
+   },
+   {
+    "cod_imovel": "PR-4118402-FE244D0A77E3481CBEBFB06C829E8127",
+    "municipio": "Paranavaí",
+    "area_ha": 1.84,
+    "m_fiscal": 0.09,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2020-11-24",
+    "ha_bacia": 1.83
+   },
+   {
+    "cod_imovel": "PR-4118402-5EF844FA1DB34613B72C4D0FD968317A",
+    "municipio": "Paranavaí",
+    "area_ha": 8.49,
+    "m_fiscal": 0.42,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2022-08-29",
+    "ha_bacia": 1.72
+   },
+   {
+    "cod_imovel": "PR-4118402-1ADC7472BA4B4B678475194D03B1BD71",
+    "municipio": "Paranavaí",
+    "area_ha": 1.35,
+    "m_fiscal": 0.07,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-08-28",
+    "ha_bacia": 1.27
+   },
+   {
+    "cod_imovel": "PR-4118402-15035835DBD74C1682BB9C989CC36004",
+    "municipio": "Paranavaí",
+    "area_ha": 4.13,
+    "m_fiscal": 0.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-05-19",
+    "ha_bacia": 1.03
+   },
+   {
+    "cod_imovel": "PR-4118402-68FCB79658314AEFAD93A6A181F42F1C",
+    "municipio": "Paranavaí",
+    "area_ha": 3.08,
+    "m_fiscal": 0.15,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2016-05-03",
+    "ha_bacia": 0.67
+   },
+   {
+    "cod_imovel": "PR-4118402-16BB651281E549DDA8EF74B31FB264A7",
+    "municipio": "Paranavaí",
+    "area_ha": 45.11,
+    "m_fiscal": 2.26,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2021-11-12",
+    "ha_bacia": 0.42
+   },
+   {
+    "cod_imovel": "PR-4118402-08B1C42345564581BF349AF293108F22",
+    "municipio": "Paranavaí",
+    "area_ha": 24.25,
+    "m_fiscal": 1.21,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2015-05-08",
+    "ha_bacia": 0.42
+   },
+   {
+    "cod_imovel": "PR-4118402-8A4807769F454B20A705254241EE9AAF",
+    "municipio": "Paranavaí",
+    "area_ha": 1.0,
+    "m_fiscal": 0.05,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2022-07-22",
+    "ha_bacia": 0.31
+   },
+   {
+    "cod_imovel": "PR-4118402-2B5DFC840C364B0F980C670482DA6CAF",
+    "municipio": "Paranavaí",
+    "area_ha": 15.3,
+    "m_fiscal": 0.76,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "dat_criacao": "2015-04-15",
+    "ha_bacia": 0.1
+   },
+   {
+    "cod_imovel": "PR-4118402-037ED0A9DC62480B9D796642F2B919B2",
+    "municipio": "Paranavaí",
+    "area_ha": 51.3,
+    "m_fiscal": 2.56,
+    "clas_mod": "0-4",
+    "tipo_imovel": "IRU",
+    "condicao": "Aguardando análise",
+    "dat_criacao": "2026-07-07",
+    "ha_bacia": 0.01
+   }
+  ],
+  "fonte": "SICAR/Serviço Florestal Brasileiro, Cadastro Ambiental Rural, imóveis ativos (WFS sicar_imoveis_pr, baixado em 14/10/2026); dado público declaratório, sem CPF ou nome; tratamento IDR-Paraná",
+  "nota": "CAR é autodeclaratório (não é cadastro fundiário). Imóveis ativos no SICAR; área declarada é a do imóvel inteiro, 'na bacia' é a parte dentro do perímetro. Sobreposições entre imóveis são contadas uma vez na área coberta."
  },
  "hidrografia": {
   "km": 20.31,
@@ -247,7 +1185,7 @@
  "equipamentos_suas": {},
  "conectividade": {
   "torres_n": 0,
-  "sem_cobertura_ha": 183.77
+  "sem_cobertura_ha": 183.96
  },
  "faxinais_n": 0,
  "escoamento": {
@@ -434,7 +1372,76 @@
    "vlr_vazao_capt_lanc_mai",
    "vlr_vazao_diluicao_mai",
    "qtd_hora_dia_jun"
-  ]
+  ],
+  "por_tipo_detalhe": [
+   {
+    "tipo": "Captação subterrânea (Poço tubular)",
+    "n": 36,
+    "deferidas": 14,
+    "vazao_total_m3h": 88.88,
+    "finalidades": {
+     "Irrigação": 19,
+     "Sanitário (consumo humano + limpeza)": 19,
+     "Irrigação de jardins": 6,
+     "Criação animal": 5,
+     "Outras (categorias com menos de 3)": 11
+    }
+   },
+   {
+    "tipo": "Captação superficial",
+    "n": 3,
+    "deferidas": 2,
+    "vazao_total_m3h": 2.12,
+    "finalidades": {
+     "Outras (categorias com menos de 3)": 6
+    }
+   }
+  ],
+  "por_atividade": [
+   {
+    "atividade": "Sanitário (consumo humano + limpeza)",
+    "n": 21,
+    "deferidas": 11,
+    "vazao_total_m3h": 27.1
+   },
+   {
+    "atividade": "Irrigação",
+    "n": 19,
+    "deferidas": 5,
+    "vazao_total_m3h": 68.8
+   },
+   {
+    "atividade": "Criação animal",
+    "n": 7,
+    "deferidas": 4,
+    "vazao_total_m3h": 6.32
+   },
+   {
+    "atividade": "Irrigação de jardins",
+    "n": 6,
+    "deferidas": 5,
+    "vazao_total_m3h": 14.78
+   },
+   {
+    "atividade": "Lazer com captação",
+    "n": 3,
+    "deferidas": 2,
+    "vazao_total_m3h": 6.8
+   }
+  ],
+  "por_cnae": {
+   "Outras (categorias com menos de 3)": 4
+  },
+  "por_situacao": {
+   "DEFERIDA": 16,
+   "IRREGULAR": 13,
+   "EXTINTA": 9
+  },
+  "por_corpo_hidrico": {
+   "Mina/Nascente": 3
+  },
+  "vazao_total_m3h": 91.0,
+  "nota_vazao": "maior vazão mensal declarada em cada outorga DEFERIDA, em m³/h (unidade do SIGARH). O total geral soma só as captações (superficiais e subterrâneas); lançamentos de efluentes ficam na linha do próprio tipo. Por atividade, uma outorga com várias finalidades entra em cada uma, então as linhas não devem ser somadas."
  },
  "licencas_ambientais": {
   "n": 32,
@@ -455,6 +1462,86 @@
    "n.d.": 3,
    "Outras (categorias com menos de 3)": 3
   },
+  "por_grupo_detalhe": [
+   {
+    "grupo": "Comércio e Serviço",
+    "n": 7,
+    "vigentes": 0,
+    "atividades": {
+     "Serviço de saúde": 3,
+     "Educação superior": 3
+    }
+   },
+   {
+    "grupo": "Empreedimentos comerciais e de serviços",
+    "n": 7,
+    "vigentes": 0,
+    "atividades": {
+     "Hospitais, clínicas e congêneres": 5
+    }
+   },
+   {
+    "grupo": "Geração e Transmissão de Energia",
+    "n": 5,
+    "vigentes": 5,
+    "atividades": {
+     "Geração Solar": 5
+    }
+   },
+   {
+    "grupo": "Agropecuária",
+    "n": 4,
+    "vigentes": 2,
+    "atividades": {
+     "Bovinocultura de leite": 3
+    }
+   },
+   {
+    "grupo": "Industrial",
+    "n": 3,
+    "vigentes": 0,
+    "atividades": {
+     "Alimentos": 3
+    }
+   },
+   {
+    "grupo": "Não informado",
+    "n": 3,
+    "vigentes": 2,
+    "atividades": {
+     "Outras (categorias com menos de 3)": 3
+    }
+   },
+   {
+    "grupo": "Outros grupos (menos de 3 cada)",
+    "n": 3,
+    "vigentes": 0,
+    "atividades": {}
+   }
+  ],
+  "por_modalidade_detalhe": [
+   {
+    "modalidade": "Dispensa de Licenciamento Ambiental Estadual",
+    "n": 14,
+    "vigentes": 8
+   },
+   {
+    "modalidade": "Licença Prévia",
+    "n": 5,
+    "vigentes": 0
+   },
+   {
+    "modalidade": "Licença de Instalação",
+    "n": 4,
+    "vigentes": 0
+   },
+   {
+    "modalidade": "Licença Ambiental Simplificada",
+    "n": 3,
+    "vigentes": 0
+   }
+  ],
+  "nota_vigencia": "vigente = data de validade igual ou posterior à data do levantamento; dispensas e declarações em geral não têm validade.",
   "fonte": "IAT, licenças ambientais SIA/SGA (GeoPR)"
  },
  "estacoes_qualidade_agua": {
@@ -706,6 +1793,121 @@
   },
   "fonte": "SEAB/DERAL, VBP por produto; soma dos municípios inteiros pelo IDR-Paraná",
   "nota": "Soma dos municípios inteiros que tocam a área, não só da parte dentro do perímetro."
+ },
+ "infohidro": {
+  "sia": "SIA-173",
+  "area_km2": 19.7,
+  "erosao_pct": {
+   "erodibilidade": {
+    "Baixa": 23.4,
+    "Média": 76.2,
+    "Corpos d'água": 0.4
+   },
+   "vulnerabilidade": {
+    "Alta": 15.3,
+    "Baixa": 23.4,
+    "Moderada": 47,
+    "Muito alta": 8,
+    "Muito baixa": 3.5,
+    "Área Urbana e Corpos Hídricos": 2.8
+   },
+   "susceptibilidade": {
+    "Alta": 27.2,
+    "Baixa": 20.9,
+    "Moderada": 46.8,
+    "Muito alta": 0.7,
+    "Muito baixa": 2.6,
+    "Área Urbana e Corpos Hídricos": 1.8
+   }
+  },
+  "agrotoxico": {
+   "total_t_ano": 0.53,
+   "t_km2_ano": 0.03,
+   "lavoura_temporaria_t": 0.46,
+   "lavoura_perene_t": 0.01,
+   "pastagem_t": 0.06,
+   "silvicultura_t": 0.0
+  },
+  "cargas_kg_dia": {
+   "N_total": 43.01,
+   "P_total": 4.6,
+   "DBO": 106.51,
+   "DBO_difusa": 38.88
+  },
+  "uso_mapbiomas": {
+   "ano_ini": 1985,
+   "ano_fim": 2022,
+   "por_classe": {
+    "Pastagem": {
+     "ha_ini": 1566.36,
+     "ha_fim": 969.21,
+     "var_ha": -597.15
+    },
+    "Mosaico de Agricultura e Pastagem": {
+     "ha_ini": 226.08,
+     "ha_fim": 648.72,
+     "var_ha": 422.64
+    },
+    "Formação Florestal": {
+     "ha_ini": 236.7,
+     "ha_fim": 348.12,
+     "var_ha": 111.42
+    },
+    "Café (beta)": {
+     "ha_ini": 47.52,
+     "ha_fim": 94.05,
+     "var_ha": 46.53
+    },
+    "Cana": {
+     "ha_ini": 0.0,
+     "ha_fim": 30.96,
+     "var_ha": 30.96
+    },
+    "Área Urbanizada": {
+     "ha_ini": 0.81,
+     "ha_fim": 17.37,
+     "var_ha": 16.56
+    },
+    "Outras Lavouras Perenes": {
+     "ha_ini": 0.72,
+     "ha_fim": 16.65,
+     "var_ha": 15.93
+    },
+    "Rio, Lago e Oceano": {
+     "ha_ini": 18.0,
+     "ha_fim": 13.14,
+     "var_ha": -4.86
+    },
+    "Outras Áreas não Vegetadas": {
+     "ha_ini": 3.51,
+     "ha_fim": 12.33,
+     "var_ha": 8.82
+    },
+    "Outras Lavouras Temporárias": {
+     "ha_ini": 36.09,
+     "ha_fim": 0.09,
+     "var_ha": -36.0
+    },
+    "Soja": {
+     "ha_ini": 14.85,
+     "ha_fim": 0.0,
+     "var_ha": -14.85
+    }
+   }
+  },
+  "fontes_indicadores": {
+   "erosão": {
+    "fonte": "Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA)",
+    "data_dado": "30/11/2020"
+   },
+   "agrotóxico": {
+    "fonte": "Agência de Defesa  Agropecuária do Paraná (ADAPAR)",
+    "data_dado": "01/05/2020"
+   }
+  },
+  "coletado_em": "2026-12-01",
+  "fonte": "InfoHidro (SIMEPAR/Sanepar/IAT), infohidro.simepar.br, área de contribuição do manancial (SIA); coleta única em 2026-12-01; tratamento IDR-Paraná",
+  "nota": "Valores calculados pelo InfoHidro para a área de contribuição do manancial, que pode diferir do perímetro do PSH. Uso do solo nas classes MapBiomas da série publicada no InfoHidro. O indicador de rebanho bovino do InfoHidro foi omitido por inconsistência nos campos."
  },
  "sisagua": {
   "captacoes": [
@@ -2269,6 +3471,14 @@
    "arquivo": "figuras/07_pressoes.png",
    "legenda": "Uso antrópico dentro da APP mínima (30 m dos cursos d'água e 50 m das nascentes; uso IAT 2012-2016 x rede IAT 2020), pontos de outorga/cadastro de uso de água (SIGARH/IAT, GeoPR) e pontos onde caminhos de enxurrada com mais de 5 ha a montante cruzam estradas (modelo D8 sobre MDE ALOS; conferir em campo)."
   },
+  "08_outorgas": {
+   "arquivo": "figuras/08_outorgas.png",
+   "legenda": "Outorgas e cadastros de uso de recursos hídricos por tipo de interferência; símbolo cheio para situação deferida e vazado para as demais (IAT, SIGARH/GeoPR; tratamento IDR-Paraná)."
+  },
+  "08b_licencas": {
+   "arquivo": "figuras/08b_licencas.png",
+   "legenda": "Licenças ambientais emitidas pelo IAT (SIA/SGA) por grupo de atividade; símbolo cheio para licença vigente e vazado para vencida ou sem data de validade (IAT, GeoPR; tratamento IDR-Paraná)."
+  },
   "08_infraestrutura": {
    "arquivo": "figuras/08_infraestrutura.png",
    "legenda": "Malha viária (OpenStreetMap; rodovias DNIT/DER-PR), rede de distribuição de média tensão (ANEEL BDGD COPEL-DIS) e linhas de transmissão (EPE); tratamento IDR-Paraná."
@@ -2276,6 +3486,10 @@
   "09_escoamento": {
    "arquivo": "figuras/09_escoamento.png",
    "legenda": "Caminhos de escoamento superficial calculados pelo relevo (D8, WhiteboxTools) sobre o MDE ALOS PALSAR 12,5 m reamostrado a 30 m; espessura proporcional à área drenada a montante. Modelo, não laudo: não considera bueiros, terraços nem drenagem de estrada."
+  },
+  "g20_mapbiomas_infohidro": {
+   "arquivo": "figuras/g20_mapbiomas_infohidro.png",
+   "legenda": "Área por classe MapBiomas na área de contribuição do manancial em 1985 e 2022, conforme a série publicada no InfoHidro (SIMEPAR); tratamento IDR-Paraná."
   },
   "g01_uso_solo": {
    "arquivo": "figuras/g01_uso_solo.png",
@@ -2292,6 +3506,14 @@
   "g04_altimetria": {
    "arquivo": "figuras/g04_altimetria.png",
    "legenda": "Área por faixa de 100 m (MDE ALOS PALSAR 12,5 m)."
+  },
+  "g21_licencas": {
+   "arquivo": "figuras/g21_licencas.png",
+   "legenda": "Licenças ambientais do IAT com ponto dentro do perímetro, por grupo de atividade (IAT, SIA/SGA, GeoPR; tratamento IDR-Paraná)."
+  },
+  "g19_outorgas": {
+   "arquivo": "figuras/g19_outorgas.png",
+   "legenda": "Registros de outorga ou cadastro de uso de água por finalidade declarada; uma outorga pode ter mais de uma (IAT, SIGARH/GeoPR; tratamento IDR-Paraná)."
   },
   "g05_app": {
    "arquivo": "figuras/g05_app.png",
