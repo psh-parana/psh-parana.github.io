@@ -115,6 +115,19 @@ def main():
         cods = {m["cod"] for m in g.loc[g.slug == s, "municipios"].iloc[0]}
         mun = gpd.read_file(GH / "datageo-command" / "public" / "data" / "municipios-pr.geojson").to_crs(CRS_GEO)
         regs[k] = mun[mun["CD_MUN"].astype(str).isin(cods)].rename(columns={"NM_MUN": "nome", "CD_MUN": "codibge"}).assign(areas=s)
+    # contorno dos municípios para o mapa: município inteiro, marcado com todas as áreas que toca e a área (ha) dentro de cada uma
+    mun = gpd.read_file(GH / "datageo-command" / "public" / "data" / "municipios-pr.geojson").to_crs(CRS_GEO)
+    por_cod = {}
+    for r in g.itertuples():
+        for m in r.municipios:
+            por_cod.setdefault(m["cod"], {})[r.slug] = m["ha"]
+    mc = mun[mun["CD_MUN"].astype(str).isin(por_cod)].copy()
+    mc["areas"] = mc["CD_MUN"].astype(str).map(lambda c: ";".join(sorted(por_cod[c])))
+    mc["ha_areas"] = mc["CD_MUN"].astype(str).map(lambda c: json.dumps(por_cod[c], ensure_ascii=False))
+    mc["geometry"] = mc.geometry.simplify(0.0005, preserve_topology=True)  # ~50 m, só desenho
+    mc = mc[["CD_MUN", "NM_MUN", "areas", "ha_areas", "geometry"]]
+    (REPO / "data" / "municipios_contorno.geojson").write_text(mc.to_json(drop_id=True, ensure_ascii=False), encoding="utf-8")
+    print("municipios_contorno:", len(mc))
     for k, r in regs.items():
         r = r[[c for c in ["nome", "Nome", "codibge", "area_km2", "areas", "geometry"] if c in r.columns]].copy()
         r["geometry"] = r.geometry.simplify(0.0005, preserve_topology=True)  # só para o mapa (~50 m)

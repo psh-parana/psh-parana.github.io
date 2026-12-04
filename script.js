@@ -450,16 +450,17 @@
     { id: 'bacias', name: 'Áreas prioritárias · bacias (31)', files: ['perimetros_bacias.geojson'], geom: 'polygon', defaultVisible: true,
       classField: 'tipo', palette: TIPO_COLORS, classLabels: { manancial: 'Bacia de manancial', alta_demanda: 'Bacia de alta demanda hídrica' },
       popup: p => `<b>${escapeHtml(p.nome)}</b><br>${p.tipo === 'manancial' ? 'Bacia de manancial' : 'Bacia de alta demanda hídrica'}<br>Área: ${fmtNum(p.area_ha)} ha<br>Municípios: ${escapeHtml(p.municipios)}<br><a href="ficha.html?area=${encodeURIComponent(p.slug)}">Abrir pré-diagnóstico →</a>` },
-    { id: 'noroeste_136', name: 'Noroeste Expandido · proposta de 136 municípios', files: ['perimetro_noroeste_136.geojson'], geom: 'polygon' },
-    { id: 'noroeste_116', name: 'Noroeste Expandido · 116 municípios', files: ['perimetro_noroeste_116.geojson'], geom: 'polygon' },
-    { id: 'grandes_bacias', name: 'Grandes Bacias Prioritárias', files: ['perimetro_grandes_bacias.geojson'], geom: 'polygon' },
-    { id: 'municipios_manancial', name: 'Municípios das bacias de manancial (32)', files: ['perimetro_municipios_manancial.geojson'], geom: 'polygon',
+    { id: 'noroeste_136', semFiltro: true, name: 'Noroeste Expandido · proposta de 136 municípios', files: ['perimetro_noroeste_136.geojson'], geom: 'polygon' },
+    { id: 'noroeste_116', semFiltro: true, name: 'Noroeste Expandido · 116 municípios', files: ['perimetro_noroeste_116.geojson'], geom: 'polygon' },
+    { id: 'grandes_bacias', semFiltro: true, name: 'Grandes Bacias Prioritárias', files: ['perimetro_grandes_bacias.geojson'], geom: 'polygon' },
+    { id: 'municipios_manancial', semFiltro: true, name: 'Municípios das bacias de manancial (32)', files: ['perimetro_municipios_manancial.geojson'], geom: 'polygon',
       popup: p => `<b>${escapeHtml(p.nome)}</b><br>Município com área em bacia de manancial do PSH<br><a href="regional.html?area=r-municipios-manancial">Painel regional →</a>` },
-    { id: 'municipios_alta_demanda', name: 'Municípios das bacias de alta demanda (26)', files: ['perimetro_municipios_alta_demanda.geojson'], geom: 'polygon',
+    { id: 'municipios_alta_demanda', semFiltro: true, name: 'Municípios das bacias de alta demanda (26)', files: ['perimetro_municipios_alta_demanda.geojson'], geom: 'polygon',
       popup: p => `<b>${escapeHtml(p.nome)}</b><br>Município com área em bacia de alta demanda hídrica do PSH<br><a href="regional.html?area=r-municipios-alta-demanda">Painel regional →</a>` },
-    { id: 'municipios', name: 'Municípios (área no recorte)', geom: 'polygon', classField: 'NM_MUN', autoPalette: true, legendMax: 15,
-      visualHints: 'A legenda soma a área de cada município dentro da área selecionada (perímetro da bacia ou recorte regional).',
-      popup: p => `<b>${escapeHtml(p.NM_MUN)}</b><br>Código IBGE ${escapeHtml(p.CD_MUN)}` },
+    { id: 'municipios', name: 'Municípios (área no recorte)', files: ['municipios_contorno.geojson'], geom: 'polygon', metric: 'area', classField: 'NM_MUN', autoPalette: true, legendMax: 15, haField: 'ha_areas',
+      visualHints: 'Mostra o município inteiro. A legenda soma a área de cada município dentro da área selecionada (bacia ou recorte regional); sem filtro, a área total do município.',
+      popup: p => { let ha = null; try { ha = JSON.parse(p.ha_areas || '{}')[state.filter.area]; } catch (e) { /* sem área */ }
+        return `<b>${escapeHtml(p.NM_MUN)}</b><br>Código IBGE ${escapeHtml(p.CD_MUN)}${ha != null ? `<br>${fmtNum(ha)} ha dentro da área selecionada` : ''}`; } },
     { id: 'regionais_idr', name: 'Regionais do IDR-Paraná', geom: 'polygon', classField: 'regional', autoPalette: true },
     { id: 'associacoes_municipios', name: 'Associações de municípios', geom: 'polygon' },
     { id: 'ottobacias_idr', name: 'Ottobacias (microbacias IDR)', geom: 'polygon', minZoom: 10 },
@@ -547,6 +548,9 @@
   };
 
   const LAYER_STYLE_OVERRIDES = {
+    municipios(style) {  // contorno colorido e preenchimento leve: a bacia continua visível por baixo
+      return { ...style, color: style.fillColor || style.color, weight: 2.2, fillOpacity: 0.08 * state.opacity, opacity: 0.95 };
+    },
     car(style, entry) {
       return {
         ...style,
@@ -983,7 +987,9 @@
     features.forEach(feature => {
       let value = 0;
       try {
-        if (entry.metric === 'area') {
+        if (entry.haField && state.filter.area) {  // área já calculada no pipeline para cada recorte (ex.: município dentro da bacia)
+          value = (Number(JSON.parse(feature.properties?.[entry.haField] || '{}')[state.filter.area]) || 0) * 1e4;  // ha -> m² (formatMetric espera m²)
+        } else if (entry.metric === 'area') {
           value = computeFeatureArea(feature, entry);
         } else if (entry.metric === 'length') {
           value = computeFeatureLength(feature, entry);
@@ -1444,6 +1450,8 @@
       palette: normalizePalette(config.palette),
       classLabels: normalizeClassLabels(config.classLabels),
       autoPalette: config.autoPalette,
+      haField: config.haField,
+      legendMax: config.legendMax,
       visualHints: config.visualHints || '',
       minZoom: Number.isFinite(config.minZoom) ? Number(config.minZoom) : undefined,
       canvasPoints: !!config.canvasPoints,
@@ -1484,7 +1492,7 @@
         entry.geom = geom;
         entry.metric = config.metric || metricFromGeometry(geom);
         const allFeatures = Array.isArray(fc.features) ? fc.features : [];
-        entry.filterable = allFeatures.some(f => f && f.properties && (f.properties.areas || f.properties.slug));
+        entry.filterable = !config.semFiltro && allFeatures.some(f => f && f.properties && (f.properties.areas || f.properties.slug));
         const datasetIsProjected = detectProjected(allFeatures);
         entry.isProjected = datasetIsProjected;
         const features = allFeatures;
