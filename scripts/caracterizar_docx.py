@@ -377,11 +377,17 @@ def gerar(pasta):
       + (f"Conectividade: {D['conectividade']['torres_n']} estações rádio base e {n(D['conectividade']['sem_cobertura_ha'])} ha sem cobertura {C('anatel')}." if D.get("conectividade") else ""))
     FIG("08_infraestrutura", 15)
 
-    H("10. Síntese diagnóstica para o PSH")
-    BUL(f"Erosão e sedimento: {pc(100*acima15/A)} da área acima de 15% de declividade e {n(ec.get('cruzamentos_estrada_n'))} estradas cortando caminhos de enxurrada {C('alos')}; {C('whitebox')}.")
-    BUL(f"Cobertura vegetal: floresta nativa em {uso_pct('Floresta Nativa')} da área e {n(app.get('area_ha'),1)} ha de uso antrópico em APP {C('geopr')}.")
-    BUL(f"Uso da água: {n(sg.get('n'))} outorgas ou cadastros no SIGARH {C('sigarh')}" + (f" e {n(D['pivos']['area_ha'])} ha irrigados por pivô" if g(D, "pivos", "n") else "") + ".")
-    BUL(f"Público de ATER: {caf.get('faixa') or n(caf.get('n'))} famílias no CAF e {n(g(car,'por_modulos_fiscais','0-4','ha_na_bacia'))} ha de imóveis com até 4 módulos fiscais {C('caf')}; {C('sicar')}.")
+    H("10. Análise e síntese para o PSH")
+    S = D.get("sintese") or {}
+    if S:
+        if S.get("territorio", {}).get("texto"): P(S["territorio"]["texto"])
+        TAB("Indicadores da área comparados entre as 31 bacias do PSH", ["Tema", "Nível", "O que os dados mostram"],
+            [[x["tema"], x["nivel"], x["texto"]] for x in S.get("destaques", [])], S.get("nota", ""))
+        if S.get("prioridades"):
+            P("Frentes do PSH indicadas pelos dados (validar em campo):")
+            for p_ in S["prioridades"]: BUL(f"{p_['frente']} ({p_['por']}).")
+    else:
+        BUL(f"Erosão e sedimento: {pc(100*acima15/A)} da área acima de 15% de declividade e {n(ec.get('cruzamentos_estrada_n'))} estradas cortando caminhos de enxurrada {C('alos')}; {C('whitebox')}.")
     for b in NARR.get("riscos", []): BUL(b)
 
     H("11. Como reproduzir")

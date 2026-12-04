@@ -3455,5 +3455,156 @@
   "setores_com_sigilo": 3,
   "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
   "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
+ },
+ "sintese": {
+  "territorio": {
+   "n_municipios": 2,
+   "municipios": [
+    {
+     "nome": "Cambira",
+     "ha": 1754.2,
+     "pct_da_area": 99.51,
+     "pct_mun": 11.08
+    },
+    {
+     "nome": "Apucarana",
+     "ha": 8.7,
+     "pct_da_area": 0.49,
+     "pct_mun": 0.02
+    }
+   ],
+   "texto": "A área tem 1.762,9 ha em 2 município(s): Cambira 99,5% da área (1.754,2 ha, 11,1% do município); Apucarana 0,5% da área (8,7 ha, 0,0% do município)."
+  },
+  "destaques": [
+   {
+    "tema": "Saneamento rural",
+    "indicador": "fossa_rural",
+    "valor": 99.72,
+    "posicao": 2,
+    "n": 27,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": "metade ou mais dos domicílios rurais",
+    "texto": "99,7% dos domicílios rurais usam fossa rudimentar (2ª situação mais crítica entre 27 bacias; metade ou mais dos domicílios rurais)"
+   },
+   {
+    "tema": "Água de consumo",
+    "indicador": "coliformes_sai",
+    "valor": 90.34,
+    "posicao": 2,
+    "n": 26,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": "uma em cada cinco amostras ou mais",
+    "texto": "90,3% das amostras de soluções individuais (poços, minas) com coliformes nos municípios (2ª situação mais crítica entre 26 bacias; uma em cada cinco amostras ou mais)"
+   },
+   {
+    "tema": "APP",
+    "indicador": "app",
+    "valor": 7.17,
+    "posicao": 4,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "7,2% da área é uso antrópico dentro de APP (4ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Relevo e erosão",
+    "indicador": "decl15",
+    "valor": 26.33,
+    "posicao": 5,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "26,3% da área tem declividade acima de 15% (5ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Saúde",
+    "indicador": "internacoes",
+    "valor": 4.73,
+    "posicao": 10,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "4,7 internações por doenças intestinais por 10 mil hab./ano nos municípios (média ponderada pela população) (10ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Agrotóxicos",
+    "indicador": "agrotoxico",
+    "valor": 0.33,
+    "posicao": 10,
+    "n": 23,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "0,3 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (10ª situação mais crítica entre 23 bacias)"
+   },
+   {
+    "tema": "Outorgas",
+    "indicador": "irregulares",
+    "valor": 0.0,
+    "posicao": 22,
+    "n": 30,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "0,0% dos registros do SIGARH estão irregulares (22ª situação mais crítica entre 30 bacias)"
+   },
+   {
+    "tema": "Estrutura fundiária",
+    "indicador": "pequenos",
+    "valor": 35.37,
+    "posicao": 26,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "35,4% da área do CAR está em imóveis de até 4 módulos fiscais (26ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Cobertura florestal",
+    "indicador": "floresta",
+    "valor": 16.53,
+    "posicao": 28,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "baixo",
+    "referencia": "abaixo dos 20% de reserva legal da Mata Atlântica",
+    "texto": "floresta nativa cobre 16,5% da área (28ª situação mais crítica entre 31 bacias; abaixo dos 20% de reserva legal da Mata Atlântica)"
+   },
+   {
+    "tema": "Estradas e enxurrada",
+    "indicador": "enxurrada",
+    "valor": 0.57,
+    "posicao": 30,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "0,6 pontos por km² onde estrada corta caminho de enxurrada (30ª situação mais crítica entre 31 bacias)"
+   }
+  ],
+  "prioridades": [
+   {
+    "frente": "conservação de solo e água (terraceamento, plantio em nível)",
+    "por": "Relevo e erosão"
+   },
+   {
+    "frente": "recomposição de APP de rios e nascentes",
+    "por": "APP"
+   },
+   {
+    "frente": "saneamento rural (fossa séptica, biodigestor, círculo de bananeiras)",
+    "por": "Saneamento rural"
+   },
+   {
+    "frente": "proteção de fontes e poços e desinfecção da água",
+    "por": "Água de consumo"
+   }
+  ],
+  "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
  }
 }

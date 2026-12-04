@@ -60987,5 +60987,173 @@
   "setores_com_sigilo": 57,
   "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
   "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
+ },
+ "sintese": {
+  "territorio": {
+   "n_municipios": 8,
+   "municipios": [
+    {
+     "nome": "Assis Chateaubriand",
+     "ha": 30714.2,
+     "pct_da_area": 30.2,
+     "pct_mun": 31.28
+    },
+    {
+     "nome": "Tupãssi",
+     "ha": 29520.4,
+     "pct_da_area": 29.02,
+     "pct_mun": 98.41
+    },
+    {
+     "nome": "Cascavel",
+     "ha": 14561.9,
+     "pct_da_area": 14.32,
+     "pct_mun": 6.9
+    },
+    {
+     "nome": "Jesuítas",
+     "ha": 14471.2,
+     "pct_da_area": 14.23,
+     "pct_mun": 59.88
+    },
+    {
+     "nome": "Cafelândia",
+     "ha": 4929.5,
+     "pct_da_area": 4.85,
+     "pct_mun": 17.71
+    },
+    {
+     "nome": "Formosa do Oeste",
+     "ha": 3110.9,
+     "pct_da_area": 3.06,
+     "pct_mun": 11.36
+    },
+    {
+     "nome": "Nova Aurora",
+     "ha": 2706.4,
+     "pct_da_area": 2.66,
+     "pct_mun": 5.62
+    },
+    {
+     "nome": "Toledo",
+     "ha": 1697.3,
+     "pct_da_area": 1.67,
+     "pct_mun": 1.43
+    }
+   ],
+   "texto": "A área tem 101.711,8 ha em 8 município(s): Assis Chateaubriand 30,2% da área (30.714,2 ha, 31,3% do município); Tupãssi 29,0% da área (29.520,4 ha, 98,4% do município); Cascavel 14,3% da área (14.561,9 ha, 6,9% do município); Jesuítas 14,2% da área (14.471,2 ha, 59,9% do município); Cafelândia 4,8% da área (4.929,5 ha, 17,7% do município); demais com menos área."
+  },
+  "destaques": [
+   {
+    "tema": "Água de consumo",
+    "indicador": "coliformes_sai",
+    "valor": 85.71,
+    "posicao": 6,
+    "n": 26,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": "uma em cada cinco amostras ou mais",
+    "texto": "85,7% das amostras de soluções individuais (poços, minas) com coliformes nos municípios (6ª situação mais crítica entre 26 bacias; uma em cada cinco amostras ou mais)"
+   },
+   {
+    "tema": "Saneamento rural",
+    "indicador": "fossa_rural",
+    "valor": 87.27,
+    "posicao": 15,
+    "n": 27,
+    "nivel": "alto",
+    "nivel_relativo": "médio",
+    "referencia": "metade ou mais dos domicílios rurais",
+    "texto": "87,3% dos domicílios rurais usam fossa rudimentar (15ª situação mais crítica entre 27 bacias; metade ou mais dos domicílios rurais)"
+   },
+   {
+    "tema": "Estrutura fundiária",
+    "indicador": "pequenos",
+    "valor": 73.72,
+    "posicao": 15,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "73,7% da área do CAR está em imóveis de até 4 módulos fiscais (15ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Outorgas",
+    "indicador": "irregulares",
+    "valor": 17.97,
+    "posicao": 16,
+    "n": 30,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "18,0% dos registros do SIGARH estão irregulares (16ª situação mais crítica entre 30 bacias)"
+   },
+   {
+    "tema": "Relevo e erosão",
+    "indicador": "decl15",
+    "valor": 6.14,
+    "posicao": 17,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "6,1% da área tem declividade acima de 15% (17ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Estradas e enxurrada",
+    "indicador": "enxurrada",
+    "valor": 1.6,
+    "posicao": 17,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "1,6 pontos por km² onde estrada corta caminho de enxurrada (17ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Cobertura florestal",
+    "indicador": "floresta",
+    "valor": 10.87,
+    "posicao": 18,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": "abaixo dos 20% de reserva legal da Mata Atlântica",
+    "texto": "floresta nativa cobre 10,9% da área (18ª situação mais crítica entre 31 bacias; abaixo dos 20% de reserva legal da Mata Atlântica)"
+   },
+   {
+    "tema": "APP",
+    "indicador": "app",
+    "valor": 1.93,
+    "posicao": 19,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "1,9% da área é uso antrópico dentro de APP (19ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Saúde",
+    "indicador": "internacoes",
+    "valor": 3.67,
+    "posicao": 24,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "3,7 internações por doenças intestinais por 10 mil hab./ano nos municípios (média ponderada pela população) (24ª situação mais crítica entre 31 bacias)"
+   }
+  ],
+  "prioridades": [
+   {
+    "frente": "saneamento rural (fossa séptica, biodigestor, círculo de bananeiras)",
+    "por": "Saneamento rural"
+   },
+   {
+    "frente": "proteção de fontes e poços e desinfecção da água",
+    "por": "Água de consumo"
+   }
+  ],
+  "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
  }
 }

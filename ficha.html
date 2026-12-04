@@ -62,6 +62,13 @@
       ${fig('01_localizacao')}
       ${O._nota ? `<p class="aviso"><b>Nota do levantamento em fontes abertas.</b> ${esc(O._nota)}</p>` : ''}
       ${O.narrativa?.riscos?.length ? `<div class="aviso"><b>Síntese dos riscos</b><ul>${O.narrativa.riscos.map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>` : ''}
+      ${(() => { const S = D.sintese; if (!S) return ''; const cor = { alto: '#b91c1c', 'médio': '#b45309', baixo: '#15803d' };
+        return `<h2>Análise e síntese</h2>
+        <p>${esc(S.territorio?.texto || '')}</p>
+        ${(S.territorio?.municipios || []).length > 1 ? `<table><thead><tr><th>Município</th><th class="n">ha na área</th><th class="n">% da área</th><th class="n">% do município</th></tr></thead><tbody>${S.territorio.municipios.map(m => `<tr><td>${esc(m.nome)}</td><td class="n">${fmt(m.ha)}</td><td class="n">${fmt(m.pct_da_area, 1)}</td><td class="n">${fmt(m.pct_mun, 1)}</td></tr>`).join('')}</tbody></table>` : ''}
+        <table><thead><tr><th>Tema</th><th>Nível</th><th>O que os dados mostram</th></tr></thead><tbody>${(S.destaques || []).map(d => `<tr><td>${esc(d.tema)}</td><td><b style="color:${cor[d.nivel] || 'inherit'}">${esc(d.nivel)}</b></td><td>${esc(d.texto)}</td></tr>`).join('')}</tbody></table>
+        ${(S.prioridades || []).length ? `<div class="aviso"><b>Frentes do PSH indicadas pelos dados</b><ul>${S.prioridades.map(p => `<li>${esc(p.frente)} <span class="muted">(${esc(p.por)})</span></li>`).join('')}</ul></div>` : ''}
+        <p class="muted" style="font-size:.85rem">${esc(S.nota)}</p>`; })()}
       <h2>1. Abastecimento, usos da água e governança</h2>
       ${listaFatos('abastecimento', 'Abastecimento e usos da água')}${narr('outorgas')}
       ${D.outorgas_sigarh ? `<p>O SIGARH (IAT) registra ${fmt(D.outorgas_sigarh.n)} outorgas ou cadastros de uso de água dentro do perímetro${Object.keys(D.outorgas_sigarh.por_tipo || {}).length ? ': ' + esc(Object.entries(D.outorgas_sigarh.por_tipo).map(([k, v]) => `${v} ${k.toLowerCase()}`).join('; ')) : ''}.</p>` : ''}

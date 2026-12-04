@@ -4576,5 +4576,153 @@
   "setores_com_sigilo": 11,
   "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
   "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
+ },
+ "sintese": {
+  "territorio": {
+   "n_municipios": 2,
+   "municipios": [
+    {
+     "nome": "Querência do Norte",
+     "ha": 13249.6,
+     "pct_da_area": 99.74,
+     "pct_mun": 14.33
+    },
+    {
+     "nome": "Santa Cruz de Monte Castelo",
+     "ha": 34.4,
+     "pct_da_area": 0.26,
+     "pct_mun": 0.08
+    }
+   ],
+   "texto": "A área tem 13.284,0 ha em 2 município(s): Querência do Norte 99,7% da área (13.249,6 ha, 14,3% do município); Santa Cruz de Monte Castelo 0,3% da área (34,4 ha, 0,1% do município)."
+  },
+  "destaques": [
+   {
+    "tema": "Saúde",
+    "indicador": "internacoes",
+    "valor": 13.87,
+    "posicao": 3,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": "25% ou mais acima da taxa do Paraná, 5,7",
+    "texto": "13,9 internações por doenças intestinais por 10 mil hab./ano nos municípios (média ponderada pela população) (3ª situação mais crítica entre 31 bacias; 25% ou mais acima da taxa do Paraná, 5,7)"
+   },
+   {
+    "tema": "Cobertura florestal",
+    "indicador": "floresta",
+    "valor": 7.42,
+    "posicao": 4,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": "abaixo de 10%",
+    "texto": "floresta nativa cobre 7,4% da área (4ª situação mais crítica entre 31 bacias; abaixo de 10%)"
+   },
+   {
+    "tema": "Saneamento rural",
+    "indicador": "fossa_rural",
+    "valor": 99.22,
+    "posicao": 4,
+    "n": 27,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": "metade ou mais dos domicílios rurais",
+    "texto": "99,2% dos domicílios rurais usam fossa rudimentar (4ª situação mais crítica entre 27 bacias; metade ou mais dos domicílios rurais)"
+   },
+   {
+    "tema": "Estradas e enxurrada",
+    "indicador": "enxurrada",
+    "valor": 2.26,
+    "posicao": 7,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "2,3 pontos por km² onde estrada corta caminho de enxurrada (7ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Outorgas",
+    "indicador": "irregulares",
+    "valor": 24.87,
+    "posicao": 7,
+    "n": 30,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "24,9% dos registros do SIGARH estão irregulares (7ª situação mais crítica entre 30 bacias)"
+   },
+   {
+    "tema": "Água de consumo",
+    "indicador": "coliformes_sai",
+    "valor": 85.29,
+    "posicao": 7,
+    "n": 26,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": "uma em cada cinco amostras ou mais",
+    "texto": "85,3% das amostras de soluções individuais (poços, minas) com coliformes nos municípios (7ª situação mais crítica entre 26 bacias; uma em cada cinco amostras ou mais)"
+   },
+   {
+    "tema": "APP",
+    "indicador": "app",
+    "valor": 2.14,
+    "posicao": 18,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "2,1% da área é uso antrópico dentro de APP (18ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Estrutura fundiária",
+    "indicador": "pequenos",
+    "valor": 55.25,
+    "posicao": 19,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "55,3% da área do CAR está em imóveis de até 4 módulos fiscais (19ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Relevo e erosão",
+    "indicador": "decl15",
+    "valor": 0.37,
+    "posicao": 31,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "0,4% da área tem declividade acima de 15% (31ª situação mais crítica entre 31 bacias)"
+   }
+  ],
+  "prioridades": [
+   {
+    "frente": "adequação de estradas rurais (bigodes, caixas de retenção, bueiros)",
+    "por": "Estradas e enxurrada"
+   },
+   {
+    "frente": "restauração florestal e corredores de vegetação",
+    "por": "Cobertura florestal"
+   },
+   {
+    "frente": "saneamento rural (fossa séptica, biodigestor, círculo de bananeiras)",
+    "por": "Saneamento rural"
+   },
+   {
+    "frente": "proteção de fontes e poços e desinfecção da água",
+    "por": "Água de consumo"
+   },
+   {
+    "frente": "ações integradas de saneamento e saúde com os municípios",
+    "por": "Saúde"
+   },
+   {
+    "frente": "regularização de usos da água com o IAT",
+    "por": "Outorgas"
+   }
+  ],
+  "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
  }
 }

@@ -57465,5 +57465,213 @@
   "setores_com_sigilo": 156,
   "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
   "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
+ },
+ "sintese": {
+  "territorio": {
+   "n_municipios": 14,
+   "municipios": [
+    {
+     "nome": "Jaguapitã",
+     "ha": 28041.2,
+     "pct_da_area": 16.78,
+     "pct_mun": 59.35
+    },
+    {
+     "nome": "Santa Fé",
+     "ha": 24631.9,
+     "pct_da_area": 14.74,
+     "pct_mun": 88.22
+    },
+    {
+     "nome": "Rolândia",
+     "ha": 23201.7,
+     "pct_da_area": 13.88,
+     "pct_mun": 49.96
+    },
+    {
+     "nome": "Astorga",
+     "ha": 16816.1,
+     "pct_da_area": 10.06,
+     "pct_mun": 38.73
+    },
+    {
+     "nome": "Colorado",
+     "ha": 15468.3,
+     "pct_da_area": 9.26,
+     "pct_mun": 38.38
+    },
+    {
+     "nome": "Munhoz de Melo",
+     "ha": 13157.1,
+     "pct_da_area": 7.87,
+     "pct_mun": 99.32
+    },
+    {
+     "nome": "Pitangueiras",
+     "ha": 12373.6,
+     "pct_da_area": 7.4,
+     "pct_mun": 100.0
+    },
+    {
+     "nome": "Lobato",
+     "ha": 10674.3,
+     "pct_da_area": 6.39,
+     "pct_mun": 45.31
+    },
+    {
+     "nome": "Guaraci",
+     "ha": 9621.7,
+     "pct_da_area": 5.76,
+     "pct_mun": 45.69
+    },
+    {
+     "nome": "Nossa Senhora das Graças",
+     "ha": 7324.6,
+     "pct_da_area": 4.38,
+     "pct_mun": 38.97
+    },
+    {
+     "nome": "Sabáudia",
+     "ha": 4100.9,
+     "pct_da_area": 2.45,
+     "pct_mun": 22.21
+    },
+    {
+     "nome": "Arapongas",
+     "ha": 1542.0,
+     "pct_da_area": 0.92,
+     "pct_mun": 4.11
+    },
+    {
+     "nome": "Iguaraçu",
+     "ha": 153.5,
+     "pct_da_area": 0.09,
+     "pct_mun": 0.96
+    },
+    {
+     "nome": "Paranacity",
+     "ha": 3.3,
+     "pct_da_area": 0.0,
+     "pct_mun": 0.01
+    }
+   ],
+   "texto": "A área tem 167.110,2 ha em 14 município(s): Jaguapitã 16,8% da área (28.041,2 ha, 59,4% do município); Santa Fé 14,7% da área (24.631,9 ha, 88,2% do município); Rolândia 13,9% da área (23.201,7 ha, 50,0% do município); Astorga 10,1% da área (16.816,1 ha, 38,7% do município); Colorado 9,3% da área (15.468,3 ha, 38,4% do município); demais com menos área."
+  },
+  "destaques": [
+   {
+    "tema": "Cobertura florestal",
+    "indicador": "floresta",
+    "valor": 8.41,
+    "posicao": 8,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": "abaixo de 10%",
+    "texto": "floresta nativa cobre 8,4% da área (8ª situação mais crítica entre 31 bacias; abaixo de 10%)"
+   },
+   {
+    "tema": "Água de consumo",
+    "indicador": "coliformes_sai",
+    "valor": 73.84,
+    "posicao": 16,
+    "n": 26,
+    "nivel": "alto",
+    "nivel_relativo": "médio",
+    "referencia": "uma em cada cinco amostras ou mais",
+    "texto": "73,8% das amostras de soluções individuais (poços, minas) com coliformes nos municípios (16ª situação mais crítica entre 26 bacias; uma em cada cinco amostras ou mais)"
+   },
+   {
+    "tema": "Saneamento rural",
+    "indicador": "fossa_rural",
+    "valor": 79.21,
+    "posicao": 18,
+    "n": 27,
+    "nivel": "alto",
+    "nivel_relativo": "médio",
+    "referencia": "metade ou mais dos domicílios rurais",
+    "texto": "79,2% dos domicílios rurais usam fossa rudimentar (18ª situação mais crítica entre 27 bacias; metade ou mais dos domicílios rurais)"
+   },
+   {
+    "tema": "Outorgas",
+    "indicador": "irregulares",
+    "valor": 21.38,
+    "posicao": 11,
+    "n": 30,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "21,4% dos registros do SIGARH estão irregulares (11ª situação mais crítica entre 30 bacias)"
+   },
+   {
+    "tema": "Estradas e enxurrada",
+    "indicador": "enxurrada",
+    "valor": 1.71,
+    "posicao": 15,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "1,7 pontos por km² onde estrada corta caminho de enxurrada (15ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Relevo e erosão",
+    "indicador": "decl15",
+    "valor": 4.88,
+    "posicao": 19,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "4,9% da área tem declividade acima de 15% (19ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "APP",
+    "indicador": "app",
+    "valor": 1.75,
+    "posicao": 21,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "1,7% da área é uso antrópico dentro de APP (21ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Saúde",
+    "indicador": "internacoes",
+    "valor": 4.21,
+    "posicao": 21,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "4,2 internações por doenças intestinais por 10 mil hab./ano nos municípios (média ponderada pela população) (21ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Estrutura fundiária",
+    "indicador": "pequenos",
+    "valor": 40.66,
+    "posicao": 23,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "40,7% da área do CAR está em imóveis de até 4 módulos fiscais (23ª situação mais crítica entre 31 bacias)"
+   }
+  ],
+  "prioridades": [
+   {
+    "frente": "restauração florestal e corredores de vegetação",
+    "por": "Cobertura florestal"
+   },
+   {
+    "frente": "saneamento rural (fossa séptica, biodigestor, círculo de bananeiras)",
+    "por": "Saneamento rural"
+   },
+   {
+    "frente": "proteção de fontes e poços e desinfecção da água",
+    "por": "Água de consumo"
+   }
+  ],
+  "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
  }
 }

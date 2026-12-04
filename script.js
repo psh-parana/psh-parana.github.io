@@ -457,7 +457,9 @@
       popup: p => `<b>${escapeHtml(p.nome)}</b><br>Município com área em bacia de manancial do PSH<br><a href="regional.html?area=r-municipios-manancial">Painel regional →</a>` },
     { id: 'municipios_alta_demanda', name: 'Municípios das bacias de alta demanda (26)', files: ['perimetro_municipios_alta_demanda.geojson'], geom: 'polygon',
       popup: p => `<b>${escapeHtml(p.nome)}</b><br>Município com área em bacia de alta demanda hídrica do PSH<br><a href="regional.html?area=r-municipios-alta-demanda">Painel regional →</a>` },
-    { id: 'municipios', name: 'Municípios', geom: 'polygon' },
+    { id: 'municipios', name: 'Municípios (área no recorte)', geom: 'polygon', classField: 'NM_MUN', autoPalette: true, legendMax: 15,
+      visualHints: 'A legenda soma a área de cada município dentro da área selecionada (perímetro da bacia ou recorte regional).',
+      popup: p => `<b>${escapeHtml(p.NM_MUN)}</b><br>Código IBGE ${escapeHtml(p.CD_MUN)}` },
     { id: 'regionais_idr', name: 'Regionais do IDR-Paraná', geom: 'polygon', classField: 'regional', autoPalette: true },
     { id: 'associacoes_municipios', name: 'Associações de municípios', geom: 'polygon' },
     { id: 'ottobacias_idr', name: 'Ottobacias (microbacias IDR)', geom: 'polygon', minZoom: 10 },
@@ -1045,7 +1047,11 @@
       block.push(`<div class="legend-header"><h4>${entry.name}</h4><span class="legend-total">Total: ${formatMetric(total, entry.metric)}</span></div>`);
 
       if (breakdown.size) {
-        const items = Array.from(breakdown.entries()).sort((a, b) => b[1] - a[1]);
+        let items = Array.from(breakdown.entries()).sort((a, b) => b[1] - a[1]);
+        if (entry.legendMax && items.length > entry.legendMax) {  // recortes regionais: os maiores e o resto somado
+          const resto = items.slice(entry.legendMax);
+          items = [...items.slice(0, entry.legendMax), [`Outros ${resto.length}`, resto.reduce((s, [, v]) => s + v, 0)]];
+        }
         block.push('<ul class="legend-list">');
         items.forEach(([className, value]) => {
           if (value === 0) return;

@@ -2300,5 +2300,117 @@
   "setores_com_sigilo": 1,
   "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
   "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
+ },
+ "sintese": {
+  "territorio": {
+   "n_municipios": 1,
+   "municipios": [
+    {
+     "nome": "Bela Vista do Paraíso",
+     "ha": 1530.2,
+     "pct_da_area": 100.0,
+     "pct_mun": 6.19
+    }
+   ],
+   "texto": "A área tem 1.530,2 ha em 1 município(s): Bela Vista do Paraíso 100,0% da área (1.530,2 ha, 6,2% do município)."
+  },
+  "destaques": [
+   {
+    "tema": "APP",
+    "indicador": "app",
+    "valor": 8.62,
+    "posicao": 1,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "8,6% da área é uso antrópico dentro de APP (1ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Cobertura florestal",
+    "indicador": "floresta",
+    "valor": 5.54,
+    "posicao": 2,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": "abaixo de 10%",
+    "texto": "floresta nativa cobre 5,5% da área (2ª situação mais crítica entre 31 bacias; abaixo de 10%)"
+   },
+   {
+    "tema": "Agrotóxicos",
+    "indicador": "agrotoxico",
+    "valor": 0.7,
+    "posicao": 3,
+    "n": 23,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "0,7 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (3ª situação mais crítica entre 23 bacias)"
+   },
+   {
+    "tema": "Relevo e erosão",
+    "indicador": "decl15",
+    "valor": 16.9,
+    "posicao": 8,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "16,9% da área tem declividade acima de 15% (8ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Saúde",
+    "indicador": "internacoes",
+    "valor": 3.6,
+    "posicao": 25,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "3,6 internações por doenças intestinais por 10 mil hab./ano nos municípios (média ponderada pela população) (25ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Estradas e enxurrada",
+    "indicador": "enxurrada",
+    "valor": 0.26,
+    "posicao": 31,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "0,3 pontos por km² onde estrada corta caminho de enxurrada (31ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Estrutura fundiária",
+    "indicador": "pequenos",
+    "valor": 0.01,
+    "posicao": 31,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "0,0% da área do CAR está em imóveis de até 4 módulos fiscais (31ª situação mais crítica entre 31 bacias)"
+   }
+  ],
+  "prioridades": [
+   {
+    "frente": "conservação de solo e água (terraceamento, plantio em nível)",
+    "por": "Relevo e erosão"
+   },
+   {
+    "frente": "restauração florestal e corredores de vegetação",
+    "por": "Cobertura florestal"
+   },
+   {
+    "frente": "recomposição de APP de rios e nascentes",
+    "por": "APP"
+   },
+   {
+    "frente": "manejo integrado e redução de agroquímicos perto da captação",
+    "por": "Agrotóxicos"
+   }
+  ],
+  "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
  }
 }

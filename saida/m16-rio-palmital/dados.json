@@ -3387,5 +3387,137 @@
   "setores_com_sigilo": 1,
   "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
   "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
+ },
+ "sintese": {
+  "territorio": {
+   "n_municipios": 2,
+   "municipios": [
+    {
+     "nome": "Paraíso do Norte",
+     "ha": 1253.4,
+     "pct_da_area": 90.76,
+     "pct_mun": 5.8
+    },
+    {
+     "nome": "Tamboara",
+     "ha": 127.6,
+     "pct_da_area": 9.24,
+     "pct_mun": 0.66
+    }
+   ],
+   "texto": "A área tem 1.381,0 ha em 2 município(s): Paraíso do Norte 90,8% da área (1.253,4 ha, 5,8% do município); Tamboara 9,2% da área (127,6 ha, 0,7% do município)."
+  },
+  "destaques": [
+   {
+    "tema": "Cobertura florestal",
+    "indicador": "floresta",
+    "valor": 9.69,
+    "posicao": 13,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "médio",
+    "referencia": "abaixo de 10%",
+    "texto": "floresta nativa cobre 9,7% da área (13ª situação mais crítica entre 31 bacias; abaixo de 10%)"
+   },
+   {
+    "tema": "Água de consumo",
+    "indicador": "coliformes_sai",
+    "valor": 66.29,
+    "posicao": 19,
+    "n": 26,
+    "nivel": "alto",
+    "nivel_relativo": "baixo",
+    "referencia": "uma em cada cinco amostras ou mais",
+    "texto": "66,3% das amostras de soluções individuais (poços, minas) com coliformes nos municípios (19ª situação mais crítica entre 26 bacias; uma em cada cinco amostras ou mais)"
+   },
+   {
+    "tema": "Estrutura fundiária",
+    "indicador": "pequenos",
+    "valor": 75.19,
+    "posicao": 13,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "75,2% da área do CAR está em imóveis de até 4 módulos fiscais (13ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Relevo e erosão",
+    "indicador": "decl15",
+    "valor": 4.65,
+    "posicao": 20,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "4,7% da área tem declividade acima de 15% (20ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Outorgas",
+    "indicador": "irregulares",
+    "valor": 0.0,
+    "posicao": 22,
+    "n": 30,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "0,0% dos registros do SIGARH estão irregulares (22ª situação mais crítica entre 30 bacias)"
+   },
+   {
+    "tema": "Agrotóxicos",
+    "indicador": "agrotoxico",
+    "valor": 0.05,
+    "posicao": 18,
+    "n": 23,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "0,1 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (18ª situação mais crítica entre 23 bacias)"
+   },
+   {
+    "tema": "APP",
+    "indicador": "app",
+    "valor": 1.11,
+    "posicao": 26,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "1,1% da área é uso antrópico dentro de APP (26ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Saúde",
+    "indicador": "internacoes",
+    "valor": 3.42,
+    "posicao": 26,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "3,4 internações por doenças intestinais por 10 mil hab./ano nos municípios (média ponderada pela população) (26ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Estradas e enxurrada",
+    "indicador": "enxurrada",
+    "valor": 0.58,
+    "posicao": 29,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "0,6 pontos por km² onde estrada corta caminho de enxurrada (29ª situação mais crítica entre 31 bacias)"
+   }
+  ],
+  "prioridades": [
+   {
+    "frente": "restauração florestal e corredores de vegetação",
+    "por": "Cobertura florestal"
+   },
+   {
+    "frente": "proteção de fontes e poços e desinfecção da água",
+    "por": "Água de consumo"
+   }
+  ],
+  "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
  }
 }

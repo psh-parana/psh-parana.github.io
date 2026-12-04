@@ -3652,5 +3652,156 @@
   "setores_com_sigilo": 5,
   "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
   "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
+ },
+ "sintese": {
+  "territorio": {
+   "n_municipios": 2,
+   "municipios": [
+    {
+     "nome": "Nova Esperança",
+     "ha": 2340.8,
+     "pct_da_area": 98.04,
+     "pct_mun": 5.75
+    },
+    {
+     "nome": "Presidente Castelo Branco",
+     "ha": 46.8,
+     "pct_da_area": 1.96,
+     "pct_mun": 0.3
+    }
+   ],
+   "texto": "A área tem 2.387,6 ha em 2 município(s): Nova Esperança 98,0% da área (2.340,8 ha, 5,8% do município); Presidente Castelo Branco 2,0% da área (46,8 ha, 0,3% do município)."
+  },
+  "destaques": [
+   {
+    "tema": "Estradas e enxurrada",
+    "indicador": "enxurrada",
+    "valor": 9.17,
+    "posicao": 1,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "9,2 pontos por km² onde estrada corta caminho de enxurrada (1ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Saneamento rural",
+    "indicador": "fossa_rural",
+    "valor": 94.99,
+    "posicao": 5,
+    "n": 27,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": "metade ou mais dos domicílios rurais",
+    "texto": "95,0% dos domicílios rurais usam fossa rudimentar (5ª situação mais crítica entre 27 bacias; metade ou mais dos domicílios rurais)"
+   },
+   {
+    "tema": "Cobertura florestal",
+    "indicador": "floresta",
+    "valor": 8.9,
+    "posicao": 10,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": "abaixo de 10%",
+    "texto": "floresta nativa cobre 8,9% da área (10ª situação mais crítica entre 31 bacias; abaixo de 10%)"
+   },
+   {
+    "tema": "Água de consumo",
+    "indicador": "coliformes_sai",
+    "valor": 30.0,
+    "posicao": 25,
+    "n": 26,
+    "nivel": "alto",
+    "nivel_relativo": "baixo",
+    "referencia": "uma em cada cinco amostras ou mais",
+    "texto": "30,0% das amostras de soluções individuais (poços, minas) com coliformes nos municípios (25ª situação mais crítica entre 26 bacias; uma em cada cinco amostras ou mais)"
+   },
+   {
+    "tema": "Agrotóxicos",
+    "indicador": "agrotoxico",
+    "valor": 0.24,
+    "posicao": 14,
+    "n": 23,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "0,2 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (14ª situação mais crítica entre 23 bacias)"
+   },
+   {
+    "tema": "Outorgas",
+    "indicador": "irregulares",
+    "valor": 0.0,
+    "posicao": 22,
+    "n": 30,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "0,0% dos registros do SIGARH estão irregulares (22ª situação mais crítica entre 30 bacias)"
+   },
+   {
+    "tema": "APP",
+    "indicador": "app",
+    "valor": 1.62,
+    "posicao": 23,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "1,6% da área é uso antrópico dentro de APP (23ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Relevo e erosão",
+    "indicador": "decl15",
+    "valor": 1.69,
+    "posicao": 27,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "1,7% da área tem declividade acima de 15% (27ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Saúde",
+    "indicador": "internacoes",
+    "valor": 1.55,
+    "posicao": 29,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "1,6 internações por doenças intestinais por 10 mil hab./ano nos municípios (média ponderada pela população) (29ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Estrutura fundiária",
+    "indicador": "pequenos",
+    "valor": 11.41,
+    "posicao": 30,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "11,4% da área do CAR está em imóveis de até 4 módulos fiscais (30ª situação mais crítica entre 31 bacias)"
+   }
+  ],
+  "prioridades": [
+   {
+    "frente": "adequação de estradas rurais (bigodes, caixas de retenção, bueiros)",
+    "por": "Estradas e enxurrada"
+   },
+   {
+    "frente": "restauração florestal e corredores de vegetação",
+    "por": "Cobertura florestal"
+   },
+   {
+    "frente": "saneamento rural (fossa séptica, biodigestor, círculo de bananeiras)",
+    "por": "Saneamento rural"
+   },
+   {
+    "frente": "proteção de fontes e poços e desinfecção da água",
+    "por": "Água de consumo"
+   }
+  ],
+  "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
  }
 }

@@ -5694,5 +5694,160 @@
   "setores_com_sigilo": 3,
   "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
   "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
+ },
+ "sintese": {
+  "territorio": {
+   "n_municipios": 2,
+   "municipios": [
+    {
+     "nome": "Ubiratã",
+     "ha": 4381.3,
+     "pct_da_area": 99.37,
+     "pct_mun": 6.72
+    },
+    {
+     "nome": "Juranda",
+     "ha": 28.0,
+     "pct_da_area": 0.64,
+     "pct_mun": 0.08
+    }
+   ],
+   "texto": "A área tem 4.409,3 ha em 2 município(s): Ubiratã 99,4% da área (4.381,3 ha, 6,7% do município); Juranda 0,6% da área (28,0 ha, 0,1% do município)."
+  },
+  "destaques": [
+   {
+    "tema": "Saúde",
+    "indicador": "internacoes",
+    "valor": 19.69,
+    "posicao": 2,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": "25% ou mais acima da taxa do Paraná, 5,7",
+    "texto": "19,7 internações por doenças intestinais por 10 mil hab./ano nos municípios (média ponderada pela população) (2ª situação mais crítica entre 31 bacias; 25% ou mais acima da taxa do Paraná, 5,7)"
+   },
+   {
+    "tema": "Estrutura fundiária",
+    "indicador": "pequenos",
+    "valor": 80.19,
+    "posicao": 9,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "80,2% da área do CAR está em imóveis de até 4 módulos fiscais (9ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Estradas e enxurrada",
+    "indicador": "enxurrada",
+    "valor": 2.2,
+    "posicao": 10,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "2,2 pontos por km² onde estrada corta caminho de enxurrada (10ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Água de consumo",
+    "indicador": "coliformes_sai",
+    "valor": 84.62,
+    "posicao": 11,
+    "n": 26,
+    "nivel": "alto",
+    "nivel_relativo": "médio",
+    "referencia": "uma em cada cinco amostras ou mais",
+    "texto": "84,6% das amostras de soluções individuais (poços, minas) com coliformes nos municípios (11ª situação mais crítica entre 26 bacias; uma em cada cinco amostras ou mais)"
+   },
+   {
+    "tema": "Cobertura florestal",
+    "indicador": "floresta",
+    "valor": 9.87,
+    "posicao": 14,
+    "n": 31,
+    "nivel": "alto",
+    "nivel_relativo": "médio",
+    "referencia": "abaixo de 10%",
+    "texto": "floresta nativa cobre 9,9% da área (14ª situação mais crítica entre 31 bacias; abaixo de 10%)"
+   },
+   {
+    "tema": "Outorgas",
+    "indicador": "irregulares",
+    "valor": 0.0,
+    "posicao": 22,
+    "n": 30,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "0,0% dos registros do SIGARH estão irregulares (22ª situação mais crítica entre 30 bacias)"
+   },
+   {
+    "tema": "Relevo e erosão",
+    "indicador": "decl15",
+    "valor": 2.55,
+    "posicao": 25,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "2,5% da área tem declividade acima de 15% (25ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Saneamento rural",
+    "indicador": "fossa_rural",
+    "valor": 32.52,
+    "posicao": 23,
+    "n": 27,
+    "nivel": "médio",
+    "nivel_relativo": "baixo",
+    "referencia": "acima de um quarto",
+    "texto": "32,5% dos domicílios rurais usam fossa rudimentar (23ª situação mais crítica entre 27 bacias; acima de um quarto)"
+   },
+   {
+    "tema": "APP",
+    "indicador": "app",
+    "valor": 0.55,
+    "posicao": 31,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "0,5% da área é uso antrópico dentro de APP (31ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Agrotóxicos",
+    "indicador": "agrotoxico",
+    "valor": 0.0,
+    "posicao": 23,
+    "n": 23,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "0,0 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (23ª situação mais crítica entre 23 bacias)"
+   }
+  ],
+  "prioridades": [
+   {
+    "frente": "adequação de estradas rurais (bigodes, caixas de retenção, bueiros)",
+    "por": "Estradas e enxurrada"
+   },
+   {
+    "frente": "restauração florestal e corredores de vegetação",
+    "por": "Cobertura florestal"
+   },
+   {
+    "frente": "proteção de fontes e poços e desinfecção da água",
+    "por": "Água de consumo"
+   },
+   {
+    "frente": "ações integradas de saneamento e saúde com os municípios",
+    "por": "Saúde"
+   },
+   {
+    "frente": "ATER para agricultura familiar e adesão ao PSH",
+    "por": "Estrutura fundiária"
+   }
+  ],
+  "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
  }
 }

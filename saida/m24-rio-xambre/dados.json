@@ -47726,5 +47726,182 @@
   "setores_com_sigilo": 88,
   "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
   "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
+ },
+ "sintese": {
+  "territorio": {
+   "n_municipios": 7,
+   "municipios": [
+    {
+     "nome": "Umuarama",
+     "ha": 31658.6,
+     "pct_da_area": 29.44,
+     "pct_mun": 25.58
+    },
+    {
+     "nome": "Xambrê",
+     "ha": 20979.1,
+     "pct_da_area": 19.51,
+     "pct_mun": 58.19
+    },
+    {
+     "nome": "Pérola",
+     "ha": 18641.3,
+     "pct_da_area": 17.34,
+     "pct_mun": 76.98
+    },
+    {
+     "nome": "Cafezal do Sul",
+     "ha": 15365.5,
+     "pct_da_area": 14.29,
+     "pct_mun": 46.82
+    },
+    {
+     "nome": "Iporã",
+     "ha": 8823.1,
+     "pct_da_area": 8.21,
+     "pct_mun": 13.52
+    },
+    {
+     "nome": "Perobal",
+     "ha": 7983.2,
+     "pct_da_area": 7.42,
+     "pct_mun": 19.62
+    },
+    {
+     "nome": "Altônia",
+     "ha": 4075.7,
+     "pct_da_area": 3.79,
+     "pct_mun": 6.17
+    }
+   ],
+   "texto": "A área tem 107.526,5 ha em 7 município(s): Umuarama 29,4% da área (31.658,6 ha, 25,6% do município); Xambrê 19,5% da área (20.979,1 ha, 58,2% do município); Pérola 17,3% da área (18.641,3 ha, 77,0% do município); Cafezal do Sul 14,3% da área (15.365,5 ha, 46,8% do município); Iporã 8,2% da área (8.823,1 ha, 13,5% do município); demais com menos área."
+  },
+  "destaques": [
+   {
+    "tema": "Outorgas",
+    "indicador": "irregulares",
+    "valor": 30.31,
+    "posicao": 4,
+    "n": 30,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "30,3% dos registros do SIGARH estão irregulares (4ª situação mais crítica entre 30 bacias)"
+   },
+   {
+    "tema": "Saneamento rural",
+    "indicador": "fossa_rural",
+    "valor": 75.67,
+    "posicao": 19,
+    "n": 27,
+    "nivel": "alto",
+    "nivel_relativo": "baixo",
+    "referencia": "metade ou mais dos domicílios rurais",
+    "texto": "75,7% dos domicílios rurais usam fossa rudimentar (19ª situação mais crítica entre 27 bacias; metade ou mais dos domicílios rurais)"
+   },
+   {
+    "tema": "Água de consumo",
+    "indicador": "coliformes_sai",
+    "valor": 47.33,
+    "posicao": 23,
+    "n": 26,
+    "nivel": "alto",
+    "nivel_relativo": "baixo",
+    "referencia": "uma em cada cinco amostras ou mais",
+    "texto": "47,3% das amostras de soluções individuais (poços, minas) com coliformes nos municípios (23ª situação mais crítica entre 26 bacias; uma em cada cinco amostras ou mais)"
+   },
+   {
+    "tema": "Saúde",
+    "indicador": "internacoes",
+    "valor": 5.59,
+    "posicao": 9,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "5,6 internações por doenças intestinais por 10 mil hab./ano nos municípios (média ponderada pela população) (9ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "APP",
+    "indicador": "app",
+    "valor": 3.8,
+    "posicao": 13,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "3,8% da área é uso antrópico dentro de APP (13ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Relevo e erosão",
+    "indicador": "decl15",
+    "valor": 6.6,
+    "posicao": 15,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "6,6% da área tem declividade acima de 15% (15ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Cobertura florestal",
+    "indicador": "floresta",
+    "valor": 11.35,
+    "posicao": 20,
+    "n": 31,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": "abaixo dos 20% de reserva legal da Mata Atlântica",
+    "texto": "floresta nativa cobre 11,3% da área (20ª situação mais crítica entre 31 bacias; abaixo dos 20% de reserva legal da Mata Atlântica)"
+   },
+   {
+    "tema": "Estradas e enxurrada",
+    "indicador": "enxurrada",
+    "valor": 1.42,
+    "posicao": 21,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "1,4 pontos por km² onde estrada corta caminho de enxurrada (21ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Estrutura fundiária",
+    "indicador": "pequenos",
+    "valor": 46.89,
+    "posicao": 21,
+    "n": 31,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "46,9% da área do CAR está em imóveis de até 4 módulos fiscais (21ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Agrotóxicos",
+    "indicador": "agrotoxico",
+    "valor": 0.12,
+    "posicao": 16,
+    "n": 23,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "0,1 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (16ª situação mais crítica entre 23 bacias)"
+   }
+  ],
+  "prioridades": [
+   {
+    "frente": "saneamento rural (fossa séptica, biodigestor, círculo de bananeiras)",
+    "por": "Saneamento rural"
+   },
+   {
+    "frente": "proteção de fontes e poços e desinfecção da água",
+    "por": "Água de consumo"
+   },
+   {
+    "frente": "regularização de usos da água com o IAT",
+    "por": "Outorgas"
+   }
+  ],
+  "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
  }
 }
