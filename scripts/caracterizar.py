@@ -312,7 +312,7 @@ def geopr_extras(cache, per, per_geom, D, L):
     """Licenças ambientais, estações de coleta de água, geologia e geomorfologia (GeoPR/IAT). Só agregados."""
     lc = arcgis_query(cache, "licencas", "licencas_ambientais_sia_sga", per_geom)
     if len(lc):
-        vc = lambda c: agrupa_pequenas(lc[c].fillna("n.d.").value_counts().to_dict()) if c in lc.columns else {}  # campo some do serviço: não derruba a bacia
+        vc = lambda c: agrupa_pequenas(lc[c].fillna("Não informado").value_counts().to_dict()) if c in lc.columns else {}  # campo some do serviço: não derruba a bacia
         val = pd.to_datetime(pd.to_numeric(lc["dt_validade"], errors="coerce"), unit="ms", errors="coerce") if "dt_validade" in lc.columns else pd.Series(dtype="datetime64[ns]")
         D["licencas_ambientais"] = {"n": int(len(lc)), "vigentes": int((val >= pd.Timestamp(HOJE)).sum()) if len(val) else None,
                                     "por_modalidade": vc("desc_modalidade"), "por_atividade": vc("desc_grupo_atividade"),
@@ -359,7 +359,10 @@ def licencas_detalhe(lc, vig):
             "atividades": agrupa_pequenas(g["desc_atividade"].dropna().value_counts().head(6).to_dict()) if "desc_atividade" in g and len(g) >= MIN_AGREG else {}})
     grupos = sorted(grupos, key=lambda x: -x["n"])
     if outros: grupos.append({"grupo": "Outros grupos (menos de 3 cada)", "n": sum(x["n"] for x in outros), "vigentes": sum(x["vigentes"] for x in outros), "atividades": {}})
-    mods = sorted([{"modalidade": k, "n": int(len(g)), "vigentes": int(g["vig"].sum())} for k, g in s.groupby("mod") if len(g) >= MIN_AGREG], key=lambda x: -x["n"])
+    mods = [{"modalidade": k, "n": int(len(g)), "vigentes": int(g["vig"].sum())} for k, g in s.groupby("mod")]
+    peq = [x for x in mods if x["n"] < MIN_AGREG]
+    mods = sorted([x for x in mods if x["n"] >= MIN_AGREG], key=lambda x: -x["n"]) + (
+        [{"modalidade": "Outras modalidades (menos de 3 cada)", "n": sum(x["n"] for x in peq), "vigentes": sum(x["vigentes"] for x in peq)}] if peq else [])
     return {"por_grupo_detalhe": grupos, "por_modalidade_detalhe": mods,
             "nota_vigencia": "vigente = data de validade igual ou posterior à data do levantamento; dispensas e declarações em geral não têm validade."}
 
@@ -386,7 +389,9 @@ def outorgas_detalhe(sg):
     return {"por_tipo_detalhe": tipos,
             "por_atividade": sorted(atv, key=lambda x: -x["n"]),
             "por_cnae": agrupa_pequenas(sg["nm_cnae"].dropna().value_counts().head(12).to_dict()) if "nm_cnae" in sg else {},
-            "por_situacao": agrupa_pequenas(sg["st_portaria"].dropna().value_counts().to_dict()) if "st_portaria" in sg else {},
+            # SIGARH é público e o mapa mostra a situação de cada outorga: sem agrupar, para o leitor ver as mesmas situações que a síntese usa
+            "por_situacao": {k: int(v) for k, v in sg["st_portaria"].dropna().value_counts().items()} if "st_portaria" in sg else {},
+            "irregulares": int(sg["st_portaria"].eq("IRREGULAR").sum()) if "st_portaria" in sg else None,
             "por_corpo_hidrico": agrupa_pequenas(sg["nm_tipo_corpo_hidrico"].dropna().value_counts().to_dict()) if "nm_tipo_corpo_hidrico" in sg else {},
             "vazao_total_m3h": r2(s.loc[s["vigente"] & s["tipo"].str.startswith("Captação"), "vazao"].sum()),
             "nota_vazao": "maior vazão mensal declarada em cada outorga DEFERIDA, em m³/h (unidade do SIGARH). O total geral soma só as captações (superficiais e subterrâneas); lançamentos de efluentes ficam na linha do próprio tipo. Por atividade, uma outorga com várias finalidades entra em cada uma, então as linhas não devem ser somadas."}
@@ -398,7 +403,7 @@ def agrupa_pequenas(d):
     for k, v in d.items():
         if v < MIN_AGREG: outras += v
         else: out[k] = v
-    if outras >= MIN_AGREG: out["Outras (categorias com menos de 3)"] = outras  # resto pequeno também some
+    if outras: out["Outras (categorias com menos de 3)"] = outras  # mesmo < 3: o total n é publicado, então o resto já é dedutível; sem ele a lista não fecha com n
     return out
 
 
@@ -618,7 +623,7 @@ def saude_saneamento(D):
         ni, nl = sum(h.get("intestinais", {}).values()), sum(h.get("leptospirose", {}).values())
         p = pop(c) or m.get("pop")
         linhas.append({"cod": c, "nome": m["nome"], "domicilios": tot, **{f"pct_{k}": pc_(v) for k, v in ESG.items()},
-                       "intern_intestinais": faixa(ni), "taxa_intestinais_10mil_ano": r2(1e4 * ni / len(anos) / p) if p and ni >= MIN_AGREG else None,
+                       "intern_intestinais": faixa(ni), "taxa_intestinais_10mil_ano": r2(1e4 * ni / len(anos) / p) if p and (ni == 0 or ni >= MIN_AGREG) else None,
                        "intern_leptospirose": faixa(nl)})
     return {"municipios": linhas, "periodo_sih": f"{anos[0]}-{anos[-1]}",
             "taxa_pr_intestinais_10mil_ano": r2(1e4 * tot_pr / len(anos) / pop_pr) if pop_pr else None,
@@ -735,12 +740,13 @@ def agrotoxicos(per_geom, D):
     cl = a.groupby("classe").agg(n=("q", "size"), kg=("q", lambda v: v[a.loc[v.index, "unidade"] == "kg"].sum()), L=("q", lambda v: v[a.loc[v.index, "unidade"] == "L"].sum()))
     peq = cl[cl["n"] < MIN_AGREG].sum()
     cl = cl[cl["n"] >= MIN_AGREG].sort_values("n", ascending=False).rename(index={"Sem_classe": "Sem classe na fonte"})
-    if peq["n"] >= MIN_AGREG: cl.loc["Outras (classes com menos de 3)"] = peq
+    if peq["n"]:  # n_receituarios é publicado: a contagem do resto já é dedutível; as quantidades não
+        cl.loc["Outras (classes com menos de 3)"] = peq if peq["n"] >= MIN_AGREG else pd.Series({"n": peq["n"], "kg": float("nan"), "L": float("nan")})
     ing = a.groupby(a["nome_padrao"].fillna(a["Ingredient"]))["q"].size().sort_values(ascending=False)
     D["agrotoxicos"] = {"cobertura": True, "n_receituarios": int(len(a)), "ingredientes_unicos": int(a["nome_padrao"].nunique()),
                         "por_classe": {k: {"n": int(r["n"]), "kg": r2(r["kg"]), "L": r2(r["L"])} for k, r in cl.iterrows()},
                         "top_ingredientes": {k: int(v) for k, v in ing[ing >= MIN_AGREG].head(12).items()},
-                        "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+                        "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). O extrato da ADAPAR não informa a data de cada receituário.",
                         "fonte": fonte}
 
 

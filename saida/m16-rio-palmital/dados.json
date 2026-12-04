@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-01",
+  "gerado_em": "2026-12-04",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -1125,13 +1125,15 @@
  "outorgas_sigarh": {
   "n": 4,
   "por_tipo": {
-   "Captação subterrânea (Poço tubular)": 3
+   "Captação subterrânea (Poço tubular)": 3,
+   "Outras (categorias com menos de 3)": 1
   },
   "por_documento": {
    "Outras (categorias com menos de 3)": 4
   },
   "por_uso": {
-   "Criação animal": 3
+   "Criação animal": 3,
+   "Outras (categorias com menos de 3)": 2
   },
   "nota_uso": "uma outorga pode ter mais de uma finalidade",
   "campos_fonte": [
@@ -1204,9 +1206,14 @@
   ],
   "por_cnae": {},
   "por_situacao": {
-   "Outras (categorias com menos de 3)": 4
+   "DEFERIDA": 2,
+   "EXTINTA": 1,
+   "IRREGULAR": 1
   },
-  "por_corpo_hidrico": {},
+  "irregulares": 1,
+  "por_corpo_hidrico": {
+   "Outras (categorias com menos de 3)": 1
+  },
   "vazao_total_m3h": 8.07,
   "nota_vazao": "maior vazão mensal declarada em cada outorga DEFERIDA, em m³/h (unidade do SIGARH). O total geral soma só as captações (superficiais e subterrâneas); lançamentos de efluentes ficam na linha do próprio tipo. Por atividade, uma outorga com várias finalidades entra em cada uma, então as linhas não devem ser somadas."
  },
@@ -1227,7 +1234,8 @@
     "n": 5,
     "vigentes": 5,
     "atividades": {
-     "Bovinocultura de leite": 4
+     "Bovinocultura de leite": 4,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -1242,6 +1250,11 @@
     "modalidade": "Dispensa de Licenciamento Ambiental Estadual",
     "n": 5,
     "vigentes": 5
+   },
+   {
+    "modalidade": "Outras modalidades (menos de 3 cada)",
+    "n": 3,
+    "vigentes": 0
    }
   ],
   "nota_vigencia": "vigente = data de validade igual ou posterior à data do levantamento; dispensas e declarações em geral não têm validade.",
@@ -1288,7 +1301,9 @@
  },
  "fontes_protegidas": {
   "n": 2,
-  "por_ano": {},
+  "por_ano": {
+   "Outras (categorias com menos de 3)": 2
+  },
   "fonte": "IDR-Paraná · Proteção de Fontes (solo-cimento)",
   "referencia": "2024-11-10"
  },
@@ -1300,7 +1315,8 @@
   "por_atividade": {
    "Bovinos de corte e leite": 6,
    "Sem espécie nos cadastros": 4,
-   "Bovinocultura de corte": 4
+   "Bovinocultura de corte": 4,
+   "Outras (categorias com menos de 3)": 2
   },
   "fonte": "ADAPAR · propriedades com exploração pecuária ativa",
   "referencia": "2026-10-02"
@@ -1370,6 +1386,11 @@
     "n": 4,
     "kg": 30.0,
     "L": 0.0
+   },
+   "Outras (classes com menos de 3)": {
+    "n": 2,
+    "kg": null,
+    "L": null
    }
   },
   "top_ingredientes": {
@@ -1386,7 +1407,7 @@
    "imidacloprido": 8,
    "ametrina": 8
   },
-  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). O extrato da ADAPAR não informa a data de cada receituário.",
   "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
  },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
@@ -1917,6 +1938,79 @@
   "ano_cadastro": "2026",
   "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
   "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
+ "saude_saneamento": {
+  "municipios": [
+   {
+    "cod": "4118006",
+    "nome": "Paraíso do Norte",
+    "domicilios": 4900,
+    "pct_rede": 73.24,
+    "pct_fossa_septica": 6.22,
+    "pct_fossa_rudimentar": 20.49,
+    "pct_vala_rio_outra": 0.04,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 13,
+    "taxa_intestinais_10mil_ano": 1.89,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4126702",
+    "nome": "Tamboara",
+    "domicilios": 1865,
+    "pct_rede": 0.64,
+    "pct_fossa_septica": 1.93,
+    "pct_fossa_rudimentar": 97.43,
+    "pct_vala_rio_outra": 0.0,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 19,
+    "taxa_intestinais_10mil_ano": 7.62,
+    "intern_leptospirose": 0
+   }
+  ],
+  "periodo_sih": "2021-2025",
+  "taxa_pr_intestinais_10mil_ano": 5.69,
+  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
+  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
+ },
+ "esgoto_bacia": {
+  "total": {
+   "domicilios": 16,
+   "pct_rede": 0.0,
+   "pct_fossa_septica_ligada_rede": 0.0,
+   "pct_fossa_septica": 18.01,
+   "pct_fossa_rudimentar": 81.99,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "urbano": {
+   "domicilios": 0,
+   "pct_rede": null,
+   "pct_fossa_septica_ligada_rede": null,
+   "pct_fossa_septica": null,
+   "pct_fossa_rudimentar": null,
+   "pct_vala": null,
+   "pct_rio_lago": null,
+   "pct_outra": null,
+   "pct_sem_banheiro": null
+  },
+  "rural": {
+   "domicilios": 16,
+   "pct_rede": 0.0,
+   "pct_fossa_septica_ligada_rede": 0.0,
+   "pct_fossa_septica": 18.01,
+   "pct_fossa_rudimentar": 81.99,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "n_setores": 3,
+  "setores_com_sigilo": 1,
+  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
+  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
  },
  "municipio": {
   "cod_ibge": "4118006",
@@ -3312,82 +3406,6 @@
    "legenda": "Saldo (admissões menos desligamentos) do emprego formal na agropecuária (CNAE seção A), Novo CAGED/MTE."
   }
  },
- "arquivos": {
-  "docx": "Pré-diagnóstico PSH - Rio Palmital.docx"
- },
- "saude_saneamento": {
-  "municipios": [
-   {
-    "cod": "4118006",
-    "nome": "Paraíso do Norte",
-    "domicilios": 4900,
-    "pct_rede": 73.24,
-    "pct_fossa_septica": 6.22,
-    "pct_fossa_rudimentar": 20.49,
-    "pct_vala_rio_outra": 0.04,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 13,
-    "taxa_intestinais_10mil_ano": 1.89,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4126702",
-    "nome": "Tamboara",
-    "domicilios": 1865,
-    "pct_rede": 0.64,
-    "pct_fossa_septica": 1.93,
-    "pct_fossa_rudimentar": 97.43,
-    "pct_vala_rio_outra": 0.0,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 19,
-    "taxa_intestinais_10mil_ano": 7.62,
-    "intern_leptospirose": 0
-   }
-  ],
-  "periodo_sih": "2021-2025",
-  "taxa_pr_intestinais_10mil_ano": 5.69,
-  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
-  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
- },
- "esgoto_bacia": {
-  "total": {
-   "domicilios": 16,
-   "pct_rede": 0.0,
-   "pct_fossa_septica_ligada_rede": 0.0,
-   "pct_fossa_septica": 18.01,
-   "pct_fossa_rudimentar": 81.99,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "urbano": {
-   "domicilios": 0,
-   "pct_rede": null,
-   "pct_fossa_septica_ligada_rede": null,
-   "pct_fossa_septica": null,
-   "pct_fossa_rudimentar": null,
-   "pct_vala": null,
-   "pct_rio_lago": null,
-   "pct_outra": null,
-   "pct_sem_banheiro": null
-  },
-  "rural": {
-   "domicilios": 16,
-   "pct_rede": 0.0,
-   "pct_fossa_septica_ligada_rede": 0.0,
-   "pct_fossa_septica": 18.01,
-   "pct_fossa_rudimentar": 81.99,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "n_setores": 3,
-  "setores_com_sigilo": 1,
-  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
-  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
- },
  "sintese": {
   "territorio": {
    "n_municipios": 2,
@@ -3405,9 +3423,20 @@
      "pct_mun": 0.66
     }
    ],
-   "texto": "A área tem 1.381,0 ha em 2 município(s): Paraíso do Norte 90,8% da área (1.253,4 ha, 5,8% do município); Tamboara 9,2% da área (127,6 ha, 0,7% do município)."
+   "texto": "A área tem 1.381,0 ha em 2 municípios: Paraíso do Norte 90,8% da área (1.253,4 ha, 5,8% do município); Tamboara 9,2% da área (127,6 ha, 0,66% do município)."
   },
   "destaques": [
+   {
+    "tema": "Outorgas",
+    "indicador": "irregulares",
+    "valor": 25.0,
+    "posicao": 9,
+    "n": 30,
+    "nivel": "alto",
+    "nivel_relativo": "alto",
+    "referencia": null,
+    "texto": "25,0% dos registros do SIGARH estão irregulares (9ª situação mais crítica entre 30 bacias)"
+   },
    {
     "tema": "Cobertura florestal",
     "indicador": "floresta",
@@ -3433,13 +3462,13 @@
    {
     "tema": "Estrutura fundiária",
     "indicador": "pequenos",
-    "valor": 75.19,
+    "valor": 74.91,
     "posicao": 13,
     "n": 31,
     "nivel": "médio",
     "nivel_relativo": "médio",
     "referencia": null,
-    "texto": "75,2% da área do CAR está em imóveis de até 4 módulos fiscais (13ª situação mais crítica entre 31 bacias)"
+    "texto": "74,9% da área do CAR está em imóveis de até 4 módulos fiscais (13ª situação mais crítica entre 31 bacias)"
    },
    {
     "tema": "Relevo e erosão",
@@ -3453,17 +3482,6 @@
     "texto": "4,7% da área tem declividade acima de 15% (20ª situação mais crítica entre 31 bacias)"
    },
    {
-    "tema": "Outorgas",
-    "indicador": "irregulares",
-    "valor": 0.0,
-    "posicao": 22,
-    "n": 30,
-    "nivel": "baixo",
-    "nivel_relativo": "baixo",
-    "referencia": null,
-    "texto": "0,0% dos registros do SIGARH estão irregulares (22ª situação mais crítica entre 30 bacias)"
-   },
-   {
     "tema": "Agrotóxicos",
     "indicador": "agrotoxico",
     "valor": 0.05,
@@ -3472,7 +3490,7 @@
     "nivel": "baixo",
     "nivel_relativo": "baixo",
     "referencia": null,
-    "texto": "0,1 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (18ª situação mais crítica entre 23 bacias)"
+    "texto": "0,05 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (18ª situação mais crítica entre 23 bacias)"
    },
    {
     "tema": "APP",
@@ -3505,7 +3523,7 @@
     "nivel": "baixo",
     "nivel_relativo": "baixo",
     "referencia": null,
-    "texto": "0,6 pontos por km² onde estrada corta caminho de enxurrada (29ª situação mais crítica entre 31 bacias)"
+    "texto": "0,58 pontos por km² onde estrada corta caminho de enxurrada (29ª situação mais crítica entre 31 bacias)"
    }
   ],
   "prioridades": [
@@ -3516,8 +3534,15 @@
    {
     "frente": "proteção de fontes e poços e desinfecção da água",
     "por": "Água de consumo"
+   },
+   {
+    "frente": "regularização de usos da água com o IAT",
+    "por": "Outorgas"
    }
   ],
   "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
+ },
+ "arquivos": {
+  "docx": "Pré-diagnóstico PSH - Rio Palmital.docx"
  }
 }

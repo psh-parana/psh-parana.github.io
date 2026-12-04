@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-01",
+  "gerado_em": "2026-12-04",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -4186,7 +4186,8 @@
   "por_tipo": {
    "Captação subterrânea (Poço tubular)": 58,
    "Captação superficial": 25,
-   "Travessia": 7
+   "Travessia": 7,
+   "Outras (categorias com menos de 3)": 2
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 39,
@@ -4194,7 +4195,8 @@
    "Portaria de outorga de direito": 12,
    "Declaração de interferência independente de outorga": 6,
    "Portaria de outorga prévia": 5,
-   "Declaração de desativação permanente de poço": 4
+   "Declaração de desativação permanente de poço": 4,
+   "Outras (categorias com menos de 3)": 2
   },
   "por_uso": {
    "Sanitário (consumo humano + limpeza)": 51,
@@ -4286,7 +4288,8 @@
     "deferidas": 6,
     "vazao_total_m3h": 0.0,
     "finalidades": {
-     "Sistema viário": 5
+     "Sistema viário": 5,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -4369,11 +4372,13 @@
    "EXTINTA": 28,
    "IRREGULAR": 13
   },
+  "irregulares": 13,
   "por_corpo_hidrico": {
    "Mina/Nascente": 19,
    "Córrego": 7,
    "Rio": 4,
-   "Ribeirão": 3
+   "Ribeirão": 3,
+   "Outras (categorias com menos de 3)": 1
   },
   "vazao_total_m3h": 558.63,
   "nota_vazao": "maior vazão mensal declarada em cada outorga DEFERIDA, em m³/h (unidade do SIGARH). O total geral soma só as captações (superficiais e subterrâneas); lançamentos de efluentes ficam na linha do próprio tipo. Por atividade, uma outorga com várias finalidades entra em cada uma, então as linhas não devem ser somadas."
@@ -4392,7 +4397,8 @@
    "Licença Ambiental Simplificada": 28,
    "Licença de Operação de Regularização": 17,
    "Renovação de Licença de Instalação": 10,
-   "Renovação de Licença Ambiental Simplificada": 3
+   "Renovação de Licença Ambiental Simplificada": 3,
+   "Outras (categorias com menos de 3)": 1
   },
   "por_atividade": {
    "Destinação final de resíduos sólidos industriais, urbanos ou de serviço de saúde e efluentes": 174,
@@ -4410,7 +4416,7 @@
    "Indústria de produtos de matéria plástica": 12,
    "Indústria de madeira": 12,
    "Obras viárias": 12,
-   "n.d.": 12,
+   "Não informado": 12,
    "Agrotóxicos": 11,
    "Indústria de material elétrico, eletrônico e de comunicações": 11,
    "Indústria química": 10,
@@ -4429,7 +4435,8 @@
     "vigentes": 6,
     "atividades": {
      "Destinação final de resíduos com emissão de Autorização Ambiental Automática": 162,
-     "Destinação final de resíduos": 11
+     "Destinação final de resíduos": 11,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -4477,7 +4484,8 @@
     "atividades": {
      "Outros acabamentos em peças do vestuário e artigos diversos de tecidos": 63,
      "Fabricação e acabamento de fios e tecidos": 17,
-     "Tingimento e estamparia": 6
+     "Tingimento e estamparia": 6,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -4499,7 +4507,8 @@
      "Estação de tratamento de esgoto sanitário - ETE": 10,
      "Interceptores, emissário, estação elevatória e tratamento de esgoto sanitário": 9,
      "Terraplenagem": 8,
-     "Estação de tratamento de água - ETA": 4
+     "Estação de tratamento de água - ETA": 4,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -4508,7 +4517,8 @@
     "vigentes": 3,
     "atividades": {
      "Avicultura": 23,
-     "Piscicultura": 6
+     "Piscicultura": 6,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -4568,7 +4578,8 @@
     "vigentes": 0,
     "atividades": {
      "Fabricação de laminados plásticos": 6,
-     "Fabricação de artefatos de material plástico": 4
+     "Fabricação de artefatos de material plástico": 4,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -4586,7 +4597,8 @@
     "vigentes": 0,
     "atividades": {
      "Rodovias": 6,
-     "Restauração de obras viárias": 4
+     "Restauração de obras viárias": 4,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -4612,7 +4624,8 @@
     "vigentes": 0,
     "atividades": {
      "Produção de substâncias e fabricação de produtos químicos": 5,
-     "Fabricação de tintas, esmaltes, lacas, vernizes e impermeabilizantes": 3
+     "Fabricação de tintas, esmaltes, lacas, vernizes e impermeabilizantes": 3,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -4621,7 +4634,8 @@
     "vigentes": 0,
     "atividades": {
      "Artefatos de ferro/aço e de metais não-ferrosos sem tratamento de superfície": 3,
-     "Artefatos de ferro/aço e de metais não-ferrosos com tratamento de superfície": 3
+     "Artefatos de ferro/aço e de metais não-ferrosos com tratamento de superfície": 3,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -4638,7 +4652,8 @@
     "n": 6,
     "vigentes": 0,
     "atividades": {
-     "Fabricação de artefatos de fibra de vidro": 4
+     "Fabricação de artefatos de fibra de vidro": 4,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -4727,6 +4742,11 @@
     "modalidade": "Renovação de Licença Ambiental Simplificada",
     "n": 3,
     "vigentes": 1
+   },
+   {
+    "modalidade": "Outras modalidades (menos de 3 cada)",
+    "n": 1,
+    "vigentes": 0
    }
   ],
   "nota_vigencia": "vigente = data de validade igual ou posterior à data do levantamento; dispensas e declarações em geral não têm validade.",
@@ -4817,7 +4837,8 @@
  "fontes_protegidas": {
   "n": 4,
   "por_ano": {
-   "2023": 3
+   "2023": 3,
+   "Outras (categorias com menos de 3)": 1
   },
   "fonte": "IDR-Paraná · Proteção de Fontes (solo-cimento)",
   "referencia": "2024-11-10"
@@ -4832,7 +4853,8 @@
    "Bovinos de corte e leite": 20,
    "Bovinocultura de corte": 10,
    "Bovinos, finalidade não informada": 9,
-   "Avicultura comercial": 7
+   "Avicultura comercial": 7,
+   "Outras (categorias com menos de 3)": 2
   },
   "fonte": "ADAPAR · propriedades com exploração pecuária ativa",
   "referencia": "2026-10-02"
@@ -4949,6 +4971,11 @@
     "n": 3,
     "kg": 0.0,
     "L": 3.0
+   },
+   "Outras (classes com menos de 3)": {
+    "n": 2,
+    "kg": null,
+    "L": null
    }
   },
   "top_ingredientes": {
@@ -4965,7 +4992,7 @@
    "2,4-d": 46,
    "glufosinato - sal de amonio": 42
   },
-  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). O extrato da ADAPAR não informa a data de cada receituário.",
   "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
  },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
@@ -5411,6 +5438,66 @@
   "ano_cadastro": "2026",
   "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
   "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
+ "saude_saneamento": {
+  "municipios": [
+   {
+    "cod": "4101408",
+    "nome": "Apucarana",
+    "domicilios": 48133,
+    "pct_rede": 80.44,
+    "pct_fossa_septica": 6.07,
+    "pct_fossa_rudimentar": 13.4,
+    "pct_vala_rio_outra": 0.09,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 311,
+    "taxa_intestinais_10mil_ano": 4.61,
+    "intern_leptospirose": 4
+   }
+  ],
+  "periodo_sih": "2021-2025",
+  "taxa_pr_intestinais_10mil_ano": 5.69,
+  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
+  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
+ },
+ "esgoto_bacia": {
+  "total": {
+   "domicilios": 8466,
+   "pct_rede": 85.63,
+   "pct_fossa_septica_ligada_rede": 0.31,
+   "pct_fossa_septica": 2.6,
+   "pct_fossa_rudimentar": 11.39,
+   "pct_vala": 0.08,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "urbano": {
+   "domicilios": 8275,
+   "pct_rede": 87.6,
+   "pct_fossa_septica_ligada_rede": 0.31,
+   "pct_fossa_septica": 2.52,
+   "pct_fossa_rudimentar": 9.48,
+   "pct_vala": 0.08,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "rural": {
+   "domicilios": 191,
+   "pct_rede": 0.0,
+   "pct_fossa_septica_ligada_rede": 0.0,
+   "pct_fossa_septica": 6.02,
+   "pct_fossa_rudimentar": 93.98,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "n_setores": 55,
+  "setores_com_sigilo": 30,
+  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
+  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
  },
  "municipio": {
   "cod_ibge": "4101408",
@@ -6786,69 +6873,6 @@
    "legenda": "Saldo (admissões menos desligamentos) do emprego formal na agropecuária (CNAE seção A), Novo CAGED/MTE."
   }
  },
- "arquivos": {
-  "docx": "Pré-diagnóstico PSH - Rio Pirapó (SAA Apucarana).docx"
- },
- "saude_saneamento": {
-  "municipios": [
-   {
-    "cod": "4101408",
-    "nome": "Apucarana",
-    "domicilios": 48133,
-    "pct_rede": 80.44,
-    "pct_fossa_septica": 6.07,
-    "pct_fossa_rudimentar": 13.4,
-    "pct_vala_rio_outra": 0.09,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 311,
-    "taxa_intestinais_10mil_ano": 4.61,
-    "intern_leptospirose": 4
-   }
-  ],
-  "periodo_sih": "2021-2025",
-  "taxa_pr_intestinais_10mil_ano": 5.69,
-  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
-  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
- },
- "esgoto_bacia": {
-  "total": {
-   "domicilios": 8466,
-   "pct_rede": 85.63,
-   "pct_fossa_septica_ligada_rede": 0.31,
-   "pct_fossa_septica": 2.6,
-   "pct_fossa_rudimentar": 11.39,
-   "pct_vala": 0.08,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "urbano": {
-   "domicilios": 8275,
-   "pct_rede": 87.6,
-   "pct_fossa_septica_ligada_rede": 0.31,
-   "pct_fossa_septica": 2.52,
-   "pct_fossa_rudimentar": 9.48,
-   "pct_vala": 0.08,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "rural": {
-   "domicilios": 191,
-   "pct_rede": 0.0,
-   "pct_fossa_septica_ligada_rede": 0.0,
-   "pct_fossa_septica": 6.02,
-   "pct_fossa_rudimentar": 93.98,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "n_setores": 55,
-  "setores_com_sigilo": 30,
-  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
-  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
- },
  "sintese": {
   "territorio": {
    "n_municipios": 1,
@@ -6860,7 +6884,7 @@
      "pct_mun": 8.3
     }
    ],
-   "texto": "A área tem 4.703,3 ha em 1 município(s): Apucarana 100,0% da área (4.703,3 ha, 8,3% do município)."
+   "texto": "A área tem 4.703,3 ha em 1 município: Apucarana 100,0% da área (4.703,3 ha, 8,3% do município)."
   },
   "destaques": [
    {
@@ -6910,13 +6934,13 @@
    {
     "tema": "Estrutura fundiária",
     "indicador": "pequenos",
-    "valor": 80.71,
+    "valor": 80.38,
     "posicao": 8,
     "n": 31,
     "nivel": "alto",
     "nivel_relativo": "alto",
     "referencia": null,
-    "texto": "80,7% da área do CAR está em imóveis de até 4 módulos fiscais (8ª situação mais crítica entre 31 bacias)"
+    "texto": "80,4% da área do CAR está em imóveis de até 4 módulos fiscais (8ª situação mais crítica entre 31 bacias)"
    },
    {
     "tema": "Saneamento rural",
@@ -6949,18 +6973,18 @@
     "nivel": "médio",
     "nivel_relativo": "médio",
     "referencia": null,
-    "texto": "0,3 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (11ª situação mais crítica entre 23 bacias)"
+    "texto": "0,32 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (11ª situação mais crítica entre 23 bacias)"
    },
    {
     "tema": "Outorgas",
     "indicador": "irregulares",
     "valor": 14.13,
-    "posicao": 19,
+    "posicao": 25,
     "n": 30,
-    "nivel": "médio",
-    "nivel_relativo": "médio",
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
     "referencia": null,
-    "texto": "14,1% dos registros do SIGARH estão irregulares (19ª situação mais crítica entre 30 bacias)"
+    "texto": "14,1% dos registros do SIGARH estão irregulares (25ª situação mais crítica entre 30 bacias)"
    },
    {
     "tema": "Cobertura florestal",
@@ -7001,5 +7025,8 @@
    }
   ],
   "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
+ },
+ "arquivos": {
+  "docx": "Pré-diagnóstico PSH - Rio Pirapó (SAA Apucarana).docx"
  }
 }

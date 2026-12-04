@@ -30,6 +30,16 @@ def n(x, dec=0):
 def pc(x): return f"{(x or 0):.1f}%".replace(".", ",")
 
 
+def pl(x, sing, plur):
+    """Número + palavra no singular ou plural."""
+    return f"{n(x)} {sing if x == 1 else plur}"
+
+
+_IDX = Path(__file__).resolve().parent.parent / "data" / "areas_index.json"
+NOMES = {a["slug"]: a["nome"] for a in json.loads(_IDX.read_text(encoding="utf-8"))} if _IDX.exists() else {}
+ROTULO_TERR = {"ucs": "UCs estaduais", "ucs_federais": "UCs federais", "assentamentos": "assentamentos", "terras_indigenas": "terras indígenas", "quilombolas": "comunidades quilombolas", "faxinais_territorios": "territórios de faxinais"}
+
+
 def g(d, *ks, default=None):
     for k in ks:
         d = d.get(k, {}) if isinstance(d, dict) else {}
@@ -120,8 +130,8 @@ def gerar(pasta):
     P(f"A {tipo} {nome} tem {n(A)} ha ({n(A/100,1)} km²) e perímetro de {n(ID['perimetro_km'],1)} km; o coeficiente de compacidade de Gravelius é Kc = {n(kc,2)}, "
       f"classe de {kc_classe} {C('villela')} [1975]. Está na grande bacia do {ID.get('grande_bacia') or 'n.d.'}"
       + (f", sub-bacia {ID['sub_bacia']}" if ID.get("sub_bacia") else "") + (f", área do comitê {ID['comite']}" if ID.get("comite") else "")
-      + f", e abrange {len(muns)} município(s): {', '.join(f'{m['nome']} ({n(m['ha'])} ha)' for m in muns)} {C('psh')}."
-      + (f" Contém as bacias {', '.join(ID['contem'])}." if ID.get("contem") else "") + (f" Está contida em {', '.join(ID['contida_em'])}." if ID.get("contida_em") else ""))
+      + f", e abrange {pl(len(muns), 'município', 'municípios')}: {', '.join(f'{m['nome']} ({n(m['ha'])} ha)' for m in muns)} {C('psh')}."
+      + (f" Contém as bacias {', '.join(NOMES.get(s, s) for s in ID['contem'])}." if ID.get("contem") else "") + (f" Está contida em {', '.join(NOMES.get(s, s) for s in ID['contida_em'])}." if ID.get("contida_em") else ""))
     fatos("abastecimento")
     rows = [
         ["Área (perímetro PSH)", f"{n(A)} ha", C("psh")],
@@ -150,7 +160,7 @@ def gerar(pasta):
       "o modelo de escoamento (D8) derivam do MDE ALOS PALSAR 12,5 m. Bases cadastrais com dado pessoal (CAF, ADAPAR, IDR, Receita Federal) entram apenas como contagens agregadas. Indicadores municipais "
       f"referem-se a {mun}, município com maior área dentro do perímetro, e estão rotulados como 'município'. Fatos de contexto vêm de pesquisa em fontes abertas (OSINT), com a referência de cada afirmação.")
     if O.get("_nota"): P("Nota do levantamento em fontes abertas: " + O["_nota"], italic=True, size=9)
-    TAB("Municípios da área", ["Município", "ha na área", "% da área", "% do município", "População (2022)", "VBP agropecuário (R$ mi)"],
+    TAB("Municípios da área", ["Município", "ha na área", "% da área", "% do município", "População (estimativa IBGE)", "VBP agropecuário (R$ mi)"],
         [[m["nome"], n(m["ha"]), pc(m["pct_da_area"]), pc(m["pct_mun"]), n(m.get("pop")), n((m.get("vbp") or 0) / 1e6, 1) if m.get("vbp") else "n.d."] for m in D.get("municipios_area", [])],
         f"{C('psh')}; {C('ibge_pop')}; {C('vbp')}. Valores do município inteiro.")
     FIG("g15_vbp_municipios", 14)
@@ -159,10 +169,10 @@ def gerar(pasta):
     H("3. Abastecimento, usos da água e governança")
     if sg:
         P(f"Usos de água cadastrados. O SIGARH registra {sg['n']} outorgas ou cadastros dentro do perímetro"
-          + (": " + "; ".join(f"{v} {k.lower()}" for k, v in sg.get("por_tipo", {}).items()) if sg.get("por_tipo") else "")
-          + (f". Por finalidade: {'; '.join(f'{k} {v}' for k, v in sg.get('por_uso', {}).items())}" if sg.get("por_uso") else "") + f" {C('sigarh')}. {narr('outorgas')}")
+          + (": " + "; ".join(f"{n(v)} {k.lower()}" for k, v in sg.get("por_tipo", {}).items()) if sg.get("por_tipo") else "")
+          + (f". Por finalidade: {'; '.join(f'{k} {n(v)}' for k, v in sg.get('por_uso', {}).items())}" if sg.get("por_uso") else "") + f" {C('sigarh')}. {narr('outorgas')}")
         if sg.get("por_tipo_detalhe"):
-            P(f"Situação dos registros: {'; '.join(f'{v} {k.lower()}' for k, v in sg.get('por_situacao', {}).items())}. As captações deferidas somam "
+            P(f"Situação dos registros: {'; '.join(f'{k.lower()}: {n(v)}' for k, v in sg.get('por_situacao', {}).items())}. As captações deferidas somam "
               f"{n(sg.get('vazao_total_m3h'), 1)} m³/h ({n((sg.get('vazao_total_m3h') or 0) / 3.6, 1)} L/s), pela maior vazão mensal declarada em cada uma {C('sigarh')}.")
             TAB("Outorgas por tipo de interferência (SIGARH)", ["Tipo", "Registros", "Deferidas", "Vazão deferida (m³/h)", "Finalidades (nº)"],
                 [[t["tipo"], n(t["n"]), n(t["deferidas"]), n(t["vazao_total_m3h"], 1), "; ".join(f"{k} {v}" for k, v in (t.get("finalidades") or {}).items())] for t in sg["por_tipo_detalhe"]],
@@ -177,7 +187,7 @@ def gerar(pasta):
         pa = lc.get("por_atividade") or {}
         P(f"Licenciamento ambiental. O IAT registra {n(lc['n'])} licenças com ponto dentro do perímetro"
           + (f", {n(lc['vigentes'])} vigentes" if lc.get("vigentes") is not None else "")
-          + (". Por grupo de atividade: " + "; ".join(f"{k} {v}" for k, v in pa.items()) if pa else "") + f" {C('licencas_iat')}.")
+          + (". Por grupo de atividade: " + "; ".join(f"{k} {n(v)}" for k, v in pa.items()) if pa else "") + f" {C('licencas_iat')}.")
         if lc.get("por_grupo_detalhe"):
             TAB("Licenças ambientais por grupo de atividade (IAT)", ["Grupo", "Licenças", "Vigentes", "Atividades mais comuns (nº)"],
                 [[g["grupo"], n(g["n"]), n(g["vigentes"]), "; ".join(f"{k} {v}" for k, v in (g.get("atividades") or {}).items())] for g in lc["por_grupo_detalhe"]],
@@ -198,11 +208,11 @@ def gerar(pasta):
         cp = S.get("captacoes") or []
         if cp:
             sup = [c for c in cp if c["tipo_captacao"] == "Superficial"]
-            P(f"Captações para abastecimento. O SISAGUA registra {len(sup)} captação(ões) superficial(is) e {S.get('n_pocos_saa', 0)} poço(s) de sistemas públicos no perímetro ou a até 1 km"
-              + (": " + "; ".join(f"{c['manancial']} ({c['sistema']}, {c['operador']}, {n(c['vazao_captada'],1)} L/s captados, sistema com {n(c['pop_abastecida_sistema'])} pessoas)" for c in sup[:4]) if sup else "")
+            P(f"Captações para abastecimento. O SISAGUA registra {pl(len(sup), 'captação superficial', 'captações superficiais')} e {pl(S.get('n_pocos_saa', 0), 'poço', 'poços')} de sistemas públicos no perímetro ou a até 1 km"
+              + (": " + "; ".join(f"{c['manancial'] or 'manancial n.d.'} ({c['sistema']}, {c['operador'] or 'operador n.d.'}, {n(c['vazao_captada'],1)} L/s captados, sistema com {n(c['pop_abastecida_sistema'])} pessoas)" for c in sup[:4]) if sup else "")
               + f" {C('sisagua')}.")
             TAB("Captações de sistemas públicos de abastecimento (SISAGUA)", ["Manancial", "Captação", "Sistema", "Operador", "Vazão (L/s)", "Pop. do sistema", "Outorga", "Posição"],
-                [[c["manancial"], c["tipo_captacao"], c["sistema"], c["operador"], n(c["vazao_captada"], 1), n(c["pop_abastecida_sistema"]), c["outorga"] or "n.d.", "dentro" if c["dentro"] else "até 1 km"] for c in cp[:25]],
+                [[c["manancial"] or ("poço" if c["tipo_captacao"] != "Superficial" else "n.d."), c["tipo_captacao"], c["sistema"], c["operador"] or "n.d.", n(c["vazao_captada"], 1), n(c["pop_abastecida_sistema"]), c["outorga"] or "n.d.", "dentro" if c["dentro"] else "até 1 km"] for c in cp[:25]],
                 C("sisagua"))
         else:
             P(f"O SISAGUA não registra captação de sistema público no perímetro ou a até 1 km {C('sisagua')}.")
@@ -211,7 +221,7 @@ def gerar(pasta):
             P(f"Formas de abastecimento nos municípios da área ({S.get('ano_cadastro')}): " + "; ".join(f"{TPN[t]}: {n(v['n_solucoes'])} sistemas/soluções, {n(v['pop_estimada'])} pessoas ({n(v['pop_rural'])} rurais)" for t, v in ab.items() if t in TPN) + f" {C('sisagua')}.")
         vg = S.get("vigilancia_municipios") or {}
         if vg:
-            cel = lambda v: "n.d." if not v else ("<3 amostras" if v.get("faixa") else f"{pc(v['pct_fora'])} ({v['fora']}/{v['n']})")
+            cel = lambda v: "n.d." if not v else ("<3 amostras" if v.get("faixa") else f"{pc(v['pct_fora'])} ({n(v['fora'])}/{n(v['n'])})")
             TAB(f"Qualidade da água para consumo humano: amostras fora do padrão nos municípios da área, Vigiagua {S.get('ano_vigilancia')}", ["Parâmetro", "SAA", "SAC", "SAI"],
                 [[p] + [cel(v.get(t)) for t in ("SAA", "SAC", "SAI")] for p, v in vg.items()], f"{C('sisagua')}. {S.get('nota', '')}")
     I = D.get("infohidro") or {}
@@ -220,7 +230,7 @@ def gerar(pasta):
         P(f"Manancial no InfoHidro. A bacia corresponde ao manancial {I['sia']} do InfoHidro, com {n(I.get('area_km2'), 1)} km² de área de contribuição. "
           f"Cargas potenciais estimadas: DBO {n(cg.get('DBO'), 1)} kg/dia (difusa {n(cg.get('DBO_difusa'), 1)}), nitrogênio total {n(cg.get('N_total'), 1)} kg/dia e fósforo total {n(cg.get('P_total'), 2)} kg/dia. "
           f"Agrotóxico estimado: {n(ag.get('total_t_ano'), 2)} t/ano, sendo {n(ag.get('lavoura_temporaria_t'), 2)} t em lavoura temporária"
-          + (f". Vulnerabilidade à erosão (% da área): {'; '.join(f'{k} {v}' for k, v in er['vulnerabilidade'].items())}" if er.get("vulnerabilidade") else "") + f" {C('infohidro')}.")
+          + (f". Vulnerabilidade à erosão (% da área): {'; '.join(f'{k} {n(v, 1)}' for k, v in er['vulnerabilidade'].items())}" if er.get("vulnerabilidade") else "") + f" {C('infohidro')}.")
         if U.get("por_classe"):
             TAB(f"Uso e cobertura da terra no manancial, {U['ano_ini']} e {U['ano_fim']} (MapBiomas, série do InfoHidro)", ["Classe", f"{U['ano_ini']} (ha)", f"{U['ano_fim']} (ha)", "Variação (ha)"],
                 [[k, n(v["ha_ini"], 1), n(v["ha_fim"], 1), n(v["var_ha"], 1)] for k, v in U["por_classe"].items()], f"{C('infohidro')}. {I.get('nota', '')}")
@@ -285,7 +295,7 @@ def gerar(pasta):
           f"{MESES.get(mn, mn)} ({n(cn['meses'][mn]['prec'])} mm) {C('idr_normais')}.")
     if bd.get("normal") or bd.get("pr"):
         P(f"Na grade BR-DWGD, o município de {mun} tem normal 1990-2019 de {n(bd.get('pr'))} mm de chuva, {n(bd.get('tmed'),1)} °C, evapotranspiração de referência de {n(bd.get('eto'))} mm "
-          f"e {bd.get('mesesDeficit')} meses com déficit hídrico {C('brdwgd')}.")
+          f"e {pl(bd.get('mesesDeficit'), 'mês', 'meses')} com déficit hídrico {C('brdwgd')}.")
     if era:
         P(f"A reanálise ERA5-Land no centroide indica {n(era.get('prec_anual_mm'))} mm/ano e {n(era.get('tmed'),1)} °C (1991-2020), com {era.get('ano_mais_seco')} como o ano mais seco e "
           f"{era.get('ano_mais_chuvoso')} como o mais chuvoso {C('era5')}.")
@@ -313,20 +323,20 @@ def gerar(pasta):
 
     H("8. Estrutura fundiária, produção e sociedade")
     if car:
-        P(f"CAR. {n(car.get('n_imoveis'))} imóveis ativos no SICAR tocam o perímetro e cobrem {n(car['area_dentro_bacia_ha'])} ha ({pc(car['pct_bacia_coberta'])} do perímetro); por classe de módulos fiscais, "
-          f"{', '.join(f'{k} MF: {n(v.get('n'))} imóveis e {n(v['ha_na_bacia'])} ha' for k, v in car['por_modulos_fiscais'].items())} {C('sicar')}. O módulo fiscal de {mun} é de {g(M,'modulo_fiscal','mf') or 'n.d.'} ha {C('incra_mf')}. "
-          + (f"Situação da análise: {'; '.join(f'{k}: {v}' for k, v in car['por_condicao'].items())}. O CAR é autodeclaratório e não substitui o cadastro fundiário." if car.get("por_condicao") else ""))
+        P(f"CAR. {n(car.get('n_imoveis'))} imóveis ativos no SICAR tocam o perímetro e cobrem {n(car['area_dentro_bacia_ha'])} ha ({pc(car['pct_bacia_coberta'])} do perímetro); por classe de módulos fiscais (as classes somam um pouco mais porque há imóveis sobrepostos), "
+          f"{', '.join(f'{k} MF: {pl(v.get("n"), "imóvel", "imóveis")} e {n(v["ha_na_bacia"])} ha' for k, v in car['por_modulos_fiscais'].items())} {C('sicar')}. O módulo fiscal de {mun} é de {g(M,'modulo_fiscal','mf') or 'n.d.'} ha {C('incra_mf')}. "
+          + (f"Situação da análise: {'; '.join(f'{k}: {n(v)}' for k, v in car['por_condicao'].items())}. O CAR é autodeclaratório e não substitui o cadastro fundiário." if car.get("por_condicao") else ""))
         if car.get("imoveis"):
             TAB(f"Imóveis do CAR com maior área no perímetro (20 de {n(car['n_imoveis'])}; lista completa na ficha on-line)", ["Código do imóvel", "Município", "Área declarada (ha)", "Na área (ha)", "MF", "Condição"],
                 [[r["cod_imovel"], r["municipio"], n(r["area_ha"]), n(r["ha_bacia"]), n(r["m_fiscal"]), r["condicao"]] for r in car["imoveis"][:20]], "SICAR/SFB, imóveis ativos; tratamento IDR-Paraná.")
     caf, ex = D.get("caf", {}), D.get("adapar_exploracoes", {})
     P((f"Agricultura familiar e pecuária. O CAF registra menos de 3 unidades familiares dentro do perímetro (detalhes suprimidos, LGPD) {C('caf')}. " if caf.get("faixa") else f"Agricultura familiar e pecuária. O CAF registra {n(caf.get('n'))} unidades familiares ({n(caf.get('area_ha'))} ha declarados) dentro do perímetro {C('caf')}. ")
-      + (f"A ADAPAR cadastra {n(ex.get('n_pontos'))} propriedades com exploração pecuária ({', '.join(f'{k} {v}' for k, v in list(ex.get('por_atividade', {}).items())[:6])}) {C('adapar')}. " if ex else "")
-      + (f"Há {n(g(D,'fontes_protegidas','n'))} fontes protegidas pelo IDR-Paraná, {n(g(D,'urs_getec','n'))} unidades de referência e {n(g(D,'agroindustrias_idr','n'))} agroindústrias cadastradas {C('idr')}." ))
+      + (f"A ADAPAR cadastra {n(ex.get('n_pontos'))} propriedades com exploração pecuária ({', '.join(f'{k} {n(v)}' for k, v in list(ex.get('por_atividade', {}).items())[:6])}) {C('adapar')}. " if ex else "")
+      + (f"Há {n(g(D,'fontes_protegidas','n'))} fontes protegidas pelo IDR-Paraná, {n(g(D,'urs_getec','n'))} unidades de referência e {pl(g(D,'agroindustrias_idr','n'), 'agroindústria cadastrada', 'agroindústrias cadastradas')} {C('idr')}." ))
     FIG("06_car_territorios", 15); FIG("g06_car", 13); FIG("g07_exploracoes", 13)
     terr = [(k, D.get(k)) for k in ["ucs", "ucs_federais", "assentamentos", "terras_indigenas", "quilombolas", "faxinais_territorios"] if D.get(k)]
     if terr:
-        P("Territórios e áreas protegidas: " + "; ".join(f"{k.replace('_', ' ')}: " + ", ".join(f"{x['nome']} ({n(x['ha'])} ha)" for x in v) for k, v in terr) + f" {C('territorios')}.")
+        P("Territórios e áreas protegidas: " + "; ".join(f"{ROTULO_TERR.get(k, k)}: " + ", ".join(f"{x['nome']} ({n(x['ha'])} ha)" for x in v) for k, v in terr) + f" {C('territorios')}.")
     fatos("socioeconomia")
     cs = M.get("censos", {})
     if cs:
@@ -362,7 +372,7 @@ def gerar(pasta):
         P(f"Agrotóxicos: menos de 3 receituários no perímetro (detalhes suprimidos, LGPD) {C('adapar_receit')}.")
     elif ag.get("n_receituarios"):
         P(f"Agrotóxicos. {n(ag['n_receituarios'])} receituários agronômicos têm ponto dentro do perímetro, com {n(ag['ingredientes_unicos'])} ingredientes ativos; os mais receitados são "
-          + ", ".join(f"{k} ({v})" for k, v in list((ag.get('top_ingredientes') or {}).items())[:6]) + f" {C('adapar_receit')}. {ag.get('nota', '')}")
+          + ", ".join(f"{k} ({n(v)})" for k, v in list((ag.get('top_ingredientes') or {}).items())[:6]) + f" {C('adapar_receit')}. {ag.get('nota', '')}")
         TAB("Receituários de agrotóxicos por classe de uso", ["Classe", "Receituários", "kg", "L"],
             [[k, n(v["n"]), n(v["kg"]), n(v["L"])] for k, v in (ag.get("por_classe") or {}).items()], C("adapar_receit"))
         FIG("g16_agrotoxicos", 13); FIG("g17_ingredientes", 13)
@@ -373,7 +383,7 @@ def gerar(pasta):
       f"{n(es.get('rodovias_km'),1)} km de rodovias" + (f" ({', '.join(es['nomeadas'][:6])})" if es.get("nomeadas") else "") + f" e {n(D.get('ferrovias_km'),1)} km de ferrovias. "
       f"A rede de distribuição tem {', '.join(f'{k} kV {n(v,1)} km' for k, v in en.get('distribuicao_km_por_tensao_kv', {}).items()) or 'n.d.'}; transmissão {n(en.get('transmissao_km'),1)} km; "
       f"{n(en.get('gd_solar_n'))} sistemas de geração solar distribuída ({n(en.get('gd_solar_kw'))} kW) {C('aneel')}. "
-      + (f"Há {len(D['armazens'])} armazém(ns) da CONAB. " if D.get("armazens") else "")
+      + (f"Há {pl(len(D['armazens']), 'armazém', 'armazéns')} da CONAB. " if D.get("armazens") else "")
       + (f"Conectividade: {D['conectividade']['torres_n']} estações rádio base e {n(D['conectividade']['sem_cobertura_ha'])} ha sem cobertura {C('anatel')}." if D.get("conectividade") else ""))
     FIG("08_infraestrutura", 15)
 

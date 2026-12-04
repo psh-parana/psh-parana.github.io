@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-01",
+  "gerado_em": "2026-12-04",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -16653,7 +16653,8 @@
    "Captação subterrânea (Poço cacimba)": 20,
    "Lançamento de efluentes": 11,
    "Bueiro": 8,
-   "Travessia": 3
+   "Travessia": 3,
+   "Outras (categorias com menos de 3)": 1
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 67,
@@ -16733,7 +16734,8 @@
      "Limpeza": 12,
      "Resfriamento": 5,
      "Abastecimento de pulverizadores": 5,
-     "Processo fabril": 4
+     "Processo fabril": 4,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -16746,7 +16748,8 @@
      "Aquicultura comercial": 10,
      "Criação animal": 10,
      "Sanitário (consumo humano + limpeza)": 4,
-     "Irrigação": 3
+     "Irrigação": 3,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -16769,7 +16772,8 @@
     "vazao_total_m3h": 103.02,
     "finalidades": {
      "Diluição de efluente de aquicultura comercial": 7,
-     "Diluição de efluente agropecuário": 3
+     "Diluição de efluente agropecuário": 3,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -16884,8 +16888,10 @@
    "DEFERIDA": 86,
    "IRREGULAR": 40,
    "EXTINTA": 35,
-   "Outras (categorias com menos de 3)": 4
+   "INDEFERIDA": 2,
+   "CANCELADA": 2
   },
+  "irregulares": 40,
   "por_corpo_hidrico": {
    "Mina/Nascente": 32,
    "Rio": 19,
@@ -16912,7 +16918,8 @@
    "Licença Prévia (Ampliação)": 9,
    "Renovação de Licença de Instalação": 8,
    "Licença de Operação (Ampliação)": 7,
-   "Licença Ambiental Simplificada de Regularização": 4
+   "Licença Ambiental Simplificada de Regularização": 4,
+   "Outras (categorias com menos de 3)": 1
   },
   "por_atividade": {
    "Agropecuária": 266,
@@ -16924,7 +16931,7 @@
    "Beneficiamento de produtos agrícolas": 10,
    "Linhas de transmissão": 10,
    "Extração e tratamento de minerais": 9,
-   "n.d.": 9,
+   "Não informado": 9,
    "Usinas de geração de energia": 7,
    "Obras viárias": 7,
    "Destinação final de resíduos sólidos industriais, urbanos ou de serviço de saúde e efluentes": 4,
@@ -16944,7 +16951,8 @@
      "Suinocultura": 49,
      "Aquicultura": 20,
      "Piscicultura": 13,
-     "Bovinocultura de leite": 12
+     "Bovinocultura de leite": 12,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -16956,7 +16964,8 @@
      "Armazenadoras de Produtos Agrotóxicos, seus componentes e afins": 8,
      "Comércio varejista de produtos farmacêuticos, perfumaria e cosméticos e artigos médicos, ópticos e ortopédicos": 5,
      "Serviço de saúde": 3,
-     "Posto de combustíveis para veículos automotores": 3
+     "Posto de combustíveis para veículos automotores": 3,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -16986,7 +16995,8 @@
     "vigentes": 0,
     "atividades": {
      "Parcelamento do solo urbano para fins residenciais": 10,
-     "Conjuntos habitacionais": 6
+     "Conjuntos habitacionais": 6,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -17010,7 +17020,8 @@
     "n": 10,
     "vigentes": 0,
     "atividades": {
-     "Linhas de distribuição": 8
+     "Linhas de distribuição": 8,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -17027,7 +17038,8 @@
     "n": 9,
     "vigentes": 5,
     "atividades": {
-     "Implantação de sistemas de melhorias": 8
+     "Implantação de sistemas de melhorias": 8,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -17035,7 +17047,8 @@
     "n": 7,
     "vigentes": 0,
     "atividades": {
-     "Restauração de obras viárias": 5
+     "Restauração de obras viárias": 5,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -17043,7 +17056,8 @@
     "n": 7,
     "vigentes": 0,
     "atividades": {
-     "Hidrelétricas": 5
+     "Hidrelétricas": 5,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -17059,7 +17073,8 @@
     "n": 4,
     "vigentes": 0,
     "atividades": {
-     "Disposição final do resíduo": 3
+     "Disposição final do resíduo": 3,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -17168,6 +17183,11 @@
     "modalidade": "Licença Ambiental Simplificada de Regularização",
     "n": 4,
     "vigentes": 1
+   },
+   {
+    "modalidade": "Outras modalidades (menos de 3 cada)",
+    "n": 1,
+    "vigentes": 1
    }
   ],
   "nota_vigencia": "vigente = data de validade igual ou posterior à data do levantamento; dispensas e declarações em geral não têm validade.",
@@ -17225,7 +17245,9 @@
  },
  "fontes_protegidas": {
   "n": 2,
-  "por_ano": {},
+  "por_ano": {
+   "Outras (categorias com menos de 3)": 2
+  },
   "fonte": "IDR-Paraná · Proteção de Fontes (solo-cimento)",
   "referencia": "2024-11-10"
  },
@@ -17242,7 +17264,8 @@
    "Bovinos, finalidade não informada": 22,
    "Bovinocultura de corte": 18,
    "Suinocultura comercial": 13,
-   "Aves ou suínos, porte não informado": 7
+   "Aves ou suínos, porte não informado": 7,
+   "Outras (categorias com menos de 3)": 2
   },
   "fonte": "ADAPAR · propriedades com exploração pecuária ativa",
   "referencia": "2026-10-02"
@@ -17367,7 +17390,7 @@
    "clorotalonil": 605,
    "equivalente acido de glifosato": 602
   },
-  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). O extrato da ADAPAR não informa a data de cada receituário.",
   "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
  },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
@@ -18070,6 +18093,92 @@
   "ano_cadastro": "2026",
   "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
   "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
+ "saude_saneamento": {
+  "municipios": [
+   {
+    "cod": "4102000",
+    "nome": "Assis Chateaubriand",
+    "domicilios": 13907,
+    "pct_rede": 38.4,
+    "pct_fossa_septica": 9.89,
+    "pct_fossa_rudimentar": 51.54,
+    "pct_vala_rio_outra": 0.17,
+    "pct_sem_banheiro": 0.01,
+    "intern_intestinais": 338,
+    "taxa_intestinais_10mil_ano": 17.62,
+    "intern_leptospirose": "<3"
+   },
+   {
+    "cod": "4127957",
+    "nome": "Tupãssi",
+    "domicilios": 3045,
+    "pct_rede": 2.1,
+    "pct_fossa_septica": 7.22,
+    "pct_fossa_rudimentar": 90.25,
+    "pct_vala_rio_outra": 0.43,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 11,
+    "taxa_intestinais_10mil_ano": 2.68,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4127700",
+    "nome": "Toledo",
+    "domicilios": 56389,
+    "pct_rede": 75.03,
+    "pct_fossa_septica": 10.95,
+    "pct_fossa_rudimentar": 13.92,
+    "pct_vala_rio_outra": 0.1,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 116,
+    "taxa_intestinais_10mil_ano": 1.44,
+    "intern_leptospirose": "<3"
+   }
+  ],
+  "periodo_sih": "2021-2025",
+  "taxa_pr_intestinais_10mil_ano": 5.69,
+  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
+  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
+ },
+ "esgoto_bacia": {
+  "total": {
+   "domicilios": 2471,
+   "pct_rede": 14.72,
+   "pct_fossa_septica_ligada_rede": 1.84,
+   "pct_fossa_septica": 20.76,
+   "pct_fossa_rudimentar": 62.68,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "urbano": {
+   "domicilios": 2074,
+   "pct_rede": 17.54,
+   "pct_fossa_septica_ligada_rede": 2.19,
+   "pct_fossa_septica": 22.37,
+   "pct_fossa_rudimentar": 57.89,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "rural": {
+   "domicilios": 398,
+   "pct_rede": 0.0,
+   "pct_fossa_septica_ligada_rede": 0.0,
+   "pct_fossa_septica": 12.35,
+   "pct_fossa_rudimentar": 87.65,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "n_setores": 35,
+  "setores_com_sigilo": 15,
+  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
+  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
  },
  "municipio": {
   "cod_ibge": "4102000",
@@ -19418,95 +19527,6 @@
    "legenda": "Saldo (admissões menos desligamentos) do emprego formal na agropecuária (CNAE seção A), Novo CAGED/MTE."
   }
  },
- "arquivos": {
-  "docx": "Pré-diagnóstico PSH - Rio Alívio.docx"
- },
- "saude_saneamento": {
-  "municipios": [
-   {
-    "cod": "4102000",
-    "nome": "Assis Chateaubriand",
-    "domicilios": 13907,
-    "pct_rede": 38.4,
-    "pct_fossa_septica": 9.89,
-    "pct_fossa_rudimentar": 51.54,
-    "pct_vala_rio_outra": 0.17,
-    "pct_sem_banheiro": 0.01,
-    "intern_intestinais": 338,
-    "taxa_intestinais_10mil_ano": 17.62,
-    "intern_leptospirose": "<3"
-   },
-   {
-    "cod": "4127957",
-    "nome": "Tupãssi",
-    "domicilios": 3045,
-    "pct_rede": 2.1,
-    "pct_fossa_septica": 7.22,
-    "pct_fossa_rudimentar": 90.25,
-    "pct_vala_rio_outra": 0.43,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 11,
-    "taxa_intestinais_10mil_ano": 2.68,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4127700",
-    "nome": "Toledo",
-    "domicilios": 56389,
-    "pct_rede": 75.03,
-    "pct_fossa_septica": 10.95,
-    "pct_fossa_rudimentar": 13.92,
-    "pct_vala_rio_outra": 0.1,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 116,
-    "taxa_intestinais_10mil_ano": 1.44,
-    "intern_leptospirose": "<3"
-   }
-  ],
-  "periodo_sih": "2021-2025",
-  "taxa_pr_intestinais_10mil_ano": 5.69,
-  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
-  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
- },
- "esgoto_bacia": {
-  "total": {
-   "domicilios": 2471,
-   "pct_rede": 14.72,
-   "pct_fossa_septica_ligada_rede": 1.84,
-   "pct_fossa_septica": 20.76,
-   "pct_fossa_rudimentar": 62.68,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "urbano": {
-   "domicilios": 2074,
-   "pct_rede": 17.54,
-   "pct_fossa_septica_ligada_rede": 2.19,
-   "pct_fossa_septica": 22.37,
-   "pct_fossa_rudimentar": 57.89,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "rural": {
-   "domicilios": 398,
-   "pct_rede": 0.0,
-   "pct_fossa_septica_ligada_rede": 0.0,
-   "pct_fossa_septica": 12.35,
-   "pct_fossa_rudimentar": 87.65,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "n_setores": 35,
-  "setores_com_sigilo": 15,
-  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
-  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
- },
  "sintese": {
   "territorio": {
    "n_municipios": 3,
@@ -19530,7 +19550,7 @@
      "pct_mun": 0.57
     }
    ],
-   "texto": "A área tem 23.150,2 ha em 3 município(s): Assis Chateaubriand 67,1% da área (15.539,7 ha, 15,8% do município); Tupãssi 30,0% da área (6.934,9 ha, 23,1% do município); Toledo 2,9% da área (675,6 ha, 0,6% do município)."
+   "texto": "A área tem 23.150,2 ha em 3 municípios: Assis Chateaubriand 67,1% da área (15.539,7 ha, 15,8% do município); Tupãssi 30,0% da área (6.934,9 ha, 23,1% do município); Toledo 2,9% da área (675,6 ha, 0,57% do município)."
   },
   "destaques": [
    {
@@ -19547,24 +19567,13 @@
    {
     "tema": "Estrutura fundiária",
     "indicador": "pequenos",
-    "valor": 86.99,
+    "valor": 86.06,
     "posicao": 5,
     "n": 31,
     "nivel": "alto",
     "nivel_relativo": "alto",
     "referencia": null,
-    "texto": "87,0% da área do CAR está em imóveis de até 4 módulos fiscais (5ª situação mais crítica entre 31 bacias)"
-   },
-   {
-    "tema": "Outorgas",
-    "indicador": "irregulares",
-    "valor": 24.24,
-    "posicao": 8,
-    "n": 30,
-    "nivel": "alto",
-    "nivel_relativo": "alto",
-    "referencia": null,
-    "texto": "24,2% dos registros do SIGARH estão irregulares (8ª situação mais crítica entre 30 bacias)"
+    "texto": "86,1% da área do CAR está em imóveis de até 4 módulos fiscais (5ª situação mais crítica entre 31 bacias)"
    },
    {
     "tema": "Cobertura florestal",
@@ -19598,6 +19607,17 @@
     "nivel_relativo": "médio",
     "referencia": "metade ou mais dos domicílios rurais",
     "texto": "87,7% dos domicílios rurais usam fossa rudimentar (14ª situação mais crítica entre 27 bacias; metade ou mais dos domicílios rurais)"
+   },
+   {
+    "tema": "Outorgas",
+    "indicador": "irregulares",
+    "valor": 24.24,
+    "posicao": 11,
+    "n": 30,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "24,2% dos registros do SIGARH estão irregulares (11ª situação mais crítica entre 30 bacias)"
    },
    {
     "tema": "Estradas e enxurrada",
@@ -19664,12 +19684,11 @@
    {
     "frente": "ATER para agricultura familiar e adesão ao PSH",
     "por": "Estrutura fundiária"
-   },
-   {
-    "frente": "regularização de usos da água com o IAT",
-    "por": "Outorgas"
    }
   ],
   "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
+ },
+ "arquivos": {
+  "docx": "Pré-diagnóstico PSH - Rio Alívio.docx"
  }
 }

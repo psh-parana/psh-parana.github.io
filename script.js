@@ -1432,7 +1432,8 @@
   function onEachFeature(feature, layer) {
     const properties = feature.properties || {};
     const html = Object.entries(properties)
-      .map(([key, value]) => `<div><b>${key}</b>: ${value}</div>`)
+      .filter(([, value]) => value != null && value !== '')
+      .map(([key, value]) => `<div><b>${escapeHtml(key)}</b>: ${escapeHtml(value)}</div>`)
       .join('');
     if (html) {
       layer.bindPopup(html);

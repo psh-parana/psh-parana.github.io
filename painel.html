@@ -41,7 +41,7 @@
       document.getElementById('t').innerHTML = `<thead><tr>${COLS.map(([k, t, d]) => `<th class="sort ${d != null ? 'n' : ''}" data-k="${k}">${t}${ordem[0] === k ? (ordem[1] > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('')}</tr></thead><tbody>${
         linhas.map(([s, r]) => `<tr>${COLS.map(([k, , d]) => d == null
           ? `<td>${k === 'nome' ? `<a href="ficha.html?area=${s}">${esc(r[k])}</a> <span class="tag ${r.tipo === 'alta_demanda' ? 'alta' : ''}">${r.tipo === 'alta_demanda' ? 'alta demanda' : 'manancial'}</span>` : esc(r[k])}</td>`
-          : `<td class="n" style="background:linear-gradient(90deg,#e0f2fe ${max[k] ? 100 * (r[k] || 0) / max[k] : 0}%,transparent 0)">${fmt(r[k], d)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+          : `<td class="n" style="background:linear-gradient(90deg,#e0f2fe ${max[k] ? 100 * (r[k] || 0) / max[k] : 0}%,transparent 0)">${r[k] == null && r[k + '_faixa'] ? esc(r[k + '_faixa']) : fmt(r[k], d)}</td>`).join('')}</tr>`).join('')}</tbody>`;
       document.querySelectorAll('th.sort').forEach(th => th.onclick = () => { ordem = [th.dataset.k, ordem[0] === th.dataset.k ? -ordem[1] : -1]; desenha(); });
     };
     document.getElementById('tipo').onchange = desenha;

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-01",
+  "gerado_em": "2026-12-04",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -1398,7 +1398,8 @@
   "n": 9,
   "por_tipo": {
    "Captação superficial": 4,
-   "Captação subterrânea (Poço tubular)": 3
+   "Captação subterrânea (Poço tubular)": 3,
+   "Outras (categorias com menos de 3)": 2
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 4,
@@ -1491,10 +1492,13 @@
   },
   "por_situacao": {
    "IRREGULAR": 4,
-   "DEFERIDA": 4
+   "DEFERIDA": 4,
+   "EXTINTA": 1
   },
+  "irregulares": 4,
   "por_corpo_hidrico": {
-   "Córrego": 4
+   "Córrego": 4,
+   "Outras (categorias com menos de 3)": 2
   },
   "vazao_total_m3h": 8.2,
   "nota_vazao": "maior vazão mensal declarada em cada outorga DEFERIDA, em m³/h (unidade do SIGARH). O total geral soma só as captações (superficiais e subterrâneas); lançamentos de efluentes ficam na linha do próprio tipo. Por atividade, uma outorga com várias finalidades entra em cada uma, então as linhas não devem ser somadas."
@@ -1564,6 +1568,11 @@
     "modalidade": "Autorização Ambiental",
     "n": 3,
     "vigentes": 0
+   },
+   {
+    "modalidade": "Outras modalidades (menos de 3 cada)",
+    "n": 8,
+    "vigentes": 0
    }
   ],
   "nota_vigencia": "vigente = data de validade igual ou posterior à data do levantamento; dispensas e declarações em geral não têm validade.",
@@ -1608,14 +1617,17 @@
   "area_ha": 288.18,
   "por_grupo": {
    "Hortaliças e frutas": 18,
-   "Outras atividades": 5
+   "Outras atividades": 5,
+   "Outras (categorias com menos de 3)": 2
   },
   "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
   "referencia": "2026-11-30"
  },
  "fontes_protegidas": {
   "n": 1,
-  "por_ano": {},
+  "por_ano": {
+   "Outras (categorias com menos de 3)": 1
+  },
   "fonte": "IDR-Paraná · Proteção de Fontes (solo-cimento)",
   "referencia": "2024-11-10"
  },
@@ -1697,6 +1709,11 @@
     "n": 7,
     "kg": 175.0,
     "L": 0.0
+   },
+   "Outras (classes com menos de 3)": {
+    "n": 2,
+    "kg": null,
+    "L": null
    }
   },
   "top_ingredientes": {
@@ -1713,7 +1730,7 @@
    "epoxiconazol": 35,
    "metsulfurom-metilico": 32
   },
-  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). O extrato da ADAPAR não informa a data de cada receituário.",
   "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
  },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
@@ -2367,6 +2384,79 @@
   "ano_cadastro": "2026",
   "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
   "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
+ "saude_saneamento": {
+  "municipios": [
+   {
+    "cod": "4122404",
+    "nome": "Rolândia",
+    "domicilios": 25778,
+    "pct_rede": 51.32,
+    "pct_fossa_septica": 21.22,
+    "pct_fossa_rudimentar": 27.4,
+    "pct_vala_rio_outra": 0.06,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 109,
+    "taxa_intestinais_10mil_ano": 2.88,
+    "intern_leptospirose": "<3"
+   },
+   {
+    "cod": "4101507",
+    "nome": "Arapongas",
+    "domicilios": 43965,
+    "pct_rede": 74.68,
+    "pct_fossa_septica": 15.24,
+    "pct_fossa_rudimentar": 10.06,
+    "pct_vala_rio_outra": 0.01,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 266,
+    "taxa_intestinais_10mil_ano": 4.26,
+    "intern_leptospirose": 0
+   }
+  ],
+  "periodo_sih": "2021-2025",
+  "taxa_pr_intestinais_10mil_ano": 5.69,
+  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
+  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
+ },
+ "esgoto_bacia": {
+  "total": {
+   "domicilios": 68,
+   "pct_rede": 0.0,
+   "pct_fossa_septica_ligada_rede": 0.0,
+   "pct_fossa_septica": 6.35,
+   "pct_fossa_rudimentar": 93.65,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "urbano": {
+   "domicilios": 27,
+   "pct_rede": 0.0,
+   "pct_fossa_septica_ligada_rede": 0.0,
+   "pct_fossa_septica": 0.0,
+   "pct_fossa_rudimentar": 100.0,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "rural": {
+   "domicilios": 40,
+   "pct_rede": 0.0,
+   "pct_fossa_septica_ligada_rede": 0.0,
+   "pct_fossa_septica": 10.67,
+   "pct_fossa_rudimentar": 89.33,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "n_setores": 5,
+  "setores_com_sigilo": 4,
+  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
+  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
  },
  "municipio": {
   "cod_ibge": "4122404",
@@ -3760,82 +3850,6 @@
    "legenda": "Saldo (admissões menos desligamentos) do emprego formal na agropecuária (CNAE seção A), Novo CAGED/MTE."
   }
  },
- "arquivos": {
-  "docx": "Pré-diagnóstico PSH - Ribeirão Jaú.docx"
- },
- "saude_saneamento": {
-  "municipios": [
-   {
-    "cod": "4122404",
-    "nome": "Rolândia",
-    "domicilios": 25778,
-    "pct_rede": 51.32,
-    "pct_fossa_septica": 21.22,
-    "pct_fossa_rudimentar": 27.4,
-    "pct_vala_rio_outra": 0.06,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 109,
-    "taxa_intestinais_10mil_ano": 2.88,
-    "intern_leptospirose": "<3"
-   },
-   {
-    "cod": "4101507",
-    "nome": "Arapongas",
-    "domicilios": 43965,
-    "pct_rede": 74.68,
-    "pct_fossa_septica": 15.24,
-    "pct_fossa_rudimentar": 10.06,
-    "pct_vala_rio_outra": 0.01,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 266,
-    "taxa_intestinais_10mil_ano": 4.26,
-    "intern_leptospirose": 0
-   }
-  ],
-  "periodo_sih": "2021-2025",
-  "taxa_pr_intestinais_10mil_ano": 5.69,
-  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
-  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
- },
- "esgoto_bacia": {
-  "total": {
-   "domicilios": 68,
-   "pct_rede": 0.0,
-   "pct_fossa_septica_ligada_rede": 0.0,
-   "pct_fossa_septica": 6.35,
-   "pct_fossa_rudimentar": 93.65,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "urbano": {
-   "domicilios": 27,
-   "pct_rede": 0.0,
-   "pct_fossa_septica_ligada_rede": 0.0,
-   "pct_fossa_septica": 0.0,
-   "pct_fossa_rudimentar": 100.0,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "rural": {
-   "domicilios": 40,
-   "pct_rede": 0.0,
-   "pct_fossa_septica_ligada_rede": 0.0,
-   "pct_fossa_septica": 10.67,
-   "pct_fossa_rudimentar": 89.33,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "n_setores": 5,
-  "setores_com_sigilo": 4,
-  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
-  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
- },
  "sintese": {
   "territorio": {
    "n_municipios": 2,
@@ -3853,19 +3867,19 @@
      "pct_mun": 0.03
     }
    ],
-   "texto": "A área tem 2.423,5 ha em 2 município(s): Rolândia 99,6% da área (2.413,2 ha, 5,2% do município); Arapongas 0,4% da área (10,3 ha, 0,0% do município)."
+   "texto": "A área tem 2.423,5 ha em 2 municípios: Rolândia 99,6% da área (2.413,2 ha, 5,2% do município); Arapongas 0,43% da área (10,3 ha, 0,03% do município)."
   },
   "destaques": [
    {
     "tema": "Outorgas",
     "indicador": "irregulares",
     "valor": 44.44,
-    "posicao": 1,
+    "posicao": 2,
     "n": 30,
     "nivel": "alto",
     "nivel_relativo": "alto",
     "referencia": null,
-    "texto": "44,4% dos registros do SIGARH estão irregulares (1ª situação mais crítica entre 30 bacias)"
+    "texto": "44,4% dos registros do SIGARH estão irregulares (2ª situação mais crítica entre 30 bacias)"
    },
    {
     "tema": "Cobertura florestal",
@@ -3887,7 +3901,7 @@
     "nivel": "alto",
     "nivel_relativo": "alto",
     "referencia": null,
-    "texto": "0,6 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (5ª situação mais crítica entre 23 bacias)"
+    "texto": "0,61 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (5ª situação mais crítica entre 23 bacias)"
    },
    {
     "tema": "Água de consumo",
@@ -3936,13 +3950,13 @@
    {
     "tema": "Estrutura fundiária",
     "indicador": "pequenos",
-    "valor": 41.46,
+    "valor": 40.97,
     "posicao": 22,
     "n": 31,
     "nivel": "baixo",
     "nivel_relativo": "baixo",
     "referencia": null,
-    "texto": "41,5% da área do CAR está em imóveis de até 4 módulos fiscais (22ª situação mais crítica entre 31 bacias)"
+    "texto": "41,0% da área do CAR está em imóveis de até 4 módulos fiscais (22ª situação mais crítica entre 31 bacias)"
    },
    {
     "tema": "Estradas e enxurrada",
@@ -3953,7 +3967,7 @@
     "nivel": "baixo",
     "nivel_relativo": "baixo",
     "referencia": null,
-    "texto": "1,0 pontos por km² onde estrada corta caminho de enxurrada (25ª situação mais crítica entre 31 bacias)"
+    "texto": "0,99 pontos por km² onde estrada corta caminho de enxurrada (25ª situação mais crítica entre 31 bacias)"
    },
    {
     "tema": "APP",
@@ -3964,7 +3978,7 @@
     "nivel": "baixo",
     "nivel_relativo": "baixo",
     "referencia": null,
-    "texto": "0,8% da área é uso antrópico dentro de APP (28ª situação mais crítica entre 31 bacias)"
+    "texto": "0,76% da área é uso antrópico dentro de APP (28ª situação mais crítica entre 31 bacias)"
    }
   ],
   "prioridades": [
@@ -3990,5 +4004,8 @@
    }
   ],
   "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
+ },
+ "arquivos": {
+  "docx": "Pré-diagnóstico PSH - Ribeirão Jaú.docx"
  }
 }

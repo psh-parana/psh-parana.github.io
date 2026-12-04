@@ -27,7 +27,7 @@
     const outros = ['r-municipios-manancial', 'r-municipios-alta-demanda', 'r-noroeste-116', 'r-noroeste-136', 'r-grandes-bacias'].filter(s => s !== slug);
     c.innerHTML = `<p class="muted"><a href="index.html">Áreas prioritárias</a> › recorte regional · ver também ${outros.map(s => `<a href="regional.html?area=${s}">${({'r-municipios-manancial': 'municípios das bacias de manancial', 'r-municipios-alta-demanda': 'municípios das bacias de alta demanda', 'r-noroeste-116': 'Noroeste 116', 'r-noroeste-136': 'Noroeste 136', 'r-grandes-bacias': 'Grandes Bacias'})[s]}</a>`).join(' · ')}</p>
       <h1>${esc(R.nome)}</h1>
-      <p class="lead">${fmt(R.area_ha)} ha (${fmt(R.area_ha / 100)} km²) tocando ${R.n_municipios} municípios. ${esc(R.nota)}</p>
+      <p class="lead">Perímetro de ${fmt(R.area_ha)} ha (${fmt(R.area_ha / 100)} km²); ${R.n_municipios} municípios. ${esc(R.nota)}</p>
       <p><a class="btn" href="map.html?area=${slug}">Ver no mapa</a></p>
       <div class="kpis">${[[fmt(T.pop), 'habitantes dos municípios do recorte'], [`R$ ${fmt(T.vbp / 1e9, 1)} bi`, 'VBP agropecuário dos municípios'], [fmt(T.cad_familias), 'famílias no CadÚnico (municípios)'],
         [fmt(T.pbf_familias), 'famílias no Bolsa Família (municípios)'], [fmt(T.car_imoveis), 'imóveis CAR (municípios)'], [fmt(T.nascentes), 'nascentes (municípios)'], [fmt(T.atendidos_idr), 'atendidos pelo IDR (municípios)'], [fmt(T.intern_intestinais_2021_2025), 'internações por doenças intestinais, 2021-2025 (municípios)']]

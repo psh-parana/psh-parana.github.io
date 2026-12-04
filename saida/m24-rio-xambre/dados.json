@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-01",
+  "gerado_em": "2026-12-04",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -44046,7 +44046,8 @@
    "Captação subterrânea (Poço tubular)": 810,
    "Captação superficial": 73,
    "Captação subterrânea (Poço cacimba)": 12,
-   "Lançamento de efluentes": 7
+   "Lançamento de efluentes": 7,
+   "Outras (categorias com menos de 3)": 2
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 488,
@@ -44293,13 +44294,16 @@
    "IRREGULAR": 274,
    "EXTINTA": 108,
    "CANCELADA": 3,
-   "Outras (categorias com menos de 3)": 4
+   "INDEFERIDA": 2,
+   "EM REGULARIZAÇÃO": 2
   },
+  "irregulares": 274,
   "por_corpo_hidrico": {
    "Córrego": 49,
    "Mina/Nascente": 13,
    "Ribeirão": 12,
-   "Rio": 6
+   "Rio": 6,
+   "Outras (categorias com menos de 3)": 2
   },
   "vazao_total_m3h": 2804.85,
   "nota_vazao": "maior vazão mensal declarada em cada outorga DEFERIDA, em m³/h (unidade do SIGARH). O total geral soma só as captações (superficiais e subterrâneas); lançamentos de efluentes ficam na linha do próprio tipo. Por atividade, uma outorga com várias finalidades entra em cada uma, então as linhas não devem ser somadas."
@@ -44331,7 +44335,7 @@
    "Comércio e Serviço": 159,
    "Industrial": 138,
    "Imobiliário": 129,
-   "n.d.": 89,
+   "Não informado": 89,
    "Indústria têxtil, de vestuário, calçados e artefatos de tecidos": 51,
    "Obras viárias": 46,
    "Indústria de produtos alimentares e bebidas": 44,
@@ -44445,7 +44449,8 @@
     "atividades": {
      "Outros acabamentos em peças do vestuário e artigos diversos de tecidos": 33,
      "Fabricação e acabamento de fios e tecidos": 10,
-     "Tingimento e estamparia": 7
+     "Tingimento e estamparia": 7,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -44466,7 +44471,8 @@
      "Indústrialização e comércio de produtos alimentícios": 13,
      "Preparação, beneficiamento e industrialização de leite e derivados": 12,
      "Fabricação de rações balanceadas e de alimentos preparados para animais": 9,
-     "Matadouros, abatedouros, frigoríficos, charqueadas e derivados de origem animal": 8
+     "Matadouros, abatedouros, frigoríficos, charqueadas e derivados de origem animal": 8,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -44475,7 +44481,8 @@
     "vigentes": 0,
     "atividades": {
      "Fabricação de estruturas de madeira e de móveis": 24,
-     "Serraria e desdobramento de madeira": 13
+     "Serraria e desdobramento de madeira": 13,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -44486,7 +44493,8 @@
      "Aterro Sanitário": 12,
      "Disposição final do resíduo": 8,
      "Empreendimento de tratamento e disposição final de resíduos": 4,
-     "Outros sistemas de disposição final do resíduo": 3
+     "Outros sistemas de disposição final do resíduo": 3,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -44495,7 +44503,8 @@
     "vigentes": 0,
     "atividades": {
      "Fabricação de artefatos de cimento": 11,
-     "Usinas de asfalto": 8
+     "Usinas de asfalto": 8,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -44576,7 +44585,8 @@
     "n": 8,
     "vigentes": 0,
     "atividades": {
-     "Mármore": 7
+     "Mármore": 7,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -44584,7 +44594,8 @@
     "n": 5,
     "vigentes": 0,
     "atividades": {
-     "Transporte de cargas perigosas": 4
+     "Transporte de cargas perigosas": 4,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -44592,7 +44603,8 @@
     "n": 4,
     "vigentes": 0,
     "atividades": {
-     "Usina de açúcar e álcool": 3
+     "Usina de açúcar e álcool": 3,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -44696,6 +44708,11 @@
     "modalidade": "Licença de Operação de Regularização",
     "n": 6,
     "vigentes": 0
+   },
+   {
+    "modalidade": "Outras modalidades (menos de 3 cada)",
+    "n": 4,
+    "vigentes": 1
    }
   ],
   "nota_vigencia": "vigente = data de validade igual ou posterior à data do levantamento; dispensas e declarações em geral não têm validade.",
@@ -44913,6 +44930,11 @@
     "n": 13,
     "kg": 62.6,
     "L": 0.0
+   },
+   "Outras (classes com menos de 3)": {
+    "n": 2,
+    "kg": null,
+    "L": null
    }
   },
   "top_ingredientes": {
@@ -44929,7 +44951,7 @@
    "clomazona": 223,
    "acetamiprido": 207
   },
-  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). O extrato da ADAPAR não informa a data de cada receituário.",
   "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
  },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
@@ -46224,6 +46246,144 @@
   "ano_cadastro": "2026",
   "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
   "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
+ "saude_saneamento": {
+  "municipios": [
+   {
+    "cod": "4128104",
+    "nome": "Umuarama",
+    "domicilios": 44244,
+    "pct_rede": 86.29,
+    "pct_fossa_septica": 6.74,
+    "pct_fossa_rudimentar": 6.72,
+    "pct_vala_rio_outra": 0.25,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 281,
+    "taxa_intestinais_10mil_ano": 4.57,
+    "intern_leptospirose": "<3"
+   },
+   {
+    "cod": "4128807",
+    "nome": "Xambrê",
+    "domicilios": 2200,
+    "pct_rede": 39.77,
+    "pct_fossa_septica": 1.82,
+    "pct_fossa_rudimentar": 58.36,
+    "pct_vala_rio_outra": 0.05,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 20,
+    "taxa_intestinais_10mil_ano": 6.86,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4118907",
+    "nome": "Pérola",
+    "domicilios": 4537,
+    "pct_rede": 1.9,
+    "pct_fossa_septica": 22.44,
+    "pct_fossa_rudimentar": 75.62,
+    "pct_vala_rio_outra": 0.04,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 49,
+    "taxa_intestinais_10mil_ano": 7.91,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4103479",
+    "nome": "Cafezal do Sul",
+    "domicilios": 1730,
+    "pct_rede": 0.87,
+    "pct_fossa_septica": 1.27,
+    "pct_fossa_rudimentar": 97.86,
+    "pct_vala_rio_outra": 0.0,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 8,
+    "taxa_intestinais_10mil_ano": 3.49,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4110607",
+    "nome": "Iporã",
+    "domicilios": 5761,
+    "pct_rede": 39.8,
+    "pct_fossa_septica": 4.81,
+    "pct_fossa_rudimentar": 55.32,
+    "pct_vala_rio_outra": 0.07,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 88,
+    "taxa_intestinais_10mil_ano": 10.93,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4118857",
+    "nome": "Perobal",
+    "domicilios": 2639,
+    "pct_rede": 27.62,
+    "pct_fossa_septica": 70.18,
+    "pct_fossa_rudimentar": 2.16,
+    "pct_vala_rio_outra": 0.0,
+    "pct_sem_banheiro": 0.04,
+    "intern_intestinais": 21,
+    "taxa_intestinais_10mil_ano": 5.53,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4100509",
+    "nome": "Altônia",
+    "domicilios": 7197,
+    "pct_rede": 50.62,
+    "pct_fossa_septica": 11.2,
+    "pct_fossa_rudimentar": 38.07,
+    "pct_vala_rio_outra": 0.1,
+    "pct_sem_banheiro": 0.01,
+    "intern_intestinais": 59,
+    "taxa_intestinais_10mil_ano": 6.33,
+    "intern_leptospirose": 0
+   }
+  ],
+  "periodo_sih": "2021-2025",
+  "taxa_pr_intestinais_10mil_ano": 5.69,
+  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
+  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
+ },
+ "esgoto_bacia": {
+  "total": {
+   "domicilios": 23314,
+   "pct_rede": 70.82,
+   "pct_fossa_septica_ligada_rede": 0.58,
+   "pct_fossa_septica": 8.33,
+   "pct_fossa_rudimentar": 20.2,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.07,
+   "pct_sem_banheiro": 0.0
+  },
+  "urbano": {
+   "domicilios": 21414,
+   "pct_rede": 77.1,
+   "pct_fossa_septica_ligada_rede": 0.6,
+   "pct_fossa_septica": 6.94,
+   "pct_fossa_rudimentar": 15.28,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.07,
+   "pct_sem_banheiro": 0.0
+  },
+  "rural": {
+   "domicilios": 1900,
+   "pct_rede": 0.02,
+   "pct_fossa_septica_ligada_rede": 0.31,
+   "pct_fossa_septica": 24.01,
+   "pct_fossa_rudimentar": 75.67,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "n_setores": 198,
+  "setores_com_sigilo": 88,
+  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
+  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
  },
  "municipio": {
   "cod_ibge": "4128104",
@@ -47586,147 +47746,6 @@
    "legenda": "Saldo (admissões menos desligamentos) do emprego formal na agropecuária (CNAE seção A), Novo CAGED/MTE."
   }
  },
- "arquivos": {
-  "docx": "Pré-diagnóstico PSH - Rio Xambrê.docx"
- },
- "saude_saneamento": {
-  "municipios": [
-   {
-    "cod": "4128104",
-    "nome": "Umuarama",
-    "domicilios": 44244,
-    "pct_rede": 86.29,
-    "pct_fossa_septica": 6.74,
-    "pct_fossa_rudimentar": 6.72,
-    "pct_vala_rio_outra": 0.25,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 281,
-    "taxa_intestinais_10mil_ano": 4.57,
-    "intern_leptospirose": "<3"
-   },
-   {
-    "cod": "4128807",
-    "nome": "Xambrê",
-    "domicilios": 2200,
-    "pct_rede": 39.77,
-    "pct_fossa_septica": 1.82,
-    "pct_fossa_rudimentar": 58.36,
-    "pct_vala_rio_outra": 0.05,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 20,
-    "taxa_intestinais_10mil_ano": 6.86,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4118907",
-    "nome": "Pérola",
-    "domicilios": 4537,
-    "pct_rede": 1.9,
-    "pct_fossa_septica": 22.44,
-    "pct_fossa_rudimentar": 75.62,
-    "pct_vala_rio_outra": 0.04,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 49,
-    "taxa_intestinais_10mil_ano": 7.91,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4103479",
-    "nome": "Cafezal do Sul",
-    "domicilios": 1730,
-    "pct_rede": 0.87,
-    "pct_fossa_septica": 1.27,
-    "pct_fossa_rudimentar": 97.86,
-    "pct_vala_rio_outra": 0.0,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 8,
-    "taxa_intestinais_10mil_ano": 3.49,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4110607",
-    "nome": "Iporã",
-    "domicilios": 5761,
-    "pct_rede": 39.8,
-    "pct_fossa_septica": 4.81,
-    "pct_fossa_rudimentar": 55.32,
-    "pct_vala_rio_outra": 0.07,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 88,
-    "taxa_intestinais_10mil_ano": 10.93,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4118857",
-    "nome": "Perobal",
-    "domicilios": 2639,
-    "pct_rede": 27.62,
-    "pct_fossa_septica": 70.18,
-    "pct_fossa_rudimentar": 2.16,
-    "pct_vala_rio_outra": 0.0,
-    "pct_sem_banheiro": 0.04,
-    "intern_intestinais": 21,
-    "taxa_intestinais_10mil_ano": 5.53,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4100509",
-    "nome": "Altônia",
-    "domicilios": 7197,
-    "pct_rede": 50.62,
-    "pct_fossa_septica": 11.2,
-    "pct_fossa_rudimentar": 38.07,
-    "pct_vala_rio_outra": 0.1,
-    "pct_sem_banheiro": 0.01,
-    "intern_intestinais": 59,
-    "taxa_intestinais_10mil_ano": 6.33,
-    "intern_leptospirose": 0
-   }
-  ],
-  "periodo_sih": "2021-2025",
-  "taxa_pr_intestinais_10mil_ano": 5.69,
-  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
-  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
- },
- "esgoto_bacia": {
-  "total": {
-   "domicilios": 23314,
-   "pct_rede": 70.82,
-   "pct_fossa_septica_ligada_rede": 0.58,
-   "pct_fossa_septica": 8.33,
-   "pct_fossa_rudimentar": 20.2,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.07,
-   "pct_sem_banheiro": 0.0
-  },
-  "urbano": {
-   "domicilios": 21414,
-   "pct_rede": 77.1,
-   "pct_fossa_septica_ligada_rede": 0.6,
-   "pct_fossa_septica": 6.94,
-   "pct_fossa_rudimentar": 15.28,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.07,
-   "pct_sem_banheiro": 0.0
-  },
-  "rural": {
-   "domicilios": 1900,
-   "pct_rede": 0.02,
-   "pct_fossa_septica_ligada_rede": 0.31,
-   "pct_fossa_septica": 24.01,
-   "pct_fossa_rudimentar": 75.67,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "n_setores": 198,
-  "setores_com_sigilo": 88,
-  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
-  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
- },
  "sintese": {
   "territorio": {
    "n_municipios": 7,
@@ -47774,19 +47793,19 @@
      "pct_mun": 6.17
     }
    ],
-   "texto": "A área tem 107.526,5 ha em 7 município(s): Umuarama 29,4% da área (31.658,6 ha, 25,6% do município); Xambrê 19,5% da área (20.979,1 ha, 58,2% do município); Pérola 17,3% da área (18.641,3 ha, 77,0% do município); Cafezal do Sul 14,3% da área (15.365,5 ha, 46,8% do município); Iporã 8,2% da área (8.823,1 ha, 13,5% do município); demais com menos área."
+   "texto": "A área tem 107.526,5 ha em 7 municípios: Umuarama 29,4% da área (31.658,6 ha, 25,6% do município); Xambrê 19,5% da área (20.979,1 ha, 58,2% do município); Pérola 17,3% da área (18.641,3 ha, 77,0% do município); Cafezal do Sul 14,3% da área (15.365,5 ha, 46,8% do município); Iporã 8,2% da área (8.823,1 ha, 13,5% do município); demais com menos área."
   },
   "destaques": [
    {
     "tema": "Outorgas",
     "indicador": "irregulares",
     "valor": 30.31,
-    "posicao": 4,
+    "posicao": 6,
     "n": 30,
     "nivel": "alto",
     "nivel_relativo": "alto",
     "referencia": null,
-    "texto": "30,3% dos registros do SIGARH estão irregulares (4ª situação mais crítica entre 30 bacias)"
+    "texto": "30,3% dos registros do SIGARH estão irregulares (6ª situação mais crítica entre 30 bacias)"
    },
    {
     "tema": "Saneamento rural",
@@ -47868,13 +47887,13 @@
    {
     "tema": "Estrutura fundiária",
     "indicador": "pequenos",
-    "valor": 46.89,
+    "valor": 45.86,
     "posicao": 21,
     "n": 31,
     "nivel": "baixo",
     "nivel_relativo": "baixo",
     "referencia": null,
-    "texto": "46,9% da área do CAR está em imóveis de até 4 módulos fiscais (21ª situação mais crítica entre 31 bacias)"
+    "texto": "45,9% da área do CAR está em imóveis de até 4 módulos fiscais (21ª situação mais crítica entre 31 bacias)"
    },
    {
     "tema": "Agrotóxicos",
@@ -47885,7 +47904,7 @@
     "nivel": "baixo",
     "nivel_relativo": "baixo",
     "referencia": null,
-    "texto": "0,1 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (16ª situação mais crítica entre 23 bacias)"
+    "texto": "0,12 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (16ª situação mais crítica entre 23 bacias)"
    }
   ],
   "prioridades": [
@@ -47903,5 +47922,8 @@
    }
   ],
   "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
+ },
+ "arquivos": {
+  "docx": "Pré-diagnóstico PSH - Rio Xambrê.docx"
  }
 }

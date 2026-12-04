@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-01",
+  "gerado_em": "2026-12-04",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -395,7 +395,8 @@
   "n": 4,
   "vigentes": 0,
   "por_modalidade": {
-   "Renovação de Licença de Operação": 3
+   "Renovação de Licença de Operação": 3,
+   "Outras (categorias com menos de 3)": 1
   },
   "por_atividade": {
    "Outras (categorias com menos de 3)": 4
@@ -412,6 +413,11 @@
    {
     "modalidade": "Renovação de Licença de Operação",
     "n": 3,
+    "vigentes": 0
+   },
+   {
+    "modalidade": "Outras modalidades (menos de 3 cada)",
+    "n": 1,
     "vigentes": 0
    }
   ],
@@ -535,6 +541,11 @@
     "n": 4,
     "kg": 440.0,
     "L": 200.0
+   },
+   "Outras (classes com menos de 3)": {
+    "n": 2,
+    "kg": null,
+    "L": null
    }
   },
   "top_ingredientes": {
@@ -551,7 +562,7 @@
    "carfentrazona-etilica": 5,
    "triclopir-butotilico": 5
   },
-  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). O extrato da ADAPAR não informa a data de cada receituário.",
   "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
  },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
@@ -860,6 +871,66 @@
   "ano_cadastro": "2026",
   "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
   "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
+ "saude_saneamento": {
+  "municipios": [
+   {
+    "cod": "4102802",
+    "nome": "Bela Vista do Paraíso",
+    "domicilios": 5533,
+    "pct_rede": 45.17,
+    "pct_fossa_septica": 19.45,
+    "pct_fossa_rudimentar": 35.33,
+    "pct_vala_rio_outra": 0.05,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 27,
+    "taxa_intestinais_10mil_ano": 3.6,
+    "intern_leptospirose": 0
+   }
+  ],
+  "periodo_sih": "2021-2025",
+  "taxa_pr_intestinais_10mil_ano": 5.69,
+  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
+  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
+ },
+ "esgoto_bacia": {
+  "total": {
+   "domicilios": 6,
+   "pct_rede": 0.0,
+   "pct_fossa_septica_ligada_rede": 0.0,
+   "pct_fossa_septica": 1.54,
+   "pct_fossa_rudimentar": 98.46,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "urbano": {
+   "domicilios": 0,
+   "pct_rede": null,
+   "pct_fossa_septica_ligada_rede": null,
+   "pct_fossa_septica": null,
+   "pct_fossa_rudimentar": null,
+   "pct_vala": null,
+   "pct_rio_lago": null,
+   "pct_outra": null,
+   "pct_sem_banheiro": null
+  },
+  "rural": {
+   "domicilios": 6,
+   "pct_rede": 0.0,
+   "pct_fossa_septica_ligada_rede": 0.0,
+   "pct_fossa_septica": 1.54,
+   "pct_fossa_rudimentar": 98.46,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "n_setores": 4,
+  "setores_com_sigilo": 1,
+  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
+  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
  },
  "municipio": {
   "cod_ibge": "4102802",
@@ -2238,69 +2309,6 @@
    "legenda": "Saldo (admissões menos desligamentos) do emprego formal na agropecuária (CNAE seção A), Novo CAGED/MTE."
   }
  },
- "arquivos": {
-  "docx": "Pré-diagnóstico PSH - Ribeirão Guarazinho.docx"
- },
- "saude_saneamento": {
-  "municipios": [
-   {
-    "cod": "4102802",
-    "nome": "Bela Vista do Paraíso",
-    "domicilios": 5533,
-    "pct_rede": 45.17,
-    "pct_fossa_septica": 19.45,
-    "pct_fossa_rudimentar": 35.33,
-    "pct_vala_rio_outra": 0.05,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 27,
-    "taxa_intestinais_10mil_ano": 3.6,
-    "intern_leptospirose": 0
-   }
-  ],
-  "periodo_sih": "2021-2025",
-  "taxa_pr_intestinais_10mil_ano": 5.69,
-  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
-  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
- },
- "esgoto_bacia": {
-  "total": {
-   "domicilios": 6,
-   "pct_rede": 0.0,
-   "pct_fossa_septica_ligada_rede": 0.0,
-   "pct_fossa_septica": 1.54,
-   "pct_fossa_rudimentar": 98.46,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "urbano": {
-   "domicilios": 0,
-   "pct_rede": null,
-   "pct_fossa_septica_ligada_rede": null,
-   "pct_fossa_septica": null,
-   "pct_fossa_rudimentar": null,
-   "pct_vala": null,
-   "pct_rio_lago": null,
-   "pct_outra": null,
-   "pct_sem_banheiro": null
-  },
-  "rural": {
-   "domicilios": 6,
-   "pct_rede": 0.0,
-   "pct_fossa_septica_ligada_rede": 0.0,
-   "pct_fossa_septica": 1.54,
-   "pct_fossa_rudimentar": 98.46,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "n_setores": 4,
-  "setores_com_sigilo": 1,
-  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
-  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
- },
  "sintese": {
   "territorio": {
    "n_municipios": 1,
@@ -2312,7 +2320,7 @@
      "pct_mun": 6.19
     }
    ],
-   "texto": "A área tem 1.530,2 ha em 1 município(s): Bela Vista do Paraíso 100,0% da área (1.530,2 ha, 6,2% do município)."
+   "texto": "A área tem 1.530,2 ha em 1 município: Bela Vista do Paraíso 100,0% da área (1.530,2 ha, 6,2% do município)."
   },
   "destaques": [
    {
@@ -2346,7 +2354,7 @@
     "nivel": "alto",
     "nivel_relativo": "alto",
     "referencia": null,
-    "texto": "0,7 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (3ª situação mais crítica entre 23 bacias)"
+    "texto": "0,70 t/km²/ano de agrotóxico estimado na área do manancial (InfoHidro) (3ª situação mais crítica entre 23 bacias)"
    },
    {
     "tema": "Relevo e erosão",
@@ -2379,7 +2387,7 @@
     "nivel": "baixo",
     "nivel_relativo": "baixo",
     "referencia": null,
-    "texto": "0,3 pontos por km² onde estrada corta caminho de enxurrada (31ª situação mais crítica entre 31 bacias)"
+    "texto": "0,26 pontos por km² onde estrada corta caminho de enxurrada (31ª situação mais crítica entre 31 bacias)"
    },
    {
     "tema": "Estrutura fundiária",
@@ -2390,7 +2398,7 @@
     "nivel": "baixo",
     "nivel_relativo": "baixo",
     "referencia": null,
-    "texto": "0,0% da área do CAR está em imóveis de até 4 módulos fiscais (31ª situação mais crítica entre 31 bacias)"
+    "texto": "0,01% da área do CAR está em imóveis de até 4 módulos fiscais (31ª situação mais crítica entre 31 bacias)"
    }
   ],
   "prioridades": [
@@ -2412,5 +2420,8 @@
    }
   ],
   "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
+ },
+ "arquivos": {
+  "docx": "Pré-diagnóstico PSH - Ribeirão Guarazinho.docx"
  }
 }

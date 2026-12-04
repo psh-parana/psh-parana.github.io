@@ -53,7 +53,7 @@
       [bac.filter(a => a.tipo === 'alta_demanda').length, 'bacias de alta demanda hídrica'],
       [fmt(bac.reduce((s, a) => s + a.area_ha, 0)), 'hectares nas 31 bacias (com sobreposição)'],
       [muns.size, 'municípios tocados pelas bacias'],
-      [3, 'recortes regionais']
+      [areas.length - bac.length, 'recortes regionais']
     ].map(([v, t]) => `<div class="kpi"><b>${v}</b><span>${t}</span></div>`).join('');
     const tag = t => t === 'manancial' ? '<span class="tag">manancial</span>' : t === 'alta_demanda' ? '<span class="tag alta">alta demanda</span>' : '<span class="tag reg">regional</span>';
     const card = a => {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-01",
+  "gerado_em": "2026-12-04",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -52074,7 +52074,8 @@
    "Lançamento de efluentes": 42,
    "Captação subterrânea (Poço cacimba)": 33,
    "Barragem/soleira": 18,
-   "Travessia": 7
+   "Travessia": 7,
+   "Outras (categorias com menos de 3)": 2
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 309,
@@ -52215,7 +52216,8 @@
     "finalidades": {
      "Diluição de efluente industrial": 24,
      "Diluição de efluente sanitário": 19,
-     "Diluição de efluente agropecuário": 3
+     "Diluição de efluente agropecuário": 3,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -52248,7 +52250,8 @@
     "deferidas": 5,
     "vazao_total_m3h": 0.0,
     "finalidades": {
-     "Sistema viário": 5
+     "Sistema viário": 5,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -52446,12 +52449,14 @@
    "EM REGULARIZAÇÃO": 7,
    "EM RENOVAÇÃO": 6
   },
+  "irregulares": 170,
   "por_corpo_hidrico": {
    "Mina/Nascente": 92,
    "Córrego": 75,
    "Rio": 54,
    "Ribeirão": 28,
-   "Represa": 8
+   "Represa": 8,
+   "Outras (categorias com menos de 3)": 1
   },
   "vazao_total_m3h": 7693.59,
   "nota_vazao": "maior vazão mensal declarada em cada outorga DEFERIDA, em m³/h (unidade do SIGARH). O total geral soma só as captações (superficiais e subterrâneas); lançamentos de efluentes ficam na linha do próprio tipo. Por atividade, uma outorga com várias finalidades entra em cada uma, então as linhas não devem ser somadas."
@@ -52475,7 +52480,7 @@
    "Renovação de Licença Ambiental Simplificada": 30,
    "Licença de Operação (Ampliação)": 20,
    "Licença de Instalação (Ampliação)": 17,
-   "n.d.": 8,
+   "Não informado": 8,
    "Licença Ambiental por Adesão e Compromisso": 4,
    "Renovação de Licença de Instalação (Ampliação)": 3
   },
@@ -52503,7 +52508,7 @@
    "Geração e Transmissão de Energia": 31,
    "Indústrias diversas": 27,
    "Indústria têxtil, de vestuário, calçados e artefatos de tecidos": 20,
-   "n.d.": 20,
+   "Não informado": 20,
    "Indústria de borracha": 19,
    "Gerenciamento de resíduos sólidos e/ou efluentes": 15,
    "Indústria de material elétrico, eletrônico e de comunicações": 15,
@@ -52518,7 +52523,8 @@
    "Substituição de Espécies Exóticas": 4,
    "Beneficiamento de mandioca": 4,
    "Corte Isolado": 3,
-   "Aqüicultura": 3
+   "Aqüicultura": 3,
+   "Outras (categorias com menos de 3)": 2
   },
   "por_grupo_detalhe": [
    {
@@ -52580,7 +52586,8 @@
     "atividades": {
      "Fabricação de estruturas de madeira e de móveis": 294,
      "Fabricação de chapas, placas de madeira aglomerada, prensada e compensada": 28,
-     "Serraria e desdobramento de madeira": 14
+     "Serraria e desdobramento de madeira": 14,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -52625,7 +52632,8 @@
     "vigentes": 16,
     "atividades": {
      "Parcelamento de solo": 99,
-     "Edificações": 21
+     "Edificações": 21,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -52660,7 +52668,8 @@
      "Fabricação de estruturas metálicas sem tratamento de superfície": 12,
      "Fabricação de estruturas metálicas com tratamento de superfície": 12,
      "Artefatos de ferro/aço e de metais não-ferrosos sem tratamento de superfície": 8,
-     "Fundidos de ferro e aço/forjados/arames/laminados com  tratamento de superfície": 4
+     "Fundidos de ferro e aço/forjados/arames/laminados com  tratamento de superfície": 4,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -52679,7 +52688,8 @@
     "vigentes": 0,
     "atividades": {
      "Beneficiamento de grãos armazen., torref, depósito, moinho de trigo, sementes": 47,
-     "Lavagem de batatas": 3
+     "Lavagem de batatas": 3,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -52734,7 +52744,8 @@
      "Empreendimento de tratamento e disposição final de resíduos": 8,
      "Empreendimento de armazenamento de resíduos": 4,
      "Transporte de resíduos": 3,
-     "Co processamento do resíduo": 3
+     "Co processamento do resíduo": 3,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -52752,7 +52763,8 @@
     "vigentes": 29,
     "atividades": {
      "Geração Solar": 26,
-     "Sistemas de Transmissão e Distribuição de Energia": 3
+     "Sistemas de Transmissão e Distribuição de Energia": 3,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -52772,7 +52784,8 @@
     "vigentes": 0,
     "atividades": {
      "Outros acabamentos em peças do vestuário e artigos diversos de tecidos": 10,
-     "Tingimento e estamparia": 8
+     "Tingimento e estamparia": 8,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -52791,7 +52804,8 @@
     "vigentes": 0,
     "atividades": {
      "Fabricação de laminados e fios de borracha": 9,
-     "Fabricação e recondicionamento de pneumático": 8
+     "Fabricação e recondicionamento de pneumático": 8,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -52819,7 +52833,8 @@
     "atividades": {
      "Mármore": 6,
      "Granito": 3,
-     "fabricação de artefatos de fibra de vdro": 3
+     "fabricação de artefatos de fibra de vdro": 3,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -52846,7 +52861,8 @@
     "vigentes": 0,
     "atividades": {
      "Parques turísticos e de lazer": 5,
-     "Complexos turísticos e de lazer": 3
+     "Complexos turísticos e de lazer": 3,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -52855,7 +52871,8 @@
     "vigentes": 0,
     "atividades": {
      "Fab. máquinas, peças, utensílios e acessórios sem trat. térmico e com superfície": 3,
-     "Fab. máquinas, peças, utensílios e acessórios com trat. térmico e de superfície": 3
+     "Fab. máquinas, peças, utensílios e acessórios com trat. térmico e de superfície": 3,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -52879,7 +52896,8 @@
     "n": 5,
     "vigentes": 0,
     "atividades": {
-     "Transporte de cargas perigosas": 3
+     "Transporte de cargas perigosas": 3,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -52887,7 +52905,8 @@
     "n": 4,
     "vigentes": 0,
     "atividades": {
-     "Fecularia": 3
+     "Fecularia": 3,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -53117,7 +53136,8 @@
    "Leite": 76,
    "Outras atividades": 51,
    "Aves e suínos": 36,
-   "Milho": 20
+   "Milho": 20,
+   "Outras (categorias com menos de 3)": 2
   },
   "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
   "referencia": "2026-11-30"
@@ -55803,6 +55823,235 @@
   "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
   "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
  },
+ "saude_saneamento": {
+  "municipios": [
+   {
+    "cod": "4111902",
+    "nome": "Jaguapitã",
+    "domicilios": 5506,
+    "pct_rede": 91.39,
+    "pct_fossa_septica": 2.18,
+    "pct_fossa_rudimentar": 6.34,
+    "pct_vala_rio_outra": 0.09,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 22,
+    "taxa_intestinais_10mil_ano": 2.77,
+    "intern_leptospirose": "<3"
+   },
+   {
+    "cod": "4123402",
+    "nome": "Santa Fé",
+    "domicilios": 4258,
+    "pct_rede": 56.79,
+    "pct_fossa_septica": 23.27,
+    "pct_fossa_rudimentar": 19.87,
+    "pct_vala_rio_outra": 0.07,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 14,
+    "taxa_intestinais_10mil_ano": 2.39,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4122404",
+    "nome": "Rolândia",
+    "domicilios": 25778,
+    "pct_rede": 51.32,
+    "pct_fossa_septica": 21.22,
+    "pct_fossa_rudimentar": 27.4,
+    "pct_vala_rio_outra": 0.06,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 109,
+    "taxa_intestinais_10mil_ano": 2.88,
+    "intern_leptospirose": "<3"
+   },
+   {
+    "cod": "4102109",
+    "nome": "Astorga",
+    "domicilios": 9560,
+    "pct_rede": 71.58,
+    "pct_fossa_septica": 3.73,
+    "pct_fossa_rudimentar": 24.62,
+    "pct_vala_rio_outra": 0.06,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 119,
+    "taxa_intestinais_10mil_ano": 9.08,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4105904",
+    "nome": "Colorado",
+    "domicilios": 8810,
+    "pct_rede": 88.77,
+    "pct_fossa_septica": 2.54,
+    "pct_fossa_rudimentar": 8.64,
+    "pct_vala_rio_outra": 0.03,
+    "pct_sem_banheiro": 0.01,
+    "intern_intestinais": 87,
+    "taxa_intestinais_10mil_ano": 7.46,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4116307",
+    "nome": "Munhoz de Melo",
+    "domicilios": 1464,
+    "pct_rede": 11.0,
+    "pct_fossa_septica": 66.26,
+    "pct_fossa_rudimentar": 22.75,
+    "pct_vala_rio_outra": 0.0,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 9,
+    "taxa_intestinais_10mil_ano": 4.44,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4119657",
+    "nome": "Pitangueiras",
+    "domicilios": 1099,
+    "pct_rede": 2.82,
+    "pct_fossa_septica": 19.11,
+    "pct_fossa_rudimentar": 77.98,
+    "pct_vala_rio_outra": 0.09,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 7,
+    "taxa_intestinais_10mil_ano": 4.46,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4113601",
+    "nome": "Lobato",
+    "domicilios": 1734,
+    "pct_rede": 93.19,
+    "pct_fossa_septica": 2.88,
+    "pct_fossa_rudimentar": 3.92,
+    "pct_vala_rio_outra": 0.0,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 3,
+    "taxa_intestinais_10mil_ano": 1.27,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4109203",
+    "nome": "Guaraci",
+    "domicilios": 1815,
+    "pct_rede": 0.77,
+    "pct_fossa_septica": 7.77,
+    "pct_fossa_rudimentar": 91.24,
+    "pct_vala_rio_outra": 0.22,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 7,
+    "taxa_intestinais_10mil_ano": 2.95,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4116406",
+    "nome": "Nossa Senhora das Graças",
+    "domicilios": 1364,
+    "pct_rede": 0.59,
+    "pct_fossa_septica": 3.01,
+    "pct_fossa_rudimentar": 96.26,
+    "pct_vala_rio_outra": 0.15,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 8,
+    "taxa_intestinais_10mil_ano": 4.36,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4122701",
+    "nome": "Sabáudia",
+    "domicilios": 3170,
+    "pct_rede": 1.67,
+    "pct_fossa_septica": 79.46,
+    "pct_fossa_rudimentar": 18.86,
+    "pct_vala_rio_outra": 0.0,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 10,
+    "taxa_intestinais_10mil_ano": 2.1,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4101507",
+    "nome": "Arapongas",
+    "domicilios": 43965,
+    "pct_rede": 74.68,
+    "pct_fossa_septica": 15.24,
+    "pct_fossa_rudimentar": 10.06,
+    "pct_vala_rio_outra": 0.01,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 266,
+    "taxa_intestinais_10mil_ano": 4.26,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4110003",
+    "nome": "Iguaraçu",
+    "domicilios": 1957,
+    "pct_rede": 9.04,
+    "pct_fossa_septica": 25.09,
+    "pct_fossa_rudimentar": 65.76,
+    "pct_vala_rio_outra": 0.1,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 11,
+    "taxa_intestinais_10mil_ano": 3.86,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4118105",
+    "nome": "Paranacity",
+    "domicilios": 3494,
+    "pct_rede": 60.93,
+    "pct_fossa_septica": 3.66,
+    "pct_fossa_rudimentar": 35.4,
+    "pct_vala_rio_outra": 0.0,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 7,
+    "taxa_intestinais_10mil_ano": 1.47,
+    "intern_leptospirose": "<3"
+   }
+  ],
+  "periodo_sih": "2021-2025",
+  "taxa_pr_intestinais_10mil_ano": 5.69,
+  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
+  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
+ },
+ "esgoto_bacia": {
+  "total": {
+   "domicilios": 42230,
+   "pct_rede": 60.28,
+   "pct_fossa_septica_ligada_rede": 0.76,
+   "pct_fossa_septica": 15.02,
+   "pct_fossa_rudimentar": 23.92,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.01,
+   "pct_sem_banheiro": 0.0
+  },
+  "urbano": {
+   "domicilios": 40174,
+   "pct_rede": 63.2,
+   "pct_fossa_septica_ligada_rede": 0.79,
+   "pct_fossa_septica": 14.91,
+   "pct_fossa_rudimentar": 21.09,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.01,
+   "pct_sem_banheiro": 0.0
+  },
+  "rural": {
+   "domicilios": 2055,
+   "pct_rede": 3.34,
+   "pct_fossa_septica_ligada_rede": 0.16,
+   "pct_fossa_septica": 17.23,
+   "pct_fossa_rudimentar": 79.21,
+   "pct_vala": 0.05,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "n_setores": 311,
+  "setores_com_sigilo": 156,
+  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
+  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
+ },
  "municipio": {
   "cod_ibge": "4111902",
   "nome": "Jaguapitã",
@@ -57234,238 +57483,6 @@
    "legenda": "Saldo (admissões menos desligamentos) do emprego formal na agropecuária (CNAE seção A), Novo CAGED/MTE."
   }
  },
- "arquivos": {
-  "docx": "Pré-diagnóstico PSH - Rio Bandeirantes do Norte.docx"
- },
- "saude_saneamento": {
-  "municipios": [
-   {
-    "cod": "4111902",
-    "nome": "Jaguapitã",
-    "domicilios": 5506,
-    "pct_rede": 91.39,
-    "pct_fossa_septica": 2.18,
-    "pct_fossa_rudimentar": 6.34,
-    "pct_vala_rio_outra": 0.09,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 22,
-    "taxa_intestinais_10mil_ano": 2.77,
-    "intern_leptospirose": "<3"
-   },
-   {
-    "cod": "4123402",
-    "nome": "Santa Fé",
-    "domicilios": 4258,
-    "pct_rede": 56.79,
-    "pct_fossa_septica": 23.27,
-    "pct_fossa_rudimentar": 19.87,
-    "pct_vala_rio_outra": 0.07,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 14,
-    "taxa_intestinais_10mil_ano": 2.39,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4122404",
-    "nome": "Rolândia",
-    "domicilios": 25778,
-    "pct_rede": 51.32,
-    "pct_fossa_septica": 21.22,
-    "pct_fossa_rudimentar": 27.4,
-    "pct_vala_rio_outra": 0.06,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 109,
-    "taxa_intestinais_10mil_ano": 2.88,
-    "intern_leptospirose": "<3"
-   },
-   {
-    "cod": "4102109",
-    "nome": "Astorga",
-    "domicilios": 9560,
-    "pct_rede": 71.58,
-    "pct_fossa_septica": 3.73,
-    "pct_fossa_rudimentar": 24.62,
-    "pct_vala_rio_outra": 0.06,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 119,
-    "taxa_intestinais_10mil_ano": 9.08,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4105904",
-    "nome": "Colorado",
-    "domicilios": 8810,
-    "pct_rede": 88.77,
-    "pct_fossa_septica": 2.54,
-    "pct_fossa_rudimentar": 8.64,
-    "pct_vala_rio_outra": 0.03,
-    "pct_sem_banheiro": 0.01,
-    "intern_intestinais": 87,
-    "taxa_intestinais_10mil_ano": 7.46,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4116307",
-    "nome": "Munhoz de Melo",
-    "domicilios": 1464,
-    "pct_rede": 11.0,
-    "pct_fossa_septica": 66.26,
-    "pct_fossa_rudimentar": 22.75,
-    "pct_vala_rio_outra": 0.0,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 9,
-    "taxa_intestinais_10mil_ano": 4.44,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4119657",
-    "nome": "Pitangueiras",
-    "domicilios": 1099,
-    "pct_rede": 2.82,
-    "pct_fossa_septica": 19.11,
-    "pct_fossa_rudimentar": 77.98,
-    "pct_vala_rio_outra": 0.09,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 7,
-    "taxa_intestinais_10mil_ano": 4.46,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4113601",
-    "nome": "Lobato",
-    "domicilios": 1734,
-    "pct_rede": 93.19,
-    "pct_fossa_septica": 2.88,
-    "pct_fossa_rudimentar": 3.92,
-    "pct_vala_rio_outra": 0.0,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 3,
-    "taxa_intestinais_10mil_ano": 1.27,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4109203",
-    "nome": "Guaraci",
-    "domicilios": 1815,
-    "pct_rede": 0.77,
-    "pct_fossa_septica": 7.77,
-    "pct_fossa_rudimentar": 91.24,
-    "pct_vala_rio_outra": 0.22,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 7,
-    "taxa_intestinais_10mil_ano": 2.95,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4116406",
-    "nome": "Nossa Senhora das Graças",
-    "domicilios": 1364,
-    "pct_rede": 0.59,
-    "pct_fossa_septica": 3.01,
-    "pct_fossa_rudimentar": 96.26,
-    "pct_vala_rio_outra": 0.15,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 8,
-    "taxa_intestinais_10mil_ano": 4.36,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4122701",
-    "nome": "Sabáudia",
-    "domicilios": 3170,
-    "pct_rede": 1.67,
-    "pct_fossa_septica": 79.46,
-    "pct_fossa_rudimentar": 18.86,
-    "pct_vala_rio_outra": 0.0,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 10,
-    "taxa_intestinais_10mil_ano": 2.1,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4101507",
-    "nome": "Arapongas",
-    "domicilios": 43965,
-    "pct_rede": 74.68,
-    "pct_fossa_septica": 15.24,
-    "pct_fossa_rudimentar": 10.06,
-    "pct_vala_rio_outra": 0.01,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 266,
-    "taxa_intestinais_10mil_ano": 4.26,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4110003",
-    "nome": "Iguaraçu",
-    "domicilios": 1957,
-    "pct_rede": 9.04,
-    "pct_fossa_septica": 25.09,
-    "pct_fossa_rudimentar": 65.76,
-    "pct_vala_rio_outra": 0.1,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 11,
-    "taxa_intestinais_10mil_ano": 3.86,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4118105",
-    "nome": "Paranacity",
-    "domicilios": 3494,
-    "pct_rede": 60.93,
-    "pct_fossa_septica": 3.66,
-    "pct_fossa_rudimentar": 35.4,
-    "pct_vala_rio_outra": 0.0,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 7,
-    "taxa_intestinais_10mil_ano": 1.47,
-    "intern_leptospirose": "<3"
-   }
-  ],
-  "periodo_sih": "2021-2025",
-  "taxa_pr_intestinais_10mil_ano": 5.69,
-  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
-  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
- },
- "esgoto_bacia": {
-  "total": {
-   "domicilios": 42230,
-   "pct_rede": 60.28,
-   "pct_fossa_septica_ligada_rede": 0.76,
-   "pct_fossa_septica": 15.02,
-   "pct_fossa_rudimentar": 23.92,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.01,
-   "pct_sem_banheiro": 0.0
-  },
-  "urbano": {
-   "domicilios": 40174,
-   "pct_rede": 63.2,
-   "pct_fossa_septica_ligada_rede": 0.79,
-   "pct_fossa_septica": 14.91,
-   "pct_fossa_rudimentar": 21.09,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.01,
-   "pct_sem_banheiro": 0.0
-  },
-  "rural": {
-   "domicilios": 2055,
-   "pct_rede": 3.34,
-   "pct_fossa_septica_ligada_rede": 0.16,
-   "pct_fossa_septica": 17.23,
-   "pct_fossa_rudimentar": 79.21,
-   "pct_vala": 0.05,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "n_setores": 311,
-  "setores_com_sigilo": 156,
-  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
-  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
- },
  "sintese": {
   "territorio": {
    "n_municipios": 14,
@@ -57555,7 +57572,7 @@
      "pct_mun": 0.01
     }
    ],
-   "texto": "A área tem 167.110,2 ha em 14 município(s): Jaguapitã 16,8% da área (28.041,2 ha, 59,4% do município); Santa Fé 14,7% da área (24.631,9 ha, 88,2% do município); Rolândia 13,9% da área (23.201,7 ha, 50,0% do município); Astorga 10,1% da área (16.816,1 ha, 38,7% do município); Colorado 9,3% da área (15.468,3 ha, 38,4% do município); demais com menos área."
+   "texto": "A área tem 167.110,2 ha em 14 municípios: Jaguapitã 16,8% da área (28.041,2 ha, 59,4% do município); Santa Fé 14,7% da área (24.631,9 ha, 88,2% do município); Rolândia 13,9% da área (23.201,7 ha, 50,0% do município); Astorga 10,1% da área (16.816,1 ha, 38,7% do município); Colorado 9,3% da área (15.468,3 ha, 38,4% do município); demais com menos área."
   },
   "destaques": [
    {
@@ -57592,17 +57609,6 @@
     "texto": "79,2% dos domicílios rurais usam fossa rudimentar (18ª situação mais crítica entre 27 bacias; metade ou mais dos domicílios rurais)"
    },
    {
-    "tema": "Outorgas",
-    "indicador": "irregulares",
-    "valor": 21.38,
-    "posicao": 11,
-    "n": 30,
-    "nivel": "médio",
-    "nivel_relativo": "médio",
-    "referencia": null,
-    "texto": "21,4% dos registros do SIGARH estão irregulares (11ª situação mais crítica entre 30 bacias)"
-   },
-   {
     "tema": "Estradas e enxurrada",
     "indicador": "enxurrada",
     "valor": 1.71,
@@ -57612,6 +57618,17 @@
     "nivel_relativo": "médio",
     "referencia": null,
     "texto": "1,7 pontos por km² onde estrada corta caminho de enxurrada (15ª situação mais crítica entre 31 bacias)"
+   },
+   {
+    "tema": "Outorgas",
+    "indicador": "irregulares",
+    "valor": 21.38,
+    "posicao": 16,
+    "n": 30,
+    "nivel": "médio",
+    "nivel_relativo": "médio",
+    "referencia": null,
+    "texto": "21,4% dos registros do SIGARH estão irregulares (16ª situação mais crítica entre 30 bacias)"
    },
    {
     "tema": "Relevo e erosão",
@@ -57649,13 +57666,13 @@
    {
     "tema": "Estrutura fundiária",
     "indicador": "pequenos",
-    "valor": 40.66,
+    "valor": 39.72,
     "posicao": 23,
     "n": 31,
     "nivel": "baixo",
     "nivel_relativo": "baixo",
     "referencia": null,
-    "texto": "40,7% da área do CAR está em imóveis de até 4 módulos fiscais (23ª situação mais crítica entre 31 bacias)"
+    "texto": "39,7% da área do CAR está em imóveis de até 4 módulos fiscais (23ª situação mais crítica entre 31 bacias)"
    }
   ],
   "prioridades": [
@@ -57673,5 +57690,8 @@
    }
   ],
   "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
+ },
+ "arquivos": {
+  "docx": "Pré-diagnóstico PSH - Rio Bandeirantes do Norte.docx"
  }
 }

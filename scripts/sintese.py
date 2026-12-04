@@ -20,7 +20,8 @@ MIN_DOM_RURAL = 20  # abaixo disso a % de fossa rural de uma bacia é instável
 
 
 def num(x):
-    return f"{x:,.1f}".replace(",", "X").replace(".", ",").replace("X", ".") if isinstance(x, (int, float)) else "n.d."
+    dec = 1 if not isinstance(x, (int, float)) or x == 0 or abs(x) >= 1 else 2  # 0,027 t/km² não pode virar "0,0"
+    return f"{x:,.{dec}f}".replace(",", "X").replace(".", ",").replace("X", ".") if isinstance(x, (int, float)) else "n.d."
 
 
 def g(d, *ks):
@@ -53,8 +54,9 @@ def indicadores(D):
         "internacoes": sum(t * p for t, p in pw) / sum(p for _, p in pw) if pw else None,
         "coliformes_sai": vig.get("pct_fora") if vig.get("n") else None,
         "agrotoxico": g(ih, "agrotoxico", "t_km2_ano"),
-        "pequenos": 100 * g(car, "por_modulos_fiscais", "0-4", "ha_na_bacia") / car["area_dentro_bacia_ha"] if car.get("area_dentro_bacia_ha") else None,
-        "irregulares": 100 * sit.get("IRREGULAR", 0) / sg["n"] if sg.get("n") else None,
+        # denominador = soma das classes (imóveis do CAR se sobrepõem; a união area_dentro_bacia_ha é 1-3% menor e as frações não fechariam 100%)
+        "pequenos": 100 * g(car, "por_modulos_fiscais", "0-4", "ha_na_bacia") / sum(v["ha_na_bacia"] for v in car["por_modulos_fiscais"].values()) if car.get("area_dentro_bacia_ha") else None,
+        "irregulares": 100 * (sg["irregulares"] if sg.get("irregulares") is not None else sit.get("IRREGULAR", 0)) / sg["n"] if sg.get("n") else None,
     }
 
 
@@ -117,7 +119,7 @@ def main():
                 prio.append({"frente": frente, "por": tema})
         ma = sorted(D.get("municipios_area") or [], key=lambda m: -m["ha"])
         terr = {"n_municipios": len(ma), "municipios": [{"nome": m["nome"], "ha": m["ha"], "pct_da_area": m.get("pct_da_area"), "pct_mun": m["pct_mun"]} for m in ma],
-                "texto": (f"A área tem {num(sum(m['ha'] for m in ma))} ha em {len(ma)} município(s): "
+                "texto": (f"A área tem {num(sum(m['ha'] for m in ma))} ha em {len(ma)} " + ("município" if len(ma) == 1 else "municípios") + ": "
                           + "; ".join(f"{m['nome']} {num(m.get('pct_da_area'))}% da área ({num(m['ha'])} ha, {num(m['pct_mun'])}% do município)" for m in ma[:5])
                           + ("; demais com menos área" if len(ma) > 5 else "") + ".") if ma else ""}
         D["sintese"] = {"territorio": terr, "destaques": sorted(dest, key=lambda x: (x["nivel"] != "alto", x["posicao"] / x["n"])),

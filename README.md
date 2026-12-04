@@ -2,7 +2,7 @@
 
 Site (GitHub Pages): https://psh-parana.github.io
 
-Mapa interativo e pré-diagnóstico das áreas prioritárias do Programa de Segurança Hídrica do Paraná (PSH): 27 bacias de manancial, 4 bacias de alta demanda hídrica e 3 recortes regionais (Noroeste Expandido 116 e 136 municípios, Grandes Bacias).
+Mapa interativo e pré-diagnóstico das áreas prioritárias do Programa de Segurança Hídrica do Paraná (PSH): 27 bacias de manancial, 4 bacias de alta demanda hídrica e 5 recortes regionais (Noroeste Expandido 116 e 136 municípios, Grandes Bacias, municípios das bacias de manancial e municípios das bacias de alta demanda).
 
 ## O programa
 

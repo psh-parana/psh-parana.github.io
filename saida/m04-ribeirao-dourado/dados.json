@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-01",
+  "gerado_em": "2026-12-04",
   "origem_perimetro": "PSH_Areas Prioritarias.zip (IDR-Paraná/IAT, 2026)",
   "crs_armazenamento": "EPSG:4674",
   "crs_metrico": "EPSG:31982",
@@ -5628,13 +5628,15 @@
   "por_tipo": {
    "Captação subterrânea (Poço tubular)": 53,
    "Bueiro": 28,
-   "Captação superficial": 19
+   "Captação superficial": 19,
+   "Outras (categorias com menos de 3)": 1
   },
   "por_documento": {
    "Declaração de uso independente de outorga": 33,
    "Declaração de anuência prévia para perfuração de poço": 25,
    "Portaria de outorga de direito": 25,
-   "Portaria de outorga prévia": 17
+   "Portaria de outorga prévia": 17,
+   "Outras (categorias com menos de 3)": 1
   },
   "por_uso": {
    "Sanitário (consumo humano + limpeza)": 41,
@@ -5707,7 +5709,8 @@
      "Abastecimento público": 5,
      "Lavagem de produtos vegetais": 4,
      "Abastecimento de pulverizadores": 4,
-     "Combate a incêndio": 3
+     "Combate a incêndio": 3,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -5811,9 +5814,11 @@
    "EXTINTA": 31,
    "IRREGULAR": 18
   },
+  "irregulares": 18,
   "por_corpo_hidrico": {
    "Mina/Nascente": 26,
-   "Córrego": 20
+   "Córrego": 20,
+   "Outras (categorias com menos de 3)": 1
   },
   "vazao_total_m3h": 296.33,
   "nota_vazao": "maior vazão mensal declarada em cada outorga DEFERIDA, em m³/h (unidade do SIGARH). O total geral soma só as captações (superficiais e subterrâneas); lançamentos de efluentes ficam na linha do próprio tipo. Por atividade, uma outorga com várias finalidades entra em cada uma, então as linhas não devem ser somadas."
@@ -5883,7 +5888,8 @@
      "Parcelamento do solo urbano para fins residenciais": 50,
      "Condomínios": 16,
      "Conjuntos habitacionais": 10,
-     "Parcelamento de solo urbano para fins industriais": 3
+     "Parcelamento de solo urbano para fins industriais": 3,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -5936,7 +5942,8 @@
     "atividades": {
      "Estação de tratamento de água - ETA": 9,
      "Estação de tratamento de esgoto sanitário - ETE": 6,
-     "Canais para drenagem": 4
+     "Canais para drenagem": 4,
+     "Outras (categorias com menos de 3)": 2
     }
    },
    {
@@ -5948,7 +5955,8 @@
      "Indústrialização e comércio de produtos alimentícios": 5,
      "Fabricação de rações balanceadas e de alimentos preparados para animais": 3,
      "Engarrafamento e gaseificação de água mineral": 3,
-     "Beneficiamento, moagem, torrefação e fabricação de produtos alimentares": 3
+     "Beneficiamento, moagem, torrefação e fabricação de produtos alimentares": 3,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -5956,7 +5964,8 @@
     "n": 16,
     "vigentes": 2,
     "atividades": {
-     "Parcelamento de solo": 15
+     "Parcelamento de solo": 15,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -6027,7 +6036,8 @@
     "vigentes": 0,
     "atividades": {
      "Explotação e beneficiamento": 4,
-     "Explotação": 3
+     "Explotação": 3,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -6053,7 +6063,8 @@
     "n": 6,
     "vigentes": 0,
     "atividades": {
-     "Linhas de distribuição": 5
+     "Linhas de distribuição": 5,
+     "Outras (categorias com menos de 3)": 1
     }
    },
    {
@@ -6142,6 +6153,11 @@
     "modalidade": "Renovação de Licença Ambiental Simplificada",
     "n": 7,
     "vigentes": 0
+   },
+   {
+    "modalidade": "Outras modalidades (menos de 3 cada)",
+    "n": 5,
+    "vigentes": 0
    }
   ],
   "nota_vigencia": "vigente = data de validade igual ou posterior à data do levantamento; dispensas e declarações em geral não têm validade.",
@@ -6184,7 +6200,8 @@
    "Hortaliças e frutas": 19,
    "Soja": 10,
    "Outras atividades": 4,
-   "Bovinos de corte": 3
+   "Bovinos de corte": 3,
+   "Outras (categorias com menos de 3)": 2
   },
   "fonte": "MDA · CAF, extração entregue ao IDR-Paraná (out/25) atualizada pelo sistema do MDA em 2026-11-30",
   "referencia": "2026-11-30"
@@ -6194,7 +6211,8 @@
   "por_ano": {
    "2019": 3,
    "2020": 3,
-   "2021": 4
+   "2021": 4,
+   "Outras (categorias com menos de 3)": 1
   },
   "fonte": "IDR-Paraná · Proteção de Fontes (solo-cimento)",
   "referencia": "2024-11-10"
@@ -6212,7 +6230,8 @@
    "Avicultura comercial": 13,
    "Aves ou suínos de subsistência": 7,
    "Bovinocultura de leite": 4,
-   "Aves ou suínos, porte não informado": 3
+   "Aves ou suínos, porte não informado": 3,
+   "Outras (categorias com menos de 3)": 2
   },
   "fonte": "ADAPAR · propriedades com exploração pecuária ativa",
   "referencia": "2026-10-02"
@@ -6322,6 +6341,11 @@
     "n": 5,
     "kg": 0.0,
     "L": 5.0
+   },
+   "Outras (classes com menos de 3)": {
+    "n": 2,
+    "kg": null,
+    "L": null
    }
   },
   "top_ingredientes": {
@@ -6338,7 +6362,7 @@
    "epoxiconazol": 65,
    "acefato": 55
   },
-  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). Período do extrato da ADAPAR.",
+  "nota": "Quantidade prescrita nos receituários (kg ou L conforme a formulação; não somar as unidades). O extrato da ADAPAR não informa a data de cada receituário.",
   "fonte": "ADAPAR, receituários agronômicos (SIAGRO), extrato fornecido ao IDR-Paraná; agregação IDR-Paraná"
  },
  "_lgpd": "Bases cadastrais com dado pessoal agregadas por perímetro pelo IDR-Paraná; nenhum dado pessoal é publicado.",
@@ -7182,6 +7206,105 @@
   "ano_cadastro": "2026",
   "fonte": "Ministério da Saúde, Vigiagua/SISAGUA (dados abertos); tratamento IDR-Paraná",
   "nota": "Captações de sistemas públicos (SAA) no perímetro ou a até 1 km. Abastecimento e vigilância somam os municípios inteiros. Fora do padrão (Portaria GM/MS 888/2021): presença de E. coli ou coliformes totais, turbidez acima de 5 uT, cloro residual livre abaixo de 0,2 ou acima de 5 mg/L, fluoreto acima de 1,5 mg/L. SAA = sistema público; SAC = solução alternativa coletiva; SAI = solução alternativa individual (poço, nascente, cisterna)."
+ },
+ "saude_saneamento": {
+  "municipios": [
+   {
+    "cod": "4114203",
+    "nome": "Mandaguari",
+    "domicilios": 13683,
+    "pct_rede": 68.74,
+    "pct_fossa_septica": 10.03,
+    "pct_fossa_rudimentar": 21.14,
+    "pct_vala_rio_outra": 0.09,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 172,
+    "taxa_intestinais_10mil_ano": 8.98,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4103800",
+    "nome": "Cambira",
+    "domicilios": 3530,
+    "pct_rede": 14.5,
+    "pct_fossa_septica": 46.88,
+    "pct_fossa_rudimentar": 38.47,
+    "pct_vala_rio_outra": 0.14,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 32,
+    "taxa_intestinais_10mil_ano": 6.37,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4112108",
+    "nome": "Jandaia do Sul",
+    "domicilios": 8167,
+    "pct_rede": 56.81,
+    "pct_fossa_septica": 2.89,
+    "pct_fossa_rudimentar": 40.2,
+    "pct_vala_rio_outra": 0.1,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 184,
+    "taxa_intestinais_10mil_ano": 16.78,
+    "intern_leptospirose": 0
+   },
+   {
+    "cod": "4101408",
+    "nome": "Apucarana",
+    "domicilios": 48133,
+    "pct_rede": 80.44,
+    "pct_fossa_septica": 6.07,
+    "pct_fossa_rudimentar": 13.4,
+    "pct_vala_rio_outra": 0.09,
+    "pct_sem_banheiro": 0.0,
+    "intern_intestinais": 311,
+    "taxa_intestinais_10mil_ano": 4.61,
+    "intern_leptospirose": 4
+   }
+  ],
+  "periodo_sih": "2021-2025",
+  "taxa_pr_intestinais_10mil_ano": 5.69,
+  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
+  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
+ },
+ "esgoto_bacia": {
+  "total": {
+   "domicilios": 7506,
+   "pct_rede": 30.61,
+   "pct_fossa_septica_ligada_rede": 2.36,
+   "pct_fossa_septica": 12.35,
+   "pct_fossa_rudimentar": 54.68,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "urbano": {
+   "domicilios": 7297,
+   "pct_rede": 31.49,
+   "pct_fossa_septica_ligada_rede": 2.43,
+   "pct_fossa_septica": 12.52,
+   "pct_fossa_rudimentar": 53.57,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "rural": {
+   "domicilios": 209,
+   "pct_rede": 0.0,
+   "pct_fossa_septica_ligada_rede": 0.0,
+   "pct_fossa_septica": 6.4,
+   "pct_fossa_rudimentar": 93.6,
+   "pct_vala": 0.0,
+   "pct_rio_lago": 0.0,
+   "pct_outra": 0.0,
+   "pct_sem_banheiro": 0.0
+  },
+  "n_setores": 63,
+  "setores_com_sigilo": 35,
+  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
+  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
  },
  "municipio": {
   "cod_ibge": "4114203",
@@ -8566,108 +8689,6 @@
    "legenda": "Saldo (admissões menos desligamentos) do emprego formal na agropecuária (CNAE seção A), Novo CAGED/MTE."
   }
  },
- "arquivos": {
-  "docx": "Pré-diagnóstico PSH - Ribeirão Dourado.docx"
- },
- "saude_saneamento": {
-  "municipios": [
-   {
-    "cod": "4114203",
-    "nome": "Mandaguari",
-    "domicilios": 13683,
-    "pct_rede": 68.74,
-    "pct_fossa_septica": 10.03,
-    "pct_fossa_rudimentar": 21.14,
-    "pct_vala_rio_outra": 0.09,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 172,
-    "taxa_intestinais_10mil_ano": 8.98,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4103800",
-    "nome": "Cambira",
-    "domicilios": 3530,
-    "pct_rede": 14.5,
-    "pct_fossa_septica": 46.88,
-    "pct_fossa_rudimentar": 38.47,
-    "pct_vala_rio_outra": 0.14,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 32,
-    "taxa_intestinais_10mil_ano": 6.37,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4112108",
-    "nome": "Jandaia do Sul",
-    "domicilios": 8167,
-    "pct_rede": 56.81,
-    "pct_fossa_septica": 2.89,
-    "pct_fossa_rudimentar": 40.2,
-    "pct_vala_rio_outra": 0.1,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 184,
-    "taxa_intestinais_10mil_ano": 16.78,
-    "intern_leptospirose": 0
-   },
-   {
-    "cod": "4101408",
-    "nome": "Apucarana",
-    "domicilios": 48133,
-    "pct_rede": 80.44,
-    "pct_fossa_septica": 6.07,
-    "pct_fossa_rudimentar": 13.4,
-    "pct_vala_rio_outra": 0.09,
-    "pct_sem_banheiro": 0.0,
-    "intern_intestinais": 311,
-    "taxa_intestinais_10mil_ano": 4.61,
-    "intern_leptospirose": 4
-   }
-  ],
-  "periodo_sih": "2021-2025",
-  "taxa_pr_intestinais_10mil_ano": 5.69,
-  "fonte": "IBGE, Censo Demográfico 2022, SIDRA tabela 6805; Ministério da Saúde/DATASUS, SIH/SUS (TabNet), internações por município de residência, ano de processamento; tratamento IDR-Paraná",
-  "nota": "Valores do município inteiro, não só da parte dentro da bacia. Doenças intestinais: CID-10 A00-A09 (cólera, febre tifoide, shiguelose, amebíase, diarreia e gastroenterite de origem infecciosa e outras); leptospirose: A27. Internações no SUS por município de residência; contagens de 1 ou 2 aparecem como <3. Taxa = média anual por 10 mil habitantes."
- },
- "esgoto_bacia": {
-  "total": {
-   "domicilios": 7506,
-   "pct_rede": 30.61,
-   "pct_fossa_septica_ligada_rede": 2.36,
-   "pct_fossa_septica": 12.35,
-   "pct_fossa_rudimentar": 54.68,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "urbano": {
-   "domicilios": 7297,
-   "pct_rede": 31.49,
-   "pct_fossa_septica_ligada_rede": 2.43,
-   "pct_fossa_septica": 12.52,
-   "pct_fossa_rudimentar": 53.57,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "rural": {
-   "domicilios": 209,
-   "pct_rede": 0.0,
-   "pct_fossa_septica_ligada_rede": 0.0,
-   "pct_fossa_septica": 6.4,
-   "pct_fossa_rudimentar": 93.6,
-   "pct_vala": 0.0,
-   "pct_rio_lago": 0.0,
-   "pct_outra": 0.0,
-   "pct_sem_banheiro": 0.0
-  },
-  "n_setores": 63,
-  "setores_com_sigilo": 35,
-  "fonte": "IBGE, Censo Demográfico 2022, agregados por setores censitários (características do domicílio, parte 2) e malha de setores; ponderação por área pelo IDR-Paraná",
-  "nota": "Estimativa dentro do perímetro: cada setor censitário entra com a fração da sua área que cai na bacia (supõe domicílios distribuídos por igual no setor). Setores com sigilo do IBGE em alguma categoria (valor 'X') contam essa categoria como zero."
- },
  "sintese": {
   "territorio": {
    "n_municipios": 4,
@@ -8697,7 +8718,7 @@
      "pct_mun": 0.02
     }
    ],
-   "texto": "A área tem 6.844,7 ha em 4 município(s): Mandaguari 38,6% da área (2.643,4 ha, 7,9% do município); Cambira 34,5% da área (2.358,1 ha, 14,9% do município); Jandaia do Sul 26,7% da área (1.830,5 ha, 9,4% do município); Apucarana 0,2% da área (12,7 ha, 0,0% do município)."
+   "texto": "A área tem 6.844,7 ha em 4 municípios: Mandaguari 38,6% da área (2.643,4 ha, 7,9% do município); Cambira 34,5% da área (2.358,1 ha, 14,9% do município); Jandaia do Sul 26,7% da área (1.830,5 ha, 9,4% do município); Apucarana 0,19% da área (12,7 ha, 0,02% do município)."
   },
   "destaques": [
    {
@@ -8756,17 +8777,6 @@
     "texto": "93,6% dos domicílios rurais usam fossa rudimentar (8ª situação mais crítica entre 27 bacias; metade ou mais dos domicílios rurais)"
    },
    {
-    "tema": "Estrutura fundiária",
-    "indicador": "pequenos",
-    "valor": 78.78,
-    "posicao": 10,
-    "n": 31,
-    "nivel": "alto",
-    "nivel_relativo": "alto",
-    "referencia": null,
-    "texto": "78,8% da área do CAR está em imóveis de até 4 módulos fiscais (10ª situação mais crítica entre 31 bacias)"
-   },
-   {
     "tema": "Saúde",
     "indicador": "internacoes",
     "valor": 6.81,
@@ -8778,15 +8788,15 @@
     "texto": "6,8 internações por doenças intestinais por 10 mil hab./ano nos municípios (média ponderada pela população) (7ª situação mais crítica entre 31 bacias; acima da taxa do Paraná, 5,7)"
    },
    {
-    "tema": "Outorgas",
-    "indicador": "irregulares",
-    "valor": 17.82,
-    "posicao": 17,
-    "n": 30,
+    "tema": "Estrutura fundiária",
+    "indicador": "pequenos",
+    "valor": 77.58,
+    "posicao": 11,
+    "n": 31,
     "nivel": "médio",
     "nivel_relativo": "médio",
     "referencia": null,
-    "texto": "17,8% dos registros do SIGARH estão irregulares (17ª situação mais crítica entre 30 bacias)"
+    "texto": "77,6% da área do CAR está em imóveis de até 4 módulos fiscais (11ª situação mais crítica entre 31 bacias)"
    },
    {
     "tema": "Cobertura florestal",
@@ -8798,6 +8808,17 @@
     "nivel_relativo": "baixo",
     "referencia": "abaixo dos 20% de reserva legal da Mata Atlântica",
     "texto": "floresta nativa cobre 12,4% da área (22ª situação mais crítica entre 31 bacias; abaixo dos 20% de reserva legal da Mata Atlântica)"
+   },
+   {
+    "tema": "Outorgas",
+    "indicador": "irregulares",
+    "valor": 17.82,
+    "posicao": 22,
+    "n": 30,
+    "nivel": "baixo",
+    "nivel_relativo": "baixo",
+    "referencia": null,
+    "texto": "17,8% dos registros do SIGARH estão irregulares (22ª situação mais crítica entre 30 bacias)"
    }
   ],
   "prioridades": [
@@ -8820,12 +8841,11 @@
    {
     "frente": "proteção de fontes e poços e desinfecção da água",
     "por": "Água de consumo"
-   },
-   {
-    "frente": "ATER para agricultura familiar e adesão ao PSH",
-    "por": "Estrutura fundiária"
    }
   ],
   "nota": "Posição: 1ª = situação mais crítica entre as bacias que têm o dado (manancial e alta demanda juntas). Nível: o mais grave entre o terço da distribuição e, onde há, uma referência fixa (fossa rudimentar rural, coliformes em poços e minas, taxa de internação do Paraná, 20% de reserva legal). As frentes são indicações a partir dos dados públicos, para validar em campo com a equipe local; não substituem o diagnóstico participativo."
+ },
+ "arquivos": {
+  "docx": "Pré-diagnóstico PSH - Ribeirão Dourado.docx"
  }
 }

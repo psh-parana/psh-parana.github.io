@@ -42,7 +42,7 @@ def resumo():
                 "hidro_km": g(D, "hidrografia", "km"), "nascentes": g(D, "nascentes", "n"),
                 "estradas_km_km2": g(D, "estradas", "densidade_km_km2"), "cruzamentos": g(D, "escoamento", "cruzamentos_estrada_n"),
                 "car_pct": g(D, "car", "pct_bacia_coberta"), "car_0_4_ha": g(D, "car", "por_modulos_fiscais", "0-4", "ha_na_bacia"),
-                "caf": g(D, "caf", "n"), "exploracoes_pecuarias": g(D, "adapar_exploracoes", "n_pontos"),
+                "caf": g(D, "caf", "n"), "caf_faixa": g(D, "caf", "faixa"), "exploracoes_pecuarias": g(D, "adapar_exploracoes", "n_pontos"), "exploracoes_pecuarias_faixa": g(D, "adapar_exploracoes", "faixa"),
                 "outorgas": g(D, "outorgas_sigarh", "n"), "gd_solar_kw": g(D, "energia", "gd_solar_kw"),
                 "prec_anual_mm": g(D, "clima", "era5_1991_2020", "prec_anual_mm"), "fatos_osint": nf,
                 "docx": f"saida/{s}/{D['arquivos']['docx']}" if g(D, "arquivos", "docx") else None}
@@ -73,10 +73,13 @@ def regional():
                            "esgoto_rede_pct": esg(c, "Rede geral, rede pluvial ou fossa ligada à rede"), "fossa_rudimentar_pct": esg(c, "Fossa rudimentar ou buraco"),
                            "intern_intestinais_2021_2025": sih(c)})
         tot = {k: sum(l[k] or 0 for l in linhas) for k in ["ha_na_area", "pop", "vbp", "cad_familias", "pbf_familias", "car_imoveis", "nascentes", "drenagem_km", "atendidos_idr", "intern_intestinais_2021_2025"]}
-        tot["intern_intestinais_2021_2025"] = sum(sum(ss.get("sih_cod6", {}).get(l["cod"][:6], {}).get("intestinais", {}).values()) for l in linhas) if ss else None  # total da região com os valores brutos
+        if not ss: tot["intern_intestinais_2021_2025"] = None  # sem a base do SIH: n.d., não 0
+        # total = soma dos valores publicados: com os brutos, um único município "<3" no painel teria o valor revelado por subtração (LGPD)
         out = {"slug": a["slug"], "nome": a["nome"], "area_ha": a["area_ha"], "n_municipios": len(linhas), "totais": tot, "municipios": linhas,
                "fontes": "IBGE (população), SEAB/DERAL (VBP), MDS/SAGI (CadÚnico e Bolsa Família), SFB/SICAR (imóveis CAR), IAT e ALOS PALSAR (nascentes, drenagem, altitude), INCRA (módulo fiscal), IDR-Paraná (atendimentos GETEC), IBGE Censo 2022 (esgotamento), MS/DATASUS SIH (internações por doenças intestinais, A00-A09, 2021-2025; menos de 3 não publicado); agregação municipal pelo IDR-Paraná",
-               "nota": "Municípios que tocam o recorte (mais de 1 ha). Valores municipais inteiros, não ponderados pela fração dentro do recorte."}
+               "nota": ("Municípios da lista oficial da proposta de 136 municípios" if a["slug"] == "r-noroeste-136" else "Municípios com mais da metade da área dentro do recorte")
+                       + "; a área do perímetro inclui partes de municípios que ficam de fora. Valores municipais inteiros, não ponderados pela fração dentro do recorte."
+                       + " Internações: o total soma só os municípios publicados (contagens de 1 ou 2 aparecem como <3 e ficam fora)."}
         (DATA / "regional" / f"{a['slug']}.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
         print("regional:", a["slug"], len(linhas), "municípios")
 
